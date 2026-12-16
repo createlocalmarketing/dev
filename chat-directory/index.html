@@ -10,6 +10,54 @@ const bytes=Uint8Array.from(atob('sw1JbooiKjEJKMk0Dw98eE8BYhY0I32AqcSt7TiFtqg+Al
 const secret=await crypto.subtle.importKey('raw',new TextEncoder().encode(document.getElementById('code').value.trim()),'PBKDF2',false,['deriveKey'])
 const k=await crypto.subtle.deriveKey({name:'PBKDF2',salt:bytes.slice(0,16),iterations:600000,hash:'SHA-256'},secret,{name:'AES-GCM',length:256},false,['decrypt'])
 const plain=await crypto.subtle.decrypt({name:'AES-GCM',iv:bytes.slice(16,28)},k,bytes.slice(28))
-document.open();document.write(new TextDecoder().decode(plain));document.close()
+document.open();document.write(new TextDecoder().decode(plain));document.close();
+(function attachHistory() {
+ const root="https://github.com/createlocalmarketing/clm-platform/blob/main/chat-history/";
+ const map={"221d05c19de6b9807032": "1.txt", "e23f05249de68119e11b": "2.txt", "19709c01f7ec7d408b86": "3.txt", "4d62aa1b2ab4859d51e1": "4.txt", "233f9de7fed878aaad9a": "5.txt", "0492aaad060f335dc525": "6.txt", "22e588975621a84cb401": "7.txt", "0a3c172243f64bb0163a": "8.txt", "3fe370f7771c5fa8f567": "9.txt", "6d3f3254fe6311c2f4d4": "10.md", "96a115287c8c840fcf83": "9.txt", "fe74b30efcc448854493": "reels-1.md", "ea1b440674704f423f01": "leads.md", "15714167fe66e490138b": "reels-1.md"};
+ const projectHash="add8dde161dcc48bcce9";
+ const key=async t=>Array.from(new Uint8Array(await crypto.subtle.digest("SHA-256",new TextEncoder().encode(t.trim().replace(/^'/,"").toLowerCase())))).slice(0,10).map(x=>x.toString(16).padStart(2,"0")).join("");
+ const known=new Set(["b2d2d1a3e83f4c7d52b9", "48c8828097e98802816b", "d4b179716289999823f4", "d765156206ecf1a2355e", "4fb5c20b0ed8018e93c5", "70bb0674d4f2cc82c4ae", "012e19ba86b25c8360c1", "4095fc7c1b731e8b2479", "f7fe546f2aab65b02a3f", "84db72730e957274ba20", "96a115287c8c840fcf83", "2918a5f6a581c0f3fb17", "b294453a5fcf668bf455", "fe74b30efcc448854493", "04cdd7a521d4dd71ae8d", "ea1b440674704f423f01", "0b29b1fa6f2de07a3d5a", "71974950e8674a02e0ed", "6730deca529429443a8e", "68ae5c8ede2ff133110e", "c76fb1bfa7853b8d6de0", "c26774cf22287602138c", "d67a561924dad3f98d47", "9882bb10d819332c0b47", "2c9c3d78ab3ca6a974d6", "b285bd90659376c746c8", "dc5dda7d75b7c33e7df5", "4e593fabfa94dc930c16", "509a0e6cfa9258bae28f", "46d3e174285fee13d8b6", "491d99436e5306daf840", "08ec2d3c91a04e5043dd", "1d38b6d40922dc483ec0", "0ae0c74e20eba4f0136c", "85d609b730dc74e97b35", "2fdca6eb5980b25991f6", "a53779eadd88af588729", "0deb1685a21bd2c53fd7", "63434fd9e8502e49f395", "fa9e29a7ec4593708914", "c452eb04169579850fc7", "8b7710e8649486dafdd7", "0f9f031567fddc5a6c86", "b79d10d5b0b9eebe025c", "4f3b6fc79624ac908dc7", "ac0952f9875376b60ab2", "e89aeaec4d26484b4871", "10234775e569239aed88", "8728d84d7927b99da630", "221d05c19de6b9807032", "e23f05249de68119e11b", "19709c01f7ec7d408b86", "4d62aa1b2ab4859d51e1", "233f9de7fed878aaad9a", "0492aaad060f335dc525", "22e588975621a84cb401", "0a3c172243f64bb0163a", "4227e305f54d446ca000", "0a7059e4543be202798b", "bbdaf5e8b2a0bbf867d7", "807418a5ebcfc0881b17", "c054d606070aeb3b2d35", "44e960e38a38418ab5cb", "ec442e146260d85ece9b", "1afabc939ca7a0ae1471", "79d01fc459f0bf02842d", "67e5efe30a9df71a8adb", "9ee00e53eed2a66a0c27", "cd9ba5fbb2cd62699b8b", "463ea78d762a1e234fa3", "447a4c78121cdf8f9d00", "dd0b35e3e6c99132c480", "de5a84352fa89641a44d", "5af6bfd6366b77d16c68", "84aef7fa23b1fe3e643b", "fdb822b7c13a761e3c99"]);
+ function link(parent,text,url) {
+   const a=document.createElement("a");
+   a.textContent=text;a.href=url;a.rel="noopener noreferrer";a.target="_blank";
+   a.style.cssText="display:block;color:#225d36;font-size:14px;font-weight:650;text-decoration:underline;text-underline-offset:3px;line-height:1.55;padding:4px 0;overflow-wrap:anywhere";
+   a.dataset.historyLink="1";parent.append(a);
+ }
+ async function connect(label) {
+   if(label.dataset.historySeen)return;
+   label.dataset.historySeen="1";
+   let row=label.parentElement;
+   while(row&&row!==document.body&&!Array.from(row.querySelectorAll("*")).some(n=>!n.children.length&&n.textContent.trim()==="Evidence"))row=row.parentElement;
+   if(!row||row===document.body)return;
+   const fields=Array.from(row.querySelectorAll("*")).filter(n=>!n.children.length);
+   const val=t=>fields[fields.findIndex(n=>n.textContent.trim()===t)+1]?.textContent.trim();
+   const title=val("Recorded title");
+   const suggested=val("Suggested title")||"";
+   const cell=fields.find(n=>n.textContent.trim()==="Evidence")?.parentElement;
+   if(!cell||!title||cell.querySelector("[data-history-link]"))return;
+   const id=await key(title==="Title unavailable"?suggested.split(" — ").pop():title);
+   if(!row.isConnected||cell.querySelector("[data-history-link]"))return;
+   const project=suggested.split(" — ")[0].trim().toLowerCase();
+   const isProject=await key(project)===projectHash;
+   if(!row.isConnected||cell.querySelector("[data-history-link]"))return;
+   if(map[id]&&isProject) {
+     const base=root+encodeURIComponent(project)+"/";
+     for(const n of fields)if(n.textContent.trim()==="Link unavailable")n.remove();
+     link(cell,map[id].endsWith(".txt")?"Read export · partial":"Read recovered turns · partial",base+map[id]);
+     link(cell,"All project histories",base+"README.md");
+     if(map[id]==="9.txt")link(cell,"Current conversation · 10",base+"10.md");
+   } else if(known.has(id)) {
+     link(cell,"History status",root+"README.md#"+id);
+   }
+ }
+ function scan(node) {
+  if(!node?.querySelectorAll)return;
+  const targets=[node,...node.querySelectorAll("span,small,label,div,strong,b,th,dt")];
+  for (const t of targets) if(t.nodeType===1&&!t.children.length&&t.textContent.trim()==="Recorded title")connect(t).catch(()=>{delete t.dataset.historySeen});
+ }
+ new MutationObserver(ms=>{for(const m of ms)for(const n of m.addedNodes)scan(n)}).observe(document.body,{childList:true,subtree:true});
+ scan(document.body);
+}
+)()
 }catch{document.getElementById('msg').textContent='Could not unlock. Check the directory code.'}}
 </script></html>
