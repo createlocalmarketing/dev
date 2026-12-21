@@ -98,7 +98,7 @@ body main:has(.inside-banners) :is(section[id],article[id]){scroll-margin-top:96
 @media(max-width:385px){html body .showcase .banner-stage .slide{--banner-copy:420px}}
 @media(max-width:350px){html body .showcase .banner-stage .slide{--banner-copy:434px}}
 @media(min-width:741px) and (max-width:1100px){
-  html body .showcase .banner-stage .slide{min-height:452px}
+  html body .showcase .banner-stage .slide{min-height:480px}
 }
 /* The five shortcuts share equal columns on narrow screens, even with long labels. */
 @media(max-width:1200px){

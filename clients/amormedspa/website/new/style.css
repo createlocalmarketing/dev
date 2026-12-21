@@ -1232,3 +1232,7 @@ body .showcase [data-rotation]:not(.paused) .play,body .showcase [data-rotation]
 @media(min-width:1031px) and (max-width:1420px),(min-width:531px) and (max-width:645px) {
  body main#main .banner-stage .slide .actions>a:is(.btn,.outline){font-size:14px;gap:8px;padding:11px 6px}
 }
+
+/* A mark stays with its brand without adding a full line of height. */
+main :is(h1,h2,h3,h4,h5,h6,strong) sup{font:500 .49em/0 Arial,sans-serif;vertical-align:super;letter-spacing:0;margin-left:.045em}
+#provider-cards .person .card-action{min-height:3.9em}

@@ -20,7 +20,7 @@ assert {p['page'].removesuffix('index.html') for p in pages}==set(terms)
 banners=[]
 audit=[]
 review=[]
-def text(el): return ' '.join(el.stripped_strings)
+def text(el): return ' '.join(el.stripped_strings).replace(' ®','®').replace(' ™','™')
 for row in pages:
     path=row['page'].removesuffix('index.html')
     doc=BeautifulSoup((site/row['page']).read_text(),'lxml')

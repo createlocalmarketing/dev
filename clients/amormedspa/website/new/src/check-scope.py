@@ -107,7 +107,7 @@ def preview():
             require(urljoin(BASE + path[1:], ref) == url, f"Wrong redirect for {path}")
             continue
         audit = audits[path]
-        title = doc.h1.get_text(" ", strip=True)
+        title = " ".join(doc.h1.get_text().split()) if doc.h1.sup else doc.h1.get_text(" ", strip=True)
         require(title == pages[path]["H1"] == audit["Page heading"] and
                 url == pages[path]["canonical"] == audit["Canonical preview"] and
                 intents[path] == audit["Primary phrase"] and

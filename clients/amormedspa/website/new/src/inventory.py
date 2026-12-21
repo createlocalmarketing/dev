@@ -21,6 +21,8 @@ def parse(html):
     return BeautifulSoup(html, 'lxml')
 
 def text(el):
+    if el and el.find('sup') and el.name in ('h1','h2','h3','h4','h5','h6','strong'):
+        return ' '.join(el.get_text().split())
     return ' '.join(el.get_text(' ',strip=True).split()).replace(' ®','®').replace(' ™','™') if el else ''
 
 def add(el, area, page, section, subject, path='./', *, menu='', brand=''):

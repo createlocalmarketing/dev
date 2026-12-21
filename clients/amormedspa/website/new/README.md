@@ -6,6 +6,10 @@ The HTML files in this directory are the source for the 120 preview pages and si
 
 Edit src/header.html once for the utility bar, provider carousel, branding, navigation or dialogs. Edit src/menus.html for the shared mega-menu cards. Run `python3 src/header.py --write` after editing the template, shared scripts or styles, or regenerating guides. The command applies the header to the static pages, preserves skip targets and route-specific base URLs, and refreshes asset versions from their contents. Run `python3 src/header.py` to check for differences. The build also runs this check. The template uses an H1 for the studio name and location on the homepage and a div on other pages.
 
+## Search and section content
+
+Edit the visible HTML, head title and meta description together. Run `python3 src/content.py --write` before `python3 src/header.py --write`. Then run `python3 src/content.py` to check the result. This keeps the search catalog, share titles, section anchors, provider references, visible questions and answers, and breadcrumbs in sync. Treatment eligibility, provider credits, dates, location details and release decisions require editorial review. Keep the preview set to noindex.
+
 ## Check changes
 
 Use Python 3.11 or later with beautifulsoup4, lxml, numpy, scipy, Pillow and Playwright. Install Chromium for Playwright or set CHROMIUM to the executable.

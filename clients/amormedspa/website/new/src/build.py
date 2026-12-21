@@ -12,7 +12,9 @@ from xml.etree import ElementTree as ET
 D=Path(__file__).resolve().parents[1]
 sync()
 def read(f):return (D/f).read_text(encoding="utf-8")
-def txt(e):return re.sub(' ([®™])',r'\1',e.get_text(' ',strip=True)) if e else ''
+def txt(e):
+ if e and e.find('sup') and e.name in ('h1','h2','h3','h4','h5','h6','strong'):return ' '.join(e.get_text().split())
+ return re.sub(' ([®™])',r'\1',e.get_text(' ',strip=True)) if e else ''
 def soup(raw):return BeautifulSoup(raw,'lxml')
 shots={};outside=[];errors=[]; seen={};rows=[];inventory=[];manifest={};hashes={};signatures=[];links=collections.defaultdict(set);refs=collections.defaultdict(set);by_meta=collections.defaultdict(list)
 def require(ok,*reason):

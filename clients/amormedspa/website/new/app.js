@@ -126,8 +126,9 @@ const query=$('#query')
 dialog.querySelector('[data-close]').onclick=()=>dialog.close()
 $('#search').onclick=()=>{close();dialog.showModal();query.value='';query.oninput();query.focus()}
 query.oninput=()=>{
- const words=query.value.toLowerCase().trim().split(/\s+/)
- const results=Object.values(catalog).filter(row=>words.every(w=>row.join(' ').toLowerCase().includes(w)))
+ const normalize = text => text.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f®™.]/g,'').replace(/[’']/g,'')
+ const words=normalize(query.value).trim().split(/\s+/)
+ const results=Object.values(catalog).filter(row=>words.every(w=>normalize(row.join(' ')).includes(w)))
  $('#results').innerHTML=results.map(([url,t])=>'<a href="'+url+'">'+t+' </a>').join('')||'<p>Try a treatment name or call <a href="tel:+14352186340">435-218-6340</a></p>'
 }
 // The scheduled offer leads the rotation for its St. George calendar month.
