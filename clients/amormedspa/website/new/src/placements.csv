@@ -1,7 +1,7 @@
 page,section,source,alt
 Shared menu,Botox Cosmetic,media/botox-consultation-amor.webp,A woman indicating lines between her brows during an injection consultation
-Shared menu,Lip filler,media/lip-filler-syringe-amor.webp,Pink-gloved hands hold a syringe in Amor’s lip filler video cover.
-Shared menu,BBL photofacial,media/bbl-ipl-st-george-amor.webp,Two facial views shown on Amor’s BBL photofacial page.
+Shared menu,Lip filler,media/lip-care-amor.webp,Close view of a gloved hand gently blotting the lips
+Shared menu,BBL photofacial,media/forehead-light-treatment-st-george.webp,Light treatment on the forehead with eye protection
 Shared menu,HydraFacial,media/hydrafacial-peel-handpiece.webp,HydraFacial handpiece applying a peel across the cheek
 Shared menu,SkinPen microneedling,media/skinpen-precision-elite-handpiece.webp,SkinPen Precision Elite microneedling handpiece shown by Crown Aesthetics
 Shared menu,Chemical peels,media/facial-mask-st-george.webp,Peel application on the forehead at Amor
@@ -16,8 +16,12 @@ Shared menu,ZO 10% Vitamin C,media/zo-vitamin-c-tube.webp,ZO 10% Vitamin C Self-
 Shared menu,ZO Calming Toner,media/zo-toner-studio.webp,ZO Calming Toner bottle with a silver cap
 Shared menu,ZO Brightalive,media/zo-brightalive-studio.webp,Blue bottle of ZO Brightalive Skin Brightener
 Shared menu,ZO Broad-Spectrum SPF 50,media/zo-broad-spectrum-swatch.webp,ZO Broad-Spectrum Sunscreen SPF 50 tube beside a swatch of sunscreen
+Shared menu,Nano brows,media/ink-lovers-pmu-machine-cartridge-detail.jpg,Close-up of a cartridge tip for an Ink Lovers permanent makeup machine
+Shared menu,Powder brows,media/brow-shading-ink-lovers-portfolio.webp,Ink Lovers brow portfolio showing a defined upper arch and darker tail
 Shared menu,Microblading,media/ink-lovers-microblading-hand-tool.webp,Ink Lovers manual microblading tool
 Shared menu,Permanent eyeliner,media/monica-kirby-eyeliner-artist-ink-lovers.webp,Ink Lovers eyeliner artist Monica Kirby
+Shared menu,Lip blushing,media/permanent-lip-color-ink-lovers-utah.webp,Two views of the same lips with soft natural and brighter pink tones
+Shared menu,Laser tattoo removal,media/laser-brow-tattoo-removal-ink-lovers.webp,Comparison of brow pigment from the Ink Lovers tattoo removal gallery
 Shared menu,Permanent makeup training,media/amber-foster-ink-lovers-academy.webp,Amber Foster holding a cosmetic tattoo tool at Ink Lovers Academy
 Shared menu,A skin care shelf audit,media/exfoliating-polish-amor.webp,Open jar of blue exfoliating polish at Amor
 Shared menu,St. George events & activities,media/vernon-worthen-park-st-george.webp,White vendor tents across the lawn at Vernon Worthen Park.
@@ -41,7 +45,6 @@ about/gallery/index.html,Our St. George photo gallery,media/plants-and-products-
 about/gallery/index.html,Comparing before and after photos,media/amor-multiview.webp,Two facial photographs from the Amor gallery
 about/gallery/index.html,Comparing before and after photos,media/amor-result-gallery.webp,Two skin photographs with different lighting in the Amor gallery
 about/index.html,About Amor Med Spa,media/amor-med-spa-st-george-consultation-room.webp,The hall to the treatment rooms inside Amor
-about/team/iris-wright/index.html,"Iris Wright, RN",media/iris-wright-amor-lab-coat.webp,Iris Wright in a white coat holding a syringe at Amor Med Spa
 about/team/pmu-aesthetics-team/index.html,Ink Lovers artists & educators,media/brooklyn-callahan-brow-artist-ink-lovers.webp,Brooklyn Callahan holding a permanent makeup tool
 about/team/pmu-aesthetics-team/index.html,Choosing an artist or instructor,media/ashley-curran-ink-lovers-artist.webp,Cosmetic tattoo artist Ashley Curran from the Ink Lovers portfolio
 areas-we-serve/coral-canyon-washington-utah/index.html,Med spa near Coral Canyon,media/coral-canyon-washington-utah-usgs-aerial.webp,Aerial view of Coral Canyon and surrounding streets in southwestern Utah
@@ -110,8 +113,8 @@ index.html,"Botox, lip filler & facial balancing",media/wrinkle-relaxer-injectio
 index.html,Botox Cosmetic,media/botox-forehead-amor-med-spa.webp,Gloved hands during a forehead injection
 index.html,Wrinkle relaxers,media/brow-assessment-amor.webp,Assessing movement above the eyebrows
 index.html,Lip filler,media/lip-filler-consultation-amor.webp,Practitioner examining the lip area
-index.html,BBL photofacials & MOXI laser,media/forehead-light-treatment-st-george.webp,Light treatment on the forehead with eye protection
-index.html,BBL photofacial,media/bbl-light-treatment-amor.webp,Light treatment with eye shields
+index.html,BBL photofacials & MOXI laser,media/bbl-light-treatment-amor.webp,Light treatment with eye shields
+index.html,BBL photofacial,media/bbl-ipl-st-george-amor.webp,Two facial views shown on Amor’s BBL photofacial page.
 index.html,MOXI laser,media/moxi-laser-handpiece.webp,Close view of the MOXI device
 index.html,"HydraFacial, facials & microneedling",media/facial-massage-globes-amor.webp,Facial massage with cooling globes
 index.html,HydraFacial,media/hydrafacial-amor-holiday.webp,December HydraFacial campaign at Amor
@@ -134,9 +137,10 @@ index.html,Permanent eyeliner,media/permanent-eyeliner-ink-lovers-st-george.webp
 index.html,Aesthetics training,media/mary-love-brooklyn-callahan-ink-lovers-academy.webp,Ink Lovers Academy founders Brooklyn Callahan and Mary Love in the studio
 index.html,What would you like to change?,media/amor-results-pair.webp,Two front-facing views of the cheeks from the Amor gallery
 index.html,Permanent lip color,media/red-lip-tint-ink-lovers-utah.webp,Two angles of a red lip tint in the Ink Lovers portfolio
-index.html,Eyebrow tattoos,media/eyebrow-arch-design-ink-lovers.webp,Paired brow photographs showing a fuller arch from Ink Lovers
 index.html,Cosmetic injectables,media/expression-line-comparison.webp,Brow movement shown side by side in Amor’s published photo gallery
 index.html,SkinPen microneedling,media/microneedling-visit-amor.webp,A provider working with a microneedling pen
+index.html,Mary Love,media/mary-love-master-esthetician-ink-lovers.webp,"Mary Love, master esthetician and co-owner of Ink Lovers"
+index.html,"Iris Wright, RN",media/iris-wright-amor-lab-coat.webp,Iris Wright in a white coat holding a syringe at Amor Med Spa
 index.html,Your first visit to Amor,media/amor-med-spa-st-george-entryway.webp,The entrance and mirror at Amor in downtown St. George
 index.html,How to give a facial in St. George,media/gift-box-amor.webp,Black gift box with a satin gold ribbon
 index.html,September Specials,media/fall-offer-amor.webp,Autumn skin care feature at Amor
@@ -150,8 +154,6 @@ index.html,Before & after photos,media/skin-profile-assessment.webp,Two profile 
 index.html,A preview before the appointment,media/laser-treatment-room-amor.webp,Laser equipment beside the treatment bed
 index.html,A fresh start for tattooed brows,media/brow-restoration-ink-lovers-st-george.webp,Two stages of eyebrow restoration from the Ink Lovers case gallery
 index.html,A first visit with a few nerves,media/private-treatment-suite-amor-med-spa.webp,Private treatment room with a treatment bed and mirror at Amor
-index.html,Choosing a laser with Mary Love,media/mary-love-master-esthetician-ink-lovers.webp,"Mary Love, master esthetician and co-owner of Ink Lovers"
-index.html,The drive from Salt Lake City,media/lip-care-amor.webp,Close view of a gloved hand gently blotting the lips
 index.html,Red Hills holiday lights,media/red-hills-desert-garden-waterfall-st-george-utah.webp,Water flows over red sandstone at Red Hills Desert Garden in St. George.
 index.html,New Year’s Eve balloon drop,media/classic-skating-st-george-balloon-drop.webp,A crowd surrounded by balloons during a countdown at Classic Skating.
 index.html,Chilly Willy race day,media/chilly-willy-race-crosby-confluence-park-path.webp,"Paved path alongside Crosby Family Confluence Park, the race venue."
@@ -197,11 +199,9 @@ index.html,Southern Utah,media/utah-monument-valley.webp,Two travelers taking in
 index.html,Book a consultation,media/consultation-chair-amor.webp,A seat by the window in the Amor waiting area
 med-spa-services/index.html,Med spa services,media/facial-light-therapy-amor.webp,A ring of LED lights over a facial chair
 med-spa-services/index.html,Dermaplaning,media/dermaplaning-profile-amor.webp,A close view of dermaplaning along the cheek
-med-spa-services/index.html,Laser tattoo removal,media/laser-brow-tattoo-removal-ink-lovers.webp,Comparison of brow pigment from the Ink Lovers tattoo removal gallery
-med-spa-services/index.html,Eyebrow tattoos,media/brow-tail-detail-ink-lovers-utah.webp,Comparison of brow color and shape from Ink Lovers in St. George
-med-spa-services/index.html,Lip blushing,media/permanent-lip-color-ink-lovers-utah.webp,Two views of the same lips with soft natural and brighter pink tones
 med-spa-services/index.html,Piercings,media/brow-slayer-earrings-ink-lovers.webp,Brow Slayer guitar pick earrings with silver hoops from Ink Lovers
 med-spa-services/index.html,Aesthetics training,media/ink-lovers-brow-practice-skins.webp,Ink Lovers eyebrow practice sheets with outlines of brow shapes
+med-spa-services/injectables-fillers/dermal-fillers/lip-filler/index.html,Shared header,media/lip-filler-syringe-amor.webp,Pink-gloved hands hold a syringe in Amor’s lip filler video cover.
 med-spa-services/skincare-aesthetic-treatments/hydrafacial/index.html,HydraFacial,media/hydrafacial-treatment-display.webp,HydraFacial wand in use alongside the treatment console
 med-spa-services/skincare-aesthetic-treatments/hydrafacial/index.html,HydraFacial levels & appointment times,media/hydrafacial-boosters.webp,A selection of HydraFacial booster vials
 med-spa-services/tattoo-removal/index.html,Laser tattoo removal,media/brow-tattoo-removal-eye-shields-ink-lovers.webp,Protective eye shields in place for a brow tattoo removal visit
@@ -213,7 +213,7 @@ our-friends/index.html,Be At Home Utah,media/be-at-home-utah-meg-tyler-brokerage
 our-friends/index.html,"Jerry Love, Realtor",media/jerry-love-realtor-be-at-home-utah-logo.webp,"Be At Home Utah, Jerry Love’s real estate brokerage"
 our-friends/index.html,Saints & Sinners (formerly Blues Katz),media/saints-and-sinners-karaoke-night-st-george.webp,Microphone on the Saints & Sinners karaoke night poster
 our-friends/index.html,Zion Brewery Station II,media/zion-brewery-station-ii-interior-st-george.webp,Bar and wood-paneled interior of Zion Brewery Station II in St. George
-permanent-makeup/eyebrows/index.html,Eyebrow tattoos,media/brow-shading-ink-lovers-portfolio.webp,Ink Lovers brow portfolio showing a defined upper arch and darker tail
+permanent-makeup/eyebrows/index.html,Eyebrow tattoos,media/eyebrow-arch-design-ink-lovers.webp,Paired brow photographs showing a fuller arch from Ink Lovers
 permanent-makeup/eyebrows/microblading/index.html,Microblading,media/microblading-ink-lovers-st-george.webp,Fine eyebrow strokes shown in an Ink Lovers microblading comparison
 permanent-makeup/index.html,Permanent makeup,media/ink-lovers-studio-family-st-george.webp,Four women from Ink Lovers posing together in black and red
 piercings/index.html,Piercings,media/ink-lovers-earrings-utah.webp,Ink Lovers artist holding a pair of black guitar pick earrings

@@ -20,3 +20,5 @@ The image register counts the navigation and carousel once as shared components.
 The 1,927-path planning inventory, original research samples, prior quality gates and approval records retain their existing scope. This change does not mark pending clinical, SEO, legal, licensing, rights, production, or WordPress tasks as completed. Confirm final canonical URLs and indexing policy for the approved production environment.
 
 The public preview contains sourced photos and clearly labeled openings. Each entry in src/shot-list.csv has a direct preview URL. Confirm permission before production use of any brand, venue, or patient photo. A public source alone does not establish a license.
+
+Use photo-list.html on the preview server to filter, print or download the current photo and video requests. Click any entry to see its placement. The footer uses the St. George time zone, including holiday reception closures for December 2026 and January 1, 2027. Verify and update future exceptions in app.js when the office confirms them.

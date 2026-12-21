@@ -23,3 +23,6 @@ These rules accumulate. A new request changes only the items it addresses. Prese
 - All external web links, including the agency credits, open in a new tab with nofollow, noopener and noreferrer. Retain internal page navigation, local anchors, telephone and email actions.
 - Address links must use Amor’s verified Google Maps business listing. Keep route origins for travel guides. Preserve the weather icon when updating the live temperature, with Google AI Mode search for CURRENT WEATHER IN ST GEORGE UTAH in a separate tab.
 - Use one pink (#F2CECA) for the Amor logo, solid booking and card backgrounds, and the icons on dark bars. Use the same arch across the carousel, with each photo positioned separately. No tan or gold button replacements.
+
+- Show the pink Amor wordmark in the footer as well as the single moving header brand. Use pink outline icons for contact and navigation, all seven St. George weekdays, weekends, dated closures, and open or next-opening status in America/Denver.
+- Inspect the rendered scale and sharpness on wide and narrow screens. Never enlarge small sources into wide feature photos. Keep faces and treatment details in the frame. Use an explicit shot request when no sharp matching image exists.

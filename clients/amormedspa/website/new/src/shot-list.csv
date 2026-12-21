@@ -10,12 +10,8 @@ AM-015,Photo,Services menu,Menu,BBL vs. MOXI,https://createlocalmarketing.github
 AM-016,Photo,Services menu,Menu,HydraFacial vs. Amor Facial,https://createlocalmarketing.github.io/dev/clients/amormedspa/website/new/?menu=services#shot-AM-016
 AM-017,Photo,Skin Care menu,Menu,The Amor Facial,https://createlocalmarketing.github.io/dev/clients/amormedspa/website/new/?menu=skin#shot-AM-017
 AM-023,Photo,Skin Care menu,Menu,Skin care packages,https://createlocalmarketing.github.io/dev/clients/amormedspa/website/new/?menu=skin#shot-AM-023
-AM-029,Photo,Permanent Makeup menu,Menu,Nano brows,https://createlocalmarketing.github.io/dev/clients/amormedspa/website/new/?menu=pmu#shot-AM-029
-AM-030,Photo,Permanent Makeup menu,Menu,Powder brows,https://createlocalmarketing.github.io/dev/clients/amormedspa/website/new/?menu=pmu#shot-AM-030
-AM-033,Photo,Permanent Makeup menu,Menu,Lip blushing,https://createlocalmarketing.github.io/dev/clients/amormedspa/website/new/?menu=pmu#shot-AM-033
 AM-034,Photo,Permanent Makeup menu,Menu,Scar camouflage,https://createlocalmarketing.github.io/dev/clients/amormedspa/website/new/?menu=pmu#shot-AM-034
 AM-035,Photo,Permanent Makeup menu,Menu,3D areola restoration,https://createlocalmarketing.github.io/dev/clients/amormedspa/website/new/?menu=pmu#shot-AM-035
-AM-036,Photo,Permanent Makeup menu,Menu,Laser tattoo removal,https://createlocalmarketing.github.io/dev/clients/amormedspa/website/new/?menu=pmu#shot-AM-036
 AM-037,Photo,Piercings menu,Menu,Ear piercings,https://createlocalmarketing.github.io/dev/clients/amormedspa/website/new/?menu=pierce#shot-AM-037
 AM-038,Photo,Piercings menu,Menu,Nose & facial piercings,https://createlocalmarketing.github.io/dev/clients/amormedspa/website/new/?menu=pierce#shot-AM-038
 AM-039,Photo,Piercings menu,Menu,Body piercing inquiries,https://createlocalmarketing.github.io/dev/clients/amormedspa/website/new/?menu=pierce#shot-AM-039
@@ -101,6 +97,7 @@ AM-141,Photo,Meet the Amor team,Card,Jamie Tyler,https://createlocalmarketing.gi
 AM-142,Photo,Meet the Amor team,Card,Darcy Nappi,https://createlocalmarketing.github.io/dev/clients/amormedspa/website/new/about/team/#shot-AM-142
 AM-143,Photo,Meet the Amor team,Card,Krystal Barton,https://createlocalmarketing.github.io/dev/clients/amormedspa/website/new/about/team/#shot-AM-143
 AM-144,Photo,Meet the Amor team,FAQ,Choosing a provider,https://createlocalmarketing.github.io/dev/clients/amormedspa/website/new/about/team/#shot-AM-144
+AM-145,Photo,"Iris Wright, RN",Hero,"Iris Wright, RN, in her consultation room",https://createlocalmarketing.github.io/dev/clients/amormedspa/website/new/about/team/iris-wright/#shot-AM-145
 AM-146,Photo,"Iris Wright, RN",Section,Which expressions feel like you?,https://createlocalmarketing.github.io/dev/clients/amormedspa/website/new/about/team/iris-wright/#shot-AM-146
 AM-147,Video,"Iris Wright, RN",Card,Your first injection consultation,https://createlocalmarketing.github.io/dev/clients/amormedspa/website/new/about/team/iris-wright/#shot-AM-147
 AM-148,Photo,"Iris Wright, RN",FAQ,Your visit with Iris,https://createlocalmarketing.github.io/dev/clients/amormedspa/website/new/about/team/iris-wright/#shot-AM-148
@@ -308,10 +305,10 @@ AM-416,Photo,"Med Spa in St. George, Utah",Card,Dermal fillers,https://createlo
 AM-418,Photo,"Med Spa in St. George, Utah",Card,Sculptra & Radiesse,https://createlocalmarketing.github.io/dev/clients/amormedspa/website/new/#shot-AM-418
 AM-419,Photo,"Med Spa in St. George, Utah",Card,"Iris Wright, RN",https://createlocalmarketing.github.io/dev/clients/amormedspa/website/new/#shot-AM-419
 AM-423,Photo,"Med Spa in St. George, Utah",Card,BBL or MOXI?,https://createlocalmarketing.github.io/dev/clients/amormedspa/website/new/#shot-AM-423
-AM-424,Photo,"Med Spa in St. George, Utah",Card,Janessa Johnson,https://createlocalmarketing.github.io/dev/clients/amormedspa/website/new/#shot-AM-424
+AM-424,Photo,"Med Spa in St. George, Utah",Card,Janessa Johnson at the Sciton laser,https://createlocalmarketing.github.io/dev/clients/amormedspa/website/new/#shot-AM-424
 AM-428,Photo,"Med Spa in St. George, Utah",Card,Chemical peels,https://createlocalmarketing.github.io/dev/clients/amormedspa/website/new/#shot-AM-428
 AM-434,Photo,"Med Spa in St. George, Utah",Card,Laser hair memberships,https://createlocalmarketing.github.io/dev/clients/amormedspa/website/new/#shot-AM-434
-AM-436,Photo,"Med Spa in St. George, Utah",Card,Jamie Tyler,https://createlocalmarketing.github.io/dev/clients/amormedspa/website/new/#shot-AM-436
+AM-436,Photo,"Med Spa in St. George, Utah",Card,Jamie Tyler in the facial suite,https://createlocalmarketing.github.io/dev/clients/amormedspa/website/new/#shot-AM-436
 AM-438,Photo,"Med Spa in St. George, Utah",Card,Skin care consultation,https://createlocalmarketing.github.io/dev/clients/amormedspa/website/new/#shot-AM-438
 AM-447,Photo,"Med Spa in St. George, Utah",Card,Paramedical tattooing,https://createlocalmarketing.github.io/dev/clients/amormedspa/website/new/#shot-AM-447
 AM-448,Photo,"Med Spa in St. George, Utah",Card,Piercings,https://createlocalmarketing.github.io/dev/clients/amormedspa/website/new/#shot-AM-448
@@ -321,12 +318,12 @@ AM-455,Photo,"Med Spa in St. George, Utah",Card,Skin care packages,https://crea
 AM-457,Photo,"Med Spa in St. George, Utah",Card,BBL photofacial,https://createlocalmarketing.github.io/dev/clients/amormedspa/website/new/#shot-AM-457
 AM-458,Photo,"Med Spa in St. George, Utah",Card,MOXI laser,https://createlocalmarketing.github.io/dev/clients/amormedspa/website/new/#shot-AM-458
 AM-460,Photo,"Med Spa in St. George, Utah",Card,Laser hair removal,https://createlocalmarketing.github.io/dev/clients/amormedspa/website/new/#shot-AM-460
-AM-461,Photo,"Med Spa in St. George, Utah",Card,Mary Love,https://createlocalmarketing.github.io/dev/clients/amormedspa/website/new/#shot-AM-461
-AM-462,Photo,"Med Spa in St. George, Utah",Card,"Iris Wright, RN",https://createlocalmarketing.github.io/dev/clients/amormedspa/website/new/#shot-AM-462
-AM-463,Photo,"Med Spa in St. George, Utah",Card,Janessa Johnson,https://createlocalmarketing.github.io/dev/clients/amormedspa/website/new/#shot-AM-463
-AM-464,Photo,"Med Spa in St. George, Utah",Card,Jamie Tyler,https://createlocalmarketing.github.io/dev/clients/amormedspa/website/new/#shot-AM-464
+AM-463,Photo,"Med Spa in St. George, Utah",Card,Janessa Johnson at the Sciton laser,https://createlocalmarketing.github.io/dev/clients/amormedspa/website/new/#shot-AM-463
+AM-464,Photo,"Med Spa in St. George, Utah",Card,Jamie Tyler in the facial suite,https://createlocalmarketing.github.io/dev/clients/amormedspa/website/new/#shot-AM-464
 AM-469,Photo,"Med Spa in St. George, Utah",Card,What’s the Difference? BBL & MOXI,https://createlocalmarketing.github.io/dev/clients/amormedspa/website/new/#shot-AM-469
 AM-477,Photo,"Med Spa in St. George, Utah",Review,Finding an injector in a new city,https://createlocalmarketing.github.io/dev/clients/amormedspa/website/new/#shot-AM-477
+AM-480,Photo,"Med Spa in St. George, Utah",Review,Mary reviewing laser options with a guest,https://createlocalmarketing.github.io/dev/clients/amormedspa/website/new/#shot-AM-480
+AM-481,Photo,"Med Spa in St. George, Utah",Review,An out-of-town guest at a filler consultation,https://createlocalmarketing.github.io/dev/clients/amormedspa/website/new/#shot-AM-481
 AM-491,Photo,"Med Spa in St. George, Utah",Section,Events at Amor,https://createlocalmarketing.github.io/dev/clients/amormedspa/website/new/#shot-AM-491
 AM-501,Photo,"Med Spa in St. George, Utah",Card,Med spa memberships,https://createlocalmarketing.github.io/dev/clients/amormedspa/website/new/#shot-AM-501
 AM-502,Photo,"Med Spa in St. George, Utah",Card,Laser hair memberships,https://createlocalmarketing.github.io/dev/clients/amormedspa/website/new/#shot-AM-502
@@ -375,7 +372,6 @@ AM-576,Photo,Dermal fillers,Section,Filler prices by product,https://createlocal
 AM-577,Photo,Dermal fillers,FAQ,Dermal fillers FAQs,https://createlocalmarketing.github.io/dev/clients/amormedspa/website/new/med-spa-services/injectables-fillers/dermal-fillers/#shot-AM-577
 AM-578,Photo,Dermal fillers,Card,Lip filler,https://createlocalmarketing.github.io/dev/clients/amormedspa/website/new/med-spa-services/injectables-fillers/dermal-fillers/#shot-AM-578
 AM-579,Photo,Dermal fillers,Card,Sculptra & Radiesse,https://createlocalmarketing.github.io/dev/clients/amormedspa/website/new/med-spa-services/injectables-fillers/dermal-fillers/#shot-AM-579
-AM-580,Photo,Lip filler,Hero,Lip filler,https://createlocalmarketing.github.io/dev/clients/amormedspa/website/new/med-spa-services/injectables-fillers/dermal-fillers/lip-filler/#shot-AM-580
 AM-581,Photo,Lip filler,Section,"Shape, volume & lip filler pricing",https://createlocalmarketing.github.io/dev/clients/amormedspa/website/new/med-spa-services/injectables-fillers/dermal-fillers/lip-filler/#shot-AM-581
 AM-582,Photo,Lip filler,FAQ,Lip filler FAQs,https://createlocalmarketing.github.io/dev/clients/amormedspa/website/new/med-spa-services/injectables-fillers/dermal-fillers/lip-filler/#shot-AM-582
 AM-583,Photo,Lip filler,Card,Lip blushing,https://createlocalmarketing.github.io/dev/clients/amormedspa/website/new/med-spa-services/injectables-fillers/dermal-fillers/lip-filler/#shot-AM-583
@@ -636,7 +632,11 @@ AM-860,Photo,Laser & skin training,Card,Laser & light treatments,https://createl
 AM-863,Photo,Permanent makeup training,FAQ,Permanent makeup training FAQs,https://createlocalmarketing.github.io/dev/clients/amormedspa/website/new/training/permanent-makeup-training/#shot-AM-863
 AM-864,Photo,Permanent makeup training,Card,Permanent makeup,https://createlocalmarketing.github.io/dev/clients/amormedspa/website/new/training/permanent-makeup-training/#shot-AM-864
 AM-865,Photo,Permanent makeup training,Card,Eyebrow tattoos,https://createlocalmarketing.github.io/dev/clients/amormedspa/website/new/training/permanent-makeup-training/#shot-AM-865
-AM-866,Photo,"Med Spa in St. George, Utah",Section,Treatment costs and payment plans,https://createlocalmarketing.github.io/dev/clients/amormedspa/website/new/#shot-AM-866
+AM-866,Photo,"Med Spa in St. George, Utah",Section,A provider reviewing a written estimate,https://createlocalmarketing.github.io/dev/clients/amormedspa/website/new/#shot-AM-866
 AM-867,Photo,Treatment costs & payment plans,Hero,Treatment costs and payment plans,https://createlocalmarketing.github.io/dev/clients/amormedspa/website/new/payment-plans/#shot-AM-867
 AM-868,Photo,Treatment costs & payment plans,Section,Written treatment estimate,https://createlocalmarketing.github.io/dev/clients/amormedspa/website/new/payment-plans/#shot-AM-868
 AM-869,Photo,Treatment costs & payment plans,Section,Credit and financing options,https://createlocalmarketing.github.io/dev/clients/amormedspa/website/new/payment-plans/#shot-AM-869
+AM-870,Photo,Med spa services,Card,Lip blushing at Ink Lovers,https://createlocalmarketing.github.io/dev/clients/amormedspa/website/new/med-spa-services/#shot-AM-870
+AM-871,Photo,Med spa services,Card,Laser tattoo removal at Ink Lovers,https://createlocalmarketing.github.io/dev/clients/amormedspa/website/new/med-spa-services/#shot-AM-871
+AM-872,Photo,"Med Spa in St. George, Utah",Card,An Ink Lovers artist mapping brow shape,https://createlocalmarketing.github.io/dev/clients/amormedspa/website/new/#shot-AM-872
+AM-873,Photo,Med spa services,Card,Eyebrow tattoo consultation at Ink Lovers,https://createlocalmarketing.github.io/dev/clients/amormedspa/website/new/med-spa-services/#shot-AM-873

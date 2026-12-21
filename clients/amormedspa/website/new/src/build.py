@@ -74,6 +74,7 @@ for f in sorted(D.rglob('index.html')):
  manifest[page]=set(ids)
  require(len(ids)==len(set(ids)),page,'Repeated IDs',[k for k,v in collections.Counter(ids).items() if v>1])
  require(len(s.select('.brand'))==1,page,'Only one logo allowed')
+ require(len(s.select('footer .ft-logo'))==1 and len(s.select('footer [data-ams-day]'))==7 and len(s.select('footer .link-columns strong svg'))==17,page,'Footer brand, icons, or schedule')
  require(len(s.select('h1'))==1,page,'Expected one H1')
  require(len(s.select('.profile .portrait img'))==6,page,'Missing carousel photo')
  head=[(i['src'],i['alt']) for i in s.select('.profile img')]
