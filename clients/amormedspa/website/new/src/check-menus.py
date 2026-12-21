@@ -37,6 +37,35 @@ def check_markup(page):
     assert paths | {'injectables/'} == hrefs(page.locator('footer .inj-footer a'))
 
 
+def check_cards(page):
+    # Preserve sizes across menus even in an incomplete row or a long label.
+    sizes, errors = page.evaluate("""()=>{
+        const sizes=new Set(), errors=[], rect=e=>e.getBoundingClientRect()
+        const middle=e=>rect(e).y+rect(e).height/2
+        for (const menu of document.querySelectorAll('header .mega')) {
+            menu.hidden=false
+            for(const a of menu.querySelectorAll('a.tile')){
+                const photo=a.querySelector('figure'), copy=a.querySelector('section')
+                const button=a.querySelector('.card-action')
+                sizes.add([a.offsetWidth,a.offsetHeight,photo.offsetWidth,photo.offsetHeight,button.offsetHeight].join(','))
+                if(Math.abs(middle(photo)-middle(copy))>1 ||
+                   [...copy.children].some(e=>Math.abs(rect(e).left-rect(copy).left)>1) ||
+                   [a,button,copy,...copy.children].some(e=>e.scrollWidth>e.clientWidth+1 || e.scrollHeight>e.clientHeight+1))
+                    errors.push(a.getAttribute('href'))
+            }
+            for(const action of menu.querySelectorAll('.section-actions a')){
+                const group=action.closest('.group')
+                if(Math.abs(rect(action).right-rect(group).right)>1 ||
+                   rect(action).top-rect(group.querySelector('.tiles')).bottom<10 ||
+                   getComputedStyle(action).backgroundColor!=='rgb(17, 17, 17)') errors.push(action.textContent)
+            }
+            menu.hidden=true
+        }
+        return [[...sizes],errors]
+    }""")
+    assert len(sizes)==1 and not errors,(page.viewport_size,sizes,errors)
+
+
 def check_geometry(page, width, touch):
     marks = page.locator('nav button[data-panel] > svg').evaluate_all("""icons=>icons.map(icon=>{
         const style=getComputedStyle(icon)
@@ -145,6 +174,7 @@ with sync_playwright() as w:
         p.on('pageerror', lambda e:errors.append((p.url,str(e))))
         p.goto((ROOT/'index.html').as_uri())
         check_markup(p)
+        check_cards(p)
         check_outside(p, touch)
         for offset in (0, 2400):
             p.evaluate('y=>scrollTo({top:y,behavior:"instant"})', offset)

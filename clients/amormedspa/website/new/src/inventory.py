@@ -21,7 +21,7 @@ def parse(html):
     return BeautifulSoup(html, 'lxml')
 
 def text(el):
-    return ' '.join(el.get_text(' ',strip=True).split()) if el else ''
+    return ' '.join(el.get_text(' ',strip=True).split()).replace(' ®','®').replace(' ™','™') if el else ''
 
 def add(el, area, page, section, subject, path='./', *, menu='', brand=''):
     missing = el.has_attr('data-shot')

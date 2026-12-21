@@ -1,5 +1,6 @@
 """Render and verify the shared static site header and content-versioned assets."""
 import argparse
+import json
 from hashlib import sha256
 from pathlib import Path
 import re
@@ -9,6 +10,15 @@ TEMPLATE = (ROOT / 'src/header.html').read_text()
 HEADER = re.compile(r'<aside>.*?(?=<main\b)', re.S)
 ASSET = re.compile(r'(?P<file>[\w.-]+\.(?:css|js))\?v=[\w.-]+')
 SCRIPTS = ['app.js', 'guides.js']
+
+
+def with_menus(raw):
+    """Bundle the single menu template with the app to avoid another request."""
+    token = ".insertAdjacentHTML('beforeend',"
+    prefix, rest = raw.split(token, 1)
+    _, end = json.JSONDecoder().raw_decode(rest)
+    markup = (ROOT / 'src/menus.html').read_text().strip()
+    return prefix + token + json.dumps(markup, ensure_ascii=False) + rest[end:]
 
 
 def versioned(text, versions):
@@ -40,7 +50,7 @@ def sync(write=False):
     for path in [ROOT / file for file in SCRIPTS] + sorted(ROOT.rglob('index.html')):
         raw = path.read_text()
         if path.suffix == '.js':
-            result = versioned(raw, versions)
+            result = versioned(with_menus(raw) if path.name == "app.js" else raw, versions)
         elif 'http-equiv="refresh"' in raw:
             continue
         else:

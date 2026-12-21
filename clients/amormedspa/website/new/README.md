@@ -1,10 +1,10 @@
 # Amor Med Spa development preview
 
-The HTML files in this directory are the source for the 120 preview pages and six legacy redirects. Use directory URLs. The static header lives in src/header.html, the mega menus in app.js, the page index in catalog.js and the banner styles in style.css and inside.css. The original PSV files and prior route research remain historical inputs. Running the old generator would remove later work. Its source remains in Git history.
+The HTML files in this directory are the source for the 120 preview pages and six legacy redirects. Use directory URLs. The static header lives in src/header.html, the mega menus in src/menus.html (bundled into app.js), the page index in catalog.js and the banner styles in style.css and inside.css. The original PSV files and prior route research remain historical inputs. Running the old generator would remove later work. Its source remains in Git history.
 
 ## Shared header
 
-Edit src/header.html once for the utility bar, provider carousel, branding, navigation or dialogs. Run `python3 src/header.py --write` after editing the template, shared scripts or styles, or regenerating guides. The command applies the header to the static pages, preserves skip targets and route-specific base URLs, and refreshes asset versions from their contents. Run `python3 src/header.py` to check for differences. The build also runs this check. The template uses an H1 for the studio name and location on the homepage and a div on other pages.
+Edit src/header.html once for the utility bar, provider carousel, branding, navigation or dialogs. Edit src/menus.html for the shared mega-menu cards. Run `python3 src/header.py --write` after editing the template, shared scripts or styles, or regenerating guides. The command applies the header to the static pages, preserves skip targets and route-specific base URLs, and refreshes asset versions from their contents. Run `python3 src/header.py` to check for differences. The build also runs this check. The template uses an H1 for the studio name and location on the homepage and a div on other pages.
 
 ## Check changes
 

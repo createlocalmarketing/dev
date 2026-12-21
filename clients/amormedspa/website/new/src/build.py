@@ -12,7 +12,7 @@ from xml.etree import ElementTree as ET
 D=Path(__file__).resolve().parents[1]
 sync()
 def read(f):return (D/f).read_text(encoding="utf-8")
-def txt(e):return e.get_text(' ',strip=True) if e else ''
+def txt(e):return re.sub(' ([®™])',r'\1',e.get_text(' ',strip=True)) if e else ''
 def soup(raw):return BeautifulSoup(raw,'lxml')
 shots={};outside=[];errors=[]; seen={};rows=[];inventory=[];manifest={};hashes={};signatures=[];links=collections.defaultdict(set);refs=collections.defaultdict(set);by_meta=collections.defaultdict(list)
 def require(ok,*reason):
@@ -72,6 +72,12 @@ for i in nav.select('img'):inspectpic(i,'Shared menu')
 checklinks(nav,'menu')
 require(not nav.select('.mt, [title], [data-close]'),'Menus','Duplicate row, close control or hover tooltip')
 require(not nav.select('.group .row a') and len(nav.select('.group > .section-actions:last-child > a.btn'))==len(nav.select('.group')),'Menus','Group action after cards')
+require(not nav.select('.mega a:not(.tile):not(.section-actions > a)'),'Menus','All directory links must be full cards')
+for tile in nav.select('.mega a.tile'):
+ require(all(tile.select_one(sel) for sel in ('figure :is(img,.shot-gap)','section small','section strong','section p','.card-action')),tile['href'],'Incomplete menu card')
+for family in nav.select('#menu-injectables .group'):
+ if family.h3.text.endswith(' Brands'):
+  require(all('®' in tile.strong.text for tile in family.select('.tile')),family.h3.text,'Brand symbol missing')
 for f in sorted(D.rglob('index.html')):
  page=f.relative_to(D).as_posix()
  s=soup(f.read_text())
@@ -85,6 +91,7 @@ for f in sorted(D.rglob('index.html')):
  pairs=s.select('nav .pair')
  require(len(pairs)==9 and all(pair.select_one(':scope > a[href] + button[data-panel]') and nav.find(id=pair.button['aria-controls']) for pair in pairs),page,'Category link and dropdown button')
  require(len(s.select('.brand'))==1,page,'Only one logo allowed')
+ require(s.select_one('nav a[href="med-spa-services/"] svg.service-check circle') and s.select_one('footer .service-check circle'),page,'Services icon')
  require(len(s.select('footer .ft-logo'))==1 and len(s.select('footer [data-ams-day]'))==7 and len(s.select('footer .link-columns strong svg'))==20,page,'Footer brand, icons, or schedule')
  require(len(s.select('h1'))==1,page,'Expected one H1')
  require(len(s.select('.profile .portrait img'))==6,page,'Missing carousel photo')
