@@ -47,7 +47,11 @@ def check_geometry(page, width, touch):
     for diameter, height, edge, line, radius in marks:
         assert (edge,line,radius) == ('1px','solid','50%'), (width,'circle border',marks)
         assert abs(diameter-height) < .05, (width,'round chevron',marks)
-        assert (diameter==24 if touch else 17<=diameter<=21), (width,'diameter',marks)
+        assert (diameter==12 if touch else 9<=diameter<=10.5), (width,'diameter',marks)
+    targets = page.locator('nav button[data-panel]').evaluate_all(
+        'els=>els.map(b=>[b.offsetWidth,b.offsetHeight])')
+    assert all(w >= (50 if touch else 23) and h >= (50 if touch else 40)
+               for w,h in targets), (width, 'dropdown hit areas', targets)
     assert page.locator('nav').evaluate('n=>n.scrollWidth<=n.clientWidth+1')
     assert page.evaluate('()=>document.body.scrollWidth<=innerWidth+1'), (width,'page overflow')
 

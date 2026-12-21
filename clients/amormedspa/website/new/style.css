@@ -798,7 +798,8 @@ body header .bar nav .pair{margin:0;flex:none;align-items:center}
 body header .bar nav .pair>a{display:inline-flex;align-items:center;gap:.31em;font:inherit;line-height:1.4;min-height:40px;padding:0}
 body header .bar nav .pair>a svg{stroke-width:1.7}
 body header .bar nav .pair button[data-panel]{display:grid;place-items:center;padding:0;min-height:40px;width:clamp(24px,1.84vw,32px);color:inherit;font:inherit;border:0;flex:none}
-html body header .bar nav .pair button[data-panel]>svg{width:clamp(17px,1.25vw,21px);height:auto;aspect-ratio:1;box-sizing:border-box;border-radius:50%;border:1px solid currentColor;padding:1px;margin:0;stroke-width:2.35;transition:transform .16s ease}
+html body header .bar nav .pair button[data-panel]>svg{width:clamp(9px,.625vw,10.5px);height:auto;aspect-ratio:1;box-sizing:border-box;border-radius:50%;border:1px solid currentColor;padding:0;margin:0;transition:transform .16s ease}
+html body header .bar nav .pair button[data-panel]>svg path{vector-effect:non-scaling-stroke;stroke-width:1px}
 html body header .bar nav .pair button[data-panel][aria-expanded=true]>svg{transform:rotate(180deg)}
 body.compact header .bar nav .pair button[data-panel]:is(:hover,[aria-expanded=true],:focus-visible){color:var(--cardpink)}
 body header .mega{display:flex;flex-direction:column;max-height:calc(100dvh - var(--barBottom,72px));box-shadow:0 10px 20px #0001;border-top:0}
@@ -812,7 +813,7 @@ body header .mega .tile>div{min-width:0}
 @media(max-width:1000px){
  body header .bar nav.open .pair>a{font:500 16px/1.4 Arial,sans-serif;align-self:stretch;gap:9px;flex:1;padding:0}
  body header .bar nav.open .pair button[data-panel]{width:50px;min-height:50px;padding:0;display:grid;place-items:center}
- html body header .bar nav.open .pair button[data-panel]>svg{width:24px;padding:2px}
+ html body header .bar nav.open .pair button[data-panel]>svg{width:12px}
  body header .bar nav.open[inert]{visibility:hidden}
  body header .mega .rail{gap:6px;font-size:12px}
  body header .mega .rail span{display:none}
@@ -992,7 +993,7 @@ body .profile .portrait{transition:box-shadow .16s,border-color .16s}
 html body .mast a.profile:is(:hover,:focus-visible) .portrait{border-color:var(--cardpink);box-shadow:0 0 0 2px var(--cardpink)}
 html body .mast a.profile .owner{font-weight:400;line-height:1.1;letter-spacing:-.03em}
 html body header .bar nav .pair a svg:is(.pmu-machine,.pick-hoop):first-child{width:1.32em;height:1.32em;stroke-width:1.8}
-html body header .bar nav .pair button[data-panel]:is(:hover,[aria-expanded=true],:focus-visible) svg:last-child{stroke-width:3}
+html body header .bar nav .pair button[data-panel]:is(:hover,[aria-expanded=true],:focus-visible) svg path{stroke-width:1.25px}
 html body header .bar nav .pair a:is(:hover,:focus-visible) svg{stroke-width:2.15}
 html body .site-foot :is(.pmu-machine,.pick-hoop){height:22px;width:22px;stroke-width:1.85}
 html body .voices .voice-tiles{align-items:stretch}
