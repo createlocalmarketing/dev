@@ -67,6 +67,13 @@ with sync_playwright() as w:
  p.locator('aside a[href="account/"]').click()
  verify(p.locator('#member [data-choice]').count()==5 and p.locator('#member').is_visible(),'Account preview')
  p.keyboard.press('Escape')
+ # Check all three account affordances, including hidden mobile navigation.
+ lock=p.locator('aside .account-link path').get_attribute('d')
+ for host in ('document.documentElement.dataset.accountStatus="signed-in"','document.body.classList.add("logged-in")'):
+  for signed in (True,False):
+   p.evaluate(host if signed else 'delete document.documentElement.dataset.accountStatus;document.body.classList.remove("logged-in")')
+   state=p.locator('.account-link').evaluate_all("els=>els.map(e=>[e.textContent.trim(),e.querySelector('path').getAttribute('d'),e.getAttribute('aria-haspopup')])")
+   verify(len(state)==3 and all(name==('My Account' if signed else 'Sign In') and (icon!=lock)==signed and popup==(None if signed else 'dialog') for name,icon,popup in state),'Account icon or label',host,signed)
  for sel in ('.treatment-link','.card .card-action','.slide .outline','.slide .btn','.mast .btn'):
   q=p.locator(sel).first
   fn="""e=>{const s=getComputedStyle(e),a=getComputedStyle(e,'::after');return [s.color,s.backgroundColor,s.boxShadow,a.content,a.borderRightWidth]}"""

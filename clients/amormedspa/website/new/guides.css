@@ -23,7 +23,7 @@ main .visit-guide svg {flex:none;width:20px;height:20px;stroke:currentColor;fill
 main .visit-guide .guide-download svg {color:var(--cardpink)}
 main .visit-guide .guide-download:is(:hover,:focus-visible) {background:var(--cardpink);color:#111}
 main .visit-guide .guide-download:is(:hover,:focus-visible) svg {color:#111}
-main .visit-guide a:is(:hover,:focus-visible) {text-decoration:none;color:#693938}
+main .visit-guide a:is(:hover,:focus-visible) {text-decoration:none;color:#111}
 main .visit-guide a:is(:hover,:focus-visible) svg {transform:translateX(3px)}
 main .guide-columns,main .guide-answers {display:grid;grid-template-columns:1fr 1fr;gap:var(--guide-space);margin-top:var(--guide-space)}
 main :is(.guide-columns,.guide-answers)>div {min-width:0;padding:var(--guide-space);border:1px solid #ded9d6;border-radius:10px;background:white}
@@ -34,7 +34,7 @@ main .guide-columns dl>div:last-child {padding-bottom:0}
 main .guide-columns dt {font-weight:600;margin-bottom:4px}
 main .guide-columns :is(ul,ol) {padding-left:1.2em}
 main .guide-columns li {padding-left:.23em;margin-top:.45em}
-main .guide-columns li::marker {color:#5f3939;font-weight:600}
+main .guide-columns li::marker {color:#111;font-weight:600}
 main .guide-columns .guide-prepare ul+h3 {margin:24px 0 14px}
 main .guide-answers details {border:0;border-top:1px solid #ded9d6}
 main .guide-answers summary {padding:14px 26px 14px 0;position:relative;line-height:1.45;font-weight:500;cursor:pointer;list-style:none}
@@ -45,36 +45,81 @@ main .guide-conversation small {color:var(--cardpink)}
 main .guide-conversation blockquote {font:400 clamp(26px,2.05vw,38px)/1.28 var(--serif);letter-spacing:-.02em;margin:5px 0 26px;max-width:33ch}
 main .guide-conversation a {display:inline-flex;align-items:center;gap:6px;width:fit-content;color:var(--cardpink);font-weight:600;font-size:15px}
 main .guide-conversation a:is(:hover,:focus-visible) {color:white}
-main .guide-list {list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(16px,1.45vw,26px);padding:0;margin:var(--guide-space) 0 0}
-main .guide-list li {display:flex;flex-direction:column;padding:clamp(20px,1.55vw,30px);border:1px solid #ded9d6;border-radius:9px;background:white}
-main .guide-list li a,main .guide-related a {display:flex;align-items:center;justify-content:space-between;gap:12px;font:400 clamp(25px,1.68vw,32px)/1.13 var(--serif);letter-spacing:-.035em}
-main .guide-list li p {font-size:16px;flex:1;margin:15px 0 24px}
-main .guide-list li .guide-download {justify-content:center;min-height:46px;width:100%;background:var(--cardpink);color:#151515}
-main .guide-list li .guide-download svg {color:#151515}
-main .guide-list li .guide-download:is(:hover,:focus-visible) {background:#111;color:white}
-main .guide-list li .guide-download:is(:hover,:focus-visible) svg {color:var(--cardpink)}
-main #aesthetic-guides {scroll-margin-top:90px;margin-top:clamp(34px,3.5vw,57px);padding-top:clamp(34px,3.5vw,57px);border-top:1px solid #ded9d6}
-main .guide-related {margin-block:clamp(26px,3vw,48px);padding:clamp(22px,2.3vw,40px);border:1px solid #ded9d6;border-radius:9px}
-main .guide-related a {justify-content:flex-start;width:fit-content}
-main .guide-related small {margin-bottom:9px}
-main .guide-related .guide-download {flex-shrink:0}
-@media(max-width:1150px) {
-  main .guide-list {grid-template-columns:repeat(2,minmax(0,1fr))}
-}
-@media(max-width:810px) {
-  main .guide-head,main .guide-related {align-items:flex-start;flex-direction:column}
-  main .guide-file,main .guide-related .guide-download {align-self:flex-end}
-  main .guide-columns,main .guide-answers {grid-template-columns:1fr}
-}
-@media(max-width:620px) {
-  main .guide-list {grid-template-columns:1fr}
-  main .guide-file,main .guide-related .guide-download {width:100%}
-  main .visit-guide {--guide-space:19px;scroll-margin-top:75px}
-  main .visit-guide h2 {font-size:clamp(30px,8.8vw,38px)}
-}
-
 main .guide-answers summary {font:500 16px/1.45 "Helvetica Neue",Arial,sans-serif;letter-spacing:normal}
-@media(min-width:621px) {
-  main .guide-list li a {min-height:2.26em;align-items:flex-start}
-  main .guide-list li a svg {margin-top:.22em}
+
+/* The same frame, headline, copy and action order is used in both guide groups. */
+main .guide-list {
+ --inset:clamp(17px,1.35vw,25px);
+ list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));
+ column-gap:clamp(16px,1.35vw,26px);row-gap:24px;padding:0;margin:var(--guide-space) 0 0;
+}
+main .guide-list li {
+ display:flex;flex-direction:column;min-width:0;overflow:hidden;border:1px solid #ded9d6;border-radius:10px;
+ background:white;box-shadow:0 2px 6px #17171706;scroll-margin-top:104px;
+}
+main .guide-list li:hover,main .guide-list li:focus-within{border-color:#171717}
+main .guide-list .guide-copy{padding:var(--inset);display:flex;flex-direction:column;flex:1}
+main .visit-guide .guide-image{width:100%;overflow:hidden;aspect-ratio:1.55;margin:0;background:#f7f4f3}
+main .visit-guide .guide-image img{width:100%;height:100%;object-fit:cover;display:block}
+main .visit-guide .guide-copy{min-width:0}
+main .visit-guide .guide-subtitle{
+ display:inline-block;align-self:flex-start;max-width:100%;width:fit-content;letter-spacing:.08em;font:700 11px/1.35 Arial,sans-serif;
+ background:#171717;color:var(--cardpink);padding:6px 9px;border-radius:3px;margin:0 0 12px;letter-spacing:.075em
+}
+main .visit-guide .guide-copy h3{margin:0;font:400 clamp(25px,1.85vw,34px)/1.1 var(--serif);letter-spacing:-.038em;text-wrap:balance}
+main .visit-guide .guide-copy h3 a{display:flex;align-items:center;justify-content:space-between;gap:10px;text-decoration:none;color:#171717}
+main .visit-guide .guide-copy h3 a svg{width:18px;height:18px;color:#171717;stroke-width:2.25}
+main .visit-guide .guide-copy h3 a:is(:hover,:focus-visible){text-decoration:none;color:#171717}
+main .guide-list .guide-copy p{font-size:16px;line-height:1.53;margin:12px 0 3px}
+main .guide-list li .guide-download{
+ width:calc(100% - 2 * var(--inset));margin:0 var(--inset) var(--inset);min-height:49px;padding:12px 9px;
+ font-size:14px;gap:8px;line-height:1.3;align-self:stretch;background:var(--cardpink);color:#111
+}
+main .guide-list li .guide-download svg{color:inherit;width:18px;height:18px}
+main .guide-list li .guide-download:is(:hover,:focus-visible){background:#111;color:white}
+main .guide-list li .guide-download:is(:hover,:focus-visible) svg{color:var(--cardpink)}
+main .visit-guide .guide-download:focus-visible{outline:2px solid #111;outline-offset:3px}
+@supports(grid-template-rows:subgrid){
+ main .guide-list{row-gap:0}
+ main .guide-list li{display:grid;grid-row:span 5;grid-template-rows:subgrid;margin-bottom:clamp(16px,1.35vw,26px)}
+ main .guide-list .guide-copy{display:grid;grid-template-rows:subgrid;grid-row:span 3;min-width:0;align-items:start}
+ main .guide-list li .guide-download{justify-self:center;align-self:stretch}
+}
+main #aesthetic-guides {scroll-margin-top:90px;margin-top:clamp(28px,3vw,48px);padding-top:clamp(34px,3.5vw,57px);border-top:1px solid #c9c4c3}
+main .guide-feature,main .visit-guide.guide-related{
+ display:grid;grid-template-columns:clamp(190px,21%,300px) minmax(0,1fr) auto;
+ gap:clamp(20px,2.4vw,40px);align-items:center;overflow:hidden;
+ padding:0 var(--guide-space) 0 0;border:1px solid #ded9d6;border-radius:10px;background:white;
+}
+main .guide-feature .guide-image,main .guide-related .guide-image{
+ align-self:stretch;aspect-ratio:auto;min-height:196px;position:relative
+}
+main .guide-feature .guide-image img,main .guide-related .guide-image img{position:absolute;inset:0}
+main .guide-feature .guide-copy,main .guide-related .guide-copy{padding:26px 0}
+main .guide-feature .guide-copy h2{font-size:clamp(30px,2.65vw,48px)}
+main .guide-related .guide-copy h3 a{width:fit-content;justify-content:flex-start}
+main .visit-guide.guide-related{margin-block:clamp(26px,3vw,48px)}
+main .guide-related .guide-download{max-width:275px}
+html body main .guide-related figure .shot-gap{font-size:14px;min-height:170px;border:0;outline:1px dashed #b2adad;outline-offset:-10px;padding:18px}
+@media(max-width:1230px){main .guide-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:1020px) and (min-width:701px){
+ main .guide-feature,main .visit-guide.guide-related{grid-template-columns:32% minmax(0,1fr);gap:0 22px}
+ main .guide-feature .guide-image,main .guide-related .guide-image{grid-row:span 2}
+ main .guide-feature .guide-copy,main .guide-related .guide-copy{padding:22px 0 16px}
+ main .guide-related .guide-download,main .guide-feature .guide-file{justify-self:start;margin-bottom:22px}
+}
+@media(max-width:810px){
+ main .guide-head:not(.guide-feature){align-items:flex-start;flex-direction:column}
+ main .guide-head:not(.guide-feature) .guide-file{align-self:flex-end}
+ main .guide-columns,main .guide-answers{grid-template-columns:1fr}
+}
+@media(max-width:700px){
+ main .guide-list{grid-template-columns:minmax(0,1fr)}
+ main .guide-feature,main .visit-guide.guide-related{display:flex;flex-direction:column;align-items:stretch;padding:0;gap:0}
+ main .guide-feature .guide-image,main .guide-related .guide-image{aspect-ratio:1.75;min-height:166px;max-height:290px}
+ main .guide-feature .guide-copy,main .guide-related .guide-copy{padding:var(--guide-space)}
+ main .guide-file,main .guide-related .guide-download{width:100%;max-width:none}
+ main .guide-feature .guide-file,main .guide-related .guide-download{align-self:center;width:calc(100% - 2 * var(--guide-space));margin:0 0 var(--guide-space)}
+ main .visit-guide{--guide-space:19px;scroll-margin-top:80px}
+ main .visit-guide h2{font-size:clamp(30px,8.8vw,38px)}
 }

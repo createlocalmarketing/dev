@@ -1,0 +1,687 @@
+{
+  "guides": {
+    "injectables": {
+      "subtitle": "Wrinkle Relaxers & Fillers",
+      "summary": "Compare BOTOX® and filler visits with Iris Wright, RN. Bring past treatment dates and note which expressions you want to keep.",
+      "pdfLabel": "Injectables",
+      "headings": [
+        "Compare Injectable Treatments",
+        "What to Bring to Your Injectable Visit",
+        "Your First Injectable Appointment",
+        "Injectable Questions & Answers"
+      ],
+      "prompt": "Questions About Injectables",
+      "introduction": "Start with one change you would like to see and one feature you want to keep exactly as it is."
+    },
+    "laser-light": {
+      "subtitle": "BBL® & MOXI™",
+      "summary": "Compare light and laser visits for changes in skin tone or texture. Note past treatments and dates you’ll be outdoors.",
+      "pdfLabel": "Laser & Light",
+      "headings": [
+        "Compare Laser & Light Options",
+        "What to Bring to Your Laser Visit",
+        "Your First Laser Appointment",
+        "Laser & Light Questions & Answers"
+      ],
+      "prompt": "Questions About Laser & Light",
+      "introduction": "Tell us what you see in the mirror and what you feel under your fingertips. Color and texture may call for different approaches."
+    },
+    "facials": {
+      "subtitle": "Facials, Peels & SkinPen®",
+      "summary": "Compare the Amor Facial, Hydrafacial® and skin treatments by appointment length, comfort and what you want to address.",
+      "pdfLabel": "Facial",
+      "headings": [
+        "Compare Facial Treatments",
+        "What to Bring to Your Facial Visit",
+        "Your First Facial Appointment",
+        "Facial Questions & Answers"
+      ],
+      "prompt": "Questions About Facials",
+      "introduction": "Tell your aesthetician how much time you have and whether you want massage, help with congestion or a closer look at texture."
+    },
+    "laser-hair-removal": {
+      "subtitle": "Face & Body Areas",
+      "summary": "Mark the areas you want treated. Compare coverage, visit schedules and what each package includes before you book.",
+      "pdfLabel": "Hair Removal",
+      "headings": [
+        "Compare Laser Hair Removal Options",
+        "What to Bring to Your Laser Hair Removal Visit",
+        "Your First Laser Hair Removal Appointment",
+        "Laser Hair Removal Questions & Answers"
+      ],
+      "prompt": "Questions About Laser Hair Removal",
+      "introduction": "Pick the area you shave most often and use it as the starting point for comparing visits, coverage and cost."
+    },
+    "skin-care": {
+      "subtitle": "Products & Custom Routines",
+      "summary": "Bring photos of your daily products. Use the checklist to decide what to keep and what to ask about at a skin care consultation.",
+      "pdfLabel": "Skin Care",
+      "headings": [
+        "Compare Skin Care Options",
+        "What to Bring to Your Skin Care Visit",
+        "Your First Skin Care Appointment",
+        "Skin Care Questions & Answers"
+      ],
+      "prompt": "Questions About Skin Care",
+      "introduction": "Which part of your routine leaves you guessing? Start with one concern, such as tight cheeks after washing or makeup catching on dry patches."
+    },
+    "tattoo-removal": {
+      "subtitle": "Body Ink & Brow Pigment",
+      "summary": "Record the ink colors, prior sessions and your cover-up plans. Use the guide to prepare for a laser tattoo removal consultation.",
+      "pdfLabel": "Tattoo Removal",
+      "headings": [
+        "Compare Tattoo Removal Options",
+        "What to Bring to Your Tattoo Removal Visit",
+        "Your First Tattoo Removal Appointment",
+        "Tattoo Removal Questions & Answers"
+      ],
+      "prompt": "Questions About Laser Tattoo Removal",
+      "introduction": "Bring a picture of the tattoo you have and a clear idea of what you want to keep, lighten or change."
+    },
+    "permanent-makeup": {
+      "subtitle": "Brows, Lips & Eyeliner",
+      "summary": "Compare brow styles, lip color and eyeliner. Ask Ink Lovers how to share photos of older pigment and plan for a touch-up.",
+      "pdfLabel": "Makeup",
+      "headings": [
+        "Compare Permanent Makeup Options",
+        "What to Bring to Your Permanent Makeup Visit",
+        "Your First Studio Visit",
+        "Permanent Makeup Questions & Answers"
+      ],
+      "prompt": "Questions About Permanent Makeup",
+      "introduction": "Bring a photo of your everyday look. Show your artist which details to keep, from a soft brow arch to the outline of your favorite lip tint."
+    },
+    "piercings": {
+      "subtitle": "Lobes, Cartilage & Nostril",
+      "summary": "Plan placement around your jewelry, glasses and earbuds. Check what identification and consent documents Ink Lovers requires.",
+      "pdfLabel": "Piercing",
+      "headings": [
+        "Compare Piercing Options",
+        "What to Bring to Your Piercing Visit",
+        "Your First Studio Visit",
+        "Piercing Questions & Answers"
+      ],
+      "prompt": "Questions About Piercings",
+      "introduction": "Plan your placement around the jewelry you already wear and the glasses, headphones or earbuds you reach for every day."
+    }
+  },
+  "related": {
+    "bbl-vs-moxi": {
+      "guide": "laser-light",
+      "subject": "BBL® & MOXI™",
+      "summary": "Use the guide to compare your goals for skin tone and texture. Mark any outdoor trips that could affect your timing."
+    },
+    "hydrafacial-vs-amor-facial": {
+      "guide": "facials",
+      "subject": "Facials",
+      "summary": "Compare time for extractions, exfoliation and massage. Note how much time you have and which step matters most."
+    },
+    "skin-care-routine-review": {
+      "guide": "skin-care",
+      "subject": "Home Skin Care",
+      "summary": "Line up your bottles in the order you use them. Note what you skip, what stings and which refill you need first."
+    },
+    "winter-facial-gift-guide": {
+      "guide": "facials",
+      "subject": "Facial Gifts",
+      "summary": "Share the visit checklist with your gift recipient so they can choose a facial and bring their own skin care questions."
+    },
+    "biostimulators": {
+      "guide": "injectables",
+      "subject": "Biostimulators",
+      "summary": "Compare the proposed number of visits, the areas involved and the total estimate. Note when you’d like a progress check."
+    },
+    "radiesse": {
+      "guide": "injectables",
+      "subject": "RADIESSE®",
+      "summary": "Point out the facial fold or jawline area you’d like to discuss. Ask Iris to explain the estimate for each area."
+    },
+    "sculptra": {
+      "guide": "injectables",
+      "subject": "Sculptra®",
+      "summary": "Bring your calendar and any previous injection records. Ask when Iris would review changes before planning another visit."
+    },
+    "cheek-filler": {
+      "guide": "injectables",
+      "subject": "Cheek Filler",
+      "summary": "Bring a front view and an angled photo to show where you notice a change in cheek fullness. Note any previous filler."
+    },
+    "chin-filler": {
+      "guide": "injectables",
+      "subject": "Chin Filler",
+      "summary": "Bring a profile photo that shows your chin beneath your lower lip. Use the checklist to record past chin or jaw treatment."
+    },
+    "facial-balancing": {
+      "guide": "injectables",
+      "subject": "Facial Balancing",
+      "summary": "Choose one feature to discuss first. Use the visit notes to separate that priority from any optional treatments."
+    },
+    "dermal-fillers": {
+      "guide": "injectables",
+      "subject": "Dermal Fillers",
+      "summary": "Map your previous filler treatments by area, date and product. Use the notes page to compare the new plan with your last one."
+    },
+    "jawline-filler": {
+      "guide": "injectables",
+      "subject": "Jawline Filler",
+      "summary": "Use a side-view photo to show where you want more definition. Ask which parts of your jawline the estimate covers."
+    },
+    "juvederm": {
+      "guide": "injectables",
+      "subject": "JUVÉDERM®",
+      "summary": "Look for the full gel name on your last treatment record. Bring it along with the amount used and the area treated."
+    },
+    "lip-filler": {
+      "guide": "injectables",
+      "subject": "Lip Filler",
+      "summary": "Bring a photo that shows the lip shape you like. Note your priorities for the border, fullness and the curve of your smile."
+    },
+    "restylane": {
+      "guide": "injectables",
+      "subject": "Restylane®",
+      "summary": "Mark whether your priority is lip shape or the lines above your lip. Bring any records of past injections in either area."
+    },
+    "revanesse": {
+      "guide": "injectables",
+      "subject": "Revanesse®",
+      "summary": "Bring the exact formula name from your last visit or quote. Ask how the proposed product fits the area you want to discuss."
+    },
+    "rha": {
+      "guide": "injectables",
+      "subject": "RHA® Fillers",
+      "summary": "Compare how a fold looks when you smile and when your face relaxes. Ask which movements Iris would consider in your plan."
+    },
+    "under-eye-filler": {
+      "guide": "injectables",
+      "subject": "Under-Eye Assessment",
+      "summary": "Record when shadows or puffiness are most noticeable. Call first to check whether an under-eye assessment is available."
+    },
+    "botox": {
+      "guide": "injectables",
+      "subject": "BOTOX®",
+      "summary": "Use the notes page to separate forehead lines, frown lines and crow’s feet. Mark the expressions you want to preserve."
+    },
+    "crows-feet": {
+      "guide": "injectables",
+      "subject": "Crow’s Feet Treatment",
+      "summary": "Bring a photo of a smile you love. Ask Iris how she would plan around the way your eyes crinkle when you laugh."
+    },
+    "daxxify": {
+      "guide": "injectables",
+      "subject": "DAXXIFY®",
+      "summary": "Record when you first noticed movement returning after your last treatment and when the lines looked familiar again."
+    },
+    "dysport": {
+      "guide": "injectables",
+      "subject": "Dysport®",
+      "summary": "List the wrinkle relaxers you’ve tried, any past reactions and the areas treated. Bring those notes to your visit with Iris."
+    },
+    "forehead-lines": {
+      "guide": "injectables",
+      "subject": "Forehead Line Treatment",
+      "summary": "Describe how your brows move when you read or look up. Bring the dates and amounts of past forehead injections."
+    },
+    "frown-lines": {
+      "guide": "injectables",
+      "subject": "Frown Line Treatment",
+      "summary": "Note whether the crease between your brows appears at rest or when you concentrate. Ask which options fit that pattern."
+    },
+    "neurotoxins": {
+      "guide": "injectables",
+      "subject": "Wrinkle Relaxers",
+      "summary": "Write down the name and date of your last wrinkle relaxer. Tell Iris which expressions you want to keep."
+    },
+    "lip-flip": {
+      "guide": "injectables",
+      "subject": "Lip Flip",
+      "summary": "Describe what your upper lip does when you smile. Use the guide to ask how a lip flip differs from adding volume."
+    },
+    "masseter-botox": {
+      "guide": "injectables",
+      "subject": "Masseter BOTOX®",
+      "summary": "Write down whether your concern is jaw shape, pain or grinding. Ask who should assess it before planning a cosmetic visit."
+    },
+    "neck-bands": {
+      "guide": "injectables",
+      "subject": "Neck Band Questions",
+      "summary": "Note when the bands appear and what you’ve tried before. Call Amor to confirm whether a neck assessment is available."
+    },
+    "xeomin": {
+      "guide": "injectables",
+      "subject": "XEOMIN®",
+      "summary": "Note which lines appear when you raise your brows, smile or frown. Compare the areas and costs in your proposed plan."
+    },
+    "bbl": {
+      "guide": "laser-light",
+      "subject": "BBL®",
+      "summary": "Note when you last spent time in the sun and how your skin responded to prior light treatments. Bring your product labels."
+    },
+    "moxi": {
+      "guide": "laser-light",
+      "subject": "MOXI™",
+      "summary": "Add your next outdoor event to the visit notes. Ask how to fit a laser appointment and recovery into your schedule."
+    },
+    "amor-facial": {
+      "guide": "facials",
+      "subject": "Amor Facial",
+      "summary": "Choose what you’d like to spend the most time on during your facial. Bring the names of products that bother your skin."
+    },
+    "chemical-peels": {
+      "guide": "facials",
+      "subject": "Chemical Peels",
+      "summary": "List any ingredients that have irritated your skin and the dates of past peels. Add any events you want to plan around."
+    },
+    "dermaplaning": {
+      "guide": "facials",
+      "subject": "Dermaplaning",
+      "summary": "Bring photos of your creams and the date of your last peel. Ask whether to book a separate visit or a facial add-on."
+    },
+    "hydrafacial": {
+      "guide": "facials",
+      "subject": "Hydrafacial®",
+      "summary": "Use the facial comparison to narrow down your appointment length. Ask what each level includes for your skin concerns."
+    },
+    "microneedling": {
+      "guide": "facials",
+      "subject": "Microneedling",
+      "summary": "Mark the areas of uneven texture you want to discuss. Bring the dates of previous skin treatments and upcoming travel."
+    },
+    "eyebrows": {
+      "guide": "permanent-makeup",
+      "subject": "Brow Tattoos",
+      "summary": "Photograph your brows with and without your usual makeup. Mark where you prefer individual strokes or soft shading."
+    },
+    "microblading": {
+      "guide": "permanent-makeup",
+      "subject": "Microblading",
+      "summary": "Note any previous brow tattoo or removal dates. Ask how existing pigment might affect the stroke pattern you prefer."
+    },
+    "nano-brows": {
+      "guide": "permanent-makeup",
+      "subject": "Nano Brows",
+      "summary": "Bring a close photo of your natural brows. Point out where you’d like to see more space between individual strokes."
+    },
+    "powder-brows": {
+      "guide": "permanent-makeup",
+      "subject": "Powder Brows",
+      "summary": "Bring your usual brow pencil or powder. Show how softly you shade the front of each brow and where you add definition."
+    },
+    "eyeliner": {
+      "guide": "permanent-makeup",
+      "subject": "Eyeliner Tattoos",
+      "summary": "Bring the liner you use most often and a photo showing your everyday line. Ask to compare healed examples by thickness."
+    },
+    "lips": {
+      "guide": "permanent-makeup",
+      "subject": "Lip Color",
+      "summary": "Bring a favorite lip color and a daylight photo without makeup. Ask the artist for healed examples close to your goal."
+    },
+    "lip-blushing": {
+      "guide": "permanent-makeup",
+      "subject": "Lip Blushing",
+      "summary": "Use your tinted balm as a shade reference. Ask how healed lip blush compares with the color you wear day to day."
+    },
+    "3d-areola-restoration": {
+      "guide": "permanent-makeup",
+      "subject": "Areola Tattoos",
+      "summary": "Write down your questions about color, shape and privacy. Call Ink Lovers to ask how to prepare for an individual assessment."
+    },
+    "paramedical-tattooing": {
+      "guide": "permanent-makeup",
+      "subject": "Paramedical Tattoos",
+      "summary": "Note any previous pigment work and the area you want to discuss. Ask Ink Lovers how to share reference photos privately."
+    },
+    "scar-camouflage": {
+      "guide": "permanent-makeup",
+      "subject": "Scar Camouflage",
+      "summary": "List any prior pigment work on the scar. Ask the artist how they assess a color match and what a follow-up would cost."
+    },
+    "body-piercings": {
+      "guide": "piercings",
+      "subject": "Body Piercing",
+      "summary": "Call Ink Lovers to confirm your placement and ID requirements. Bring a jewelry reference and ask for the full price."
+    },
+    "ear-piercings": {
+      "guide": "piercings",
+      "subject": "Ear Piercing",
+      "summary": "Photograph your existing earrings and bring your earbuds. Ask how the new placement would fit with both."
+    },
+    "facial-piercings": {
+      "guide": "piercings",
+      "subject": "Facial Piercing",
+      "summary": "Bring your usual glasses and a photo of the placement you like. Ask the piercer to check where the frames sit on your nose."
+    },
+    "custom-skin-care-programs": {
+      "guide": "skin-care",
+      "subject": "Skin Health Revival",
+      "summary": "Choose one concern to track through the program. List the products you use consistently and the steps you find hard to keep."
+    },
+    "skin-care-programs": {
+      "guide": "skin-care",
+      "subject": "Skin Care Plans",
+      "summary": "Compare a single routine review with ongoing check-ins. Note how often you can visit and what you spend on refills."
+    },
+    "skin-care-consultation": {
+      "guide": "skin-care",
+      "subject": "Skin Care",
+      "summary": "Bring photos of your morning and evening routines. Mark the products that feel uncomfortable or run out first."
+    },
+    "skin-care-packages": {
+      "guide": "skin-care",
+      "subject": "Skin Care Packages",
+      "summary": "Use the notes page to separate appointment costs, optional upgrades and refills before comparing package totals."
+    },
+    "skin-care-treatments": {
+      "guide": "skin-care",
+      "subject": "Skin Treatments",
+      "summary": "Photograph your routine in order. Ask which concern you can address at home and what an in-office visit would add."
+    }
+  },
+  "media": {
+    "list-injectables": {
+      "src": "media/botox-cosmetic-vial-injection-guide.webp",
+      "alt": "BOTOX® Cosmetic vial photographed by its manufacturer",
+      "position": "50% 50%"
+    },
+    "list-laser-light": {
+      "src": "media/light-treatment-arm-guide.webp",
+      "alt": "Sciton demonstration of a BBL® handpiece on the forearm",
+      "position": "50% 65%"
+    },
+    "list-facials": {
+      "src": "media/hydrafacial-cheek-facial-guide.webp",
+      "alt": "Hydrafacial® handpiece at the cheek during a facial",
+      "position": "50% 37%"
+    },
+    "list-laser-hair-removal": {
+      "src": "media/hair-reduction-beard-line-guide.webp",
+      "alt": "Protective eyewear during a Sciton hair reduction demonstration at the beard line",
+      "position": "50% 55%"
+    },
+    "list-skin-care": {
+      "src": "media/skin-care-routine-zo-guide.webp",
+      "alt": "ZO® cleanser, exfoliating polish and toner for a home skin care routine",
+      "position": "50% 51%"
+    },
+    "list-tattoo-removal": {
+      "src": "media/laser-tattoo-removal-rose-guide.webp",
+      "alt": "Candela demonstration of laser removal on a rose tattoo behind the ear",
+      "position": "50% 49%"
+    },
+    "list-permanent-makeup": {
+      "src": "media/permanent-makeup-brow-pigment-guide.webp",
+      "alt": "Tina Davies eyebrow pigment shades for permanent makeup",
+      "position": "50% 44%"
+    },
+    "list-piercings": {
+      "src": "media/ear-piercing-placement-guide.webp",
+      "alt": "Lobe hoop and cartilage studs in a STUDS ear jewelry example",
+      "position": "50% 57%"
+    },
+    "full-injectables": {
+      "src": "media/dysport-vial-injectables-guide.webp",
+      "alt": "Dysport® vial shown by the manufacturer",
+      "position": "50% 50%"
+    },
+    "full-laser-light": {
+      "src": "media/sciton-bbl-handpiece-guide.webp",
+      "alt": "Sciton BBL® handpiece held by a gloved practitioner",
+      "position": "50% 50%"
+    },
+    "full-facials": {
+      "src": "media/hydrafacial-neck-treatment-guide.webp",
+      "alt": "Hydrafacial® provider using a treatment tip near the jawline",
+      "position": "50% 61%"
+    },
+    "full-laser-hair-removal": {
+      "src": "media/forever-bare-light-hair-reduction-guide.webp",
+      "alt": "Sciton light treatment handpiece at the underarm",
+      "position": "50% 50%"
+    },
+    "full-skin-care": {
+      "src": "media/vitamin-c-brightalive-home-routine.webp",
+      "alt": "ZO® Vitamin C and Brightalive® formulas with product textures",
+      "position": "50% 50%"
+    },
+    "full-tattoo-removal": {
+      "src": "media/picosecond-laser-colorful-ink-example.webp",
+      "alt": "Candela demonstration of a laser treatment on a multicolor floral tattoo",
+      "position": "50% 50%"
+    },
+    "full-permanent-makeup": {
+      "src": "media/brow-pigment-shade-range.webp",
+      "alt": "Tina Davies permanent brow pigment swatches on a forearm",
+      "position": "50% 50%"
+    },
+    "full-piercings": {
+      "src": "media/ear-studs-and-helix-placements.webp",
+      "alt": "STUDS jewelry example showing spacing between lobe and helix piercings",
+      "position": "50% 50%"
+    },
+    "bbl": {
+      "src": "media/sciton-bbl-treatment-example.webp",
+      "alt": "Protective goggles during a Sciton BBL® treatment demonstration",
+      "position": "50% 50%"
+    },
+    "moxi": {
+      "src": "media/moxi-treatment-cheek-guide.webp",
+      "alt": "Sciton MOXI™ demonstration on the cheek",
+      "position": "50% 50%"
+    },
+    "hydrafacial": {
+      "src": "media/hydrafacial-tip-chin-guide.webp",
+      "alt": "Hydrafacial® tip demonstrating the treatment along the chin",
+      "position": "50% 50%"
+    },
+    "skin-care-programs": {
+      "src": "media/zo-home-care-selection.webp",
+      "alt": "ZO® Skin Health products for a home routine review",
+      "position": "50% 50%"
+    },
+    "skin-care-consultation": {
+      "src": "media/skin-care-consultation-products.webp",
+      "alt": "A selection of ZO® bottles and jars for a product review",
+      "position": "82% 50%"
+    },
+    "ear-piercings": {
+      "src": "media/ear-jewelry-styling-study.webp",
+      "alt": "STUDS example of a curated row of ear jewelry",
+      "position": "50% 50%"
+    },
+    "botox": {
+      "src": "media/botox-cosmetic-vial-label-detail.webp",
+      "alt": "Close view of the BOTOX® Cosmetic product label",
+      "position": "50% 50%"
+    },
+    "hydrafacial-vs-amor-facial": {
+      "src": "media/hydrafacial-led-treatment-guide.webp",
+      "alt": "Hydrafacial® LED panel shown over the face",
+      "position": "50% 50%"
+    },
+    "3d-areola-restoration": {
+      "request": "AM-2459",
+      "alt": "Areola Tattoos consultation for the permanent makeup guide"
+    },
+    "amor-facial": {
+      "request": "AM-2460",
+      "alt": "Amor Facial consultation for the facials & skin treatments guide"
+    },
+    "bbl-vs-moxi": {
+      "request": "AM-2461",
+      "alt": "BBL® & MOXI™ consultation for the laser & light treatments guide"
+    },
+    "biostimulators": {
+      "request": "AM-2462",
+      "alt": "Biostimulators consultation for the cosmetic injectables guide"
+    },
+    "body-piercings": {
+      "request": "AM-2463",
+      "alt": "Body Piercing consultation for the piercings guide"
+    },
+    "cheek-filler": {
+      "request": "AM-2464",
+      "alt": "Cheek Filler consultation for the cosmetic injectables guide"
+    },
+    "chemical-peels": {
+      "request": "AM-2465",
+      "alt": "Chemical Peels consultation for the facials & skin treatments guide"
+    },
+    "chin-filler": {
+      "request": "AM-2466",
+      "alt": "Chin Filler consultation for the cosmetic injectables guide"
+    },
+    "crows-feet": {
+      "request": "AM-2467",
+      "alt": "Crow’s Feet Treatment consultation for the cosmetic injectables guide"
+    },
+    "custom-skin-care-programs": {
+      "request": "AM-2468",
+      "alt": "Skin Health Revival consultation for the skin care guide"
+    },
+    "daxxify": {
+      "request": "AM-2469",
+      "alt": "DAXXIFY® consultation for the cosmetic injectables guide"
+    },
+    "dermal-fillers": {
+      "request": "AM-2470",
+      "alt": "Dermal Fillers consultation for the cosmetic injectables guide"
+    },
+    "dermaplaning": {
+      "request": "AM-2471",
+      "alt": "Dermaplaning consultation for the facials & skin treatments guide"
+    },
+    "dysport": {
+      "request": "AM-2472",
+      "alt": "Dysport® consultation for the cosmetic injectables guide"
+    },
+    "eyebrows": {
+      "request": "AM-2473",
+      "alt": "Brow Tattoos consultation for the permanent makeup guide"
+    },
+    "eyeliner": {
+      "request": "AM-2474",
+      "alt": "Eyeliner Tattoos consultation for the permanent makeup guide"
+    },
+    "facial-balancing": {
+      "request": "AM-2475",
+      "alt": "Facial Balancing consultation for the cosmetic injectables guide"
+    },
+    "facial-piercings": {
+      "request": "AM-2476",
+      "alt": "Facial Piercing consultation for the piercings guide"
+    },
+    "forehead-lines": {
+      "request": "AM-2477",
+      "alt": "Forehead Line Treatment consultation for the cosmetic injectables guide"
+    },
+    "frown-lines": {
+      "request": "AM-2478",
+      "alt": "Frown Line Treatment consultation for the cosmetic injectables guide"
+    },
+    "jawline-filler": {
+      "request": "AM-2479",
+      "alt": "Jawline Filler consultation for the cosmetic injectables guide"
+    },
+    "juvederm": {
+      "request": "AM-2480",
+      "alt": "JUVÉDERM® consultation for the cosmetic injectables guide"
+    },
+    "lip-blushing": {
+      "request": "AM-2481",
+      "alt": "Lip Blushing consultation for the permanent makeup guide"
+    },
+    "lip-filler": {
+      "request": "AM-2482",
+      "alt": "Lip Filler consultation for the cosmetic injectables guide"
+    },
+    "lip-flip": {
+      "request": "AM-2483",
+      "alt": "Lip Flip consultation for the cosmetic injectables guide"
+    },
+    "lips": {
+      "request": "AM-2484",
+      "alt": "Lip Color consultation for the permanent makeup guide"
+    },
+    "masseter-botox": {
+      "request": "AM-2485",
+      "alt": "Masseter BOTOX® consultation for the cosmetic injectables guide"
+    },
+    "microblading": {
+      "request": "AM-2486",
+      "alt": "Microblading consultation for the permanent makeup guide"
+    },
+    "microneedling": {
+      "src": "media/skinpen-microneedling-cartridge-preparation.webp",
+      "alt": "SkinPen® handpiece and cartridge prepared for a microneedling visit",
+      "position": "50% 50%"
+    },
+    "nano-brows": {
+      "request": "AM-2488",
+      "alt": "Nano Brows consultation for the permanent makeup guide"
+    },
+    "neck-bands": {
+      "request": "AM-2489",
+      "alt": "Neck Band Questions consultation for the cosmetic injectables guide"
+    },
+    "neurotoxins": {
+      "request": "AM-2490",
+      "alt": "Wrinkle Relaxers consultation for the cosmetic injectables guide"
+    },
+    "paramedical-tattooing": {
+      "request": "AM-2491",
+      "alt": "Paramedical Tattoos consultation for the permanent makeup guide"
+    },
+    "powder-brows": {
+      "request": "AM-2492",
+      "alt": "Powder Brows consultation for the permanent makeup guide"
+    },
+    "radiesse": {
+      "request": "AM-2493",
+      "alt": "RADIESSE® consultation for the cosmetic injectables guide"
+    },
+    "restylane": {
+      "request": "AM-2494",
+      "alt": "Restylane® consultation for the cosmetic injectables guide"
+    },
+    "revanesse": {
+      "request": "AM-2495",
+      "alt": "Revanesse® consultation for the cosmetic injectables guide"
+    },
+    "rha": {
+      "request": "AM-2496",
+      "alt": "RHA® Fillers consultation for the cosmetic injectables guide"
+    },
+    "scar-camouflage": {
+      "request": "AM-2497",
+      "alt": "Scar Camouflage consultation for the permanent makeup guide"
+    },
+    "sculptra": {
+      "request": "AM-2498",
+      "alt": "Sculptra® consultation for the cosmetic injectables guide"
+    },
+    "skin-care-packages": {
+      "request": "AM-2499",
+      "alt": "Skin Care Packages consultation for the skin care guide"
+    },
+    "skin-care-routine-review": {
+      "request": "AM-2500",
+      "alt": "Home Skin Care consultation for the skin care guide"
+    },
+    "skin-care-treatments": {
+      "request": "AM-2501",
+      "alt": "Skin Treatments consultation for the skin care guide"
+    },
+    "under-eye-filler": {
+      "request": "AM-2502",
+      "alt": "Under-Eye Assessment consultation for the cosmetic injectables guide"
+    },
+    "winter-facial-gift-guide": {
+      "request": "AM-2503",
+      "alt": "Facial Gifts consultation for the facials & skin treatments guide"
+    },
+    "xeomin": {
+      "request": "AM-2504",
+      "alt": "XEOMIN® consultation for the cosmetic injectables guide"
+    }
+  }
+}

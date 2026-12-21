@@ -70,7 +70,15 @@ def page(file, doc):
     for el in doc.select('main img, main video, main .shot-gap'):
         parent = el.find_parent('section')
         article = el.find_parent('article')
-        if not parent:
+        guide = el.find_parent(class_='visit-guide')
+        if guide:
+            card = el.find_parent('li')
+            if card:
+                section = text(card.find_previous('h2'))
+                article = card
+            else:
+                section = text(guide.select_one('h2,h3')) or guide.get('aria-label')
+        elif not parent:
             section = (text(article.select_one('h2')) if article else '') or 'Page Content'
         elif 'choices' in parent.get('class',[]):
             section = 'Treatment Categories · ' + text(doc.find(id='tab-'+parent['id']))

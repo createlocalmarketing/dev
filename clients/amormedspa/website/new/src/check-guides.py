@@ -20,7 +20,28 @@ with sync_playwright() as pw:
   p.set_viewport_size({'width':[390,1440,320][i%3],'height':850})
   p.goto(url+'#'+('treatment-guides' if directory else 'patient-guide'))
   if directory:
-   assert p.locator('.guide-list li a').count()==8
+   cards=p.locator('.guide-list li')
+   assert cards.count()==8
+   for size in (320,390,768,1060,1250,1440,1920):
+    p.set_viewport_size({'width':size,'height':900})
+    assert p.evaluate('document.body.scrollWidth<=innerWidth+1'),size
+    rows={}
+    for rect in cards.evaluate_all("""items=>items.map(c=>{
+     const rect=s=>c.querySelector(s).getBoundingClientRect()
+     return [c.offsetTop,c.offsetWidth,c.offsetHeight,rect('figure').height,rect('button').top,c.scrollWidth]
+    })"""):
+     y,width,height,pic,action,scroll=rect
+     assert pic>80 and scroll<=width+1,(size,rect)
+     assert all(abs(a-b)<=1 for a,b in zip(rows.setdefault(y,rect),rect)),(size,rows[y],rect)
+   for index,(slug,guide) in enumerate(guides.items()):
+    card=cards.nth(index)
+    assert card.locator('a').get_attribute('href')==guide['path']+'#patient-guide'
+    btn=card.locator('button')
+    assert btn.get_attribute('data-guide')==slug
+    btn.click()
+    assert p.locator('#amor-guide-title').inner_text()==guide['name']
+    p.keyboard.press('Escape')
+    p.locator('#amor-guide-dialog').wait_for(state='detached')
   else:
    assert p.locator('.guide-answers summary').count()==4
    assert p.locator('.guide-prepare li').count()==6

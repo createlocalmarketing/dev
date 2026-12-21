@@ -1236,3 +1236,52 @@ body .showcase [data-rotation]:not(.paused) .play,body .showcase [data-rotation]
 /* A mark stays with its brand without adding a full line of height. */
 main :is(h1,h2,h3,h4,h5,h6,strong) sup{font:500 .49em/0 Arial,sans-serif;vertical-align:super;letter-spacing:0;margin-left:.045em}
 #provider-cards .person .card-action{min-height:3.9em}
+
+/* Studio contact strip. The information stays in St. George time on every device. */
+body aside .studio-bar{
+ display:flex;align-items:center;justify-content:flex-start;gap:clamp(10px,1vw,19px);
+ width:95%;height:auto;min-height:38px;line-height:1.38;font-size:clamp(11px,.84vw,14px)
+}
+body aside .studio-bar :is(.studio-time,.studio-hours,.studio-tools,a){
+ display:flex;align-items:center;gap:6px;margin:0;white-space:nowrap
+}
+body aside .studio-bar svg{display:block;flex:none;width:16px;height:16px;margin:0;color:var(--cardpink)}
+body aside .studio-bar .studio-tools{margin-left:auto;gap:clamp(12px,1.15vw,22px)}
+body aside .studio-bar .studio-hours{border-right:1px solid #ffffff4a;padding-right:clamp(10px,1vw,19px)}
+body aside .studio-bar #weather{min-width:0;flex-shrink:1}
+body aside .studio-bar #weather b{overflow:hidden;text-overflow:ellipsis;max-width:18em}
+body aside .studio-time{font-variant-numeric:tabular-nums}
+body .site-foot .legal-line a#dopl,body .site-foot .link-columns .account-link{display:inline-flex;align-items:center;gap:6px;vertical-align:middle;text-decoration:none}
+body .site-foot .account-link svg,body .site-foot #dopl svg{margin:0;width:17px;height:17px;flex:none}
+body .site-foot a#dopl:is(:hover,:focus-visible),body aside .studio-tools a:is(:hover,:focus-visible){color:var(--cardpink)}
+@media(max-width:1180px){
+ body aside .studio-bar{gap:10px;min-height:36px;width:96%;font-size:11px}
+ body aside .studio-bar :is(.studio-time,.studio-hours,.studio-tools,a){gap:4px}
+ body aside .studio-bar .studio-tools{gap:10px}
+ body aside .studio-bar svg{width:14px;height:14px}
+}
+@media(max-width:1050px){
+ body aside .studio-bar{width:94%;font-size:12px;gap:13px}
+ body aside .studio-bar .studio-tools a:is([href="gift-cards/"],[href="memberships/"]){display:none}
+}
+@media(max-width:900px){
+ body aside .studio-bar{display:grid;grid-template-columns:auto minmax(0,1fr) auto auto;gap:6px 18px;padding:8px 0;font-size:12px}
+ body aside .studio-bar .studio-hours{grid-area:1/1;padding:0;border:0}
+ body aside .studio-bar .studio-address{grid-area:1/2/2/4}
+ body aside .studio-bar .studio-tools{display:contents}
+ body aside .studio-bar .studio-tools .account-link{grid-area:1/4;justify-self:end}
+ body aside .studio-bar #weather{grid-area:2/1}
+ body aside .studio-bar #weather b{max-width:14em}
+ body aside .studio-bar .studio-time{grid-area:2/2}
+ body aside .studio-bar .studio-tools a[href^="tel:"]{grid-area:2/4;justify-self:end}
+}
+@media(max-width:645px){
+ body aside .studio-bar{grid-template-columns:minmax(0,1fr) auto;gap:6px 8px;font-size:clamp(10px,2.9vw,12px);width:93%;padding:9px 0}
+ body aside .studio-bar .studio-address{grid-area:2/1}
+ body aside .studio-bar #weather{grid-area:3/1}
+ body aside .studio-bar #weather b{max-width:100%}
+ body aside .studio-bar .studio-time{grid-area:3/2;justify-self:end}
+ body aside .studio-bar .studio-tools .account-link{grid-area:1/2}
+ body aside .studio-bar .studio-tools a[href^="tel:"]{grid-area:2/2}
+ body aside .studio-bar svg{width:13px;height:13px}
+}

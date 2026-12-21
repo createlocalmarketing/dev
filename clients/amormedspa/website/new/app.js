@@ -337,7 +337,31 @@ if(tabs.length){
 ;(()=>{
  const d=$('#member')
  if(d){
- all('a[href="account/"]:not([data-help]),[data-sign-in]').forEach(a=>a.onclick=e=>{e.preventDefault();close();d.showModal()})
+ // Session status must come from the site host. Portal clicks never establish it.
+ const links=all('.account-link')
+ const padlock=links[0].querySelector('path').getAttribute('d')
+ const person='M16 7a4 4 0 1 1-8 0 4 4 0 0 1 8 0M4 21a8 8 0 1 1 16 0Z'
+ const isSignedIn=()=>document.body.classList.contains('logged-in') ||
+  document.documentElement.dataset.accountStatus==='signed-in'
+ const renderAccount=()=>{
+  const active=isSignedIn()
+  for(const link of links){
+   link.querySelector('path').setAttribute('d',active?person:padlock)
+   link.lastChild.textContent=active?'My Account':'Sign In'
+   if(active)link.removeAttribute('aria-haspopup')
+   else link.setAttribute('aria-haspopup','dialog')
+  }
+  if(active&&d.open)d.close()
+ }
+ const stateObserver=new MutationObserver(renderAccount)
+ stateObserver.observe(document.documentElement,{attributes:true,attributeFilter:['data-account-status']})
+ stateObserver.observe(document.body,{attributes:true,attributeFilter:['class']})
+ addEventListener('pageshow',renderAccount)
+ renderAccount()
+ all('a[href="account/"]:not([data-help]),[data-sign-in]').forEach(a=>a.onclick=e=>{
+  if(isSignedIn() && a.hasAttribute('href'))return
+  e.preventDefault();close();d.showModal()
+ })
  d.querySelector('[data-dismiss]').onclick=()=>d.close()
  d.onclick=e=>{if(e.target===d)d.close()}
  d.querySelectorAll('[data-choice]').forEach(b=>b.onclick=()=>{
@@ -496,9 +520,18 @@ if(location.hash.startsWith('#shot-')){
 // Keep the top bar and reception schedule on the same St. George clock.
 ;(()=>{
  const localClock=new Intl.DateTimeFormat('en-US',{timeZone:'America/Denver',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'})
+ const displayClock=new Intl.DateTimeFormat('en-US',{timeZone:'America/Denver',hour:'numeric',minute:'2-digit',timeZoneName:'short'})
  const holidays=['2026-12-24','2026-12-25','2026-12-31','2027-01-01']
  const updateReception=()=>{
-  const {year,month,day,hour,minute}=Object.fromEntries(localClock.formatToParts(new Date()).map(x=>[x.type,x.value]))
+  const now=new Date()
+  const clock=$('#local-time')
+  if(clock){
+   const timeText=displayClock.format(now)
+   clock.textContent=timeText
+   clock.dateTime=now.toISOString()
+   clock.setAttribute('aria-label','St. George local time, '+timeText)
+  }
+  const {year,month,day,hour,minute}=Object.fromEntries(localClock.formatToParts(now).map(x=>[x.type,x.value]))
   const at=offset=>{
    const date=new Date(Date.UTC(+year,+month-1,+day+offset))
    const d=date.getUTCDay(),key=date.toISOString().slice(0,10)
@@ -525,7 +558,13 @@ if(location.hash.startsWith('#shot-')){
   notice.hidden=today.key>holidays.at(-1)
  }
  updateReception()
- setInterval(updateReception,60000)
+ const refresh=()=>{
+  updateReception()
+  setTimeout(refresh,60000-Date.now()%60000+10)
+ }
+ addEventListener('pageshow',updateReception)
+ document.addEventListener('visibilitychange',()=>{if(!document.hidden)updateReception()})
+ setTimeout(refresh,60000-Date.now()%60000+10)
 })()
 
 // Only media review URLs need the placement highlighter.

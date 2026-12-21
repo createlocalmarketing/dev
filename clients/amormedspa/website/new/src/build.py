@@ -20,7 +20,7 @@ shots={};outside=[];errors=[]; seen={};rows=[];inventory=[];manifest={};hashes={
 def require(ok,*reason):
  if not ok:errors.append(' | '.join(map(str,reason)))
 def inspectpic(im,page):
- p=im['src']; alt=im.get('alt','').strip(); container=im.find_parent(['section','article','a'])
+ p=im['src']; alt=im.get('alt','').strip(); container=im.find_parent(['section','article','a','li']) or im.find_parent(class_='visit-guide')
  label=txt(container and container.select_one('h1,h2,h3,strong')) or 'Shared header'
  require(alt and (page=='Shared menu' or im.get('title')),page,'Missing image description',p)
  require(p not in seen,'Repeated image',page,p,seen.get(p))
@@ -95,6 +95,12 @@ for f in sorted(D.rglob('index.html')):
  require(len(s.select('.brand'))==1,page,'Only one logo allowed')
  require(s.select_one('nav a[href="med-spa-services/"] svg.service-check circle') and s.select_one('footer .service-check circle'),page,'Services icon')
  require(len(s.select('footer .ft-logo'))==1 and len(s.select('footer [data-ams-day]'))==7 and len(s.select('footer .link-columns strong svg'))==20,page,'Footer brand, icons, or schedule')
+ require(s.select_one('aside .studio-bar > .studio-hours:first-child + .studio-address + #weather + .studio-time #local-time'),page,'Utility bar order or clock')
+ require(txt(s.select_one('footer #dopl'))=='DOPL #' and s.select_one('footer #dopl svg rect') and not s.select_one('aside a[href*="secure.utah.gov"]'),page,'License lookup')
+ require(any(txt(p)=='Free Treatment Consultations' for p in s.select('.mast p')),page,'Consultation label')
+ for region in ('aside','.mobile','footer'):
+  link=s.select_one(region+' a.account-link[href="account/"]')
+  require(txt(link)=='Sign In' and link.select_one('svg path') and link.get('aria-haspopup')=='dialog',page,'Sign-in control',region)
  require(len(s.select('h1'))==1,page,'Expected one H1')
  require(len(s.select('.profile .portrait img'))==6,page,'Missing carousel photo')
  head=[(i['src'],i['alt']) for i in s.select('.profile img')]
@@ -108,6 +114,15 @@ for f in sorted(D.rglob('index.html')):
   require(block.select_one('img,video,.shot-gap') is not None,page,'Unillustrated section',txt(e))
  for e in s.select('main .treatment,main .boxed,main .slide,main .voice-tile,.place-list article,main .spread'):
   require(e.select_one('img,.shot-gap') and e.select_one('small,.tag,.badge') and e.select_one('p,blockquote') and e.select_one('a[href],button'),page,'Incomplete card',txt(e)[:48])
+ if page=='med-spa-services/index.html':
+  require(len(s.select('.guide-list > li'))==8 and len(s.select('.guide-list h3 a[href$="#patient-guide"]'))==8,page,'Guide directory links')
+ if s.select_one('html[data-guide-mode]'):
+  require(len(s.select('main .guide-feature,main .guide-directory,main .guide-related'))==1,page,'Missing or duplicate guide')
+ for card in s.select('main .guide-list > li,main .guide-feature,main .guide-related'):
+  picture=card.select_one('figure.guide-image img') or ('guide-related' in card.get('class',[]) and card.select_one('figure.guide-image .shot-gap[data-shot]'))
+  action=card.select_one('button.guide-download[data-guide][data-label]')
+  fields=[txt(card.select_one('.guide-copy '+selector)) for selector in ('small.guide-subtitle',':is(h2,h3)','p')]
+  require(picture and all(fields) and action and re.fullmatch('Download .+ PDF',txt(action)),page,'Incomplete treatment guide',card.get('id'),fields[1])
  for e in s.select('main a'):
   require(not re.fullmatch(r'(view more|learn more|read more|read the guide|more|details|view details)',txt(e),re.I),page,'Generic link',txt(e))
  urls={a['href'] for a in s.select('header a[href],aside a[href],.mast a[href]')+nav.select('a[href]')}
@@ -125,6 +140,8 @@ for f in sorted(D.rglob('index.html')):
  for k,v in [('title',txt(s.title)),('description',meta),('canonical',s.select_one('link[rel=canonical]')['href'])]:by_meta[(k,v)].append(page)
  schemas=[o for el in s.select('script[type="application/ld+json"]') for o in json.loads(el.string)['@graph']]
  inventory.append([page,s.select_one('link[rel=canonical]')['href'],txt(s.title),meta,txt(s.h1),','.join(str(o['@type']) for o in schemas),len(txt(s.main).split()),len(s.select('main .qa details')),len(s.select('main img'))])
+require('media/script-tattoo-removal-ink-lovers.webp' not in seen,'Retired tattoo close-up')
+require(not {'media/microneedling-visit-amor.webp','media/microneedling-skinpen-amor.webp'}.issubset(seen),'Duplicate microneedling crops')
 for (category,item),locations in by_meta.items():require(len(locations)==1 and item,'Duplicate or absent '+category,locations)
 for (f,fragment),pages in links.items():
  require((D/f).is_file() and (not fragment or fragment in manifest.get(f,{})),f+'#'+fragment,'Missing target',len(pages),min(pages))

@@ -96,6 +96,7 @@ events/index.html,Art Around the Corner,media/art-around-the-corner-run-piggy-ru
 events/index.html,Planning a Day in St. George,media/art-around-the-corner-st-george-bronze-sculpture.webp,Close view of a bronze portrait with sunglasses in the St. George sculpture gallery.
 gift-cards/index.html,How Much Should I Give?,media/gift-cards-st-george-amor.webp,A guest holding an Amor gift card and gold ribbon
 health-and-beauty-news/hydrafacial-vs-amor-facial/index.html,The Amor Facial With Massage,media/hydrafacial-extraction.webp,HydraFacial handpiece at the extraction step
+health-and-beauty-news/hydrafacial-vs-amor-facial/index.html,Facial & Skin Treatment Guide,media/hydrafacial-led-treatment-guide.webp,Hydrafacial® LED panel shown over the face
 health-and-beauty-news/index.html,Which Exfoliator Is Right for My Skin?,media/zo-complexion-renewal-pads.webp,ZO Skin Health Complexion Renewal Pads in a white jar
 health-and-beauty-news/index.html,A Skin Care Shelf Audit,media/zo-formula-textures.webp,Four different ZO Skin Health product textures
 health-and-beauty-news/index.html,Things to Do in St. George,media/st-george-downtown-market-food.webp,A vendor preparing food at the Downtown Farmers Market.
@@ -125,10 +126,11 @@ index.html,"Hydrafacial®, Facials & Microneedling",media/facial-massage-globes-
 index.html,Hydrafacial®,media/hydrafacial-console.webp,"HydraFacial handpiece, solution canisters and console"
 index.html,The Amor Facial,media/autumn-facial-amor.webp,Warm towels and a seasonal facial at Amor
 index.html,Dermaplaning,media/dermaplaning-facial-amor.webp,Dermaplaning along the forehead
-index.html,SkinPen® Microneedling,media/microneedling-skinpen-amor.webp,Aesthetician using a SkinPen
+index.html,SkinPen® Microneedling,media/skinpen-microneedling-demonstration.webp,SkinPen® demonstration of microneedling along the chin
 index.html,Which Facial Fits?,media/facial-towel-wrap-amor-st-george.webp,A warm towel wrap during an Amor facial
 index.html,Laser Hair Removal & Tattoo Removal,media/picosecond-laser-tattoo-removal-ink-lovers.webp,Ink Lovers team demonstrating laser tattoo removal with protective eyewear
-index.html,Laser Tattoo Removal,media/script-tattoo-removal-ink-lovers.webp,Close view of a script tattoo from Ink Lovers’ laser removal portfolio
+index.html,Laser Hair Removal,media/laser-hair-reduction-back.webp,Sciton demonstration of a light treatment on the upper back
+index.html,Laser Tattoo Removal,media/pico-laser-forearm-ink-demonstration.webp,Astanza demonstration of a picosecond laser targeting a forearm tattoo
 index.html,Custom Skin Care in St. George,media/zo-skin-health-products-amor-st-george.webp,Blue and white skin care bottles displayed at Amor
 index.html,Skin Health Revival,media/skincare-lines-amor.webp,A selection of professional skin care serums and creams
 index.html,Skin Care Packages,media/zo-redness-kit.webp,ZO Redness Relief and Barrier Defense Program products
@@ -201,13 +203,31 @@ index.html,Washington County,media/washington-county-utah-snow-canyon.webp,Sands
 index.html,Southern Utah,media/utah-monument-valley.webp,Two travelers taking in the sunrise over Monument Valley on the Utah–Arizona border
 index.html,Book a Med Spa Consultation in St. George,media/consultation-chair-amor.webp,A seat by the window in the Amor waiting area
 injectables/dermal-fillers/lip-filler/index.html,Shared header,media/lip-filler-syringe-amor.webp,Pink-gloved hands hold a syringe in Amor’s lip filler video cover.
+injectables/index.html,Cosmetic Injectables Guide,media/dysport-vial-injectables-guide.webp,Dysport® vial shown by the manufacturer
+injectables/neurotoxins/botox/index.html,Cosmetic Injectables Guide,media/botox-cosmetic-vial-label-detail.webp,Close view of the BOTOX® Cosmetic product label
 med-spa-services/index.html,How to Choose a Med Spa Treatment,media/facial-light-therapy-amor.webp,A ring of LED lights over a facial chair
+med-spa-services/index.html,Cosmetic Injectables,media/botox-cosmetic-vial-injection-guide.webp,BOTOX® Cosmetic vial photographed by its manufacturer
+med-spa-services/index.html,Laser & Light Treatments,media/light-treatment-arm-guide.webp,Sciton demonstration of a BBL® handpiece on the forearm
+med-spa-services/index.html,Facials & Skin Treatments,media/hydrafacial-cheek-facial-guide.webp,Hydrafacial® handpiece at the cheek during a facial
+med-spa-services/index.html,Laser Hair Removal,media/hair-reduction-beard-line-guide.webp,Protective eyewear during a Sciton hair reduction demonstration at the beard line
+med-spa-services/index.html,Skin Care,media/skin-care-routine-zo-guide.webp,"ZO® cleanser, exfoliating polish and toner for a home skin care routine"
+med-spa-services/index.html,Laser Tattoo Removal,media/laser-tattoo-removal-rose-guide.webp,Candela demonstration of laser removal on a rose tattoo behind the ear
+med-spa-services/index.html,Permanent Makeup,media/permanent-makeup-brow-pigment-guide.webp,Tina Davies eyebrow pigment shades for permanent makeup
+med-spa-services/index.html,Piercings,media/ear-piercing-placement-guide.webp,Lobe hoop and cartilage studs in a STUDS ear jewelry example
 med-spa-services/index.html,Dermaplaning,media/dermaplaning-profile-amor.webp,A close view of dermaplaning along the cheek
 med-spa-services/index.html,Piercings,media/brow-slayer-earrings-ink-lovers.webp,Brow Slayer guitar pick earrings with silver hoops from Ink Lovers
 med-spa-services/index.html,Aesthetics Training,media/ink-lovers-brow-practice-skins.webp,Ink Lovers eyebrow practice sheets with outlines of brow shapes
+med-spa-services/laser-hair-removal/index.html,Laser Hair Removal Guide,media/forever-bare-light-hair-reduction-guide.webp,Sciton light treatment handpiece at the underarm
+med-spa-services/laser-light-treatments/bbl/index.html,Laser & Light Guide,media/sciton-bbl-treatment-example.webp,Protective goggles during a Sciton BBL® treatment demonstration
+med-spa-services/laser-light-treatments/index.html,Laser & Light Guide,media/sciton-bbl-handpiece-guide.webp,Sciton BBL® handpiece held by a gloved practitioner
+med-spa-services/laser-light-treatments/moxi/index.html,Laser & Light Guide,media/moxi-treatment-cheek-guide.webp,Sciton MOXI™ demonstration on the cheek
 med-spa-services/skincare-aesthetic-treatments/hydrafacial/index.html,Compare Hydrafacial® Levels,media/hydrafacial-treatment-display.webp,HydraFacial wand in use alongside the treatment console
+med-spa-services/skincare-aesthetic-treatments/hydrafacial/index.html,Facial & Skin Treatment Guide,media/hydrafacial-tip-chin-guide.webp,Hydrafacial® tip demonstrating the treatment along the chin
 med-spa-services/skincare-aesthetic-treatments/hydrafacial/index.html,Hydrafacial® Levels & Appointment Times,media/hydrafacial-boosters.webp,A selection of HydraFacial booster vials
+med-spa-services/skincare-aesthetic-treatments/index.html,Facial & Skin Treatment Guide,media/hydrafacial-neck-treatment-guide.webp,Hydrafacial® provider using a treatment tip near the jawline
+med-spa-services/skincare-aesthetic-treatments/microneedling/index.html,Facial & Skin Treatment Guide,media/skinpen-microneedling-cartridge-preparation.webp,SkinPen® handpiece and cartridge prepared for a microneedling visit
 med-spa-services/tattoo-removal/index.html,Pico Laser Tattoo Removal,media/brow-tattoo-removal-eye-shields-ink-lovers.webp,Protective eye shields in place for a brow tattoo removal visit
+med-spa-services/tattoo-removal/index.html,Laser Tattoo Removal Guide,media/picosecond-laser-colorful-ink-example.webp,Candela demonstration of a laser treatment on a multicolor floral tattoo
 our-friends/index.html,Where Can I Shop for Gifts?,media/st-george-southgate-utah.webp,St. George and the green fairways around Southgate in Southern Utah
 our-friends/index.html,Minky Couture,media/minky-couture-store-display-utah.webp,Minky Couture gift display with folded blankets in the showroom
 our-friends/index.html,Groupie Love,media/groupie-love-engraved-wood-earring.webp,Groupie Love wooden guitar pick earring engraved with the word Love
@@ -219,13 +239,19 @@ our-friends/index.html,Zion Brewery Station II,media/zion-brewery-station-ii-int
 permanent-makeup/eyebrows/index.html,Eyebrow Tattoo Styles,media/eyebrow-arch-design-ink-lovers.webp,Paired brow photographs showing a fuller arch from Ink Lovers
 permanent-makeup/eyebrows/microblading/index.html,Microblading vs. Nano Brows,media/microblading-ink-lovers-st-george.webp,Fine eyebrow strokes shown in an Ink Lovers microblading comparison
 permanent-makeup/index.html,Permanent Makeup Options,media/ink-lovers-studio-family-st-george.webp,Four women from Ink Lovers posing together in black and red
+permanent-makeup/index.html,Permanent Makeup Guide,media/brow-pigment-shade-range.webp,Tina Davies permanent brow pigment swatches on a forearm
+piercings/ear-piercings/index.html,Piercing Guide,media/ear-jewelry-styling-study.webp,STUDS example of a curated row of ear jewelry
 piercings/index.html,Piercings at Ink Lovers,media/ink-lovers-earrings-utah.webp,Ink Lovers artist holding a pair of black guitar pick earrings
+piercings/index.html,Piercing Guide,media/ear-studs-and-helix-placements.webp,STUDS jewelry example showing spacing between lobe and helix piercings
 shop/index.html,Skin Care Pickup & Spa Gifts,media/blue-cleanser-amor.webp,ZO cleanser with water splashing around the tube
 skin-care/index.html,20% Off Eligible Skin Care,media/zo-cleanser-amor.webp,Blue tube of ZO cleanser
+skin-care/index.html,Skin Care Guide,media/vitamin-c-brightalive-home-routine.webp,ZO® Vitamin C and Brightalive® formulas with product textures
 skin-care/skin-care-products/zo-broad-spectrum-spf-50/index.html,How to Compare ZO® Sunscreens,media/zo-sunscreen-assortment.webp,Four ZO Skin Health sunscreen formulas on a folded towel
 skin-care/skin-care-products/zo-calming-toner/index.html,ZO® Calming Toner in Your Routine,media/zo-calming-toner-bottle-detail.webp,A close-up of the ZO Calming Toner label
 skin-care/skin-care-products/zo-calming-toner/index.html,Toner Ingredients & Scent,media/zo-toner-texture.webp,Drops showing the clear liquid texture of ZO Calming Toner
 skin-care/skin-care-programs/custom-skin-care-programs/index.html,Three Stages of Skin Health Revival,media/skin-health-revival-amor.webp,Two profile views from Amor’s Skin Health Revival page.
+skin-care/skin-care-programs/index.html,Skin Care Guide,media/zo-home-care-selection.webp,ZO® Skin Health products for a home routine review
+skin-care/skin-care-programs/skin-care-consultation/index.html,Skin Care Guide,media/skin-care-consultation-products.webp,A selection of ZO® bottles and jars for a product review
 special-offers/index.html,Which Skin Care Products Qualify?,media/desert-sun-amor.webp,Evening sun on a woman’s face
 training/index.html,Aesthetics Training Paths,media/ink-lovers-machine-cartridges.webp,Ink Lovers permanent makeup cartridges with red and white tips
 training/permanent-makeup-training/index.html,Ink Lovers Academy Courses,media/ink-lovers-academy-training-logo.webp,Ink Lovers Academy

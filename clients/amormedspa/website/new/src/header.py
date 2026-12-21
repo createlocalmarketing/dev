@@ -7,6 +7,8 @@ import re
 
 ROOT = Path(__file__).resolve().parents[1]
 TEMPLATE = (ROOT / 'src/header.html').read_text()
+FOOTER = re.compile(r'<footer\b.*?</footer>', re.S)
+BOTTOM = (ROOT / 'src/footer.html').read_text().strip()
 HEADER = re.compile(r'<aside>.*?(?=<main\b)', re.S)
 ASSET = re.compile(r'(?P<file>[\w.-]+\.(?:css|js))\?v=[\w.-]+')
 SCRIPTS = ['app.js', 'guides.js']
@@ -36,6 +38,9 @@ def shared_page(page, raw, versions):
     result, count = HEADER.subn(lambda _: block, raw)
     if count != 1:
         raise ValueError(f'Expected one header preceding main in {page}')
+    result, count = FOOTER.subn(lambda _: BOTTOM, result)
+    if count != 1:
+        raise ValueError(f'Expected one shared footer in {page}')
     for name in ('style.css', 'inject-nav.css', 'inside.css', 'app.js', 'catalog.js'):
         if result.count('"' + name + '?v=') != 1:
             raise ValueError(f'Expected one reference to {name} in {page}')
@@ -62,7 +67,7 @@ def sync(write=False):
                 path.write_text(result)
     if changed and not write:
         raise SystemExit('Outdated header or assets. Run python3 src/header.py --write\n' + '\n'.join(changed))
-    print(f'Shared header checked on {pages} pages. Updated {len(changed)} files.')
+    print(f'Shared header and footer checked on {pages} pages. Updated {len(changed)} files.')
 
 
 if __name__ == '__main__':
