@@ -196,3 +196,19 @@ if(tabs.length){
  const tw=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT)
  while(tw.nextNode())if(/[↑→↓←↗]/.test(tw.currentNode.data))tw.currentNode.data=tw.currentNode.data.replace(/[↑→↓←↗]/g,'').trimEnd()
 })()
+;(()=>{
+ const mast=$('.mast')
+ const stick=()=>document.body.classList.toggle('compact',mast.getBoundingClientRect().bottom<=0)
+ stick()
+ addEventListener('scroll',stick,{passive:true});addEventListener('resize',stick)
+ const d=$('#member')
+ if(d){
+ all('a[href="account/"],[data-sign-in]').forEach(a=>a.onclick=e=>{e.preventDefault();close();d.showModal()})
+ d.querySelector('[data-dismiss]').onclick=()=>d.close()
+ d.onclick=e=>{if(e.target===d)d.close()}
+ d.querySelectorAll('[data-choice]').forEach(b=>b.onclick=()=>{
+ d.querySelectorAll('[data-choice]').forEach(c=>c.setAttribute('aria-pressed',String(b===c)))
+ d.querySelector('[role=status]').textContent=b.dataset.choice+' is a preview option. Use the sign-in methods available in the secure portal below.'
+ })
+ }
+})()
