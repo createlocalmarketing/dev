@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" width="900" height="600" role="img" aria-labelledby="title">
+<title id="title">Document and fountain pen representing the Amor preview terms</title>
+<rect width="900" height="600" fill="#f6dedb"/>
+<path d="M0 0H900V120Q512 405 0 179Z" fill="#fff9f5"/>
+<circle cx="430" cy="284" r="232" fill="none" stroke="#bd994a" stroke-width="2"/>
+<path d="M70 514H830" stroke="#121212" stroke-width="2"/>
+<g stroke="#171717" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+<path d="M263 136H570V511H263Z" fill="#d5b46c" transform="rotate(-6 410 320)"/>
+<path d="M282 91H533L608 166V491H282Z" fill="#fffdf9"/>
+<path d="M533 91V166H608" fill="#f9d7d4"/>
+<path d="M337 213H551M337 252H515M337 291H531M337 330H441M337 448H537" stroke-width="3"/>
+<path d="M335 150H430" stroke="#b28e3c" stroke-width="12"/>
+<path d="M340 420Q377 367 376 404T411 405Q426 392 430 407T463 414" fill="none"/>
+<g transform="rotate(39 597 303)">
+<path d="M574 121Q597 92 620 121V384H574Z" fill="#151515"/>
+<path d="M574 367H620V388H574Z" fill="#d7b568"/>
+<path d="M578 388L568 415L597 475L626 415L616 388Z" fill="#f3d78d"/>
+<circle cx="597" cy="417" r="5" fill="#151515"/><path d="M597 421V467"/>
+<path d="M555 219V152H621" stroke="#ceac60" fill="none" stroke-width="8"/>
+</g></g>
+</svg>

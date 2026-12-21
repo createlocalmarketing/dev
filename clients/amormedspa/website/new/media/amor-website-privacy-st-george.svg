@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" width="900" height="600" role="img" aria-labelledby="title">
+<title id="title">A closed envelope with a padlock representing website privacy</title>
+<rect width="900" height="600" fill="#fff9f5"/>
+<circle cx="459" cy="312" r="248" fill="#f5d9d6"/>
+<ellipse cx="459" cy="312" rx="365" ry="174" transform="rotate(-22 459 312)" fill="none" stroke="#be9c50" stroke-width="2"/>
+<path d="M70 514H830" stroke="#151515" stroke-width="2"/>
+<g stroke="#171717" stroke-linecap="round" stroke-linejoin="round" stroke-width="4">
+<path d="M211 239L401 111Q432 90 463 111L653 239V470H211Z" fill="#d6b36a"/>
+<rect x="264" y="156" width="336" height="261" rx="6" fill="#fff"/>
+<path d="M312 202H390" stroke="#c5a051" stroke-width="10"/>
+<path d="M312 242H552M312 279H534" stroke-width="3"/>
+<path d="M211 239L432 374L653 239V470H211Z" fill="#fff9f5"/>
+<path d="M211 470L395 343Q432 318 469 343L653 470Z" fill="#fff"/>
+<path d="M554 367V319A65 65 0 0 1 684 319V367H659V319A40 40 0 0 0 579 319V367Z" fill="#fff"/>
+<rect x="519" y="352" width="200" height="160" rx="22" fill="#d6b36a"/>
+<path d="M598 417A21 21 0 1 1 629 436L633 466H605L609 436Q598 430 598 417Z" fill="#191919"/>
+</g></svg>
