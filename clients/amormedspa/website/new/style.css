@@ -745,10 +745,40 @@ body .treatment .story small,body .tile small,body .card small{white-space:norma
 @media(min-width:1271px) and (max-width:1400px){body.compact .bar nav{font-size:11px;gap:3px}body.compact .bar{gap:9px}body.compact .bar nav .contactlink{display:inline-flex}}
 @media(max-width:1000px){body .bar nav.open :is(.mobile,.pair){border-color:#555}body .bar nav.open a{font-size:16px}body .bar .pair button{min-width:42px}body .bar a.btn{gap:4px}}
 @media(max-width:380px){body .bar .btn::after{margin:0 1px}body .bar a.btn{gap:2px}body.compact .bar .call-sticky{font-size:10px}}
-@media(max-width:380px){body .bar .btn::after{margin:0 1px}body .bar a.btn{gap:2px}body.compact .bar .call-sticky{font-size:10px}}
 body :is(.treatment-link,.outline):after{content:"";display:inline-block;flex:0 0 auto;width:.55em;height:.55em;box-sizing:border-box;border-top:2px solid currentColor;border-right:2px solid currentColor;transform:rotate(45deg);margin:0 3px 0 4px}
 body .slide .outline{display:inline-flex;align-items:center;gap:10px;justify-content:center;border-radius:5px}
 body .mast .actions .btn,body .mast .btn[href="book/"],body .bar .btn[href="book/"]{background:var(--booking);border-color:var(--booking);color:#111}
 body .mast .btn[href="book/"]:hover{background:#111;color:white;border-color:#111}
 body.compact .bar .btn[href="book/"]:hover{background:#fff;color:#111;border-color:#fff}
 @media(min-width:1001px) and (max-width:1110px){body:not(.compact) header .bar{width:98%;gap:6px}body:not(.compact) header .bar nav{font-size:11px;gap:3px}body:not(.compact) header .bar nav :is(button,a){padding-inline:1px}}
+body header{z-index:16}
+body #shade{z-index:5}
+body .bar nav.open .pair button{display:grid;place-content:center}
+body .bar .btn:is(:hover,:focus-visible):after{border-color:currentColor}
+body :is(.treatment,.boxed,.place-list article){background:#fff;border:1px solid #ddd;border-radius:9px;overflow:hidden}
+body :is(.treatment,.boxed,.place-list article):is(:focus-within,:hover){border-color:#333;box-shadow:0 6px 18px #0000000e}
+body .story .btn.treatment-link{width:100%}
+body .treatment:not([hidden]) .story>.treatment-link{margin-top:auto}
+body .slide .actions a{line-height:1.3;white-space:normal;text-align:center}
+body .mast .btn[href="book/"]{background:#d4ad91;border-color:#d4ad91}
+body .mast .btn[href="book/"]:is(:hover,:focus-visible){background:#111;color:white;border-color:#111}
+@media(min-width:741px){
+ @supports (grid-template-rows:subgrid){
+ body main .choice-grid>.treatment:not([hidden]):has(>.story+.boxqa){display:grid;grid-row:span 3;grid-template-rows:subgrid;row-gap:0}
+ body main .grid>.boxed:not([hidden]):has(.boxqa){display:grid;grid-row:span 2;grid-template-rows:subgrid;row-gap:0}
+ }
+}
+/* Keep the dropdown legible independently of the bar's resting and sticky states. */
+body header .mega,body.compact header .mega,body .mega .mt,body .mega .rail{background:#fff8f7;color:#121212}
+body header .mega :is(.mt,.rail) :is(a,button){color:#111}
+body header .mega .rail button:is(:hover,:focus-visible):enabled,body .mega .mt button:is(:hover,:focus-visible){color:#111;background:var(--cardpink)}
+html body header .mega .group .tile .card-action{background:var(--cardpink);color:#111;text-align:left;justify-content:space-between}
+html body header .mega .group .tile:is(:hover,:focus-visible) .card-action{color:#fff;background:#141414}
+body .mega .mt button{border-radius:50%}
+body .mega .mt a:hover,body .mega .row a:hover{color:#111;text-decoration:underline;text-underline-offset:4px}
+body .mega .rail button{border:1px solid #161616}
+body .mega .rail button:disabled{opacity:.55}
+body .mega .group .tile small{line-height:1.35;white-space:normal}
+body .mega .tile .card-action:after{border-color:currentColor}
+body .mast a.btn:hover svg,body .film a.btn:hover svg{color:var(--cardpink)}
+body.compact header .bar .btn svg{color:#111}

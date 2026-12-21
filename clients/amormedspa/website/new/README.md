@@ -1,14 +1,20 @@
-# Amor Med Spa & Aesthetics • St. George review site
+# Amor Med Spa development preview
 
-Run **python3 new/src/build.py** from the website directory to rebuild the 72 static HTML files and catalog.js from the pipe-separated content, options and media registers. Serve the new directory over HTTP. Routes are directory URLs relative to the review root. Keep this preview noindex. No forms collect health records. Appointments, memberships and rewards leave the site for Amor’s existing systems. The booking selection provides instructions for the visitor. It does not create a reservation or select a Zenoti service automatically.
+The HTML files in this directory are the source for the 99 preview routes. Use directory URLs. The shared menu is defined once in app.js, the page index in catalog.js and the styles in style.css. The original PSV files and prior route research remain historical inputs. Running the old generator would remove later work. Its source remains in Git history.
 
-## Review evidence
+## Check changes
 
-- src/pages.csv lists the render targets, metadata, schema types and question by page. src/search.json captures initial web result URLs per query on December 20, 2026. These are discovery samples, not localized rank measurements. Inspect result intent before making keyword decisions. Retail queries, area directions and articles especially can return mixed results.
-- src/media.psv maps original Amor URLs to descriptive WebP assets. src/placements.csv records each rendered use, with empty alt where neighboring link text supplies its accessible name. The WebM is a silent compressed copy of the Amor MP4 listed alongside it. No generated images or stock previews are used. Confirm reuse rights and current releases before production.
-- src/gates.csv tracks the 84 project checks by page with scope-specific evidence. Review the original criteria in ../source-data/per-page-seo-quality-gates-extracted.txt. Unverified checks remain open. This is a static review implementation. WordPress, Elementor, redirect rules and live calendars are untouched.
-- routes.js retains the prior 1,927-path planning inventory, including unconfirmed names and overlapping variants. It is deliberately absent from visitor navigation. Use the URL decision register to approve or consolidate remaining routes before implementation.
+Use Python 3.11 or later with beautifulsoup4, lxml, numpy, scipy, Pillow and Playwright. Install Chromium for Playwright or set CHROMIUM to the executable.
 
-## Before launch
+1. Run `python3 src/build.py` to validate page and card structure, the footer, titles, descriptions, media, JSON-LD and internal paths. Successful checks refresh src/pages.csv and src/placements.csv.
+2. Run `python3 src/check-browser.py` to exercise the moving logo, menus, search and account dialogs, rollover colors, responsive widths and image decoding in Chromium.
+3. Run `python3 src/check-art.py` to compare the rendered SVG illustrations. Review visual similarities, focal points, relevance, mobile crops and guest consent before release. The raster checker compares decoded pixels and perceptual signatures for common crops and reflections. Automated matches cannot establish that every possible pair is unrelated.
+4. Serve this folder over HTTP to review. Update related files together and bump the asset query version when changing scripts, styles or art. Compare the published preview to the reviewed files after deployment.
 
-Verify clinical copy, staff, current pricing, Ink Lovers scheduling and the December feature. Replace the seasonal content after December 2026. Confirm the permanent domain and canonical URLs before allowing indexing. Finish local device SERP and competitor reviews, clinical and editorial approvals, media rights checks, accessibility, real-device and performance testing, structured data validation, analytics, redirects, provider/service IDs and vendor checkout testing. No simulated sign-off or rich-result guarantees.
+## Review scope
+
+This is a static, noindex preview. Search, comparisons, directions, phone calls and outbound links work without a sign-in. The five authentication options are UI previews. Booking and rewards use the existing external portals. No new social login, clinical intake, payment processing or appointment backend is attached. Website privacy and terms are preview drafts.
+
+The image register counts the navigation and carousel once as shared components. All editorial uses, including hidden slides, are individual placements. The shared logo moves between header positions. Credits are in media-credits.txt. Content includes original topic illustrations, published gallery examples, public partner assets and city and aerial photography. Confirm publication rights before a production launch. Review expiry of offers, staffing, patient releases and external calendars.
+
+The 1,927-path planning inventory, original research samples, prior quality gates and approval records retain their existing scope. This change does not mark pending clinical, SEO, legal, licensing, rights, production, or WordPress tasks as completed. Confirm final canonical URLs and indexing policy for the approved production environment.
