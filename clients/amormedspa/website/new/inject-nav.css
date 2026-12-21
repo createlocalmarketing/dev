@@ -1,0 +1,61 @@
+/* One compact directory beneath each treatment family. */
+#menu-injectables .inj-grid {
+  display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px;
+}
+#menu-injectables .inj-grid>div {display:grid;grid-template-rows:subgrid;grid-row:span 3;gap:12px}
+#menu-injectables .inj-grid .tile {grid-template-columns:minmax(78px,30%) minmax(0,1fr)}
+#menu-injectables .inj-grid figure {max-width:122px}
+#menu-injectables .inj-links {
+  display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 12px;
+  align-content:start;padding:4px 8px 0;
+}
+#menu-injectables .inj-links b {
+  grid-column:1/-1;font:600 11px/1.4 Arial,sans-serif;
+  text-transform:uppercase;letter-spacing:.08em;
+}
+#menu-injectables .inj-links a {
+  display:flex;align-items:center;justify-content:space-between;
+  border-bottom:1px solid #e8dedd;min-height:38px;gap:6px;
+  font-size:14px;line-height:1.28;color:#111;padding:7px 4px;overflow-wrap:anywhere;
+}
+#menu-injectables .inj-links a::after {
+  content:"";width:7px;height:7px;border:solid currentColor;
+  border-width:2px 2px 0 0;transform:rotate(45deg);margin-right:4px;flex:none;
+}
+#menu-injectables .inj-links a:is(:hover,:focus-visible) {
+  background:var(--cardpink);text-decoration:none;
+}
+#menu-injectables .inj-planning .tiles {grid-template-columns:repeat(2,minmax(0,1fr))}
+#menu-injectables .inj-planning .tile {grid-template-columns:minmax(78px,100px) minmax(0,1fr)}
+.site-foot .link-columns.inj-footer {
+  grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid #ffffff44;
+}
+.site-foot .inj-footer>div>div {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:12px}
+.site-foot .inj-footer strong {grid-column:1/-1}
+@media(max-width:1000px) {
+  #menu-injectables .inj-grid,#menu-injectables .inj-planning .tiles {grid-template-columns:minmax(0,1fr)}
+  #menu-injectables .inj-grid>div {display:block;border-bottom:1px solid #eadbda;padding-bottom:16px}
+  #menu-injectables .inj-links {padding:16px 4px 0}
+  #menu-injectables .inj-links a {min-height:44px}
+  .site-foot .link-columns.inj-footer {grid-template-columns:1fr}
+}
+
+/* Allow space for the additional category without hiding the secondary icons. */
+@media (min-width:1001px) and (max-width:1199px) {
+  body:not(.compact) header .bar {width:98%;gap:8px}
+}
+@media (min-width:1001px) and (max-width:1379px) {
+  body.compact header .bar {height:auto;flex-wrap:wrap;padding:8px 0 0;gap:0 14px}
+  body.compact header .bar nav {
+    flex-basis:100%;order:5;font-size:clamp(11.5px,1.13vw,15px);
+    border-top:1px solid #555;margin:6px 0 0;
+  }
+  body.compact header .bar nav>a svg {display:inline-block}
+  body.compact header .bar .brand {width:92px}
+  body.compact header .bar #search {margin-left:auto}
+}
+@media(min-width:1380px) {
+  body.compact header .bar {gap:clamp(8px,.62vw,12px)}
+  body.compact header .bar nav {font-size:clamp(11px,.804vw,15px)}
+}
+#menu-injectables .inj-grid img[src$="/botox-consultation-amor.webp"] {object-position:9% 50%}

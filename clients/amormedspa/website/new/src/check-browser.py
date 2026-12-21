@@ -44,6 +44,7 @@ with sync_playwright() as w:
  verify(p.locator('dialog').first.is_visible(),'Search')
  p.keyboard.press('Escape')
  for page in sorted(root.rglob('index.html')):
+  if 'http-equiv="refresh"' in page.read_text():continue # check redirect targets separately via HTTP
   p.goto(page.as_uri(),wait_until='domcontentloaded')
   absent=p.evaluate("""async()=>{const missing=[];for(const i of document.querySelectorAll('main img,footer img,header .brand img,.profile img')){i.loading='eager';try{await i.decode()}catch{missing.push(i.src)}};return missing}""")
   verify(not absent,page,absent)

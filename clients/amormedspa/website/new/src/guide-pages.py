@@ -59,7 +59,7 @@ for page in sorted(root.rglob('index.html')):
  else:continue
  s=page.read_text()
  if start in s:s=s.split(start,1)[0]+s.split(end,1)[1]
- pos=s.index('</section>',s.index('<section class="intro">'))+len('</section>')
+ pos=s.index('</section>',re.search(r'<section class="intro(?: [^"]*)?"',s).start())+len('</section>')
  s=s[:pos]+start+frag+end+s[pos:]
  if 'data-guide-mode=' not in s:
   s=s.replace('<html lang="en">','<html lang="en" data-guide-mode="preview">',1)

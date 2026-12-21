@@ -69,13 +69,13 @@ def page(file, doc):
         parent = el.find_parent('section')
         article = el.find_parent('article')
         if not parent:
-            section = 'Page Content'
+            section = (text(article.select_one('h2')) if article else '') or 'Page Content'
         elif 'choices' in parent.get('class',[]):
             section = 'Treatment Categories · ' + text(doc.find(id='tab-'+parent['id']))
         elif 'intro' in parent.get('class',[]):
-            section = 'Page Banner'
+            section = text(parent.select_one('h2')) or 'Introduction'
         elif 'showcase' in parent.get('class',[]):
-            section = 'Homepage Banners'
+            section = ('Homepage Banners' if route=='./' else 'Page Banners')+' · '+text(el.find_parent(class_='slide').select_one('h1,h2'))
         elif 'qa' in parent.get('class',[]):
             section = 'FAQs · ' + text(parent.select_one('h2'))
         elif parent.get('id') in ('results-gallery','treatment-guide'):

@@ -1,0 +1,118 @@
+/* The existing banner owns rotation, button geometry, transitions and icon color.
+   These additions scope the page heading, image slots and editorial sections. */
+html body .topic-title,html body .topic-closing{display:flex;align-items:center;justify-content:space-between;gap:22px;padding:28px 0 20px}
+html body .topic-title .bc{font:500 13px/1.5 "Helvetica Neue",Arial,sans-serif;margin:0 0 8px;text-wrap:balance;color:#474747}
+.topic-title .bc a{margin-right:5px}
+.topic-title .bc a+a{margin-left:5px}
+.topic-title .bc a:hover,.topic-title .bc a:focus-visible,.topic-quick>a:first-child:not(.btn):hover{background:#f2ceca;color:#111}
+body main .topic-title h1,.home-page-title h1{font:normal clamp(30px,3vw,54px)/1.08 var(--serif);letter-spacing:-.035em;color:#111;text-wrap:balance}
+.home-page-title{margin-top:28px}
+.topic-quick{display:flex;align-items:center;justify-content:flex-end;gap:25px;flex-shrink:0;font-size:15px}
+body main .topic-quick>a:first-child:not(.btn){font-weight:600;padding:10px 0}
+body main .topic-quick .btn{min-height:44px;padding:13px 19px}
+body main .showcase.inside-banners{margin-top:0}
+html body .inside-banners .banner-stage .slide>.shot-gap,html body .inside-banners .banner-stage .slide>.filler-preview{position:absolute;inset:0 auto 0 0;width:50%;height:100%;border:none;border-radius:0;margin:0;aspect-ratio:auto}
+html body .inside-banners .banner-stage .slide>.shot-gap{background:#f5f4f3;outline:1px dashed #aaa4a4;outline-offset:-16px;padding:8%;gap:15px;text-wrap:balance}
+html body .inside-banners .banner-stage .slide>.filler-preview span{position:absolute;bottom:10%;left:6%;padding:9px 17px;border-radius:5px;color:#111;background:var(--cardpink)}
+html body main#main .inside-banners .slide h2{font-size:clamp(36px,3.45vw,62px);margin:12px 0;line-height:1.04;letter-spacing:-.036em;text-wrap:balance;overflow-wrap:anywhere}
+html body main#main .inside-banners .slide .subtitle{font:italic clamp(19px,1.55vw,26px)/1.3 var(--serif);margin-bottom:11px;color:#393739}
+html body main#main .inside-banners .slide p:not(.subtitle){font:400 clamp(16px,1.13vw,19px)/1.53 "Helvetica Neue",Arial,sans-serif;color:#262626;max-width:55ch}
+html body main#main .inside-banners .slide small{letter-spacing:.13em;line-height:1.45;display:block;text-wrap:balance}
+html body .inside-banners .slide > img[src*="zo-"],html body .inside-banners .slide > img[src*="rewards"]{object-fit:contain;background:white}
+html body .inside-banners .banner-stage .slide .actions>a{overflow-wrap:anywhere}
+html body .inside-banners .banner-stage .slide .actions>a::after{flex-shrink:0}
+html body main .inside-intro{padding:0;background:#fff;border:0}
+html body main .inside-intro>.wrap{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:7%;padding:clamp(28px,4vw,66px) 0;align-items:center;min-height:0}
+html body main .inside-intro .topic-directory{display:grid;border:1px solid #ddd;border-radius:12px;padding:clamp(24px,2.2vw,40px);background:#fff9f8;gap:0;align-self:center}
+html body main .inside-intro .topic-directory small{color:#262626;margin-bottom:18px}
+.topic-directory>a{display:flex;gap:10px;align-items:center;justify-content:space-between;font:500 18px/1.35 "Helvetica Neue",Arial,sans-serif;border-top:1px solid #dbd7d7;padding:16px 0}
+.topic-directory>a:after{content:"";width:8px;height:8px;transform:rotate(45deg);border-top:2px solid;border-right:2px solid;margin-right:5px;flex-shrink:0}
+.topic-directory>a:hover,.topic-directory>a:focus-visible{background:var(--cardpink);color:#111}
+body .topic-links{display:flex;align-items:stretch;flex-wrap:wrap;gap:8px 15px;margin:15px 0}
+body main .topic-links a{font:500 15px/1.35 "Helvetica Neue",Arial,sans-serif;display:inline-flex;align-items:center;min-height:40px;padding:8px 12px;background:white;border:1px solid #cdc9c9;color:#111;border-radius:5px;text-align:left}
+body main .topic-links a:is(:hover,:focus-visible){color:#111;background:var(--cardpink);border-color:#111}
+body .topic-shortcuts .topic-links{margin:6px 0 0;justify-content:center;padding:5px 0 24px;border-bottom:1px solid #151515}
+body .topic-shortcuts .topic-links a{border:0;min-height:42px}
+html body main .inside-intro h2,html body main :is(.topic-clinic,.topic-row,.topic-index) h2{font:400 clamp(31px,3.2vw,55px)/1.09 var(--serif);margin:12px 0 17px;color:#111;letter-spacing:-.035em;text-wrap:balance}
+body main :is(.topic-clinic,.topic-row,.topic-index,.inside-intro) p{max-width:70ch;font:400 clamp(16px,1.14vw,19px)/1.6 "Helvetica Neue",Arial,sans-serif;color:#303033;margin:0 0 16px}
+body main :is(.topic-row,.topic-clinic,.inside-intro,.topic-index,.topic-closing) small{font:600 12px/1.5 "Helvetica Neue",Arial,sans-serif;text-transform:uppercase;letter-spacing:.13em;color:#353535}
+body main .topic-row,body main .topic-clinic{display:grid;grid-template-columns:minmax(0,39%) minmax(0,1fr);align-items:center;gap:clamp(24px,5vw,80px);padding:clamp(34px,4vw,70px) 0;border-top:1px solid #191919}
+body main .topic-row+.topic-row{grid-template-columns:minmax(0,1fr) minmax(0,39%)}
+body main .topic-row+.topic-row>figure{order:2}
+body main :is(.topic-clinic,.topic-row) figure{overflow:hidden;aspect-ratio:1.35;border-radius:10px}
+body main .topic-clinic ol{padding-left:22px}
+body main .topic-clinic li{padding-left:6px;margin-bottom:10px}
+body main .topic-clinic p a{font-weight:600;background:#ffe8e6}
+body main .topic-clinic .safety-copy{padding:17px 23px;border-left:4px solid #edb6b2;background:#fff8f7;margin-top:22px}
+body main .topic-clinic .safety-copy p{font-size:16px}
+body main .topic-clinic .safety-copy p:last-child{margin-bottom:0}
+body main .topic-index{display:grid;grid-template-columns:1fr 1fr;gap:24px;padding:48px 0;border-top:1px solid #111}
+body main .topic-index article{display:flex;flex-direction:column;border:1px solid #d2d2d2;border-radius:10px;overflow:hidden;min-width:0}
+body main .topic-index article>div{display:flex;flex:1;flex-direction:column;align-items:start;padding:clamp(18px,2.5vw,36px)}
+body main .topic-index article .btn{margin-top:auto}
+body main .topic-index article h2{font-size:clamp(27px,2.6vw,40px)}
+body main .topic-index figure{aspect-ratio:2.55}
+body main .topic-index figure .shot-gap{border:0;border-bottom:1px dashed #aaa}
+html body .topic-closing{border-top:1px solid #111;padding:32px 0}
+.topic-closing .actions{margin:0}
+body main .topic-closing .actions .btn{background:#111;color:white}
+body main .topic-closing .actions .btn:is(:hover,:focus-visible){background:var(--cardpink);color:#111}
+.topic-closing a:not(.btn){font-weight:bold}
+body main .topic-closing p{margin:5px 0}
+body main .inj-choices .grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr))}
+body main .inj-choices .grid .boxed{min-width:0}
+body main .inj-choices .grid .card-action{white-space:normal}
+body main .inj-choices .heading{margin-bottom:20px}
+body main .inj-choices .boxed .card figure{aspect-ratio:1.65}
+body main .inj-choices .boxed .boxqa{margin-top:auto}
+html body main .visit-guide :is(h2,h3){text-wrap:balance}
+body main:has(.inside-banners) :is(section[id],article[id]){scroll-margin-top:96px}
+@media(max-width:1000px){
+  html body .topic-title{gap:14px}
+  html body main .inside-intro>.wrap{gap:22px}
+  .topic-quick{gap:12px}
+  html body main#main .inside-banners .slide h2{font-size:34px}
+  .topic-closing .actions{flex-wrap:wrap;justify-content:center}
+}
+@media(max-width:740px){
+  html body .topic-title,html body .topic-closing{align-items:stretch;flex-direction:column;padding:17px 0;gap:12px}
+  html body .topic-title .bc{margin:0 0 6px;font-size:12px}
+  body main .topic-title h1,.home-page-title h1{font-size:clamp(26px,7vw,35px)}
+  html body main .topic-quick{justify-content:space-between}
+  html body main .topic-quick .btn{font-size:14px;padding:11px 13px}
+  html body main .topic-quick>a:first-child:not(.btn){font-size:14px}
+  html body .inside-banners .banner-stage .slide>.shot-gap,html body .inside-banners .banner-stage .slide>.filler-preview{width:100%;height:min(52vw,250px);padding:20px}
+  html body .inside-banners .banner-stage .slide>.filler-preview{padding:0}
+  html body .inside-banners .banner-stage .slide{grid-template-rows:min(52vw,250px) 1fr}
+  html body .inside-banners .banner-stage .slide>img{height:min(52vw,250px)}
+  html body main#main .inside-banners .slide h2{font-size:clamp(27px,7vw,36px)}
+  html body main#main .inside-banners .slide>div{padding:18px}
+  body main .inside-intro>.wrap,html body main .inside-intro>.wrap,body main .topic-index,body main .topic-row,body main .topic-clinic,body main .topic-row+.topic-row{grid-template-columns:minmax(0,1fr);gap:20px}
+  body main .topic-row+.topic-row>figure{order:0}
+  body .topic-shortcuts .topic-links{justify-content:flex-start;gap:7px}
+  body .topic-shortcuts .topic-links a{background:#fff5f4;font-size:14px}
+  body main .topic-index figure{aspect-ratio:1.8}
+  body main .topic-index{padding:30px 0}
+  body main .topic-closing .actions a{width:100%;justify-content:center}
+  html body .home-page-title{margin-top:18px}
+}
+html body .inside-banners .banner-stage .slide>.filler-preview img{position:absolute;inset:0;z-index:auto;width:100%;height:100%;object-fit:cover;object-position:center}
+html body main .inside-intro .topic-directory figure{margin:0 0 20px;min-height:160px;aspect-ratio:2;width:100%;overflow:hidden;border-radius:8px}
+html body main .inside-intro .topic-directory .shot-gap{aspect-ratio:auto;height:100%;width:100%;text-wrap:balance}
+/* Standalone section actions and paired secondary / booking actions. */
+html body main#main .topic-row .actions{justify-content:flex-end}
+html body main#main .topic-row .actions>.btn{color:#fff;background:#111;border-color:#111}
+html body main#main .topic-row .actions>.btn::after{border-color:var(--cardpink)}
+html body main#main .topic-row .actions>.btn:is(:hover,:focus-visible){background:var(--cardpink);color:#111;border-color:var(--cardpink)}
+html body main#main .topic-row .actions>.btn:is(:hover,:focus-visible)::after{border-color:#111}
+html body main#main :is(.topic-closing,.inside-intro) .actions:has(>.btn+.btn){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:auto;gap:12px;justify-content:center}
+html body main#main .topic-closing .actions{min-width:min(100%,510px)}
+html body main#main :is(.topic-closing,.inside-intro) .actions:has(>.btn+.btn)>.btn{display:flex;align-items:center;justify-content:center;text-align:center;white-space:normal;min-height:50px;line-height:1.28;padding:12px;gap:12px;width:100%;align-self:stretch}
+html body main#main :is(.topic-closing,.inside-intro) .actions>.btn:has(+.btn){background:transparent;color:#111;border:1px solid #111}
+html body main#main :is(.topic-closing,.inside-intro) .actions>.btn:has(+.btn):is(:hover,:focus-visible){background:var(--cardpink);color:#111}
+html body main#main :is(.topic-closing,.inside-intro) .actions>.btn+.btn{background:var(--cardpink);color:#111;border:1px solid var(--cardpink)}
+html body main#main :is(.topic-closing,.inside-intro) .actions>.btn+.btn:is(:hover,:focus-visible){color:#fff;background:#111;border-color:#111}
+html body main#main :is(.topic-closing,.inside-intro) .actions>.btn:after{border-color:currentColor;flex-shrink:0}
+html body main#main :is(.topic-closing,.inside-intro) .actions>.btn+.btn:is(:hover,:focus-visible)::after{border-color:var(--cardpink)}
+html body main#main .inside-intro .actions:has(>.btn+.btn) .under{grid-column:1/-1;justify-self:center}
+@media(max-width:850px){html body main#main :is(.topic-closing,.inside-intro) .actions:has(>.btn+.btn){grid-template-columns:1fr}}

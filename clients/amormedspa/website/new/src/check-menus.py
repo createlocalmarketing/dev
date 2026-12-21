@@ -13,7 +13,15 @@ with sync_playwright() as w:
   p.on('pageerror',lambda e:errors.append(str(e)))
   p.goto((root/'index.html').as_uri())
   names=p.eval_on_selector_all('[data-panel]','buttons=>buttons.map(b=>b.dataset.panel)')
-  assert len(names)==8
+  assert len(names)==9 and "injectables" in names
+  injectables = p.locator('#menu-injectables')
+  assert not p.locator('#menu-services a[href^="injectables/"]').count()
+  assert injectables.locator('.inj-grid .tile img').count()==3
+  paths=set(injectables.locator('a[href^="injectables/"]').evaluate_all("els=>els.map(a=>a.getAttribute('href'))"))
+  assert {'injectables/', 'injectables/neurotoxins/', 'injectables/neurotoxins/botox/',
+          'injectables/neurotoxins/dysport/', 'injectables/dermal-fillers/juvederm/',
+          'injectables/biostimulators/'} <= paths
+  assert paths==set(p.locator('footer .inj-footer a').evaluate_all("els=>els.map(a=>a.getAttribute('href'))"))
   for offset in [0,2400]:
    p.evaluate('y=>scrollTo({top:y,behavior:"instant"})',offset);p.wait_for_timeout(95)
    if touch:
@@ -50,7 +58,7 @@ with sync_playwright() as w:
      p.keyboard.press('Escape')
     assert not menu.is_visible() and bt.is_visible(),(name,width,'close')
    if touch:p.locator('#toggle').tap()
-   print(width,offset,'all eight categories passed',flush=True)
+   print(width,offset,'all nine categories passed',flush=True)
   if touch:p.locator('#toggle').tap()
   p.locator('[data-panel=services]').click()
   link=p.locator('#menu-services .tile').first

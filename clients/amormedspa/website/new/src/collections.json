@@ -1,0 +1,862 @@
+{
+  "skin-care": {
+    "focus": "Shop Skin Care Products",
+    "detail": "If your morning routine falls apart by the end of a shift, start with the step that lets you down. Compare products for that one job with an Amor aesthetician and keep the rest of your routine in mind.",
+    "tips": [
+      "Photograph the products you use on a rushed morning and compare them with your weekend routine.",
+      "If your sunscreen rolls up under foundation, bring both products and the moisturizer you wear underneath."
+    ],
+    "results": "Look for skin care reviews that describe a starting concern and how long the person followed the routine. Check whether a facial or laser visit was part of the same plan.",
+    "cost": "Use your last three months of receipts to compare Essentials, Glow and VIP with buying refills at regular prices. Include the monthly fee and ask which purchases qualify.",
+    "faq": [
+      [
+        "Can I get help choosing between brands?",
+        "Yes. Bring two products you’re considering and tell us which features matter, such as scent, finish, price or the number of steps. If you’re comparing ZO Skin Health, Alastin, Hydrinity, Skinbetter Science or SkinCeuticals, call us first to check which formulas are on the shelf."
+      ],
+      [
+        "How do I keep a routine simple when I travel?",
+        "Tell us where you’re going and how much room you have. Ask your aesthetician to mark the essentials on your morning and evening lists. If you’ll be away when a bottle usually runs out, ask which sizes are currently available for pickup."
+      ]
+    ]
+  },
+  "skin-care/skin-care-app": {
+    "focus": "Amor Rewards, Offers & Gift Cards",
+    "detail": "Open RepeatMD when you want to use a reward or buy an offer. If you’re checking tomorrow’s appointment time, look for the booking confirmation from Amor.",
+    "tips": [
+      "Note the offer name and order number so reception can look up the right purchase.",
+      "When buying for a friend, check whose account will receive the credit before you pay."
+    ],
+    "results": "Read app reviews for details on finding a balance, receiving a receipt and redeeming a reward at checkout. Treatment photos won’t tell you how redemption works.",
+    "cost": "Ask reception to compare the app price with your eligible member price before you check out. Event offers and member discounts do not stack.",
+    "faq": [
+      [
+        "Do I need another account to buy a gift?",
+        "Start with your existing account and check the recipient fields before paying. Call Amor if the checkout shows only your own details. Review the delivery method, email address and any bonus terms first, especially if the purchase includes credit for the person who pays."
+      ],
+      [
+        "How can I check whether a credit covers an upgrade?",
+        "Tell reception the exact service on the receipt and the upgrade you want. Ask what balance would remain on the day. If the cost changes, confirm the new appointment length and whether you need to update your reservation before paying the difference."
+      ]
+    ]
+  },
+  "skin-care/skin-care-products": {
+    "focus": "Compare Skin Care Brands & Formulas",
+    "detail": "Looking for a serum that sits well under makeup or a cleanser you’ll use twice a day? Use the product notes to narrow your options, then check availability at our St. George desk.",
+    "tips": [
+      "Keep the box from the product you liked so we can compare its full ingredient list.",
+      "Mark the day you open a bottle and the date you finish it to estimate how often you’ll need a refill."
+    ],
+    "results": "Look for reviews of the exact formula and finish. A shopper who wears a similar foundation can be especially helpful when you’re comparing layers.",
+    "cost": "Ask for the regular and eligible member prices on your usual bottle size. Use your actual refill dates to compare the cost over a season.",
+    "faq": [
+      [
+        "How do I check that I’m buying the right formula from an authorized retailer?",
+        "Start with the brand’s own retailer directory and ask reception about the source of your specific product. Compare the formula, volume and packaging with the manufacturer’s current listing. Before you pay, ask how the studio handles returns on sealed or opened skin care."
+      ],
+      [
+        "How can I compare a kit with single bottles?",
+        "Write the volume beside each product you’ll actually use. Ask for individual prices in comparable sizes before deciding. If the kit includes a product you would skip, remove its value from your comparison and check whether buying separately would cost less."
+      ]
+    ]
+  },
+  "skin-care/skin-care-products/zo-brightalive": {
+    "focus": "Brightalive Sizes & Routine Options",
+    "detail": "Considering Brightalive for a single concern or as part of Skin Health Revival? Ask your aesthetician to show where it fits in an ordinary morning and which existing step it might replace.",
+    "tips": [
+      "Mark the part of your face where you notice uneven tone most often.",
+      "Bring your old brightening product even if it’s empty so you can compare the label and finish."
+    ],
+    "results": "Check whether a Brightalive review mentions other products or procedures. Ask to see progress photos taken without concealer at the same time of day.",
+    "cost": "Compare the cost of the smaller and larger bottles at your eligible member rate. Factor in any serum you would stop buying.",
+    "faq": [
+      [
+        "Can I review Brightalive without starting a whole program?",
+        "Yes. Request a product review and explain that you’re deciding on one bottle. You can discuss ongoing check-ins separately. It helps to have the name of your current brightener and an idea of how much you’d like to spend on a replacement."
+      ],
+      [
+        "What if I dislike the feel of heavy creams?",
+        "Describe the finish you prefer and ask whether there’s a tester available before choosing a size. If you wear several layers under makeup, list them in order so your aesthetician can help you think about the overall feel of the routine."
+      ]
+    ]
+  },
+  "skin-care/skin-care-products/zo-broad-spectrum-spf-50": {
+    "focus": "Compare Daily Sunscreen Options",
+    "detail": "Think through a typical weekday in St. George, from your drive to work to an afternoon walk. Compare the ZO bottle with your current sunscreen for finish, portability and label directions.",
+    "tips": [
+      "Bring the tinted moisturizer or foundation you use most often.",
+      "Check whether the sunscreen you’re considering fits in the bag you actually take outside."
+    ],
+    "results": "For a useful comparison, look for the same formula shown on a skin tone similar to yours, in natural light and without a filter.",
+    "cost": "Estimate how many bottles your household buys in a season. Ask whether those refills qualify for the same membership savings as your other skin care.",
+    "faq": [
+      [
+        "How can I compare two ZO sunscreens on the shelf?",
+        "Check the full name, tint, filter list and directions on each package. Tell us how you plan to wear it so we can help you narrow the choice. A weekday under foundation and a weekend on the water can call for different choices."
+      ],
+      [
+        "Can I check the expiration date before buying a spare?",
+        "Ask reception to read the date on the available bottle and compare it with your usual refill interval. If more than one person uses it, check how long the last bottle actually lasted before deciding how many to keep on hand."
+      ]
+    ]
+  },
+  "skin-care/skin-care-products/zo-calming-toner": {
+    "focus": "Compare ZO Toner with Your Current Step",
+    "detail": "Do you enjoy a liquid toner after cleansing, or does that bottle sit untouched? Walk through the first few minutes at your sink with an aesthetician before deciding what to refill.",
+    "tips": [
+      "Note how your skin feels after rinsing and again once you’ve finished your routine.",
+      "List the days you switch to another cleanser, pad or scrub so the whole week is visible."
+    ],
+    "results": "Choose reviews that describe the cleanser used alongside the toner and how the liquid feels after it dries.",
+    "cost": "Ask what Calming Toner costs on its own and with your current membership. Compare the total with the pads or liquid it might replace.",
+    "faq": [
+      [
+        "Can I compare toner options if I avoid scented skin care?",
+        "Yes. Tell us which scents or ingredients you avoid so we can check the current labels with you. If you have a specific label in mind, call ahead with the name so we can check the formula and availability before your visit."
+      ],
+      [
+        "What if I use different products at night?",
+        "Bring both sets of products. Ask your aesthetician to show where a toner would fit in each routine, if at all. Make a note of any nights when you use a different cleanser or pad, even if it’s only once a week."
+      ]
+    ]
+  },
+  "skin-care/skin-care-products/zo-vitamin-c": {
+    "focus": "Compare ZO Vitamin C Formulas & Sizes",
+    "detail": "A serum can feel very different once your full morning routine is on. Tell us whether you prefer a silky base, a light finish or fewer layers under makeup.",
+    "tips": [
+      "Photograph the ingredient panel on your current antioxidant, including any percentage on the front.",
+      "If products collect near your hairline, note which step you just applied when it happens."
+    ],
+    "results": "Look for reviews that name the ZO 10% formula and show the finish in daylight. Check whether the person applied a separate primer.",
+    "cost": "Start with the amount you usually finish before switching products. Ask whether the smaller size qualifies for the same retail discount as the full size.",
+    "faq": [
+      [
+        "How can I compare vitamin C products if one doesn’t show a percentage?",
+        "Bring both labels. Your aesthetician can help identify the ingredient names and explain which differences the labels leave unanswered. Mention which formula you’ve used before and how you liked the finish, especially if you plan to wear it under foundation every day."
+      ],
+      [
+        "Can I check this formula against the rest of my ZO products?",
+        "Yes. Bring your product list and ask for the order in writing, including what changes on days you wear makeup. If a kit came with instructions, bring them along so we can compare them with the steps you already follow at home."
+      ]
+    ]
+  },
+  "skin-care/skin-care-programs": {
+    "focus": "Choose Your Level of Skin Care Support",
+    "detail": "If you’re stuck on one refill, a routine review may be enough. If you’re juggling changing skin, appointments and several products, ask about a plan with scheduled check-ins.",
+    "tips": [
+      "Circle the weeks you can realistically come back to St. George.",
+      "Decide if you prefer a written routine to follow independently or a date to review each change."
+    ],
+    "results": "Look for program reviews that explain what happened at the second visit, especially when a product didn’t suit the person’s routine.",
+    "cost": "Compare the cost of reviews and home products with your monthly membership payment. Ask which parts of the program qualify for discounts.",
+    "faq": [
+      [
+        "Can I start planning before my current products run out?",
+        "Yes. List the items closest to empty and ask which purchase can wait until your next review. That way you can account for the items you already own when comparing a single consultation with the cost of a longer program."
+      ],
+      [
+        "What if I split the year between two homes?",
+        "Bring your travel dates. Ask which steps you can manage away from St. George and when an in-person review would be useful. If your second home has its own set of products, take a photo of that shelf as well."
+      ]
+    ]
+  },
+  "skin-care/skin-care-programs/custom-skin-care-programs": {
+    "focus": "Build Your Skin Health Revival Plan",
+    "detail": "Imagine the routine you’d like to be following six months from now. Work backward with Mary to choose a first step you can repeat on your busiest day.",
+    "tips": [
+      "Keep one running note of the steps you regularly skip and why.",
+      "At each check-in, ask which products to finish, which to refill and which to leave out of your next order."
+    ],
+    "results": "When comparing Skin Health Revival stories, check which phase the person reached and what changed between visits. Ask how the plan was adjusted when priorities shifted.",
+    "cost": "Request separate estimates for starting the program and maintaining it. Check which recurring refills are eligible for member pricing.",
+    "faq": [
+      [
+        "Can I set a limit on how many products I use?",
+        "Yes. Tell Mary how many steps feel manageable before choosing the first set of products. If mornings are particularly busy, ask her to walk through the routine in the order you’d follow on a workday and identify the optional steps."
+      ],
+      [
+        "What should I do if my budget changes halfway through?",
+        "Bring your updated limit and the products you have left. Ask for a shorter list ranked by your current goal. Check what you would need to purchase between now and the next review before adding a new product or treatment."
+      ]
+    ]
+  },
+  "skin-care/skin-care-programs/skin-care-consultation": {
+    "focus": "Plan a Personal Skin Care Review",
+    "detail": "Pick a moment when your routine gets frustrating, like applying makeup after your morning walk. An example from a normal day can help your aesthetician suggest a change you’ll actually use.",
+    "tips": [
+      "Write down the exact order in which you applied your products yesterday.",
+      "Set aside the bottle you like most so you can explain what you want to keep about it."
+    ],
+    "results": "Read consultation reviews for examples of how the aesthetician explained choices, respected a spending limit or helped someone use products they already owned.",
+    "cost": "Confirm the consultation fee when booking. Ask for product prices separately so you can compare buying one item now with your eligible member total.",
+    "faq": [
+      [
+        "Should I schedule a review if I already have a facial booked?",
+        "Tell reception how many products you want to discuss. They can check whether your existing visit leaves enough time. If you have several concerns, ask whether a separate review would give you time to compare labels and leave with a written plan."
+      ],
+      [
+        "Will my skin analysis include photos?",
+        "Ask reception whether your appointment includes photography or a device assessment and how long to allow for the review. Before agreeing to pictures, ask where the images would be kept, who could see them and how to request your written plan."
+      ]
+    ]
+  },
+  "skin-care/skin-care-programs/skin-care-packages": {
+    "focus": "Compare Skin Care Packages by Visit",
+    "detail": "Start with the appointments you’d choose even without a promotion. Match each one to a credit in the package and mark anything you’d still need to pay for separately.",
+    "tips": [
+      "Put tentative appointment dates in your calendar before buying a series.",
+      "Ask what happens to an unused visit if your provider recommends changing the treatment plan."
+    ],
+    "results": "Look for accounts of the whole series, including how easy it was to schedule later visits and whether the same level of service was included each time.",
+    "cost": "Compare the package total with the amount you’d pay booking those visits individually at your eligible member rate. Count any separate product purchases once.",
+    "faq": [
+      [
+        "Can two people use the same package?",
+        "Ask reception to check the transfer and sharing terms for that specific series before you purchase it as a gift. If you’re arranging an outing together, compare the terms with two separate gift cards and check whether appointments are available at the same time."
+      ],
+      [
+        "Can I switch to a different service after my first visit?",
+        "Ask whether unused credits apply to a named treatment or a dollar amount and how a change would be priced. If you already have a series in mind, request an example using the cost of the specific alternative you’re considering and check for any restrictions."
+      ]
+    ]
+  },
+  "skin-care/skin-care-treatments": {
+    "focus": "Compare Facial & Skin Treatment Visits",
+    "detail": "Decide whether you want a relaxing hour, a closer look at a particular area or a longer-term plan. Then compare what your aesthetician will actually do during the appointment.",
+    "tips": [
+      "Tell us which part of a past facial you’d happily repeat and which part you’d skip.",
+      "If you’re planning multiple appointments, bring the dates and names of the other services."
+    ],
+    "results": "Check the treatment name and appointment level in each review. For a series, look for the interval between the last visit and the final photo.",
+    "cost": "Ask which treatment steps the base price covers and whether extras qualify for your member rate. Compare the full total with a longer appointment.",
+    "faq": [
+      [
+        "How do I ask for a treatment I had elsewhere?",
+        "Bring the old booking name or receipt and describe the tools or steps you remember. We can compare it with the Amor menu. A device name or the name of a particular mask can help us identify the closest appointment here."
+      ],
+      [
+        "Can I request a particular aesthetician for follow-up?",
+        "Tell reception who you saw last time and what you want to revisit so they can check the right provider’s calendar. If you’re returning for the same service, mention the appointment level and any add-ons you’d like enough time to repeat."
+      ]
+    ]
+  },
+  "shop": {
+    "focus": "Shop Amor Skin Care & Gifts",
+    "detail": "For a refill, call our St. George desk to check the formula and arrange pickup. For a gift, choose a digital card so the recipient can make their own selection.",
+    "tips": [
+      "For a surprise refill, photograph both the front and the size on the original bottle.",
+      "Check the recipient’s email spelling and your preferred delivery date before sending a digital gift."
+    ],
+    "results": "Read shopping reviews for details about pickup, formula selection or gift delivery. For a specific product, look for its exact name and size.",
+    "cost": "Compare eligible retail savings with any current store offer. Ask how promotional gift credit is issued and whether it follows the same terms as the purchased balance.",
+    "faq": [
+      [
+        "Can I shop for a gift if I don’t know their skin type?",
+        "Choose a dollar amount so the recipient can discuss their preferences with an aesthetician before selecting a product. If you know they love a particular facial, call reception for its current price so you can choose an amount that fits the visit."
+      ],
+      [
+        "What should I do if the gift email hasn’t arrived?",
+        "Check the address on the confirmation and the recipient’s spam folder. Call reception with the order number before buying a second card. If it was scheduled for a future date, check the delivery date on the receipt and confirm when the recipient should expect it."
+      ]
+    ]
+  },
+  "med-spa-services": {
+    "focus": "Find a St. George Med Spa Treatment",
+    "detail": "A change in skin color, a line you notice when you smile and a tattoo you’d like to fade call for different conversations. Choose the guide closest to your goal to see who to meet and what the first visit covers.",
+    "tips": [
+      "Write down the feature you want to keep as well as the one you’d like to change.",
+      "Before reserving a series, ask when you and your provider will decide whether another visit makes sense."
+    ],
+    "results": "Look for reviews that name the appointment and provider. In photo comparisons, check how many treatments took place and whether other services contributed.",
+    "cost": "Request a quote for the first visit and a separate estimate for the full plan. Ask which services qualify for Essentials, Glow or VIP before comparing member savings.",
+    "faq": [
+      [
+        "How do I choose between a skin visit and an injection consultation?",
+        "Tell us when the concern is easiest to see. If it changes as you raise your brows or smile, ask for a conversation with Iris. For uneven surface texture or color, a skin review can help you compare home care with in-office options."
+      ],
+      [
+        "How do I confirm the service on my reservation?",
+        "Check the appointment name, provider, location and time on your confirmation. If you discussed a package, check which visit the booking covers. Call before arriving if you expected two areas or an extra service and only one appears on the schedule."
+      ]
+    ]
+  },
+  "med-spa-services/laser-hair-removal": {
+    "focus": "Compare Laser Hair Removal Areas",
+    "detail": "For a first visit, show Jamie the exact boundary you have in mind, such as where you’d like a neckline to end. If you’re adding a second area, compare two separate schedules before you commit to a plan.",
+    "tips": [
+      "Count how often you shave each area over an ordinary week so you have a starting point.",
+      "Bring the name of any prior device and note which areas you still touch up most often."
+    ],
+    "results": "For hair reduction photos, check how long it had been since shaving in both pictures. Look for the same body area, similar hair color and a stated number of visits.",
+    "cost": "Compare a single area under Cabo with Brazilian and underarms under Bora Bora or full-body coverage under Maldives. Compare at least six months of payments with visits booked separately.",
+    "faq": [
+      [
+        "Can I talk about shaping a beard line rather than removing all the hair?",
+        "Show Jamie the outline you usually create when you shave. Mark where you want to keep a full edge and ask which areas can be assessed separately. Get a description of the proposed boundary and a price for that exact area before booking."
+      ],
+      [
+        "How do I compare a package with a laser membership?",
+        "Ask for a calendar showing the expected visits for each area over the same number of months. Include any fees for an extra area and find out what happens to billing if you need to postpone a visit after travel or a schedule change."
+      ]
+    ]
+  },
+  "med-spa-services/laser-light-treatments": {
+    "focus": "Compare BBL Photofacial & MOXI Laser",
+    "detail": "Ask Janessa or Mary which of your concerns each device could address. If you’re considering both, discuss what the second option would add and how it would change your appointment schedule.",
+    "tips": [
+      "Bring an unfiltered photo from the season when the discoloration is most noticeable.",
+      "List upcoming outdoor work, hikes and sports alongside the days you can comfortably stay indoors."
+    ],
+    "results": "Ask to see examples labeled BBL alone, MOXI alone or a combination. Compare the same area in similar light and check how long after the last visit each photo was taken.",
+    "cost": "Price the same area with each device and ask for a separate combined quote. Confirm any member savings and the cost of recommended home care.",
+    "faq": [
+      [
+        "What should I ask about treatment for my skin tone?",
+        "Ask what experience your provider has with skin like yours and what might change the plan. Mention any lasting darker or lighter areas after earlier treatments. Review possible side effects, other options and reasons the provider might suggest waiting or seeking a medical opinion."
+      ],
+      [
+        "How do I plan my first visit if I work outdoors?",
+        "Bring your actual work schedule, including days when you cannot change assignments. Ask for the sun precautions for each proposed treatment in writing. Compare those dates with your schedule before reserving time, even if you have an upcoming offer you’d like to use."
+      ]
+    ]
+  },
+  "med-spa-services/laser-light-treatments/bbl": {
+    "focus": "Choose a BBL Photofacial Area",
+    "detail": "A picture taken in your usual neckline can show exactly where you want the coverage to end. Compare a face-only visit with a face, neck and chest appointment before choosing your time slot.",
+    "tips": [
+      "Make a note of which areas look different year-round and which change after time outdoors.",
+      "Ask Janessa to describe the edges of the planned area, including the hairline and jaw."
+    ],
+    "results": "Look at the same cheek, neckline or chest in both photos. Check the spacing of visits and whether the comparison also included MOXI.",
+    "cost": "Ask for the price difference between adjacent areas, any eligible membership discount and the expected cost if you return for another photofacial.",
+    "faq": [
+      [
+        "How many BBL sessions should I budget for?",
+        "Ask Janessa which concern she would review first and when she would check it again. A useful estimate explains what one visit covers, how she’ll judge the response and what additional appointments might cost if you both decide to continue."
+      ],
+      [
+        "What if my skin has changed since I booked?",
+        "Call Amor before your appointment and explain what changed, including recent tanning, a new medication or a new spot. Your provider can tell you whether to keep the assessment, change the treatment date or arrange a medical evaluation before proceeding."
+      ]
+    ]
+  },
+  "med-spa-services/laser-light-treatments/moxi": {
+    "focus": "Plan Your MOXI Laser Visit",
+    "detail": "If you’re considering MOXI for both your face and neck, show Janessa where you notice the change in texture. Ask what she would treat together and which areas she would review separately.",
+    "tips": [
+      "Find a photo in side light that shows the texture you want to discuss.",
+      "Mark your first meeting on camera and your next outdoor workout on the same calendar as the treatment date."
+    ],
+    "results": "Look for photos taken from the same angle with light falling across the skin. Ask how far apart the visits were and whether the example includes another device.",
+    "cost": "Request a MOXI-only estimate by area, including any preparation or aftercare products, before comparing a combination offer or member rate.",
+    "faq": [
+      [
+        "When can I go back to work after MOXI?",
+        "Explain whether your job involves outdoor time, heavy physical activity, protective equipment or face-to-face meetings. Ask your provider what visible changes to plan around and when those tasks fit your recovery instructions. Choose a date with room to adjust if needed."
+      ],
+      [
+        "Can I discuss MOXI if I had a different laser before?",
+        "Yes. Bring the device name if you have it, the treatment date and any photos of your recovery. Tell Janessa what you liked, what surprised you and how long any color change lasted so she can review your options with you."
+      ]
+    ]
+  },
+  "med-spa-services/skincare-aesthetic-treatments": {
+    "focus": "Compare Facials by Experience",
+    "detail": "Think about the part of the visit you care about most, from a slow facial massage to focused attention around your nose and chin. Compare the Amor Facial and HydraFacial menus before choosing any extras.",
+    "tips": [
+      "If a previous facial felt rushed, let us know where you wanted more time.",
+      "Ask how much of your appointment is reserved for the treatment and how much is for the consultation."
+    ],
+    "results": "Read facial reviews for details about comfort, technique and how well the provider adapted the visit. Check which facial and add-ons the reviewer chose.",
+    "cost": "Compare the base facial with the same visit plus each optional step. Check the member price of the treatment and extras separately.",
+    "faq": [
+      [
+        "How often should I schedule a facial?",
+        "Start with what you want out of the visit and how your skin felt in the days after your last one. Ask your aesthetician which changes would warrant another appointment and how to fit that timing around peels, laser visits or upcoming travel."
+      ],
+      [
+        "How do I choose a facial provider?",
+        "Browse the team profiles for the service you’re considering. When you call, mention whether your priority is massage, a HydraFacial level or advice about the next step in your skin routine. Reception can check the schedule for someone who offers that visit."
+      ]
+    ]
+  },
+  "med-spa-services/skincare-aesthetic-treatments/amor-facial": {
+    "focus": "Personalize Your Amor Facial",
+    "detail": "A quiet hour and a chance to ask skin care questions can both fit your idea of a facial. Tell Jamie which parts you’d like explained and when you’d prefer to relax.",
+    "tips": [
+      "Mention if you’d like to keep your hairline dry or have plans right after your visit.",
+      "Let your aesthetician know how you like the pressure around your jaw and shoulders."
+    ],
+    "results": "Look for reviews that mention the pace of the massage, the choice of mask and whether the provider listened to requests during the facial.",
+    "cost": "Check the standard Amor Facial price against your eligible member total. Ask about any extra charge before adding a step or taking a product home.",
+    "faq": [
+      [
+        "Is the Amor Facial a good choice for a gift?",
+        "If the person loves a hands-on appointment with a mask and massage, start by asking for the current Amor Facial price. A gift card lets them choose their own date and discuss their preferences directly with the aesthetician when they book."
+      ],
+      [
+        "Can I request a quiet facial?",
+        "Yes. Mention that you’d like to talk through the plan at the beginning and save product questions for the end. Your aesthetician can still check your comfort along the way, and you can speak up any time you’d like a change."
+      ]
+    ]
+  },
+  "med-spa-services/skincare-aesthetic-treatments/chemical-peels": {
+    "focus": "Compare Chemical Peel Options",
+    "detail": "Choosing between a first peel and repeating one you’ve had before? Bring its name and your recovery timeline so Mary can compare that experience with the proposed formula and depth.",
+    "tips": [
+      "Record how long it took to feel comfortable at work after your last peel.",
+      "Check your calendar for days outdoors and appointments that would involve the same area."
+    ],
+    "results": "Ask how long after the peel the photo was taken, how many peels were included and whether other skin treatments were part of the series.",
+    "cost": "Compare the full cost of a peel, any take-home kit and a follow-up. Check how a member rate applies to each part before buying a series.",
+    "faq": [
+      [
+        "How can I discuss a peel for darker skin?",
+        "Ask about the provider’s experience with your skin tone and share any history of lingering color changes after breakouts or earlier treatments. Discuss the proposed peel depth, possible discoloration, alternatives and who would review your skin if you had a concern afterward."
+      ],
+      [
+        "Do I need a series for my first chemical peel?",
+        "Ask what your provider would hope to assess after one appointment and when that review would happen. Before paying for several visits, check whether the plan can change if you and your provider decide that a different approach would better suit your skin."
+      ]
+    ]
+  },
+  "med-spa-services/skincare-aesthetic-treatments/dermaplaning": {
+    "focus": "Choose a Dermaplane Facial or Add-On",
+    "detail": "If the fine hair along your jaw is your main concern, start with a dermaplaning appointment. If you also want a mask and massage, compare what each facial includes before adding a second service.",
+    "tips": [
+      "Point out the exact edges you want to keep near the brows, ears and hairline.",
+      "Tell Jamie if a previous facial left any areas feeling particularly sensitive."
+    ],
+    "results": "Ask for a close view of the same cheek in side light before and after the visit. Check whether makeup or another treatment changed the finish.",
+    "cost": "Compare a dedicated dermaplane facial with your usual facial plus the add-on. Ask whether both options qualify for your member discount.",
+    "faq": [
+      [
+        "Can I ask to leave my sideburns alone?",
+        "Yes. Show your aesthetician where you want the treatment to stop on each side and check the line together in a mirror before starting. A photo with your hair pulled back can help explain how you like that edge to look."
+      ],
+      [
+        "Is dermaplaning an option if I have sensitive skin?",
+        "Bring a list of recent products, treatments and reactions to your consultation. Point out any sore areas and ask whether your provider recommends leaving them alone, postponing the appointment or choosing another kind of facial. Discuss your aftercare before deciding."
+      ]
+    ]
+  },
+  "med-spa-services/skincare-aesthetic-treatments/hydrafacial": {
+    "focus": "Choose Your HydraFacial Level",
+    "detail": "If you want to spend your appointment on cleansing, extractions and hydration, start with Signature. Compare the booster and LED in Deluxe with the extra time for lymphatic drainage in Platinum.",
+    "tips": [
+      "Tell Janessa which areas you’d most like her to look at during the extraction step.",
+      "Save the name of the booster you chose so you can discuss it at your next appointment."
+    ],
+    "results": "Check the appointment level named in the review. Compare how skin looked immediately afterward with the person’s description of the following days.",
+    "cost": "Price the level you actually want, including any extras. Compare the eligible member total with the same level in a package or seasonal offer.",
+    "faq": [
+      [
+        "Can I choose a booster when I arrive?",
+        "If you want to discuss a booster, reserve a level that includes time for it and mention any preferences when booking. Ask which options are available that day, why one might suit your goal and whether a particular selection changes the price."
+      ],
+      [
+        "What if my gift card only covers a Signature visit?",
+        "Ask reception for the current cost of the level you’d like and whether your card can be applied to it. Confirm the amount you’d need to pay separately and the extra time needed before changing your appointment to Deluxe or Platinum."
+      ]
+    ]
+  },
+  "med-spa-services/skincare-aesthetic-treatments/microneedling": {
+    "focus": "Review SkinPen Options for Acne Scars",
+    "detail": "Choose one or two scars that you notice most often and show Mary how they look from different angles. Ask what she would use as a reference point when you return for a progress review.",
+    "tips": [
+      "Bring the names and dates of previous scar treatments, including anything done at another office.",
+      "Write down what you’d consider a worthwhile change before comparing a single visit with a series."
+    ],
+    "results": "Look for the same scar under matching side light, with the number of SkinPen sessions and the time since the last visit clearly explained.",
+    "cost": "Ask for the SkinPen price alone and a breakdown of any suggested extras. Confirm which items qualify for member savings and what follow-up costs.",
+    "faq": [
+      [
+        "How many microneedling visits should I plan for?",
+        "The first conversation should cover which marks you want assessed and what your provider thinks can realistically change. Ask for a suggested number of appointments, the first date for reassessment and a clear explanation of when a different approach might make more sense."
+      ],
+      [
+        "What if I’m nervous about discomfort during SkinPen?",
+        "Tell your provider what has been uncomfortable during past procedures. Ask how the team handles comfort, what any proposed numbing product contains and what to expect afterward. Agree on a way to pause the visit if you need a break."
+      ]
+    ]
+  },
+  "med-spa-services/tattoo-removal": {
+    "focus": "Plan Pico Tattoo Removal or Fading",
+    "detail": "Consider the part of the tattoo you want to change first, especially if a new design will cover only part of it. Bring a copy of the image you can mark up with your provider.",
+    "tips": [
+      "For lettering, circle the strokes that extend beyond the planned cover-up.",
+      "For brow tattoos, separate your original appointment dates from later color corrections and touch-ups."
+    ],
+    "results": "Ask for healed examples with similar ink colors and layering. Check the number of appointments and see whether the last image shows fading alone or a finished cover-up.",
+    "cost": "Ask how the studio measures the area and what one visit costs. Compare partial fading with work on the whole design before considering a package.",
+    "faq": [
+      [
+        "Can I get an estimate for two tattoos in one visit?",
+        "When you call, give the location and approximate dimensions of each tattoo. Ask whether the provider can assess both in the same appointment. Request separate estimates so you can choose which one to start with if the schedules or costs differ."
+      ],
+      [
+        "How do I ask about scarring before removal?",
+        "Point out any raised areas or changes in texture that were already there before treatment. Discuss your history of healing with the provider and ask about the risks of scarring and color changes, alternatives to removal and how the team would follow up."
+      ]
+    ]
+  },
+  "permanent-makeup": {
+    "focus": "Compare Brows, Lip Blush & Eyeliner",
+    "detail": "Imagine having one minute to do your makeup and choose the product you’d reach for first. Bring it to Ink Lovers to compare brow strokes, a wash of lip color or definition along your lashes.",
+    "tips": [
+      "Save one photo of a look you love and one example that feels too bold.",
+      "Check the studio address and ask which artist will handle both your design and follow-up."
+    ],
+    "results": "Compare healed work by the artist you’re considering. Look for a starting shape and natural coloring similar to yours in both close-ups and full-face views.",
+    "cost": "Ask Ink Lovers for an artist-specific estimate including the initial appointment, any design fee and a later touch-up. Confirm payment options directly with the studio.",
+    "faq": [
+      [
+        "How can I ask about hygiene at a permanent makeup visit?",
+        "Ask your artist to explain which items are single use, how equipment is prepared between clients and how they keep a record of your pigment. You can also ask for the written aftercare plan and a contact for questions before you book."
+      ],
+      [
+        "Can I plan more than one permanent makeup service?",
+        "Tell the studio which two features you’re considering and which matters most. Ask about the visit length, timing between appointments and the review dates for each design. It can help to see the first healed result before deciding how much definition you want elsewhere."
+      ]
+    ]
+  },
+  "permanent-makeup/eyebrows": {
+    "focus": "Compare Eyebrow Tattoo Styles",
+    "detail": "If you draw in missing hairs, compare microblading and nano brows at Ink Lovers. If your favorite tool is a powder brush, start with a shaded brow and decide how much detail you want at the front.",
+    "tips": [
+      "Photograph the brow that is easiest to fill, then explain what makes the other one trickier.",
+      "Wear your usual glasses to see how the proposed arch sits above the frames."
+    ],
+    "results": "Look for healed pairs photographed straight on with relaxed brows. Check the distance between the fronts, the arch height and how the tails look together.",
+    "cost": "Ask which finish the artist’s quote covers and whether combining strokes and shading changes the initial fee or later refresh price.",
+    "faq": [
+      [
+        "Do I have to choose the same amount of shading on both brows?",
+        "Show the artist where one side grows more densely or holds more old color. Ask to compare sketches that balance the pair when you look straight ahead. You can discuss the amount of background shading on each side after you settle on the outline."
+      ],
+      [
+        "What if I’m growing my brows back in?",
+        "Bring a photo from before you started reshaping them and explain which areas are still changing. Ask the artist whether they would prefer to assess the shape now or wait, and whether another design review would carry a separate fee."
+      ]
+    ]
+  },
+  "permanent-makeup/eyebrows/microblading": {
+    "focus": "Plan Your Microblading Design",
+    "detail": "Notice where your brow pencil first touches the skin when you get ready. Show that starting point to your Ink Lovers artist to compare a few deliberate strokes with a fuller design.",
+    "tips": [
+      "Keep a clear photo of your natural brows before filling the gaps.",
+      "Ask the artist to point out where the hand-drawn strokes would end and your existing hairs would take over."
+    ],
+    "results": "Look for a healed microblading example with visible space between the strokes, especially where the direction changes near the arch.",
+    "cost": "Check whether the quote covers manual strokes alone or additional shading. Ask how long the artist allows for a touch-up at the quoted rate.",
+    "faq": [
+      [
+        "How do I plan for a microblading touch-up?",
+        "Ask when the artist wants to review the healed strokes and which changes count as a touch-up. Before choosing your first appointment, check that you can return within that window and find out the fee if you need a later date."
+      ],
+      [
+        "What can I do if I’m worried about discomfort?",
+        "Tell your artist which part of the appointment concerns you. Ask how breaks work, what comfort measures they offer and whether you should review a proposed product with your clinician. Make sure you understand the plan before committing to the appointment."
+      ]
+    ]
+  },
+  "permanent-makeup/eyebrows/nano-brows": {
+    "focus": "Design Your Nano Brow Pattern",
+    "detail": "Picture your brows on a day when you wear only clear gel. Ask your Ink Lovers artist to sketch the fewest machine strokes that would make a difference, then compare a fuller version.",
+    "tips": [
+      "Use a close-up to show any natural change in hair direction near the arch.",
+      "Look at the sketch with your glasses on and off before deciding on the length of the tail."
+    ],
+    "results": "Choose a healed machine-stroke example with similar brow density. Trace the direction of the first few strokes and check how the pattern blends into the natural hairs.",
+    "cost": "Request separate prices for a new nano brow design, work over existing pigment and a later color refresh. Ask which category fits your appointment.",
+    "faq": [
+      [
+        "Can I keep a natural gap or a higher arch on one side?",
+        "Yes, you can ask to keep a feature you like. Point it out before mapping starts and check both sides in the mirror after the artist sketches the design. Explain which difference feels like you and which one you want to change."
+      ],
+      [
+        "How do I know whether an example shows nano brows alone?",
+        "Ask the artist which tool created the strokes and whether they added background shading or filled the tail separately. Check whether the photo was taken after the first appointment or after a second visit so you know which design you’re comparing."
+      ]
+    ]
+  },
+  "permanent-makeup/eyebrows/powder-brows": {
+    "focus": "Choose a Powder or Ombré Brow",
+    "detail": "Start with the lightest amount of brow powder you’d wear on a normal day. Show the artist how much of that color belongs at the front and how much you prefer near the tail.",
+    "tips": [
+      "Bring a daylight photo showing your brow powder beside your natural hair color.",
+      "Ask to compare an even wash of color with a gradual shift in shading along the same outline."
+    ],
+    "results": "In healed powder brow photos, look above the natural hairs to see the top edge. Compare the softness of the front with the definition at the tail.",
+    "cost": "Ask Ink Lovers to compare the price of shading alone with a combination design and clarify when a later visit becomes a color refresh.",
+    "faq": [
+      [
+        "What if I change my hair color often?",
+        "Bring pictures of the shades you wear most and show the artist how you usually adjust your brow makeup. Ask to compare more than one healed example before deciding how much warmth or depth you want in the everyday brow color."
+      ],
+      [
+        "Can I try a lighter tail before deciding?",
+        "Ask the artist to sketch the tail at two different intensities while keeping the length the same. Check how each version looks in a full-face mirror, especially alongside your usual glasses or liner, and explain which feels closer to your daily look."
+      ]
+    ]
+  },
+  "permanent-makeup/eyeliner": {
+    "focus": "Compare Lash Enhancement & Winged Liner",
+    "detail": "Think about how your eyes look on the days you skip mascara. Compare a subtle upper lash line at Ink Lovers with the amount of color you usually add at the outer corners.",
+    "tips": [
+      "Take a straight-on photo and a second one looking down so your artist can see the entire line.",
+      "Bring the glasses you wear most often to check how visible the proposed line will be behind them."
+    ],
+    "results": "Check healed eyeliner in a relaxed, open-eye view. Look for examples where the lash line and outer corner are visible without heavy mascara or extensions.",
+    "cost": "Compare the quote for one lash line, both lines or a wing. Include any separate lash-extension removal or replacement appointments in your budget.",
+    "faq": [
+      [
+        "Can I keep the lower lash line bare?",
+        "Yes. Ask to see upper-only examples with your preferred width and compare the effect on eyes with a similar shape to yours. If you like a darker lower line only for evening makeup, mention that when you discuss the design."
+      ],
+      [
+        "What if I wear contacts most days?",
+        "Before the appointment, ask Ink Lovers about its contact lens policy, whether you’ll need glasses for the visit and what to plan afterward. Mention any current eye concerns and check with your eye care clinician about questions specific to you."
+      ]
+    ]
+  },
+  "permanent-makeup/lips": {
+    "focus": "Compare Lip Tint & Definition",
+    "detail": "If you reach for lip liner, notice whether you use it to define a faint corner or to add color across the whole lip. Bring that distinction to Ink Lovers when you discuss the shape of a lip tattoo.",
+    "tips": [
+      "Choose a photo showing your lips at rest and another with your usual smile.",
+      "Save the shade name of your everyday liner and the balm you pair with it."
+    ],
+    "results": "Look at healed lip color without gloss. Compare the center of the lower lip and both corners with the starting photo to see where the tint is most visible.",
+    "cost": "Ask the studio to distinguish a first lip tattoo from a color correction or refresh. A separate consultation at Amor covers any interest in lip filler.",
+    "faq": [
+      [
+        "Should I plan a consultation if I have an old lip outline?",
+        "Call Ink Lovers and describe the remaining color and where it sits in relation to the edge you want now. Ask how the artist reviews earlier work privately and whether a design assessment is needed before you reserve a new appointment."
+      ],
+      [
+        "What if my favorite lipstick changes with the season?",
+        "Show the artist a shade you wear in winter and a lighter one you like in summer. Describe what you enjoy about both so the artist can discuss the amount of tint you’d feel comfortable wearing underneath different makeup looks."
+      ]
+    ]
+  },
+  "permanent-makeup/lips/lip-blushing": {
+    "focus": "Choose a Lip Blush Shade",
+    "detail": "Compare the color of a single swipe of your favorite balm with the shade after a few more passes. That gives your Ink Lovers artist a practical way to discuss the intensity you prefer.",
+    "tips": [
+      "Bring an unfiltered photo with no gloss so reflections don’t hide the natural color.",
+      "Choose one shade you’ve ruled out and explain whether it feels too cool, dark or bright."
+    ],
+    "results": "Ask for a healed lip blush photo paired with the original bare-lip view. Check whether the finished shade followed a single visit or a later adjustment.",
+    "cost": "Confirm the lip blush fee, what the deposit covers and whether color adjustments within the review period carry an additional charge.",
+    "faq": [
+      [
+        "What if my upper and lower lips start out different colors?",
+        "Show your artist both lips in even light and explain whether you’d like to keep the contrast or discuss a softer difference. Ask to see healed examples with a comparable starting point and talk through what the artist considers realistic."
+      ],
+      [
+        "Can I use a picture of someone else’s lip color?",
+        "Yes. Use it to point out a detail, such as the warmth of the tint or how softly it meets the border. Bring your own unedited reference as well so the artist can explain how the same idea might look on you."
+      ]
+    ]
+  },
+  "permanent-makeup/paramedical-tattooing": {
+    "focus": "Explore a Private Tattoo Consultation",
+    "detail": "You can begin with a phone call to Ink Lovers and a question about the visit itself. Decide later whether you’d like to look at color samples, discuss a design or leave the conversation there.",
+    "tips": [
+      "Tell the studio how you’d prefer to be contacted and what details are okay to leave in a message.",
+      "Write down any privacy preferences you’d like to discuss before you arrive."
+    ],
+    "results": "Ask whether the artist has permission to share healed examples privately. You can choose to discuss the design in words if you prefer to skip photographs.",
+    "cost": "Request a written breakdown for the design visit, tattoo appointment and review. Ask which charges would apply if you only attend the consultation.",
+    "faq": [
+      [
+        "Can someone come with me for support?",
+        "Call ahead to ask about bringing someone you trust and how the room is set up. Let the artist know which parts of the conversation you would like to have privately and whether you want your guest present for a design review."
+      ],
+      [
+        "Do I have to make a decision during the consultation?",
+        "You can say at the start that you’re gathering information. Ask for the options, estimate and next steps in writing so you can consider them in your own time and talk them through with your care team if you wish."
+      ]
+    ]
+  },
+  "permanent-makeup/paramedical-tattooing/3d-areola-restoration": {
+    "focus": "Explore Areola Tattoo Design Options",
+    "detail": "A design conversation can begin with just a color family or a preferred size. Your Ink Lovers artist can discuss a soft outline, more defined shading or the option to take time before deciding.",
+    "tips": [
+      "Bring a short list of the decisions you feel comfortable making at this visit.",
+      "If you have a particular reference in mind, ask how to show it privately in the room."
+    ],
+    "results": "If you’d like to see examples, ask for permission-cleared healed work and compare how soft or defined the shaded edges look from a normal mirror distance.",
+    "cost": "Ask for the estimate for one or both sides, any design-only fee and the cost of a later shade adjustment. Check when each payment is due.",
+    "faq": [
+      [
+        "What if I don’t have any earlier photos?",
+        "You can describe what you’d like in words or start by comparing simple outlines and color samples. Ask the artist which references would be useful and whether you can review the design in person without providing a personal photo in advance."
+      ],
+      [
+        "Can I discuss a flatter or softer look?",
+        "Yes. Tell the artist how much contrast feels right to you. Ask to compare examples with gentle shading and a more defined center, or discuss a simpler outline. You can take time to consider those choices before scheduling any tattoo work."
+      ]
+    ]
+  },
+  "permanent-makeup/paramedical-tattooing/scar-camouflage": {
+    "focus": "Consider a Scar Color Match",
+    "detail": "Think about when you notice the scar most, whether in bright daylight or under indoor lighting. Describe that setting during your Ink Lovers consultation so you can discuss the kind of color change you’d value.",
+    "tips": [
+      "Note which part of the scar stands out first and whether that changes with the season.",
+      "Ask your care team what information the artist should have before assessing the area."
+    ],
+    "results": "Compare healed examples in more than one kind of light. Check the center and the edges of the scar against the surrounding skin in each view.",
+    "cost": "Ask how the artist measures the area, whether a color assessment has a separate fee and what an additional blending visit would cost.",
+    "faq": [
+      [
+        "What if I’m only concerned about a short section of a scar?",
+        "Explain where the contrast draws your attention and ask the artist to describe the proposed boundary. Discuss what treating that section alone might look like alongside the rest of the scar and whether the estimate changes with the area involved."
+      ],
+      [
+        "How do I describe a color difference without sending photos?",
+        "Tell the studio whether the area usually looks lighter, darker or closer to the surrounding skin and when you notice the difference. Ask about a private in-person assessment if you’d prefer to show the artist the area only during your visit."
+      ]
+    ]
+  },
+  "piercings": {
+    "focus": "Choose a Piercing & Starter Jewelry",
+    "detail": "Start with where you’d like to wear the piece and how visible you want it to be. An Ink Lovers piercer can compare placement ideas with the jewelry you already reach for every morning.",
+    "tips": [
+      "Bring a picture of an arrangement you like and point out the piece you’d want to add first.",
+      "Ask how to arrange a fit check if you live outside St. George."
+    ],
+    "results": "Look for reviews that cover the marking, jewelry selection and return visit. In photos, check whether you’re seeing the starter piece or jewelry chosen later.",
+    "cost": "Ask for the total with your chosen starter piece, including any additional fitting fee. For a pair, confirm which charges apply to each side.",
+    "faq": [
+      [
+        "Can I plan a whole ear arrangement and start with one piercing?",
+        "Ask the piercer to look at your current earrings and the styles you’d like to add over time. Pick the first piece together and discuss the space to leave around it, the timing for later placements and how to price each visit separately."
+      ],
+      [
+        "What if I’m unsure about the mark in the mirror?",
+        "Ask to pause and check the location straight on and from the side. Show the piercer which direction you’d like to move it and ask whether another position could work with your anatomy. You can take time to consider the options."
+      ]
+    ]
+  },
+  "piercings/ear-piercings": {
+    "focus": "Design Your Ear Piercing Layout",
+    "detail": "If your favorite hoop stays in every day, use it as the starting point for a second lobe or cartilage design. Ask Ink Lovers to compare the space for a tiny stud with the room a larger decorative top would need.",
+    "tips": [
+      "Wear the pair you reach for most often to your placement discussion.",
+      "Bring photos of both ears so you can explain whether you want a matching pair or a different arrangement on each side."
+    ],
+    "results": "Look at an entire ear as well as the close-up. Check the gap between the edges of adjoining earrings and how the pieces sit when the person looks forward.",
+    "cost": "Ask for a quote listing each lobe or cartilage placement and the jewelry for each ear. Price any decorative upgrades separately.",
+    "faq": [
+      [
+        "Can I work around an old lobe piercing that sits off center?",
+        "Show the piercer how your existing earrings hang and where you’d like a new piece to sit. Ask them to assess the spacing in person and explain which arrangements could look balanced with your current placement and preferred jewelry sizes."
+      ],
+      [
+        "What if I wear hearing devices?",
+        "Tell the piercer which ear you use and where the device sits. Bring it along for the placement discussion so the piercer can see the contact points. Ask whether another location would work better with your daily routine before you decide."
+      ]
+    ]
+  },
+  "piercings/facial-piercings": {
+    "focus": "Plan a Nostril Piercing",
+    "detail": "Compare a stud that catches light when you turn your head with a smaller detail visible only up close. Ask Ink Lovers to show how the size of the top changes the look of the same mark.",
+    "tips": [
+      "Bring a photo of your everyday glasses from the side, including the nose pads.",
+      "Ask whether your preferred style is available as starter jewelry or something to consider at a later fitting."
+    ],
+    "results": "Look for front and profile photos of the same nostril. Check whether the ring or stud shown is the initial piece or a later change.",
+    "cost": "Ask for the total with a basic stud, then compare it with your preferred decorative end. Include a future ring or refitting as a separate expense.",
+    "faq": [
+      [
+        "Can I plan a new stud beside an existing nostril piercing?",
+        "Tell the piercer what you wear in the existing opening and how you’d like the two pieces to line up. Ask for an in-person assessment of the available space and whether the arrangement would still work if you change jewelry styles later."
+      ],
+      [
+        "What if my job requires me to remove nose jewelry?",
+        "Check your employer’s exact requirements before choosing a date and share them with the piercer. Ask whether the placement and starter piece would fit those restrictions or whether it makes more sense to wait until your work schedule or policy changes."
+      ]
+    ]
+  },
+  "piercings/body-piercings": {
+    "focus": "Check Body Piercing Availability",
+    "detail": "For a placement beyond the ear or nose, start by checking the current Ink Lovers menu directly with the studio. Describe the exact location and whether you’re looking for a new piercing or help with existing jewelry.",
+    "tips": [
+      "For a jewelry question, have the original size and material record nearby if you have one.",
+      "Ask who can review the placement in person and whether you need to schedule a separate fitting."
+    ],
+    "results": "Check that a review names the placement and piercer you’re considering. An ear jewelry photo alone gives little information about a different body placement.",
+    "cost": "If the service is available, request separate amounts for the assessment, piercing, jewelry and later fit check. Confirm the deposit before traveling.",
+    "faq": [
+      [
+        "Can I ask about a replacement piece without booking a new piercing?",
+        "Yes. Explain that your question is about existing jewelry and say which part you want to replace. Ask whether the studio handles that placement, stocks compatible parts and charges a fitting fee before you set aside time for a visit."
+      ],
+      [
+        "What if I don’t know the name of the piercing?",
+        "Describe the area and the direction you’d like the jewelry to sit. A reference picture of the jewelry style can help clarify the request. Ask the studio to confirm the name and availability before reserving an appointment or sending personal photographs."
+      ]
+    ]
+  },
+  "training": {
+    "focus": "Compare Aesthetics Training Paths",
+    "detail": "Choose one part of a client appointment you’d like to handle with more confidence. Ask Mary Love about device education or Ink Lovers Academy about cosmetic tattoo training, then compare the available classes with that goal.",
+    "tips": [
+      "Request a sample exercise and ask how an instructor would assess your work.",
+      "Check your employer’s documentation requirements before reserving travel to St. George."
+    ],
+    "results": "Look for feedback from students who started with experience similar to yours. Ask what they practiced themselves and what the instructor reviewed afterward.",
+    "cost": "Compare tuition, supplies, model arrangements and any follow-up coaching. Ask about payment dates and what you can transfer if the class moves.",
+    "faq": [
+      [
+        "How do I compare two courses with different schedules?",
+        "Count the time you’ll personally spend practicing, then compare how often an instructor will observe or correct your work. Ask about class size, shared equipment and what happens after the course if you want feedback on a specific skill you practiced."
+      ],
+      [
+        "Can I ask about training for my team?",
+        "Contact the educator for the technique you want and describe the group’s size, experience and equipment. Ask whether a shared session is available, what each participant would be expected to bring and how the instructor would document each participant’s individual progress."
+      ]
+    ]
+  },
+  "training/laser-and-skin-training": {
+    "focus": "Explore Device Education with Mary Love",
+    "detail": "A course inquiry is most useful when it names the equipment you’ll work with and a decision you want to practice. Ask Mary to compare the planned demonstration, supervised work and case review for that platform.",
+    "tips": [
+      "Photograph the equipment identification label without including any client information.",
+      "Ask whether the evaluation covers your consultation notes and decisions as well as observed technique."
+    ],
+    "results": "Read feedback from students who trained on the same platform. Look for a description of the feedback they received on a case rather than relying on a class photo.",
+    "cost": "Request a tuition breakdown that separates device access, consumables, model arrangements and later coaching. Compare the full cost per participant for team training.",
+    "faq": [
+      [
+        "What if my clinic is deciding between two devices?",
+        "Explain that you’re still comparing platforms and provide the model names. Ask Mary whether the available education covers either system, which portions require access to a specific device and whether it would be more useful to enroll once your clinic has chosen."
+      ],
+      [
+        "Can I use a workplace scenario in class?",
+        "Ask the educator whether a fictional scenario based on a common appointment would fit the syllabus. Leave out names, photographs and any details that could identify a client. Describe the decision you’d like to practice and what kind of feedback you need."
+      ]
+    ]
+  },
+  "training/permanent-makeup-training": {
+    "focus": "Compare Ink Lovers Academy Courses",
+    "detail": "Choose the technique you want to demonstrate at the end of class. Compare a foundation brow course with focused training in shading, lip color or eyeliner, then check what you’ll practice under observation.",
+    "tips": [
+      "Ask for model eligibility criteria before inviting someone to participate.",
+      "If you own a machine, send the model name and ask which supplies you’ll still need."
+    ],
+    "results": "Look for examples clearly identified as student practice. Ask what feedback the instructor provided and whether the academy reviewed the healed work.",
+    "cost": "Compare the kit contents, models, deposit and remaining balance for each course. Check whether extra practice days or portfolio reviews have a separate fee.",
+    "faq": [
+      [
+        "How do I choose between a shadow day and a practical course?",
+        "A shadow day lets you observe how an artist handles an appointment. If you need an instructor to watch you work and correct your technique, ask which practical course includes that opportunity and how much time you’ll personally have with a model."
+      ],
+      [
+        "Can I request feedback on my brow work before choosing a class?",
+        "Contact Ink Lovers Academy and describe your experience with manual strokes, machine work or shading. Ask whether the educator reviews portfolios before enrollment and how to share permitted examples privately. Explain which part of your technique you want help evaluating."
+      ]
+    ]
+  }
+}

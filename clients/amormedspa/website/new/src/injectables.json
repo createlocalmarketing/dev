@@ -1,0 +1,678 @@
+{
+  "injectables": {
+    "name": "Cosmetic Injectables",
+    "intro": "Compare wrinkle relaxers, fillers and biostimulators with Iris Wright, RN, at Amor Med Spa in St. George, UT. Plan your first visit.",
+    "detail": "A lip that rolls inward when you smile calls for a different conversation than a lip you want to look fuller at rest. Iris can compare how a wrinkle relaxer changes movement, how a filler adds volume and when a gradual change might suit your goals. It’s fine to leave your consultation with a plan and decide later.",
+    "faq": [
+      [
+        "What should I book if I haven’t chosen a product?",
+        "Choose Amor’s 30-minute tox and filler consultation. Bring one question about a specific feature and a list of past treatments, even if they were years ago. You can ask about treatment options, costs and waiting until another visit before making a decision."
+      ],
+      [
+        "Can I discuss two areas in the same visit?",
+        "Yes. Tell Iris which change matters most. Ask what you’d see from treating that area alone before deciding whether to add a second. A chin and jawline estimate, for example, can separate the cost and purpose of changing each feature."
+      ],
+      [
+        "How do the risks differ?",
+        "A wrinkle relaxer can weaken nearby muscles. Filler can cause swelling and, rarely, block a blood vessel. Ask how to recognize an urgent reaction and whom to contact after your visit. Request a written plan for recognizing complications and getting emergency help."
+      ]
+    ],
+    "tips": [
+      "Bring a photo of yourself before any previous injections and the name of each product you received.",
+      "Tell Iris which movements you want to keep, such as the way your eyebrows lift when you laugh."
+    ],
+    "results": "Ask whether the person in a comparison had just one treatment or several. A combined result can be hard to interpret if you’re considering a single change.",
+    "cost": "Ask for separate estimates for your first priority and any optional areas. Your quote should distinguish treatment costs from future maintenance.",
+    "source": "https://amormedspa.com/service/laser-consultations/"
+  },
+  "injectables/neurotoxins": {
+    "name": "Neurotoxins",
+    "intro": "Compare Botox, Dysport, Daxxify and Xeomin in St. George, UT. Learn which expression lines each brand addresses and how to compare costs.",
+    "detail": "Which lines appear only when you frown, smile or raise your brows? Prescription neurotoxins temporarily reduce activity in selected muscles. Start with the expression you want to soften, then compare products with Iris.",
+    "faq": [
+      [
+        "How do I choose a wrinkle relaxer?",
+        "Start with the area. All four products have a U.S. cosmetic indication for certain frown lines between the brows. Age limits, other approved areas and ingredients vary by brand. Discuss previous changes in eye comfort or brow position before selecting a treatment."
+      ],
+      [
+        "Can I use the same number of units if I switch?",
+        "No. Each product has its own potency measurement. Tell your clinician which brand you received, when you had it and what the effect felt like. Your previous record helps the clinician understand the result without trying to convert numbers between products."
+      ],
+      [
+        "Which side effects need urgent care?",
+        "Seek immediate medical help for trouble speaking, swallowing or breathing after a botulinum toxin treatment. These symptoms can develop hours to weeks later. The FDA boxed warning explains that effects can spread away from the treated area. Tell emergency staff which product you received and when."
+      ]
+    ],
+    "tips": [
+      "Make a note of when movement returned after your last visit and when you first noticed the lines again.",
+      "Include injections for medical conditions in your treatment history, even if a different office provided them."
+    ],
+    "results": "Look for the same expression in each image. An after photo taken at rest tells you little about what changed during a full smile or frown.",
+    "cost": "Compare the full quote for the same treatment areas across brands. A lower price per unit can still lead to a higher total.",
+    "source": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/103000s5316s5319s5323s5326s5331lbl.pdf"
+  },
+  "injectables/neurotoxins/botox": {
+    "name": "Botox Cosmetic",
+    "intro": "Explore Botox Cosmetic in St. George, UT, for frown lines, forehead lines and crow’s feet. Learn when changes appear and what to ask Iris.",
+    "detail": "Botox Cosmetic can temporarily soften moderate to severe lines caused by movement between the brows, across the forehead and beside the eyes in adults. If you rely on lifting your eyebrows to open your eyes comfortably, show Iris before discussing your forehead. That movement matters when weighing the risk of brow heaviness.",
+    "faq": [
+      [
+        "How soon does Botox start working?",
+        "For frown lines, the prescribing information describes muscle effects beginning in one to two days and increasing over the first week. Ask Iris when to review your result. The timeline for another part of your face may differ from the timeline for frown lines."
+      ],
+      [
+        "How long does Botox last?",
+        "The label describes roughly three to four months for frown lines between the eyebrows. Your experience can vary by area and treatment history. Record when you noticed movement returning and whether the crease itself changed at the same time. Those dates help guide a maintenance discussion."
+      ],
+      [
+        "Can Botox cause a drooping eyelid?",
+        "Yes. Eyelid or brow droop can occur. Tell your clinician about existing heaviness or previous drooping. Seek emergency care for trouble swallowing, breathing or speaking after treatment. If the lid changes position after your appointment, contact your clinician promptly for an assessment."
+      ]
+    ],
+    "tips": [
+      "Show Iris the difference between your natural brow position and your raised-brow expression.",
+      "If you have an event coming up, share the date before booking so you can discuss timing, bruising and follow-up."
+    ],
+    "results": "Compare matching raised-brow and frowning views alongside a relaxed image. Look for changes in brow position as well as line depth.",
+    "cost": "Ask for a Botox estimate by area, including any linked forehead and frown-line treatment. Find out whether reassessment or additional treatment costs extra.",
+    "source": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/103000s5316s5319s5323s5326s5331lbl.pdf"
+  },
+  "injectables/neurotoxins/dysport": {
+    "name": "Dysport",
+    "intro": "Considering Dysport in St. George, UT? Check the approved use for frown lines, allergy considerations and how to compare a Dysport quote.",
+    "detail": "The U.S. cosmetic label for Dysport, or abobotulinumtoxinA, covers temporary improvement of moderate to severe frown lines between the eyebrows in adults under 65. If a crease bothers you when you concentrate, show Iris how it changes when you relax your face.",
+    "faq": [
+      [
+        "What should I know about cow’s milk allergy?",
+        "Dysport may contain traces of cow’s milk protein. People with a known allergy to that protein must avoid Dysport. Describe any reaction to your clinician before choosing a product. If you’re unsure about a past food allergy diagnosis, ask your medical provider for clarification first."
+      ],
+      [
+        "Is Dysport approved for crow’s feet in the U.S.?",
+        "Its U.S. cosmetic indication covers frown lines between the brows. Use for crow’s feet would be off-label. Ask which products carry an indication for the area you want to treat. Off-label means the FDA has not approved that particular use of the drug."
+      ],
+      [
+        "Can Dysport affect my eyes?",
+        "Dry eyes and eyelid droop can occur. Mention existing eye symptoms and contact your clinician if new symptoms develop. Trouble speaking, breathing or swallowing requires emergency care. Bring your eye medication list and mention previous eye procedures, including any eyelid surgery."
+      ]
+    ],
+    "tips": [
+      "Bring a list of allergies and the symptoms you experienced with each one.",
+      "If you’re switching from Botox, take your last treatment record so Iris can see the product, date and areas together."
+    ],
+    "results": "Choose photos with both eyebrows clearly in frame. A close crop of the crease alone can hide a change in eyelid or brow height.",
+    "cost": "Compare the total for treating the area between your brows. Dysport units and Botox units use different scales, so the two unit prices alone won’t answer which costs less.",
+    "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=71313a04-1349-4c26-b840-a39e4a3ddaed"
+  },
+  "injectables/neurotoxins/daxxify": {
+    "name": "Daxxify",
+    "intro": "Ask about Daxxify in St. George, UT, for lines between the brows. Compare duration, follow-up timing and total cost with other wrinkle relaxers.",
+    "detail": "Daxxify is a prescription botulinum toxin for temporary improvement of moderate to severe frown lines in adults. When comparing how long products last, tell Iris whether you mean the first hint of movement or the return of the crease you noticed before treatment.",
+    "faq": [
+      [
+        "Does everyone get six months of results?",
+        "No. Researchers followed participants for at least 24 weeks in the pivotal studies. The length of follow-up does not predict how long your own result will last. Ask when you might first notice movement returning and how that differs from the return of a visible crease."
+      ],
+      [
+        "Can I get Daxxify across the forehead?",
+        "The U.S. cosmetic label covers lines between the eyebrows. Treating horizontal forehead lines with Daxxify is off-label. Discuss products labeled for that area. If the lines you notice run horizontally above your brows, show Iris before you settle on a particular brand."
+      ],
+      [
+        "What reactions should I discuss?",
+        "Headache and eyelid droop can occur. Describe prior reactions to wrinkle relaxers before making a choice. Seek immediate care for difficulty breathing, swallowing or speaking. If a prior product caused a problem, include when it started, how long it lasted and what helped."
+      ]
+    ],
+    "tips": [
+      "List the dates of previous treatments and the point when you felt ready to repeat each one.",
+      "Ask how the clinician would follow a result you liked at first but found too restrictive later."
+    ],
+    "results": "Ask when each photo was taken. A picture at four weeks and another at a later visit can tell you more about duration than a single after image.",
+    "cost": "Start with the price of one Daxxify visit. If you compare yearly costs, ask what happens to that estimate if your timing changes.",
+    "source": "https://www.dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=3aaa6e14-a3f7-4fb2-b9f9-d3a9c3ae1f74&type=pdf"
+  },
+  "injectables/neurotoxins/xeomin": {
+    "name": "Xeomin",
+    "intro": "Discuss Xeomin for frown lines, forehead lines and crow’s feet at Amor Med Spa in St. George, UT. Compare areas, costs and follow-up.",
+    "detail": "Xeomin, or incobotulinumtoxinA, has U.S. cosmetic indications for moderate to severe upper facial lines in adults. Those include horizontal forehead lines, frown lines and crow’s feet. Point out which of the three you’d change first and which expressions you want to preserve.",
+    "faq": [
+      [
+        "Are all three areas the same treatment?",
+        "No. Raising the eyebrows, drawing them together and smiling engage different muscles. Iris can explain how your priorities and brow position affect the proposed plan. For example, tell Iris if your main goal is to soften a frown while keeping your usual smile."
+      ],
+      [
+        "Will switching products give me a different result?",
+        "A brand change alone can’t predict the outcome. Talk through the area treated, your previous response and any changes in your health before you switch. Your treatment history is especially helpful if one feature responded differently from the rest of your face."
+      ],
+      [
+        "What if I already have a low brow?",
+        "Tell your clinician before deciding. Brow or eyelid droop can occur after treatment. Difficulty speaking, swallowing or breathing requires immediate medical attention. If you often raise your brows to see comfortably, show your injector that movement before deciding what to do."
+      ]
+    ],
+    "tips": [
+      "Bring a short list of the movements that felt comfortable or restricted after your last treatment.",
+      "Ask how the plan changes if you want to keep some lines around your eyes when you smile."
+    ],
+    "results": "Look for relaxed, smiling and raised-brow photos taken at the same angle. Compare each expression separately to see how the upper face moves.",
+    "cost": "Request a written Xeomin quote showing which upper-face areas are included. Confirm any charge for additional treatment at follow-up.",
+    "source": "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ccdc3aae-6e2d-4cd0-a51c-8375bfee9458"
+  },
+  "injectables/neurotoxins/forehead-lines": {
+    "name": "Forehead Lines",
+    "intro": "Explore forehead line treatment in St. George, UT. See why brow movement matters when you compare Botox Cosmetic and Xeomin with Iris.",
+    "detail": "The horizontal creases above your brows deepen when you raise them. Botox Cosmetic and Xeomin are among the options labeled for moderate to severe horizontal forehead lines in adults. How much you use your forehead to lift your brows is part of deciding whether treatment suits you.",
+    "faq": [
+      [
+        "Why look between my eyebrows too?",
+        "Muscles that raise and lower your brows work together. Botox Cosmetic labeling pairs forehead treatment with treatment of the frown lines between your brows to reduce the risk of brow droop. Ask how that affects the proposed areas on your estimate."
+      ],
+      [
+        "What if a line stays when my face relaxes?",
+        "A crease visible at rest may still show when muscle activity decreases. Ask which part of the line Iris expects to change and what might remain. A photo taken with relaxed brows can help you explain why the crease bothers you even when you aren’t making an expression."
+      ],
+      [
+        "Can my brows feel heavier?",
+        "Yes. Brow droop is a possible side effect. Mention past heaviness or eyelid surgery before your appointment. Ask Iris how she’ll assess your natural brow height before making a recommendation. Seek emergency care for new trouble breathing, swallowing or speaking after treatment."
+      ]
+    ],
+    "tips": [
+      "Notice whether you lift your brows to read or see comfortably, and tell Iris if you do.",
+      "Bring an everyday photo with your forehead visible so you can discuss how much expression feels natural to you."
+    ],
+    "results": "Check that the hairline and both eyebrows are visible. Compare the height of each brow in relaxed and raised-brow views.",
+    "cost": "Ask whether the forehead quote includes treatment between the brows. A single-area price may leave out part of the proposed visit.",
+    "source": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/103000s5316s5319s5323s5326s5331lbl.pdf"
+  },
+  "injectables/neurotoxins/frown-lines": {
+    "name": "Frown Lines",
+    "intro": "Explore treatment for frown lines or “11s” in St. George, UT. Compare four wrinkle relaxers and learn what a consultation covers.",
+    "detail": "The two creases sometimes called “11s” sit between the eyebrows. An injector may call this area the glabella. Botox Cosmetic, Dysport, Xeomin and Daxxify have U.S. indications for moderate to severe frown lines, with product-specific age and health criteria.",
+    "faq": [
+      [
+        "What if I have one crease instead of two?",
+        "The nickname describes a common pattern. Show Iris where the line forms as you draw your brows together, including any difference between the two sides. Mention if the crease stays visible when you relax, and ask how that changes what you could expect."
+      ],
+      [
+        "Can a wrinkle relaxer remove a deep crease?",
+        "Reducing movement can soften the appearance of a line. A crease that’s still visible when your brows relax may remain after treatment. Discuss whether a change that shows mainly during a frown would be enough for you before electing treatment."
+      ],
+      [
+        "Should I mention an eyelid that already sits lower?",
+        "Yes. A change in eyelid position is a possible side effect. Discuss your starting point before treatment. Seek emergency care for trouble breathing, speaking or swallowing afterward. Bring a photo from before your last injections if you’re unsure whether the difference is recent."
+      ]
+    ],
+    "tips": [
+      "Write down whether you notice the crease most when reading, concentrating or relaxing.",
+      "Ask which brands are appropriate for you and what would make Iris recommend waiting."
+    ],
+    "results": "Compare a full frown with a full frown. Check how far the inner brows draw together instead of relying on one relaxed after photo.",
+    "cost": "Request a quote specifically for the area between your eyebrows. Ask for any forehead treatment to be itemized separately.",
+    "source": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/103000s5316s5319s5323s5326s5331lbl.pdf"
+  },
+  "injectables/neurotoxins/crows-feet": {
+    "name": "Crow’s Feet",
+    "intro": "Considering Botox or Xeomin for crow’s feet in St. George, UT? Learn how smile lines differ from under-eye concerns and how to plan a visit.",
+    "detail": "Crow’s feet fan out from the outer corners of your eyes when you smile. Botox Cosmetic and Xeomin can temporarily soften moderate to severe lines in that area in adults. If the shadow or crease you notice is directly under your eye, point to it before choosing an appointment.",
+    "faq": [
+      [
+        "Are smile lines beside my eyes the same as under-eye hollows?",
+        "No. Crow’s feet change with the movement of muscles beside the eye. A hollow below the eye involves the contour between your lower eyelid and cheek. If both bother you, ask Iris to assess them separately so you can compare appropriate options and risks."
+      ],
+      [
+        "Can I keep some lines when I smile?",
+        "Tell Iris how much movement you want to keep. You can discuss a smaller change or decide to wait if the potential tradeoffs don’t suit you. Photos of your own smile can help describe the difference between a subtle change and one that feels unfamiliar."
+      ],
+      [
+        "What if my eyes already feel dry?",
+        "Raise this before treatment. Dry eye can occur after injections near the eyes. Report new or worsening eye symptoms promptly. Difficulty speaking, swallowing or breathing requires emergency care. Let your clinician know if you’ve had eyelid surgery or treatment for dry eyes."
+      ]
+    ],
+    "tips": [
+      "Show the difference between a slight smile and the full smile you use in photos.",
+      "Tell Iris about eye conditions, recent procedures or trouble closing your eyes completely."
+    ],
+    "results": "Check both outer eye corners in the same light, with equally broad smiles. A softer smile alone can make lines look less visible.",
+    "cost": "Confirm that the quote includes both sides. Ask whether any forehead or frown-line treatment is optional and priced separately.",
+    "source": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/103000s5316s5319s5323s5326s5331lbl.pdf"
+  },
+  "injectables/neurotoxins/lip-flip": {
+    "name": "Lip Flip",
+    "intro": "Compare a Botox lip flip with lip filler at Amor Med Spa in St. George, UT. Learn about upper-lip movement, timing and off-label use.",
+    "detail": "If your upper lip seems to disappear when you smile, a lip flip may let a little more of its pink edge show. It uses a wrinkle relaxer to change muscle movement without adding volume. This use of Botox is off-label in the United States, so ask about the evidence, risks and alternatives.",
+    "faq": [
+      [
+        "Is a lip flip permanent?",
+        "No. The change fades as muscle movement returns. Discuss when you might first notice a change, how long it may last for you and how to decide whether you’d want to repeat it. A lip flip also won’t permanently change your lip color."
+      ],
+      [
+        "Is a lip flip the same as lip filler?",
+        "A flip changes how the upper lip turns when you smile. Lip filler adds volume. Ask which approach, if either, fits the change you want at rest and in motion. If your priority is definition rather than size, point out precisely where you’d like that change."
+      ],
+      [
+        "Can a lip flip affect drinking?",
+        "Temporary lip weakness can make it harder to purse your lips or use a straw. If lip control matters for your work or hobbies, mention that before you choose a procedure. New trouble speaking, swallowing or breathing after a neurotoxin treatment requires emergency care."
+      ]
+    ],
+    "tips": [
+      "Show Iris a relaxed expression and a full smile without pressing your lips together.",
+      "Mention if you sing or play a wind instrument so you can discuss how a change in lip control could affect you."
+    ],
+    "results": "Look at an unlined upper lip in both a full smile and a relaxed pose. Ask whether the person also had filler or permanent lip color.",
+    "cost": "Get the lip flip price on its own, then compare the cost of filler separately. Ask how long each option typically lasts before considering repeat visits.",
+    "source": "https://my.clevelandclinic.org/health/treatments/22362-lip-flip"
+  },
+  "injectables/neurotoxins/neck-bands": {
+    "name": "Neck Bands",
+    "intro": "Learn which vertical neck bands Botox Cosmetic may address. Bring questions about neck movement, risks and availability to Amor in St. George.",
+    "detail": "Vertical cords can stand out when the thin platysma muscle in the neck contracts. Botox Cosmetic has a U.S. indication for temporary improvement of moderate to severe platysma bands in adults. Ask whether Amor currently offers an evaluation for this area before planning a visit.",
+    "faq": [
+      [
+        "Are horizontal neck lines the same thing?",
+        "No. The approved use refers to vertical bands linked to muscle activity. Horizontal creases, loose skin and fullness under the chin each need a separate assessment. If a horizontal line concerns you most, show Iris that crease before choosing a treatment."
+      ],
+      [
+        "Is this a nonsurgical neck lift?",
+        "The goal of this use is to soften visible muscle bands. It does not remove skin or fat. Ask which part of your concern is likely to remain. A consultation can help clarify whether you’re looking for a temporary change in movement or a structural change."
+      ],
+      [
+        "Why does swallowing history matter?",
+        "Botulinum toxins can cause serious swallowing or breathing problems, particularly in people with existing difficulties. Tell your clinician before treatment. If breathing, swallowing or speech changes afterward, seek emergency care immediately. Bring a list of prior neck treatments and any related complications."
+      ]
+    ],
+    "tips": [
+      "Note whether the bands show at rest or become clearer when you tense your neck.",
+      "Mention past neck procedures and any history of swallowing, breathing or muscle problems."
+    ],
+    "results": "Look for the same chin height, neck tension and lighting in both photos. A tilted head can change how prominent a band looks.",
+    "cost": "Confirm local availability and ask what the neck estimate includes. A price quoted for forehead or frown lines does not describe this treatment.",
+    "source": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/103000s5316s5319s5323s5326s5331lbl.pdf"
+  },
+  "injectables/neurotoxins/masseter-botox": {
+    "name": "Masseter Botox",
+    "intro": "Researching masseter Botox in St. George? Compare jaw contour concerns with clenching symptoms, off-label use, risks and referral options.",
+    "detail": "Using Botox in the masseter, a chewing muscle, for jaw slimming or clenching is off-label in the U.S. That means the FDA hasn’t approved it for these uses. Questions about facial shape and symptoms such as pain or grinding require different evaluations. This guide is educational. Confirm service availability with Amor.",
+    "faq": [
+      [
+        "Will masseter Botox change the shape of my jaw?",
+        "The effect depends on how much of your jaw width comes from muscle. A wrinkle relaxer cannot narrow bone. Ask a clinician to explain what contributes to the contour before considering an injection. A change driven by bone structure calls for a different discussion."
+      ],
+      [
+        "Can it treat jaw pain or grinding?",
+        "Jaw pain and grinding have several possible causes. Research has not established that botulinum toxin reliably relieves temporomandibular disorder pain. Start with a dentist or medical clinician who can evaluate your symptoms and discuss alternatives. Ask what symptoms should prompt a specialist referral."
+      ],
+      [
+        "Could it affect chewing or smiling?",
+        "Reduced chewing strength and a change in your smile are possible. Review those tradeoffs before treatment. New trouble swallowing, breathing or speaking after a botulinum toxin injection requires emergency care. Discuss whether past jaw problems make those effects especially important for you."
+      ]
+    ],
+    "tips": [
+      "For a cosmetic concern, describe when you first noticed a change in lower-face width.",
+      "For pain or grinding, note when symptoms occur and bring details of past dental care to your dentist or medical visit."
+    ],
+    "results": "Compare images with the jaw relaxed in both views. Photos may show a change in contour, but they cannot show whether chewing, grinding or pain improved.",
+    "cost": "Confirm who should evaluate your concern first. Ask about the cost of that assessment before comparing quotes for any optional cosmetic procedure.",
+    "source": "https://www.nidcr.nih.gov/health-info/tmd"
+  },
+  "injectables/dermal-fillers": {
+    "name": "Dermal Fillers",
+    "intro": "Compare lip, cheek, chin and jawline filler options in St. George, UT. Learn how the formulation, amount and treatment area affect cost.",
+    "detail": "A little more lip definition and a change in cheek contour call for different products. Hyaluronic acid gels include formulations in the Juvéderm, Restylane, RHA and Revanesse families. Other materials, such as calcium hydroxylapatite and poly-L-lactic acid, work differently and have their own uses.",
+    "faq": [
+      [
+        "How long does dermal filler last?",
+        "That depends on the material, the area, the amount used and how your body responds. Ask about the study for the exact product and area, including whether participants received a second treatment. Arrange a reassessment before committing to a repeat visit."
+      ],
+      [
+        "Can dermal filler be dissolved?",
+        "Clinicians sometimes use hyaluronidase off-label to break down hyaluronic acid filler. Results vary. This enzyme doesn’t dissolve calcium hydroxylapatite or poly-L-lactic acid, and removal of some fillers can be difficult or impossible. Talk about correction options before you choose a material."
+      ],
+      [
+        "What makes a filler reaction urgent?",
+        "Rarely, filler can block blood flow and cause tissue damage, blindness or stroke. Get emergency care immediately for unusual pain, vision changes, white, gray or blue skin near the injection, or stroke symptoms. Tell emergency responders what was injected, where and when."
+      ]
+    ],
+    "tips": [
+      "Tell Iris about previous filler, including the date, product and location, even if the result has faded.",
+      "Share any recent or upcoming dental work, active infections and reactions to local anesthetics."
+    ],
+    "results": "Look at front, side and angled photos after early swelling has settled. Ask about the exact filler, number of visits and any other treatment in the same area.",
+    "cost": "Ask which formulation the quoted price covers, how many syringes the plan includes and what a later adjustment would cost.",
+    "source": "https://www.fda.gov/medical-devices/aesthetic-cosmetic-devices/dermal-fillers-soft-tissue-fillers"
+  },
+  "injectables/dermal-fillers/juvederm": {
+    "name": "Juvéderm",
+    "intro": "Compare Juvéderm fillers in St. George, UT. Learn how cheek, chin and jawline goals affect product choice and what to ask about cost.",
+    "detail": "Juvéderm is a family of hyaluronic acid gels. For example, Voluma XC has U.S. indications for age-related volume loss in the cheeks and for improving chin profile in adults over 21. Volux XC has a separate indication for jawline definition. Ask which exact gel fits the feature you’d like to change.",
+    "faq": [
+      [
+        "Does Juvéderm hurt?",
+        "You may feel a pinch, pressure or tenderness. Several formulations contain lidocaine to help with discomfort. Discuss pain control and past reactions to numbing medicine before treatment. Unusual pain should never be dismissed as routine soreness and requires immediate medical attention."
+      ],
+      [
+        "How long will Juvéderm last?",
+        "There’s no single timeline for the whole collection. Ask for results from the specific formulation in your treatment area and whether those results included a touch-up. A study of cheek volume, for instance, cannot predict when you’d want to revisit a lip treatment."
+      ],
+      [
+        "Is the product for my cheeks the same one used for lips?",
+        "The intended uses differ by formulation. Before treatment, ask to see the exact name on the box and confirm whether that gel is labeled for the area you’re considering. Your clinician can show you how the proposed lip and cheek options differ."
+      ]
+    ],
+    "tips": [
+      "Bring the full name of any Juvéderm gel you’ve had before, including terms such as Ultra XC or Voluma XC.",
+      "Explain whether you want more fullness from the front or a profile change from the side."
+    ],
+    "results": "Request an example that identifies the specific Juvéderm product. Check whether another gel was used elsewhere, particularly if the photo shows a change across the entire lower face.",
+    "cost": "A quote for Juvéderm should name the gel, the amount and the area. Compare those details before deciding how the price of one formulation relates to another.",
+    "source": "https://www.accessdata.fda.gov/cdrh_docs/pdf11/P110033S070B.pdf"
+  },
+  "injectables/dermal-fillers/restylane": {
+    "name": "Restylane",
+    "intro": "Explore Restylane in St. George, UT. Compare options for lip volume and lines above the mouth, questions about comfort and pricing.",
+    "detail": "Restylane includes several hyaluronic acid gels. Kysse is labeled for lip augmentation and correction of wrinkles above the upper lip in adults over 21. Show Iris whether you’re most interested in the lip itself or the fine lines along its edge.",
+    "faq": [
+      [
+        "Is Restylane Kysse the same as Restylane L?",
+        "They are different formulations in the same collection. Ask for the full product name and why your injector prefers that gel for your specific concern. If you’ve previously had Restylane, your record can help identify the version used and whether it suits your current goal."
+      ],
+      [
+        "Can one Restylane product treat every area?",
+        "Each formula has specific indications. The name Restylane by itself doesn’t tell you whether the proposed gel is appropriate for the lips, chin or another area. Discuss each area separately, including whether an alternative product or referral would make more sense for you."
+      ],
+      [
+        "Should I mention a history of cold sores?",
+        "Yes. Tell your clinician about previous outbreaks and any current sores or irritation near your mouth. Your clinician may recommend postponing treatment or discussing preventive care. Call before the visit if new symptoms develop so your care team can advise you about scheduling."
+      ]
+    ],
+    "tips": [
+      "Bring a relaxed photo with your lips visible and no lip liner to show the shape you want to preserve.",
+      "Ask whether the proposed Restylane formulation contains lidocaine, especially if you’ve had a reaction to local anesthetic."
+    ],
+    "results": "Compare one view with your lips gently closed and another while smiling. Check whether the change you like is in the lip contour, the lines above it or both.",
+    "cost": "Ask for the Kysse price separately from other Restylane products and clarify whether the amount covers the lips alone or also the upper lip lines.",
+    "source": "https://www.accessdata.fda.gov/cdrh_docs/pdf14/P140029S021C.pdf"
+  },
+  "injectables/dermal-fillers/rha": {
+    "name": "RHA Collection",
+    "intro": "Considering RHA filler in St. George, UT? Explore options for smile folds and lip fullness, and learn why the specific RHA formula matters.",
+    "detail": "The RHA Collection includes hyaluronic acid gels with different indications. RHA 3, for instance, has U.S. approvals covering certain dynamic facial folds and lip augmentation. A deeper crease beside the mouth and a change in lip fullness are separate goals, even when the same product comes up.",
+    "faq": [
+      [
+        "What does a dynamic facial fold mean?",
+        "It’s a fold that changes as your face moves, such as a crease from the side of the nose toward the mouth. Tell Iris whether you notice it mainly when you smile or also at rest. That distinction helps guide an assessment."
+      ],
+      [
+        "Are RHA 2 and RHA 3 interchangeable?",
+        "The numbers identify distinct formulations. Ask which formula your clinician proposes, what the label covers and why that gel is appropriate for the area. If you’re unsure which product you had at a previous visit, request that information from the treating office."
+      ],
+      [
+        "Can RHA add lip fullness?",
+        "RHA 3 has a lip augmentation indication in adults over 21. Ask whether the proposed treatment is meant to change your lip border, projection or overall fullness and what swelling to expect. Ask to review the shape once initial swelling settles."
+      ]
+    ],
+    "tips": [
+      "Point out exactly where a smile fold begins and ends on your own face during your consultation.",
+      "For a lip appointment, ask whether the proposal addresses one feature or combines lip treatment with work beside your mouth."
+    ],
+    "results": "Look for the same smile in both images. A relaxed after photo can make a fold seem softer even without a change in volume.",
+    "cost": "Check the formulation number on your RHA estimate. Ask for lip treatment and correction of any surrounding folds to be priced separately.",
+    "source": "https://www.fda.gov/medical-devices/recently-approved-devices/rha-3-dermal-filler-p170002s030"
+  },
+  "injectables/dermal-fillers/revanesse": {
+    "name": "Revanesse",
+    "intro": "Compare Revanesse Lips+ and Versa at Amor Med Spa in St. George, UT. Learn about lip augmentation, lidocaine and how to read your estimate.",
+    "detail": "Amor’s lip menu lists Revanesse Lips+ and Versa. Lips+ is a hyaluronic acid gel with lidocaine, FDA approved for lip augmentation in people age 22 and older. Confirm the formulation Iris recommends, its intended use and whether it’s available on your visit date.",
+    "faq": [
+      [
+        "Does the plus sign mean more volume?",
+        "The product name identifies the formulation. The change in fullness depends on the treatment plan and your starting shape. Lips+ contains lidocaine, a local anesthetic. Ask how the plan would differ if your main goal were a subtle change to the lip contour."
+      ],
+      [
+        "Can I request Versa for my lips?",
+        "Ask your clinician to explain the distinction between Versa and Lips+. The U.S. lip approval cited here applies to Lips+. Discuss the risks, evidence and alternatives if a proposed use falls outside a product’s label. Confirm whether lidocaine is included as well."
+      ],
+      [
+        "Should I tell Iris if dental numbing caused a reaction?",
+        "Yes. Describe your symptoms and bring the medication name if available. A known lidocaine allergy is a reason to avoid Lips+ and discuss alternatives with a clinician. Your dentist may have a record of the specific drug and what happened when you received it."
+      ]
+    ],
+    "tips": [
+      "Choose one priority for the lip consultation, such as how your upper lip looks from the side.",
+      "If you’re returning after a previous Revanesse treatment, bring the product record so Iris can identify the exact gel."
+    ],
+    "results": "Look for the Lips+ name and the time since treatment. A picture taken immediately after the visit may show swelling along with the added volume.",
+    "cost": "Ask for the price and amount included for Revanesse Lips+. A quote for Versa may reflect a different formulation or treatment area.",
+    "source": "https://www.accessdata.fda.gov/cdrh_docs/pdf16/P160042S010C.pdf"
+  },
+  "injectables/dermal-fillers/lip-filler": {
+    "name": "Lip Filler",
+    "intro": "Explore lip filler in St. George, UT, with Iris Wright, RN. Compare lip shape, border definition, fullness and the cost of your first visit.",
+    "detail": "A change to the curve of your upper lip can be subtle even if it matters a great deal to you. Start by describing what you like about your lips now. Then compare hyaluronic acid options, including Restylane Kysse, Revanesse Lips+ and RHA 3, with your injector.",
+    "faq": [
+      [
+        "How do I ask for a natural-looking result?",
+        "Describe a feature you want to keep, such as the peaks of your upper lip or the way your lower lip sits in profile. Ask Iris what a conservative first treatment could achieve and when she would suggest reviewing the shape before considering more."
+      ],
+      [
+        "Which products are approved for lip volume?",
+        "Examples with U.S. lip augmentation indications include Restylane Kysse, Revanesse Lips+ and RHA 3 for adults age 22 and older. Current availability, your allergy history, past treatments, anatomy and goals all help determine which option to discuss and whether to proceed."
+      ],
+      [
+        "How soon can I judge the shape?",
+        "Early swelling can temporarily change the outline of your lips. Ask your clinician when to check the settled shape and what changes need a call. Unusual pain, vision changes or white, gray or blue skin after filler require immediate medical attention."
+      ]
+    ],
+    "tips": [
+      "Bring a favorite photo of your own smile from before any previous lip treatment.",
+      "Mention cold sores, dental visits and plans for lip blushing so Iris can discuss timing."
+    ],
+    "results": "Check the outline from the front and the projection in profile. Look for a dated follow-up with the same expression and similar lighting, without liner or gloss changing the border.",
+    "cost": "Ask what’s included in a mini or full lip appointment, which filler is proposed and how much you’d pay for any later adjustment.",
+    "source": "https://www.accessdata.fda.gov/cdrh_docs/pdf14/P140029S021C.pdf"
+  },
+  "injectables/dermal-fillers/cheek-filler": {
+    "name": "Cheek Filler",
+    "intro": "Explore cheek filler in St. George, UT. See how midface volume changes, which products have cheek indications and how to compare estimates.",
+    "detail": "Cheeks can lose fullness with age, changing the way light falls beneath the eyes and beside the nose. Some people want to restore fullness through the center of the cheek. Others want more definition at the side. Show Iris which change you mean from the front and at an angle.",
+    "faq": [
+      [
+        "Which Juvéderm product is labeled for cheeks?",
+        "Juvéderm Voluma XC has a U.S. indication for cheek augmentation to correct age-related volume loss in the midface in adults over 21. Ask how that indication relates to your own starting shape, any prior filler and the result you hope to see."
+      ],
+      [
+        "Will cheek filler fix folds near my mouth?",
+        "Adding cheek volume may change how nearby shadows look. A fold extending from your nose toward the corner of your mouth can remain. Ask your clinician to show you which changes are realistic in the cheek itself before discussing a second area."
+      ],
+      [
+        "Does cheek filler last the same time on both sides?",
+        "It’s difficult to predict an exact timeline for either cheek. Starting volume and the proposed amount may differ between sides. Ask about the follow-up schedule and how Iris would distinguish a natural difference in shape from a change after treatment."
+      ]
+    ],
+    "tips": [
+      "Bring a straight-on photo from a time when your cheek fullness felt right to you.",
+      "Discuss whether you want more projection at the front of the cheek or a change in the outer contour."
+    ],
+    "results": "Compare front and three-quarter views in even lighting. Look beyond the brightest point of the cheek to see whether a change is visible all the way toward the ear.",
+    "cost": "Request a total for both cheeks, including the gel name and proposed amount for each side. Ask what an optional second visit would add.",
+    "source": "https://www.accessdata.fda.gov/cdrh_docs/pdf11/P110033S070B.pdf"
+  },
+  "injectables/dermal-fillers/chin-filler": {
+    "name": "Chin Filler",
+    "intro": "Explore chin filler in St. George, UT. Learn how temporary profile changes compare with jawline filler, implants and surgical options.",
+    "detail": "A profile photo can reveal whether you’re most interested in how far your chin projects or the shape of the jaw behind it. Chin filler adds temporary volume to soft tissue. It can change the outline you see in profile, while the underlying bone and bite stay the same.",
+    "faq": [
+      [
+        "Can chin filler correct my bite?",
+        "No. Filler changes soft-tissue contour. If your teeth don’t meet comfortably or you have trouble chewing, ask a dentist or jaw specialist to evaluate that concern before you make a cosmetic decision. Their assessment may change which options make sense."
+      ],
+      [
+        "What’s the difference between chin filler and an implant?",
+        "An injectable gel can add temporary volume. An implant is placed surgically and has different risks, recovery needs and long-term considerations. If you want a structural change, discuss the options with a qualified surgeon before committing to repeat filler visits."
+      ],
+      [
+        "Which fillers have a chin indication?",
+        "Restylane Defyne and Juvéderm Voluma XC are examples of products with U.S. indications for improving chin profile in adults over 21. Ask which options are available locally, how much change the injector expects and when a surgical opinion would be more useful."
+      ]
+    ],
+    "tips": [
+      "Use a natural head position when showing Iris your side profile.",
+      "Mention previous chin implants, jaw surgery or upcoming orthodontic work before considering filler."
+    ],
+    "results": "Look at the position of the chin relative to the lower lip with the head level. A chin tipped up or a jaw pushed forward can exaggerate a difference.",
+    "cost": "Ask for the chin-only estimate first. If the proposal includes both sides of the jaw, request those costs as separate items.",
+    "source": "https://www.fda.gov/medical-devices/recently-approved-devices/restylane-defyne-p140029s027"
+  },
+  "injectables/dermal-fillers/jawline-filler": {
+    "name": "Jawline Filler",
+    "intro": "Compare jawline filler with chin treatment in St. George, UT. Learn what added definition can change, which products to discuss and how fees work.",
+    "detail": "Jawline filler adds volume along the lower face to change its outline. A clinician can help distinguish a soft jaw angle from a concern about skin laxity or fullness beneath the chin. Adding volume can make the jaw look wider, so show Iris the view that matters most to you.",
+    "faq": [
+      [
+        "Can filler help if I want a slimmer lower face?",
+        "A defined edge and a narrower face are different goals. Filler adds material and cannot remove fat or narrow the jawbone. Ask your clinician to identify what contributes to the width before deciding whether adding volume would move you toward your goal."
+      ],
+      [
+        "Which products have a jawline indication?",
+        "Juvéderm Volux XC and Radiesse (+) have U.S. indications for improving jawline definition or contour in adults over 21 with moderate to severe loss of definition. They contain different materials. Ask which is available and how each would be managed if you wanted a correction."
+      ],
+      [
+        "Does jawline filler include the chin?",
+        "A jawline plan can focus on the angles near the ears, the lower border of the jaw or a transition near the chin. Confirm which areas the quote covers. Changes to chin projection may require a separate discussion and a different product."
+      ]
+    ],
+    "tips": [
+      "Decide whether your main priority is the angle near your ear or the contour closer to your chin.",
+      "If your bite feels different or your jaw hurts, seek dental or medical assessment before scheduling cosmetic treatment."
+    ],
+    "results": "Compare both side profiles with a neutral neck position. A clenched jaw or angled lighting can create a sharper edge in a photo.",
+    "cost": "Ask how many syringes are proposed for the entire jawline and whether a staged approach changes the total. Check how the quote accounts for each side.",
+    "source": "https://www.accessdata.fda.gov/cdrh_docs/pdf11/P110033S065B.pdf"
+  },
+  "injectables/dermal-fillers/under-eye-filler": {
+    "name": "Under-Eye Filler",
+    "intro": "Explore under-eye filler in St. George, UT. Learn why a tear trough hollow, puffiness and dark pigmentation need different assessments.",
+    "detail": "An under-eye hollow can cast a shadow, especially in overhead light. Pigment, visible vessels and puffiness can also make the area look dark. An assessment can help identify the cause, whether filler could help and when an eye specialist would be a better first stop.",
+    "faq": [
+      [
+        "Can tear trough filler erase dark circles?",
+        "A hyaluronic acid gel may soften a shadow caused by a hollow. It cannot remove pigment or visible vessels. If your main concern is a bag, swelling or loose skin, filler may make the puffiness more noticeable. Ask whether specialist evaluation would be helpful."
+      ],
+      [
+        "Are all fillers approved under the eyes?",
+        "No. Restylane Eyelight is one example with a specific U.S. indication for under-eye hollowing in adults over 21. Ask about the exact product, its labeling, possible alternatives, the clinician’s experience with the area and whether that service is available before booking."
+      ],
+      [
+        "What should I know about vision risks?",
+        "Filler entering a blood vessel can cause permanent vision loss. Seek emergency medical care immediately for changes in vision, unusual pain, white, gray or blue skin near the injection or stroke symptoms after treatment. Never wait for a routine follow-up for those signs."
+      ]
+    ],
+    "tips": [
+      "Tell the clinician if the puffiness varies during the day or if you previously had lower eyelid surgery.",
+      "Bring details of prior under-eye filler, especially any swelling or discoloration that lasted longer than expected."
+    ],
+    "results": "Check the light source in both pictures. Front lighting can hide shadows created by overhead light. Look for the same angle, no concealer and a clear view of the lower eyelid.",
+    "cost": "Confirm whether an under-eye assessment is available and whether the proposed cost covers both sides. Discuss referral options before paying for treatment.",
+    "source": "https://www.fda.gov/medical-devices/recently-approved-devices/restylane-eyelight-p040024s135"
+  },
+  "injectables/dermal-fillers/facial-balancing": {
+    "name": "Facial Balancing",
+    "intro": "Plan a facial balancing consultation in St. George, UT. Compare chin, cheek, jawline and lip priorities with a written estimate for each step.",
+    "detail": "Facial balancing is a way to plan changes across features. For example, adjusting chin projection can change how prominent your lips appear from the side. A consultation lets you compare those possibilities and decide which single change, if any, you’d like to start with.",
+    "faq": [
+      [
+        "Do I have to treat several areas at once?",
+        "No. Choose the feature you would like to discuss first. Ask Iris how a change there might affect the way surrounding features look. You can decide whether to stop after one area, review the result later or leave everything as it is."
+      ],
+      [
+        "Can filler make both sides exactly alike?",
+        "Perfect symmetry isn’t a realistic promise. Each side may have a different starting shape and move differently when you smile. Ask to review the differences at rest and in motion, and discuss what changing one side might look like from several angles."
+      ],
+      [
+        "How can I tell what’s included in a balancing plan?",
+        "Ask for the full product name, purpose, treatment area and price at each step. Have your clinician explain the risks and approved uses of each product separately. You can then decide whether each proposed change is worth the cost and recovery time."
+      ]
+    ],
+    "tips": [
+      "Pick one feature you want to preserve and one you’d consider changing before you review treatment examples.",
+      "Ask which steps would still make sense if you chose to stop after the first appointment."
+    ],
+    "results": "Look for a sequence showing each stage. If the comparison includes cheeks, chin and lips, it can be hard to tell how one isolated change would look.",
+    "cost": "Request an itemized plan grouped by visit. Mark the priority area and ask which optional changes can wait until you’ve reviewed the first result.",
+    "source": "https://www.fda.gov/medical-devices/aesthetic-cosmetic-devices/dermal-fillers-soft-tissue-fillers"
+  },
+  "injectables/biostimulators": {
+    "name": "Biostimulators",
+    "intro": "Compare Sculptra and Radiesse in St. George, UT. Learn how timing, treatment areas and the number of visits shape a biostimulator plan.",
+    "detail": "Sculptra contains poly-L-lactic acid. Radiesse contains calcium hydroxylapatite in a gel. Both materials can stimulate collagen production, but they change facial contours on different timelines. Tell Iris whether you want to discuss cheek wrinkles, a deeper fold or a change in jawline definition.",
+    "faq": [
+      [
+        "Will I see a change right away?",
+        "Radiesse can add volume at the visit, while Sculptra effects develop gradually over weeks. Swelling can affect how either looks initially. Ask when it makes sense to check the result for your specific area and whether a second visit is likely."
+      ],
+      [
+        "Can either product be dissolved?",
+        "Hyaluronidase, the enzyme sometimes used to dissolve hyaluronic acid filler, doesn’t dissolve the active particles in these products. Correction can be difficult. Ask what choices you’d have if you experienced an unwanted change, and consider how comfortable you are with that uncertainty."
+      ],
+      [
+        "How do I choose between the two?",
+        "Begin with an area and a goal. A change in cheek wrinkles is different from adding definition along the jaw. Ask which formulation is labeled for the area, what risks come with it and how the full plan fits your timeline and budget."
+      ]
+    ],
+    "tips": [
+      "Ask which changes you might see at the visit and which may develop over the following months.",
+      "Bring dates for travel or significant events so you can discuss the timing of reassessment before deciding."
+    ],
+    "results": "Look for a sequence dated from the first visit through follow-up. Check how many appointments and which products contributed to the change you see.",
+    "cost": "Compare the full proposed series. A price per vial of Sculptra and a price per syringe of Radiesse describe different products and amounts.",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42297014/"
+  },
+  "injectables/biostimulators/sculptra": {
+    "name": "Sculptra",
+    "intro": "Explore Sculptra in St. George, UT. Learn why cheek wrinkle changes take time, what a series may involve and how to compare vial costs.",
+    "detail": "Sculptra uses poly-L-lactic acid to encourage collagen production. Its U.S. indications include cheek lines and wrinkles and certain folds between the nose and mouth in people with normal immune function. A consultation can help you decide whether a gradual change fits your schedule.",
+    "faq": [
+      [
+        "Why did the fullness fade after my visit?",
+        "The water used to prepare Sculptra and temporary swelling can create fullness on the first day. As that subsides, the area may look closer to its starting point. The intended effect develops over weeks. Discuss any unexpected changes with your clinician."
+      ],
+      [
+        "How many visits are involved?",
+        "In the cheek wrinkle study described in FDA patient information, people received up to four treatments spaced four to nine weeks apart. Your plan depends on assessment and response. Ask Iris what she’d look for before suggesting a further visit."
+      ],
+      [
+        "Can Sculptra cause bumps?",
+        "Yes. Small lumps called nodules can develop under the skin, sometimes well after the visit. Some may need treatment. Tell your clinician if you have a history of raised scars or keloids and report any new lumps promptly for evaluation."
+      ]
+    ],
+    "tips": [
+      "Bring a timeline of previous fillers or treatments to your cheeks, including the side treated and any complications.",
+      "Ask for product-specific written aftercare and a clear plan for reporting delayed lumps or swelling."
+    ],
+    "results": "Compare photos at the beginning of the series and at later visits. Make a note of the date of the last treatment so you can judge how much time passed.",
+    "cost": "Ask how many vials the estimate includes for each visit. Request the proposed range for the series and find out how reassessment could change that amount.",
+    "source": "https://www.accessdata.fda.gov/cdrh_docs/pdf3/P030050S039d.pdf"
+  },
+  "injectables/biostimulators/radiesse": {
+    "name": "Radiesse",
+    "intro": "Considering Radiesse in St. George, UT? Compare options for facial folds or jawline contour, check the formulation and plan your consultation.",
+    "detail": "Radiesse consists of calcium hydroxylapatite particles in a gel that can add volume and support collagen formation. The formulation matters. Radiesse (+) contains lidocaine and has U.S. indications including certain facial folds and moderate to severe loss of jawline contour in adults over 21.",
+    "faq": [
+      [
+        "What’s the difference between Radiesse and Radiesse (+)?",
+        "The plus version includes lidocaine, a local anesthetic intended to reduce discomfort. Tell Iris if you’ve had a reaction to a topical or injected numbing medicine. Confirm the exact product and the use being proposed because the labeling can differ between formulations."
+      ],
+      [
+        "Will Radiesse remove fullness below my jaw?",
+        "It can add structure along the jawline, but it doesn’t remove fat or excess skin. Ask your clinician to show you where volume would be added and discuss how that could affect your jaw width from the front and your profile from the side."
+      ],
+      [
+        "What does hyperdilute Radiesse mean?",
+        "It refers to a preparation in which the clinician mixes Radiesse with additional fluid. Ask about the intended area, formulation and purpose. Depending on the plan, the use may be off-label. Discuss evidence, risks and alternatives before deciding whether it fits your goal."
+      ]
+    ],
+    "tips": [
+      "Show Iris whether a fold or the border of your lower face is your main concern.",
+      "Mention allergies to lidocaine and previous injections or implants along your jaw before choosing a formulation."
+    ],
+    "results": "Compare photos taken with the same jaw position and neck angle. Ask whether Radiesse was used alone or combined with chin filler or another procedure.",
+    "cost": "Ask how much product and how many visits the Radiesse estimate covers. Check whether a different preparation would change the goal or the total cost.",
+    "source": "https://www.accessdata.fda.gov/cdrh_docs/pdf5/P050052S129C.pdf"
+  }
+}

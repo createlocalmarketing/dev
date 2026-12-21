@@ -1,0 +1,226 @@
+{
+  "about": [
+    ["A St. George Family Business", "Mary grew up in St. George and opened Serenity Spa here. Follow her path from that first spa to laser education and the opening of Amor with Jerry.", "about/team/mary-love/"],
+    ["A Look Inside Amor", "See the front entrance, reception desk and treatment rooms before you come downtown. The photo tour also shows where to browse skin care.", "about/gallery/"],
+    ["Who Will I See at Amor?", "Start with the part of your visit that matters most. You can compare the team’s work in facials, laser treatments, injections and private skin consultations.", "about/team/"],
+    ["Amor and Ink Lovers", "Mary and her daughter Brooklyn founded Ink Lovers. If you’re thinking about changing an old brow tattoo, see how the two studios approach fading and redesign.", "about/team/pmu-aesthetics-team/"],
+    ["First Visits in Guests’ Words", "Read what visitors remember about calling reception, asking questions in the treatment room and getting to know a new provider in St. George.", "about/reviews/"]
+  ],
+  "about/featured-customers": [
+    ["A First Look at BBL and MOXI", "Michelle watched a video of her treatment before she came in. Compare the two devices and jot down the part of the visit you’d like to see explained.", "health-and-beauty-news/bbl-vs-moxi/"],
+    ["Finding a New Injector", "One guest had just moved to St. George when she called about injections. Meet Iris Wright, RN, and see what she asks about your expressions at a first visit.", "about/team/iris-wright/"],
+    ["Old Brow Ink and a New Shape", "Mary and Brooklyn worked on different stages of one brow restoration. Look at the pigment that needed fading and the outline the artist could then draw.", "about/team/pmu-aesthetics-team/"],
+    ["Skin Care Between Facials", "Taylor’s story raises a useful question. Which part of a facial routine can you realistically keep up with at home?", "health-and-beauty-news/skin-care-routine-review/"],
+    ["How to Read a Patient Story", "Look for the person’s starting point and the questions they asked. Then check the linked review for their own description of the experience.", "about/reviews/"]
+  ],
+  "about/gallery": [
+    ["Finding Our Downtown Entrance", "Use the exterior photo to recognize Amor on City Center Street. Check the map and reception hours before setting off.", "contact/"],
+    ["Inside the Treatment Rooms", "A device in a room photo tells only part of the story. See which providers work with lasers, facial tools and cosmetic injections.", "about/team/med-spa-team/"],
+    ["Comparing Skin Tone Photos", "Start with two views taken in similar light. Ask which concerns the provider addressed and how much time passed between the photos.", "health-and-beauty-news/bbl-vs-moxi/"],
+    ["Lip Filler From Two Angles", "A front view shows the outline and a profile shows projection. Bring an example of each to explain the change you have in mind.", "injectables/dermal-fillers/lip-filler/"],
+    ["What Happened Between Photos?", "Follow the Ink Lovers brow restoration story to see why the team discussed the old pigment before planning the next shape.", "about/featured-customers/"]
+  ],
+  "about/jobs": [
+    ["Aesthetics Careers in St. George", "Tell us which treatments you perform most often and how you explain a new service to a first-time guest. Include the devices you’ve trained on.", "about/team/med-spa-team/"],
+    ["Nursing at a Med Spa", "Describe a time you helped someone weigh treatment options. Leave out patient names and details that could identify them.", "about/team/iris-wright/"],
+    ["Working at Reception", "A guest calls before a wedding and the calendar is full. How would you handle the conversation and coordinate with the treatment team?", "book/"],
+    ["Life at a Family-Owned Spa", "See how Mary’s work in aesthetics and education shaped Amor. Think about the technique you’d most like to learn or teach next.", "about/"],
+    ["Is Amor Hiring Right Now?", "We welcome introductions even when there’s no specific opening listed. Contact the office with your preferred role, availability and a résumé.", "contact/"]
+  ],
+  "about/reviews": [
+    ["A First Visit to Amor", "Guests often remember small details, like who greeted them and how the room felt. Take a walk through the spa in photos before you arrive.", "about/gallery/"],
+    ["Laser Treatment Experiences", "One guest described seeing the procedure before her appointment. Read her story and decide which steps you’d like your provider to explain.", "about/featured-customers/"],
+    ["Reviews of Iris Wright, RN", "A visitor new to St. George described how Iris walked her through the appointment. See how Iris approaches a first conversation about cosmetic injections.", "about/team/iris-wright/"],
+    ["Choosing a Facial Provider", "Do you want a quiet hour or time to talk about your skin? Read the provider profiles to find someone whose approach sounds right for you.", "about/team/"],
+    ["Can I Request Someone by Name?", "Yes. If a review helped you choose a provider, look for their name in the appointment calendar or ask reception about the next opening.", "book/"]
+  ],
+  "about/team": [
+    ["St. George Aestheticians", "Compare the team by the kind of visit you want, from a hands-on facial to a conversation about uneven skin tone.", "about/team/med-spa-team/"],
+    ["Meet Our Nurse Injector", "Iris Wright, RN, starts with the expressions and features you want to keep. Explore her approach to Botox, filler and facial balancing.", "about/team/iris-wright/"],
+    ["Choosing a Laser Specialist", "A faded tattoo, unwanted hair and a change in skin texture call for different conversations. Tell reception what you’d like to address when you book.", "book/?service=laser"],
+    ["Permanent Makeup Artists", "Compare artists by the healed work you want to see. The Ink Lovers team can walk you through brow, eyeliner and lip options.", "about/team/pmu-aesthetics-team/"],
+    ["How Do I Choose a Provider?", "Read about the questions other guests brought to their first visits. A review that mentions your treatment can help narrow the choice.", "about/reviews/"]
+  ],
+  "about/team/med-spa-team": [
+    ["Aesthetic Consultations at Amor", "Choose the concern you’d like to discuss first. Reception can help you decide which appointment to reserve if more than one service seems relevant.", "book/"],
+    ["Cosmetic Injections With Iris", "Talk with our registered nurse about a particular expression, the shape of your lips or how your features look in profile.", "about/team/iris-wright/"],
+    ["Laser Skin Care With Janessa", "Show Janessa where you notice uneven color in daylight or where makeup catches on your skin. She can walk you through the differences between BBL and MOXI.", "about/team/janessa-charne-johnson/"],
+    ["Facials and Laser Hair Removal", "Jamie offers personalized facials and laser hair removal. Bring the dates of your next trip or event so you can discuss scheduling.", "about/team/jamie-tyler/"],
+    ["Who Can Review My Routine?", "Start with a skin care consultation if you’re unsure which products to keep. Bring your current labels and your refill budget.", "skin-care/skin-care-programs/skin-care-consultation/"]
+  ],
+  "about/team/pmu-aesthetics-team": [
+    ["Choosing a Brow Artist", "Look for healed examples with a starting shape close to yours. Ask which parts of the design are hair strokes and which are shaded.", "permanent-makeup/eyebrows/"],
+    ["Brow Correction With Old Ink", "Mary and Brooklyn’s restoration case follows the old pigment through to a new design. Bring the date and history of any earlier work.", "about/featured-customers/"],
+    ["Lash Enhancement or Eyeliner?", "Show your artist how much liner you wear on an ordinary day. Compare a subtle lash-line effect with a more defined shape.", "permanent-makeup/eyeliner/"],
+    ["Ink Lovers Academy Instructors", "Before choosing a course, ask who teaches the technique, how closely practice is supervised and what help is available after class.", "training/permanent-makeup-training/"],
+    ["Where Do I Meet My Artist?", "Ink Lovers schedules studio appointments separately. Check the address in your confirmation or call 435-250-3151 before heading out.", "permanent-makeup/"]
+  ],
+  "about/team/darcy-nappi": [
+    ["Private Skin Care With Darcy", "When you call Amor, ask for a private consultation with Darcy Nappi. You can save the details of the area you want to discuss for the treatment room.", "contact/"],
+    ["Questions About Uneven Tone", "Note when you first saw a difference in color and whether you changed any products around that time. Darcy can help you decide what to discuss next.", "skin-care/"],
+    ["Product Labels for Your Visit", "Bring the names of your cleansers, deodorants and body products, including anything you recently stopped using. Mark which items you use most often.", "health-and-beauty-news/skin-care-routine-review/"],
+    ["What Does Home Care Cost?", "Ask Darcy to separate the cost of in-office visits from products and refills. Find out what follow-up is included in the estimate.", "payment-plans/"],
+    ["Should I Send Photos Ahead?", "Keep intimate photos out of email and social messages. Ask reception how to arrange a private conversation and where to share sensitive information.", "privacy-policy/"]
+  ],
+  "about/team/iris-wright": [
+    ["Botox Consultations With Iris", "Show Iris the expression that brings out the line you notice. Explain which movements feel like you and what you’d like to keep.", "injectables/neurotoxins/botox/"],
+    ["Talking Through Lip Shape", "Are you thinking about the border, the profile or the balance between your lips? Starting with one detail helps Iris understand your priorities.", "injectables/dermal-fillers/lip-filler/"],
+    ["Facial Balancing in St. George", "Look at your face from the front and side. Ask Iris how a change to one feature might affect the proportions you see from each angle.", "injectables/dermal-fillers/facial-balancing/"],
+    ["Booking With Iris Wright, RN", "Choose Iris in the appointment calendar. Bring previous product names and dates if you’ve had injections elsewhere.", "book/?service=iris"],
+    ["What Is a First Visit Like?", "Read how a guest who had just moved to St. George found Iris and what made it easier to ask questions during the appointment.", "about/reviews/"]
+  ],
+  "about/team/jamie-tyler": [
+    ["A Facial With Jamie", "Tell Jamie whether you’d most enjoy massage and a mask or a facial with a cleansing handpiece. Compare the steps before picking a time.", "health-and-beauty-news/hydrafacial-vs-amor-facial/"],
+    ["Laser Hair Removal by Area", "Point out exactly where you want coverage to start and stop. Jamie can help you match those boundaries to the areas on the menu.", "med-spa-services/laser-hair-removal/"],
+    ["Fading Ink for a Cover-Up", "Bring your tattoo artist’s proposed design. Jamie can see which lines matter most for the new piece and discuss the difference between partial fading and removal.", "med-spa-services/tattoo-removal/"],
+    ["Booking Jamie Before an Event", "Share the dates of your photos, wedding or trip when requesting Jamie. Ask how much time to set aside before committing to a service.", "book/?service=jamie"],
+    ["Does My Laser Plan Fit?", "Compare the areas in each membership with your priorities. Ask Jamie how visits could fit around your travel dates before you choose a plan.", "memberships/laser-hair-removal/"]
+  ],
+  "about/team/janessa-charne-johnson": [
+    ["BBL Consultations With Janessa", "Point out where you see changes in color and tell Janessa when you first noticed them. Bring your questions about light-based treatments.", "med-spa-services/laser-light-treatments/bbl/"],
+    ["A Closer Look at MOXI", "If makeup catches in the same place every morning, show Janessa where. Ask what she would examine before discussing MOXI.", "med-spa-services/laser-light-treatments/moxi/"],
+    ["HydraFacial With Janessa", "Compare the time each level takes and the steps it includes. Let Janessa know whether you’re interested in a booster or LED.", "med-spa-services/skincare-aesthetic-treatments/hydrafacial/"],
+    ["Book a Skin Care Conversation", "Bring your morning and evening products to your appointment with Janessa. Ask which items make sense to keep between visits.", "book/?service=janessa"],
+    ["BBL, MOXI or Both?", "Start with one concern, then ask how the visit, cost and recovery could change if a second treatment is part of the plan.", "health-and-beauty-news/bbl-vs-moxi/"]
+  ],
+  "about/team/krystal-barton": [
+    ["Bridal Skin Care With Krystal", "Krystal’s background in bridal makeup helps her understand what you see at a trial. Bring your wedding, portrait and makeup dates to the appointment.", "book/?service=krystal"],
+    ["A Dermaplaning Consultation", "Show Krystal where fine hair or makeup texture stands out in photos. Ask how dermaplaning fits into the appointment you already have in mind.", "med-spa-services/skincare-aesthetic-treatments/dermaplaning/"],
+    ["HydraFacial Appointment Lengths", "Have 30, 45 or 60 minutes? Compare what each HydraFacial includes before you set aside time with Krystal.", "med-spa-services/skincare-aesthetic-treatments/hydrafacial/"],
+    ["A Custom Mask and Massage", "Tell Krystal what makes a facial relaxing for you, from the pressure of the massage to how much time you’d like for questions.", "med-spa-services/skincare-aesthetic-treatments/amor-facial/"],
+    ["Which Facial Fits My Plans?", "Compare the familiar steps you enjoy with any extras you’re considering. Ask Krystal which changes can wait until after your event.", "health-and-beauty-news/hydrafacial-vs-amor-facial/"]
+  ],
+  "about/team/mary-love": [
+    ["Mary’s St. George Roots", "Mary opened Serenity Spa in her hometown before training in lasers in 2009. See how her family’s work grew into Amor and Ink Lovers.", "about/"],
+    ["Laser Consultations With Mary", "Choose the spot or area you most want to discuss. Mary can explain how the questions she asks about color differ from those about texture.", "med-spa-services/laser-light-treatments/"],
+    ["A New Plan for Old Brows", "Bring a photo of your original brows and a recent one. Tell Mary which parts of the outline you’d like to preserve before discussing removal.", "med-spa-services/tattoo-removal/"],
+    ["Learning From a Laser Educator", "Tell Mary which devices you’ve trained on and the cases you’d like to review. Ask what supervised practice is available for your goals.", "training/laser-and-skin-training/"],
+    ["How Do I Request Mary?", "Look for Mary Love in the calendar or call to ask about her next consultation. Mention whether you’re interested in skin care, lasers or tattoo removal.", "book/?service=mary"]
+  ],
+  "account": [
+    ["Amor Appointment Sign-In", "Choose the booking portal to check your visit date, provider and time. Use the contact information you gave when you made the reservation.", "book/"],
+    ["Find Your RepeatMD Rewards", "Sign in to the rewards app with the phone number linked to your purchases. A new account may leave you looking at an empty balance.", "skin-care/skin-care-app/"],
+    ["Checking Your Membership", "Find your plan name on the enrollment receipt. Compare its benefits with the treatment or product you intend to purchase.", "memberships/"],
+    ["Tracking an Amor Gift Card", "Check the recipient’s details on the gift receipt. Keep the order reference handy if you need help with delivery.", "gift-cards/"],
+    ["Changed Your Phone Number?", "Call the front desk before creating another profile. Keep passwords and one-time sign-in codes private while the team helps you find the right account.", "contact/"]
+  ],
+  "areas-we-serve": [
+    ["Directions to Downtown Amor", "All routes lead to our St. George office at 126 E City Center St. Use the downtown guide to plan your arrival and find the entrance.", "areas-we-serve/downtown-st-george-utah/"],
+    ["Driving From Santa Clara", "Check your route from Santa Clara for the hour you plan to travel. Allow a little extra time to park before a first visit.", "areas-we-serve/santa-clara-utah/"],
+    ["Visiting From Ivins or Kayenta", "Start with the route closest to home. Visitors coming from Kayenta can compare the drive from the art village with their plans in St. George.", "areas-we-serve/ivins-utah/"],
+    ["From Washington City to Amor", "Use the Washington City guide if you’re traveling from Green Springs or Coral Canyon. Confirm the length of the visit before planning the return trip.", "areas-we-serve/washington-city-utah/"],
+    ["How Often Will I Drive In?", "Coming from Hurricane for a series? Ask which visits need a full appointment and how the team schedules a follow-up before you reserve dates.", "areas-we-serve/hurricane-utah/"]
+  ],
+  "book": [
+    ["Find a St. George Appointment", "Start with what you want to discuss, then compare appointment types. You can review the treatment guides before choosing a time.", "med-spa-services/"],
+    ["Free Skin Care Consultation", "If your main question is what to keep in your routine, start with a skin consultation. Have the labels of your everyday products ready.", "skin-care/skin-care-programs/skin-care-consultation/"],
+    ["Request a Specific Provider", "Match the name on a friend’s recommendation to a provider profile. Check the services they offer before looking for an opening.", "about/team/"],
+    ["Ink Lovers Appointments", "Use the studio’s booking details for permanent makeup. Mention any previous pigment so the artist can advise which appointment to request.", "about/team/pmu-aesthetics-team/"],
+    ["Is My Appointment Confirmed?", "Look for a confirmation showing the date, time and provider. A rewards purchase has its own receipt and still needs a scheduled visit.", "account/"]
+  ],
+  "contact": [
+    ["Call Amor Reception", "Reach us at 435-218-6340 for scheduling help. If you’d like to see a particular provider, have their name and a couple of dates ready.", "about/team/"],
+    ["Downtown St. George Directions", "Find Amor at 126 E City Center St in St. George, Utah. Choose your starting area for directions to the same downtown office.", "areas-we-serve/"],
+    ["Reception Hours and Pickup", "Our front desk is usually open weekdays from 10 a.m. to 5 p.m. Mountain Time. Call before a holiday pickup to confirm hours and the product size you need.", "shop/"],
+    ["Contacting Ink Lovers", "For brows, lips, eyeliner or piercings, call the studio at 435-250-3151. Use the location on your studio confirmation.", "about/team/pmu-aesthetics-team/"],
+    ["What Should I Ask When I Call?", "Tell us the concern you’d like to discuss and whether you’re new to Amor. We can help you choose between a consultation and a treatment visit.", "book/"]
+  ],
+  "events": [
+    ["Downtown St. George on Foot", "Have half an hour before your next stop? Pick two Art Around the Corner sculptures near City Center Street and walk between them.", "areas-we-serve/downtown-st-george-utah/"],
+    ["Saturday Plans With Kids", "Check the Downtown Farmers Market schedule against the museum’s Open Studio dates. When they coincide, you can walk downtown in the morning and make art after lunch.", "areas-we-serve/st-george-utah/"],
+    ["Live Music and Trivia Nights", "Start with the show time or trivia schedule, then plan dinner around it. Our local directory links to the venues so you can confirm the night’s lineup.", "our-friends/"],
+    ["Seasonal Events at Amor", "See what the team has announced for the studio. Check whether your pick needs an appointment, an advance purchase or a place on a guest list.", "health-and-beauty-news/social/"],
+    ["Can I Visit Amor on a Weekend?", "Our reception desk is closed on Saturdays and Sundays. Check weekday hours separately when you plan a weekend in Southern Utah.", "contact/"]
+  ],
+  "events/cashmere-veil-facial": [
+    ["A 50-Minute Winter Facial", "The December 2026 Cashmere Veil visit pairs warm towels and a seasonal mask with the Amor Ritual massage. Ask reception about any remaining seasonal dates.", "contact/"],
+    ["Cashmere Veil or Amor Facial?", "If the massage is your favorite part, compare the seasonal appointment with our year-round facial. Ask which mask choices are available for your visit.", "med-spa-services/skincare-aesthetic-treatments/amor-facial/"],
+    ["Tell Your Aesthetician", "Prefer lighter pressure or quiet during your massage? Mention that at the start along with any sensitivities you’d like to discuss.", "about/team/jamie-tyler/"],
+    ["Giving a Seasonal Facial", "If you’re unsure of the recipient’s holiday schedule, consider a gift amount they can use toward a facial when they’re free.", "health-and-beauty-news/winter-facial-gift-guide/"],
+    ["Is a Winter Special Available?", "Look for the start and end dates of the offer. Confirm whether those dates apply to the purchase or the appointment before choosing a day.", "special-offers/"]
+  ],
+  "gift-cards": [
+    ["A St. George Spa Gift", "Picture what they’d enjoy most, whether it’s a quiet facial or their usual skin care refill. Use the current price to decide how much to give.", "health-and-beauty-news/winter-facial-gift-guide/"],
+    ["Sending a Digital Gift Card", "Check the recipient’s contact information before paying and keep the receipt. If delivery goes astray, use the order reference to ask for help.", "account/"],
+    ["Gift a Facial at Amor", "A Signature HydraFacial takes 30 minutes. For someone who loves a hands-on massage and a custom mask, compare the Amor Facial instead.", "health-and-beauty-news/hydrafacial-vs-amor-facial/"],
+    ["A Gift for a Skin Care Regular", "Check the brand and bottle size of their favorite product. Call the spa to confirm stock and whether the gift card covers that purchase.", "shop/"],
+    ["How Does Bonus Cash Work?", "When a bonus offer runs, check how to claim the separate card. Its redemption terms can differ from those on the gift you bought.", "special-offers/"]
+  ],
+  "health-and-beauty-news": [
+    ["Facial Guides From St. George", "Compare a facial with massage to one with a cleansing handpiece. See exactly what you get in an extra 15 minutes.", "health-and-beauty-news/hydrafacial-vs-amor-facial/"],
+    ["Light or Laser for Your Skin?", "Take one concern, such as a patch of uneven color or rough texture, and see what changes the conversation about BBL and MOXI.", "health-and-beauty-news/bbl-vs-moxi/"],
+    ["A Skin Care Shelf Check", "Lay out what you used last week. Our routine guide helps you spot products you rarely reach for before buying another bottle.", "health-and-beauty-news/skin-care-routine-review/"],
+    ["Beauty Gifts for Winter", "Choose a facial for someone who loves a quiet hour or a quick visit between errands. The gift guide includes ideas for the note you send.", "health-and-beauty-news/winter-facial-gift-guide/"],
+    ["What Do Patients Ask First?", "Read about choosing an injector, seeing a treatment in advance and deciding what to do with old brow pigment. Each story starts with a different concern.", "about/featured-customers/"]
+  ],
+  "health-and-beauty-news/bbl-vs-moxi": [
+    ["BBL and Changes in Color", "Show your provider where you see red or brown areas in daylight. Ask how they would assess the color before recommending a light treatment.", "med-spa-services/laser-light-treatments/bbl/"],
+    ["MOXI and Uneven Texture", "Point out where rough texture shows up under makeup. Review what a MOXI appointment involves and what you might notice afterward.", "med-spa-services/laser-light-treatments/moxi/"],
+    ["Considering BBL and MOXI Together", "Bring your priorities to Janessa. Ask what each device would add and whether a single treatment or separate visits make sense for you.", "about/team/janessa-charne-johnson/"],
+    ["Comparing Laser Treatment Costs", "Request an estimate for the same areas with each option. Check whether the quote covers the face alone or also includes the neck and chest.", "payment-plans/"],
+    ["How Do I Plan for Downtime?", "Bring dates for travel, photos and outdoor activities to your consultation. Ask what a typical recovery day might look like for each option.", "book/?service=laser"]
+  ],
+  "health-and-beauty-news/hydrafacial-vs-amor-facial": [
+    ["A Facial With Massage", "If you look forward to a custom mask and time to unwind, explore the Amor Facial. Ask how your aesthetician can adjust the appointment for you.", "med-spa-services/skincare-aesthetic-treatments/amor-facial/"],
+    ["What Each HydraFacial Adds", "Signature takes 30 minutes, Deluxe takes 45 and Platinum takes 60. Compare the booster, LED and lymphatic drainage options before choosing.", "med-spa-services/skincare-aesthetic-treatments/hydrafacial/"],
+    ["Comparing Facial Prices", "Ask for the price of your chosen facial with each extra listed separately. Confirm the time added to your appointment as well as the cost.", "contact/"],
+    ["Facial Advice From Jamie", "Tell Jamie whether your priority is relaxation, extractions or a conversation about home care. Mention any upcoming photos or events.", "about/team/jamie-tyler/"],
+    ["Which Facial Makes a Better Gift?", "If you don’t know how they feel about extractions or massage, give an amount and let them choose the appointment.", "health-and-beauty-news/winter-facial-gift-guide/"]
+  ],
+  "health-and-beauty-news/skin-care-routine-review": [
+    ["Face Care Routine Basics", "Group the products you actually finish together. Set the half-used bottles aside and note what made you stop reaching for them.", "skin-care/skin-care-products/"],
+    ["Your Morning Skin Care Order", "Write down the order you used this morning, including makeup. Show your aesthetician where a product pills or adds more time than you have.", "skin-care/skin-care-programs/skin-care-consultation/"],
+    ["Evening Products to Review", "Take a photo of last night’s lineup. Add a note beside any product you use only occasionally so your provider sees the full week.", "skin-care/skin-care-programs/custom-skin-care-programs/"],
+    ["A Refill List That Fits", "Check how much remains in each bottle and what a replacement costs. Pick the one item you’d miss most if it ran out tomorrow.", "shop/"],
+    ["Do I Need a New Routine?", "You can begin with the products you already own. Ask which steps serve the same purpose and whether the next purchase can wait.", "book/?service=skinconsult"]
+  ],
+  "health-and-beauty-news/social": [
+    ["Amor on Instagram", "Save the clip that caught your attention. If you’re curious about a tool or a step in the video, bring the post to your appointment.", "med-spa-services/"],
+    ["Following Ink Lovers Artists", "When a brow photo catches your eye, look for the artist’s name and whether the work has healed. Ask to see a comparable starting shape.", "about/team/pmu-aesthetics-team/"],
+    ["Amor Facebook Announcements", "Check the date on a shared announcement before making plans. Look up the host, venue and time on the local calendar.", "events/"],
+    ["Who’s in the Treatment Video?", "Match a name in the caption with the provider’s profile. You can check what they offer and request them for a visit.", "about/team/"],
+    ["Is a Posted Offer Still Valid?", "An older post can turn up in your feed long after the sale ends. Check the offer dates and redemption terms before you buy.", "special-offers/"]
+  ],
+  "health-and-beauty-news/winter-facial-gift-guide": [
+    ["Give a Quiet Hour", "For someone who enjoys a hands-on treatment, put a custom mask and massage on their wish list. Confirm the full facial price before ordering.", "med-spa-services/skincare-aesthetic-treatments/amor-facial/"],
+    ["A Facial for a Busy Week", "If their calendar fills quickly, consider the 30-minute Signature HydraFacial. Leave the date open so they can find a time that fits.", "med-spa-services/skincare-aesthetic-treatments/hydrafacial/"],
+    ["Skin Care Gifts for Winter", "A refill can feel especially thoughtful when you know exactly what they use. Check the label and size against the products available at Amor.", "shop/"],
+    ["A Note for the Gift Card", "Try a personal invitation. “Pick a facial you’d love and I’ll take you to lunch downtown afterward.”", "gift-cards/"],
+    ["Can I Keep the Date a Surprise?", "Before reserving an appointment for someone else, ask how confirmations are delivered. A digital gift lets them pick the day themselves.", "contact/"]
+  ],
+  "memberships": [
+    ["Essentials, Glow or VIP?", "Start with a visit you regularly book. Compare the monthly payment and the discount on that visit before counting any extra benefits.", "payment-plans/"],
+    ["Skin Care Member Savings", "Make a list of the products you refill most often. Ask which sizes qualify for your plan and how often you typically buy them.", "skin-care/skin-care-products/"],
+    ["VIP and the Annual Cleanser", "If you’re comparing Glow with VIP, ask which cleanser is included each year and how to redeem it. Check the benefit against what you use at home.", "contact/"],
+    ["Laser Hair Removal Plans", "Hair removal has its own memberships. Compare single-area, Brazilian and underarm, and full-body coverage over the same six months.", "memberships/laser-hair-removal/"],
+    ["Can I Combine Discounts?", "Member discounts don’t stack with event pricing. Ask the team to show the eligible member price and the event price for the same purchase.", "special-offers/"]
+  ],
+  "memberships/laser-hair-removal": [
+    ["Laser Coverage by Area", "Cabo covers one area, Bora Bora pairs Brazilian and underarms, and Maldives includes full body and face. Confirm the boundaries of each area before signing up.", "med-spa-services/laser-hair-removal/"],
+    ["Compare Six Months of Payments", "Write down the total of six monthly payments for each plan. Add any areas you’d need to purchase separately and compare those totals.", "payment-plans/"],
+    ["Planning Laser Appointments", "Bring your calendar to Jamie. Ask how often each area would be scheduled and what happens to your plan if you need to move a visit.", "about/team/jamie-tyler/"],
+    ["Membership or Laser Package?", "Ask for two quotes covering the same treatment areas. Compare the number of visits included, minimum commitment and terms for unused sessions.", "contact/"],
+    ["Is Every Visit a Month Apart?", "Your billing date and treatment schedule are separate. Discuss the spacing for the areas you want treated before you choose a membership.", "book/?service=hair"]
+  ],
+  "our-friends": [
+    ["St. George Gift Stops", "Compare a Minky Couture throw with a pair of Groupie Love guitar pick earrings. If you’re pairing either with a facial, leave the appointment date open.", "health-and-beauty-news/winter-facial-gift-guide/"],
+    ["A Visit to Ink Lovers", "Planning a brow consultation on Bluff Street? Look at healed examples from the artists and confirm which studio address to use before you drive.", "about/team/pmu-aesthetics-team/"],
+    ["Live Music Near Downtown", "Look up Saints & Sinners for a show or Station II for a night with friends. Check the venue’s latest schedule before you settle on a date.", "events/"],
+    ["Exploring Southern Utah Homes", "Before touring with Be At Home Utah or Jerry Love, pick two neighborhoods and compare the drive to places you visit most often.", "areas-we-serve/"],
+    ["Which Stops Are Near Amor?", "Use our downtown guide to find City Center Street first. Check each business address before deciding which stops to walk and which to drive.", "areas-we-serve/downtown-st-george-utah/"]
+  ],
+  "payment-plans": [
+    ["Med Spa Treatment Estimates", "Ask for the price of one visit and the estimated total for a series. List optional extras and home products separately so you can see what changes the quote.", "med-spa-services/"],
+    ["Cherry Payment Questions", "Before you apply, ask reception whether the service you want is eligible. Check the amount due today and the total of all payments in your own offer.", "contact/"],
+    ["Using CareCredit at Amor", "Bring the amount of your treatment estimate when checking payment options. Ask which charges can go on the account and where to confirm the terms.", "book/"],
+    ["Memberships and Treatment Costs", "Compare what you’d pay for a regular visit as a member with the same appointment at full price. Include the monthly membership payment in your budget.", "memberships/"],
+    ["Can I Use a Gift Card?", "Have your card and treatment name handy when you call. Ask how the spa applies your balance and which options cover the remainder.", "gift-cards/"]
+  ],
+  "special-offers": [
+    ["St. George Skin Care Specials", "Check the size and name of the product you want to replenish. Confirm which brands qualify and whether your usual bottle is available for pickup.", "skin-care/skin-care-products/"],
+    ["Seasonal Facial Appointments", "Cashmere Veil was designed for December 2026. Check the seasonal details and ask which facial is available for the date you have in mind.", "events/cashmere-veil-facial/"],
+    ["Gift Card Bonus Terms", "Keep the purchase receipt when an offer includes a bonus. Ask how to claim the separate card and which purchases it covers.", "gift-cards/"],
+    ["Offers in the Amor Rewards App", "Sign in with the phone number connected to your rewards. Check the details of the purchase in the app and reserve your appointment separately.", "skin-care/skin-care-app/"],
+    ["Member Price or Event Offer?", "Essentials, Glow and VIP discounts can’t be added to event pricing. Compare both prices on the same item before choosing which benefit to use.", "memberships/"]
+  ]
+}

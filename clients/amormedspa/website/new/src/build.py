@@ -49,10 +49,11 @@ def checklinks(doc,page):
   require(code not in shots and txt(slot) and slot['id']=='shot-'+code,page,'Empty or duplicate shot slot',code)
   parent=slot.find_parent(class_='mega')
   kind='Video' if 'video-gap' in slot['class'] else 'Photo'
-  pos='Menu' if parent else 'Hero' if slot.find_parent(class_='intro') else 'FAQ' if slot.find_parent(class_='qa-context') else 'Review' if slot.find_parent(class_='voice-tile') else 'Card' if slot.find_parent('figure') else 'Section'
+  pos='Menu' if parent else 'Hero' if slot.find_parent(class_=['intro','slide']) else 'FAQ' if slot.find_parent(class_='qa-context') else 'Review' if slot.find_parent(class_='voice-tile') else 'Card' if slot.find_parent('figure') else 'Section'
   path='?menu='+parent['id'][5:] if parent else page.removesuffix('index.html')
   title=parent['aria-label']+' menu' if parent else txt(doc.h1)
   link='https://createlocalmarketing.github.io/dev/clients/amormedspa/website/new/'+path+'#'+slot['id']
+  if slot.find_parent(class_='slide'):link=link.replace('#','?media='+code+'#')
   shots[code]=[code,kind,title,pos,txt(slot),link]
  for el in doc.select('a[href]'):
   href=el['href'];u=urlsplit(href)
@@ -70,11 +71,15 @@ checklinks(nav,'menu')
 for f in sorted(D.rglob('index.html')):
  page=f.relative_to(D).as_posix()
  s=soup(f.read_text())
+ if s.find("meta", attrs={"http-equiv":"refresh"}):
+  dest=s.select_one("link[rel=canonical]")["href"].split("/website/new/")[-1]
+  require((D/dest/"index.html").is_file() and dest!=page.removesuffix("index.html") and (f.parent/s.a['href']).resolve()==(D/dest).resolve(),page,'Invalid legacy redirect')
+  continue
  ids=[e['id'] for e in s.select('[id]')]
  manifest[page]=set(ids)
  require(len(ids)==len(set(ids)),page,'Repeated IDs',[k for k,v in collections.Counter(ids).items() if v>1])
  require(len(s.select('.brand'))==1,page,'Only one logo allowed')
- require(len(s.select('footer .ft-logo'))==1 and len(s.select('footer [data-ams-day]'))==7 and len(s.select('footer .link-columns strong svg'))==17,page,'Footer brand, icons, or schedule')
+ require(len(s.select('footer .ft-logo'))==1 and len(s.select('footer [data-ams-day]'))==7 and len(s.select('footer .link-columns strong svg'))==20,page,'Footer brand, icons, or schedule')
  require(len(s.select('h1'))==1,page,'Expected one H1')
  require(len(s.select('.profile .portrait img'))==6,page,'Missing carousel photo')
  head=[(i['src'],i['alt']) for i in s.select('.profile img')]

@@ -1,0 +1,485 @@
+{
+  "injectables": [
+    "Injectables & Fillers in St. George",
+    "Cosmetic Injection FAQs",
+    "Injectable Costs & Memberships",
+    "Wrinkle Relaxers vs. Fillers",
+    "Injectable Reviews & Results"
+  ],
+  "injectables/neurotoxins": [
+    "Neurotoxin Injections in St. George",
+    "Choosing a Wrinkle Relaxer",
+    "Comparing Neurotoxin Costs",
+    "Switching Wrinkle Relaxers",
+    "Expression Lines Before & After"
+  ],
+  "injectables/neurotoxins/botox": [
+    "Botox in St. George",
+    "Does Botox Hurt?",
+    "How Much Does Botox Cost?",
+    "Skin Care After Botox",
+    "How Long Does Botox Last?"
+  ],
+  "injectables/neurotoxins/dysport": [
+    "Dysport in St. George",
+    "Dysport Safety & Allergy FAQs",
+    "What Does Dysport Cost?",
+    "Dysport vs. Botox",
+    "Dysport Before & After"
+  ],
+  "injectables/neurotoxins/daxxify": [
+    "Daxxify in St. George",
+    "How Long Does Daxxify Last?",
+    "Daxxify Cost per Visit",
+    "Daxxify vs. Botox",
+    "Daxxify Results Over Time"
+  ],
+  "injectables/neurotoxins/xeomin": [
+    "Xeomin in St. George",
+    "Xeomin Treatment Areas",
+    "What Does Xeomin Cost?",
+    "Xeomin vs. Botox",
+    "Xeomin Before & After"
+  ],
+  "injectables/neurotoxins/forehead-lines": [
+    "Forehead Wrinkle Treatment",
+    "Forehead Lines & Brow Position",
+    "Forehead Injection Costs",
+    "How Much Brow Movement to Keep",
+    "Forehead Lines Before & After"
+  ],
+  "injectables/neurotoxins/frown-lines": [
+    "Frown Lines Between the Brows",
+    "Can Deep Frown Lines Soften?",
+    "Frown Line Treatment Costs",
+    "When Do Your “11s” Show?",
+    "Frown Lines Before & After"
+  ],
+  "injectables/neurotoxins/crows-feet": [
+    "Crow’s Feet Treatment in St. George",
+    "Smile Lines Around the Eyes",
+    "Crow’s Feet Treatment Costs",
+    "Planning Around Your Smile",
+    "Crow’s Feet Before & After"
+  ],
+  "injectables/neurotoxins/lip-flip": [
+    "A Lip Flip in St. George",
+    "Is a Lip Flip Permanent?",
+    "How Much Does a Lip Flip Cost?",
+    "Lip Flip vs. Lip Filler",
+    "Lip Flip Before & After"
+  ],
+  "injectables/neurotoxins/neck-bands": [
+    "Botox for Vertical Neck Bands",
+    "Neck Bands vs. Horizontal Lines",
+    "Neck Band Treatment Costs",
+    "Before a Neck Assessment",
+    "Neck Bands Before & After"
+  ],
+  "injectables/neurotoxins/masseter-botox": [
+    "Masseter Botox and Off-Label Use",
+    "Jaw Shape, Chewing & Grinding",
+    "Jaw Assessment Costs",
+    "Questions for Your Clinician",
+    "Comparing Jawline Photos"
+  ],
+  "injectables/dermal-fillers": [
+    "Types of Dermal Fillers",
+    "How Long Do Dermal Fillers Last?",
+    "Dermal Filler Cost per Syringe",
+    "Before a Filler Appointment",
+    "Dermal Fillers Before & After"
+  ],
+  "injectables/dermal-fillers/juvederm": [
+    "Juvéderm in St. George",
+    "Does Juvéderm Hurt?",
+    "How Much Does Juvéderm Cost?",
+    "Choosing a Juvéderm Formula",
+    "Juvéderm Before & After"
+  ],
+  "injectables/dermal-fillers/restylane": [
+    "Restylane in St. George",
+    "Restylane Kysse vs. Restylane L",
+    "Restylane Kysse Pricing",
+    "Planning a Restylane Visit",
+    "Restylane Before & After"
+  ],
+  "injectables/dermal-fillers/rha": [
+    "RHA Fillers in St. George",
+    "RHA 2 vs. RHA 3",
+    "RHA Filler Pricing by Area",
+    "RHA for Lips and Smile Lines",
+    "RHA Before & After"
+  ],
+  "injectables/dermal-fillers/revanesse": [
+    "Revanesse in St. George",
+    "Revanesse Lips+ vs. Versa",
+    "Revanesse Lips+ Pricing",
+    "Choosing a Lip Shape",
+    "Revanesse Before & After"
+  ],
+  "injectables/dermal-fillers/lip-filler": [
+    "Lip Filler in St. George",
+    "Natural-Looking Lip Filler",
+    "Mini vs. Full Lip Filler Costs",
+    "Planning Your Lip Appointment",
+    "Lip Filler Before & After"
+  ],
+  "injectables/dermal-fillers/cheek-filler": [
+    "Cheek Filler in St. George",
+    "Choosing a Cheek Filler",
+    "How Much Does Cheek Filler Cost?",
+    "Cheek Projection & Contour",
+    "Cheek Filler Before & After"
+  ],
+  "injectables/dermal-fillers/chin-filler": [
+    "Chin Filler in St. George",
+    "Chin Filler vs. an Implant",
+    "How Much Does Chin Filler Cost?",
+    "Questions About Your Profile",
+    "Chin Filler Before & After"
+  ],
+  "injectables/dermal-fillers/jawline-filler": [
+    "Jawline Contouring in St. George",
+    "What Can Jawline Filler Change?",
+    "Jawline Filler Costs",
+    "Jaw Angle or Chin Definition?",
+    "Jawline Filler Before & After"
+  ],
+  "injectables/dermal-fillers/under-eye-filler": [
+    "Under-Eye Filler Assessment",
+    "Tear Troughs & Dark Circles",
+    "Under-Eye Filler Estimates",
+    "Before an Under-Eye Consultation",
+    "Comparing Under-Eye Photos"
+  ],
+  "injectables/dermal-fillers/facial-balancing": [
+    "Facial Balancing in St. George",
+    "How Many Areas Should I Consider?",
+    "Facial Balancing Costs by Visit",
+    "Which Feature Comes First?",
+    "Facial Balancing Before & After"
+  ],
+  "injectables/biostimulators": [
+    "Sculptra vs. Radiesse",
+    "Biostimulator Results & Timing",
+    "Comparing Full Treatment Costs",
+    "Planning a Follow-Up Visit",
+    "Comparing Results Over Time"
+  ],
+  "injectables/biostimulators/sculptra": [
+    "Sculptra in St. George",
+    "How Many Sculptra Visits?",
+    "Sculptra Cost per Vial & Series",
+    "Planning for Sculptra Aftercare",
+    "Sculptra Before & After"
+  ],
+  "injectables/biostimulators/radiesse": [
+    "Radiesse in St. George",
+    "Radiesse vs. Radiesse (+)",
+    "What Does Radiesse Cost?",
+    "Radiesse Consultation Checklist",
+    "Radiesse Before & After"
+  ],
+  "skin-care": [
+    "Skin Care Products",
+    "Skin Care FAQs",
+    "Skin Care Memberships",
+    "Skin Care Tips",
+    "Skin Care Reviews & Results"
+  ],
+  "skin-care/skin-care-app": [
+    "Amor Rewards & Gift Cards",
+    "Rewards App FAQs",
+    "Member Pricing vs. App Offers",
+    "Finding a RepeatMD Purchase",
+    "What to Check in App Reviews"
+  ],
+  "skin-care/skin-care-products": [
+    "Shop Medical-Grade Skin Care",
+    "Buying Authentic Skin Care",
+    "Refill Costs & Member Pricing",
+    "Comparing Labels and Bottle Sizes",
+    "How to Read Product Reviews"
+  ],
+  "skin-care/skin-care-products/zo-brightalive": [
+    "ZO Brightalive Sizes & Options",
+    "Brightalive Formula FAQs",
+    "Brightalive Pricing by Size",
+    "Reviewing Your Brightening Routine",
+    "Comparing Brightalive Results"
+  ],
+  "skin-care/skin-care-products/zo-broad-spectrum-spf-50": [
+    "ZO Broad-Spectrum SPF 50",
+    "How to Compare ZO Sunscreens",
+    "Sunscreen Refill Costs",
+    "Sunscreen Under Makeup",
+    "Comparing Sunscreen Finishes"
+  ],
+  "skin-care/skin-care-products/zo-calming-toner": [
+    "ZO Calming Toner in Your Routine",
+    "Toner Ingredients & Scent",
+    "ZO Calming Toner Pricing",
+    "How Your Skin Feels After Cleansing",
+    "Calming Toner Reviews"
+  ],
+  "skin-care/skin-care-products/zo-vitamin-c": [
+    "ZO 10% Vitamin C Options",
+    "Comparing Vitamin C Formulas",
+    "Vitamin C Serum Pricing",
+    "Vitamin C in Your Morning Routine",
+    "Serum Finish in Daylight"
+  ],
+  "skin-care/skin-care-programs": [
+    "Personalized Skin Care Programs",
+    "Getting Started with a Program",
+    "Program Costs & Memberships",
+    "Planning Routine Check-Ins",
+    "Reading Skin Care Program Reviews"
+  ],
+  "skin-care/skin-care-programs/custom-skin-care-programs": [
+    "Skin Health Revival in St. George",
+    "Custom Skin Care Plan FAQs",
+    "Startup Costs & Refills",
+    "Adjusting Your Daily Routine",
+    "Skin Health Revival Progress"
+  ],
+  "skin-care/skin-care-programs/skin-care-consultation": [
+    "Personal Skin Care Consultation",
+    "What Happens at a Skin Analysis?",
+    "Consultation & Product Costs",
+    "What to Bring to a Skin Review",
+    "Skin Consultation Reviews"
+  ],
+  "skin-care/skin-care-programs/skin-care-packages": [
+    "Compare Skin Care Packages",
+    "Sharing or Changing a Package",
+    "Package vs. Member Pricing",
+    "Scheduling a Treatment Series",
+    "Reading Package Reviews"
+  ],
+  "skin-care/skin-care-treatments": [
+    "Choosing a Skin Treatment",
+    "Skin Treatment FAQs",
+    "Treatment Fees & Optional Extras",
+    "Planning Your Next Facial",
+    "Comparing Skin Treatment Results"
+  ],
+  "shop": [
+    "Shop Amor Skin Care & Gifts",
+    "Choosing a Skin Care Gift",
+    "Store Offers & Member Savings",
+    "Ordering a Refill or Gift",
+    "Skin Care Shopping Reviews"
+  ],
+  "med-spa-services": [
+    "Med Spa Treatments in St. George",
+    "Which Appointment Should I Book?",
+    "Treatment Costs & Memberships",
+    "Choosing Your Aesthetician",
+    "Med Spa Reviews & Results"
+  ],
+  "med-spa-services/laser-hair-removal": [
+    "Laser Hair Removal in St. George",
+    "Hair Removal Areas & Packages",
+    "Laser Hair Removal Memberships",
+    "Laser Hair Removal Aftercare",
+    "Hair Removal Before & After"
+  ],
+  "med-spa-services/laser-light-treatments": [
+    "BBL Photofacial vs. MOXI Laser",
+    "Light Treatments & Skin Tone",
+    "BBL and MOXI Pricing",
+    "Laser Visits and Time Outdoors",
+    "Comparing BBL and MOXI Results"
+  ],
+  "med-spa-services/laser-light-treatments/bbl": [
+    "BBL Photofacial Areas",
+    "How Many BBL Visits?",
+    "BBL Photofacial Cost by Area",
+    "BBL for Sun Spots",
+    "BBL Before & After"
+  ],
+  "med-spa-services/laser-light-treatments/moxi": [
+    "MOXI Laser in St. George",
+    "When Can I Return to Work?",
+    "MOXI Laser Cost by Area",
+    "Planning for MOXI Downtime",
+    "MOXI Before & After"
+  ],
+  "med-spa-services/skincare-aesthetic-treatments": [
+    "Facials in St. George",
+    "How Often Should I Get a Facial?",
+    "Facial Prices & Add-Ons",
+    "Planning Your Facial Appointment",
+    "Facial Reviews & Experiences"
+  ],
+  "med-spa-services/skincare-aesthetic-treatments/amor-facial": [
+    "The Custom Amor Facial",
+    "Amor Facial FAQs",
+    "Amor Facial Member Pricing",
+    "Choosing Your Massage Pressure",
+    "Amor Facial Reviews"
+  ],
+  "med-spa-services/skincare-aesthetic-treatments/chemical-peels": [
+    "Types of Chemical Peels",
+    "Choosing a Peel for Your Skin",
+    "Chemical Peel Cost & Home Care",
+    "Planning for Peel Recovery",
+    "Chemical Peels Before & After"
+  ],
+  "med-spa-services/skincare-aesthetic-treatments/dermaplaning": [
+    "Dermaplane Facial or Add-On?",
+    "Dermaplaning Sensitive Skin",
+    "Comparing Dermaplaning Costs",
+    "Planning Around Your Hairline",
+    "Dermaplaning Before & After"
+  ],
+  "med-spa-services/skincare-aesthetic-treatments/hydrafacial": [
+    "Compare HydraFacial Levels",
+    "HydraFacial Booster FAQs",
+    "How Much Does a HydraFacial Cost?",
+    "Extractions & Booster Choices",
+    "HydraFacial Reviews & Results"
+  ],
+  "med-spa-services/skincare-aesthetic-treatments/microneedling": [
+    "SkinPen for Acne Scars",
+    "How Many Microneedling Visits?",
+    "Microneedling Cost & Add-Ons",
+    "Skin Care After Microneedling",
+    "Microneedling Before & After"
+  ],
+  "med-spa-services/tattoo-removal": [
+    "Pico Laser Tattoo Removal",
+    "Tattoo Removal & Scarring FAQs",
+    "How Much Does Tattoo Removal Cost?",
+    "Planning a Cover-Up or Brow Fade",
+    "Tattoo Removal Before & After"
+  ],
+  "permanent-makeup": [
+    "Permanent Makeup in St. George",
+    "Permanent Makeup FAQs",
+    "Permanent Makeup Pricing",
+    "Choosing Your Artist and Design",
+    "Healed Permanent Makeup"
+  ],
+  "permanent-makeup/eyebrows": [
+    "Compare Eyebrow Tattoo Styles",
+    "Brow Shading & Symmetry",
+    "Eyebrow Tattoo Costs",
+    "Choosing a Brow Shape",
+    "Eyebrow Tattoos Before & After"
+  ],
+  "permanent-makeup/eyebrows/microblading": [
+    "Microblading in St. George",
+    "Microblading Touch-Ups",
+    "How Much Does Microblading Cost?",
+    "Mapping Your Natural Brow Hairs",
+    "Microblading Before & After"
+  ],
+  "permanent-makeup/eyebrows/nano-brows": [
+    "Nano Brows in St. George",
+    "Nano Brow Design FAQs",
+    "Nano Brow Costs & Refreshes",
+    "Choosing an Arch and Tail",
+    "Nano Brows Before & After"
+  ],
+  "permanent-makeup/eyebrows/powder-brows": [
+    "Powder or Ombré Brows?",
+    "Choosing a Powder Brow Shade",
+    "Powder Brow Pricing",
+    "Comparing Brow Shading Styles",
+    "Powder Brows Before & After"
+  ],
+  "permanent-makeup/eyeliner": [
+    "Lash Enhancement vs. Winged Liner",
+    "Permanent Eyeliner FAQs",
+    "Permanent Eyeliner Cost",
+    "Planning Eyeliner with Glasses",
+    "Healed Eyeliner Before & After"
+  ],
+  "permanent-makeup/lips": [
+    "Permanent Lip Color Options",
+    "Refreshing an Older Lip Outline",
+    "Lip Tattoo Pricing",
+    "Choosing a Lip Liner Shade",
+    "Healed Lip Tattoo Results"
+  ],
+  "permanent-makeup/lips/lip-blushing": [
+    "Lip Blushing in St. George",
+    "Lip Blush Color FAQs",
+    "How Much Does Lip Blushing Cost?",
+    "Choosing a Lip Blush Shade",
+    "Lip Blushing Before & After"
+  ],
+  "permanent-makeup/paramedical-tattooing": [
+    "Private Paramedical Tattooing",
+    "Support at Your Consultation",
+    "Paramedical Tattoo Costs",
+    "Privacy Before Your Visit",
+    "Viewing Healed Work Privately"
+  ],
+  "permanent-makeup/paramedical-tattooing/3d-areola-restoration": [
+    "3D Areola Tattoo Design",
+    "Areola Restoration FAQs",
+    "Areola Tattoo Pricing",
+    "Preparing for a Private Visit",
+    "Reviewing Healed Areola Tattoos"
+  ],
+  "permanent-makeup/paramedical-tattooing/scar-camouflage": [
+    "Scar Camouflage Color Matching",
+    "Scar Camouflage FAQs",
+    "Scar Camouflage Cost by Area",
+    "Planning a Scar Assessment",
+    "Healed Scar Camouflage"
+  ],
+  "piercings": [
+    "Piercings in St. George",
+    "Choosing Your First Placement",
+    "Piercing Fees & Starter Jewelry",
+    "Planning a Jewelry Fitting",
+    "Piercing Reviews & Photos"
+  ],
+  "piercings/ear-piercings": [
+    "Ear Piercings in St. George",
+    "Ear Piercing Placement FAQs",
+    "Lobe and Cartilage Pricing",
+    "Styling an Ear Piercing",
+    "Ear Piercing Layouts"
+  ],
+  "piercings/facial-piercings": [
+    "Nostril Piercings in St. George",
+    "Nose Piercing FAQs",
+    "Nose Piercing Cost with Jewelry",
+    "Nose Studs and Glasses",
+    "Comparing Nose Piercing Photos"
+  ],
+  "piercings/body-piercings": [
+    "Body Piercing Availability",
+    "Replacement Jewelry Questions",
+    "Piercing & Jewelry Estimates",
+    "How to Request a Fitting",
+    "Checking Placement Examples"
+  ],
+  "training": [
+    "Aesthetics Training Options",
+    "Course Schedules & Team Training",
+    "Tuition, Supplies & Coaching",
+    "Evaluating a Training Course",
+    "How to Compare Student Work"
+  ],
+  "training/laser-and-skin-training": [
+    "Laser Training with Mary Love",
+    "Device Training FAQs",
+    "Laser Course Costs",
+    "Preparing for Device Training",
+    "Reviewing Laser Training Feedback"
+  ],
+  "training/permanent-makeup-training": [
+    "Ink Lovers Academy Courses",
+    "Shadow Day or Practical Course?",
+    "PMU Course Tuition & Kits",
+    "Models and Machine Requirements",
+    "PMU Student Portfolios"
+  ]
+}

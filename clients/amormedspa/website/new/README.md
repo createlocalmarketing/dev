@@ -1,6 +1,6 @@
 # Amor Med Spa development preview
 
-The HTML files in this directory are the source for the 100 preview routes. Use directory URLs. The shared menu is defined once in app.js, the page index in catalog.js and the styles in style.css. The original PSV files and prior route research remain historical inputs. Running the old generator would remove later work. Its source remains in Git history.
+The HTML files in this directory are the source for the 120 preview pages and six legacy redirects. Use directory URLs. The shared menu is defined once in app.js, the page index in catalog.js and the styles in style.css. The original PSV files and prior route research remain historical inputs. Running the old generator would remove later work. Its source remains in Git history.
 
 ## Check changes
 
@@ -36,3 +36,19 @@ Assign a featured slide using data-feature-month in YYYY-MM format. The America/
 ## Visual inventory
 
 After either menu or page changes, run `python3 src/build.py` and `python3 src/inventory.py`. The second script generates src/media-index.json and src/media-index.csv from published page and menu markup. Review photo-list.html over HTTP. Use the filters, links, thumbnails, video player or CSV export. Shared UI assets count once per placement in the register. Per-page decorative repeats of that UI are excluded.
+
+## Interior pages and evidence
+
+The top-level Injectables menu includes a hub, three treatment families, ten brand pages and twelve treatment areas. Six former paths retain their queries and fragments through a client-side redirect. For the production migration, use server redirects from src/redirects.csv. Use the approved production domain for canonicals and metadata.
+
+Review all 117 interior carousels at banner-review.html. The homepage retains its own banner and the two legal documents stay free of promotions. The order in the review is editorial. Scheduled offers move to the front in their campaign month. When a dated offer ends it leaves normal rotation. Page dates follow America/Denver.
+
+The checked-in HTML is authoritative. The one-time src/interiors.py migration used a separate snapshot of 0a8dab2b. Never run it over newer content. The JSON files record inputs to that migration. Use src/page-intent.csv for the unique primary phrases and supporting searches. The five phrases describe the page as a whole. The banners answer visitor questions, so their order can differ from the query list. The product collection owns the shopping intent linked from Skin Care.
+
+The September 28 Washington County export and skin care pilot informed editorial selections. Search volume and rank are separate measurements. No device-specific St. George rank or current top-five order has been established. The older gates.csv, search.json and PSV files are historical records. Current page-level observations are in src/preview-audit.csv. Clinical approval, current prices and inventory, rights, live result captures and launch checks remain open.
+
+After editing, use the original checks above plus these steps.
+
+1. Run `python3 src/inventory.py` and `python3 src/check-topics.py` after a successful build. The latter checks query ownership, linked sections, canonical routes and page structure, then updates the review and audit files.
+2. Run `python3 src/check-inside.py` across six widths and `python3 src/check-redirects.py` to verify query and fragment handling over HTTP. Test forms with synthetic data only.
+3. Review banner-review.html, photo-list.html and representative pages on both screen sizes. Verify the deployed static files against the tested revision.
