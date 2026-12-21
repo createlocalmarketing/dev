@@ -72,7 +72,7 @@ if($('#choice')&&Object.hasOwn(catalog,key)){
 }
 all('[data-filter]').forEach(b=>b.onclick=()=>{
  all('[data-filter]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)))
- all('.card').forEach(a=>a.hidden=b.dataset.filter!=='all'&&!b.dataset.filter.split(' ').some(k=>a.getAttribute('href')===catalog[k][0]))
+ all('.card').forEach(a=>a.closest('.boxed').hidden=b.dataset.filter!=='all'&&!b.dataset.filter.split(' ').some(k=>a.getAttribute('href')===catalog[k][0]))
 })
 
 const fbButton=$('[data-feed=fb]')
@@ -87,26 +87,17 @@ all('[data-feed]').forEach(button=>button.onclick=()=>{
  button.remove()
 })
 if($('#journal')){
- const journal=$('#journal')
- const refresh=async()=>{
-  try{
-   const response=await fetch('https://amormedspa.com/wp-json/wp/v2/posts?per_page=6&_fields=date,link,title',{credentials:'omit',referrerPolicy:'no-referrer'})
-   const data=await response.json(),links=[]
-   for(const item of data){
-    const url=new URL(item.link)
-    if(url.origin!=='https://amormedspa.com'||!item.title?.rendered)continue
-    const title=new DOMParser().parseFromString(item.title.rendered,'text/html').body.textContent
-    if(/special|promotion|sale/i.test(title))continue
-    const a=document.createElement('a')
-    a.href=url.href
-    a.textContent=title+' · '+item.date.slice(0,10)+' →'
-    links.push(a)
-   }
-   if(links.length)journal.replaceChildren(...links)
-  }catch{}
+ const rail=$('#journal'),items=all('#journal article'),out=$('.turn output')
+ let current=0
+ function jump(n){
+  current=(n+items.length)%items.length
+  rail.scrollTo({left:items[current].offsetLeft,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'})
+  out.value=(current+1)+' / '+items.length
  }
- const observe=new IntersectionObserver(x=>{if(x[0].isIntersecting){observe.disconnect();refresh()}},{rootMargin:'400px'})
- observe.observe(journal)
+ $('.turn button:first-child').onclick=()=>jump(current-1)
+ $('.turn button:last-child').onclick=()=>jump(current+1)
+ rail.onkeydown=e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();jump(current+(e.key==='ArrowRight'?1:-1))}}
+ rail.addEventListener('scrollend',()=>{current=Math.round(rail.scrollLeft/items[1].offsetLeft);out.value=(current+1)+' / '+items.length})
 }
 const requestedMenu=new URLSearchParams(location.search).get('menu')
 const targetMenu=all('[data-panel]').find(b=>b.dataset.panel===requestedMenu)
@@ -114,3 +105,83 @@ if(targetMenu){
  if(matchMedia('(max-width:1000px)').matches)toggle.click()
  openMenu(targetMenu,false)
 }
+
+const weather=$('#weather')
+async function localWeather(){
+ if(!weather)return
+ const key='amor-stg-observation-v1'
+ let cached
+ try{cached=JSON.parse(sessionStorage.getItem(key))}catch{}
+ function paint(report){
+  const {temperature_2m:t,weather_code:code,is_day:day}=report.current
+  if(!Number.isFinite(t)||!Number.isInteger(code))return
+  const label=code===0?'Clear':code===1?'Mostly clear':code===2?'Partly cloudy':code===3?'Overcast':code<=48?'Fog':code<=57?'Drizzle':code<=67?'Rain':code<=77?'Snow':code<=82?'Showers':code<=86?'Snow showers':'Thunderstorms'
+  weather.textContent=Math.round(t)+'°F · '+label
+  const icon=document.createElementNS('http://www.w3.org/2000/svg','svg')
+  icon.setAttribute('viewBox','0 0 24 24');icon.setAttribute('aria-hidden','true')
+  icon.innerHTML=code>1?'<path d="M7 19a5 5 0 1 1 .5-10A7 7 0 0 1 21 12a4 4 0 0 1-3 7Z"/>':day?'<circle cx="12" cy="12" r="5"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/>':'<path d="M20 15A9 9 0 0 1 9 3a9 9 0 1 0 11 12Z"/>'
+  weather.prepend(icon)
+  weather.title='St. George, UT · Open-Meteo · '+report.current.time.replace('T',' ')+' MT'
+  weather.setAttribute('aria-label','St. George, Utah weather, '+weather.textContent+'. Data by Open-Meteo.')
+  weather.href='https://open-meteo.com/en/docs#latitude=37.1085&longitude=-113.5833'
+ }
+ if(cached&&Date.now()-cached.saved<600000){paint(cached);return}
+ try{
+  const r=await fetch('https://api.open-meteo.com/v1/forecast?latitude=37.1085&longitude=-113.5833&current=temperature_2m,weather_code,is_day&temperature_unit=fahrenheit&timezone=America%2FDenver',{referrerPolicy:'no-referrer',credentials:'omit',signal:AbortSignal.timeout(8000)})
+  if(!r.ok)return
+  const report=await r.json()
+  paint(report);sessionStorage.setItem(key,JSON.stringify({...report,saved:Date.now()}))
+ }catch{}
+}
+localWeather()
+setInterval(()=>{if(!document.hidden)localWeather()},600000)
+
+const tabs=all('.choose a'),panels=all('.choices')
+if(tabs.length){
+ const group=$('.choose')
+ group.setAttribute('role','tablist')
+ function selectTab(idx,focus=false){
+  tabs.forEach((a,j)=>{
+   a.setAttribute('aria-selected',String(j===idx))
+   a.tabIndex=j===idx?0:-1
+   panels[j].hidden=j!==idx
+  })
+  if(focus)tabs[idx].focus({preventScroll:true})
+ }
+ tabs.forEach((a,i)=>{
+  a.setAttribute('role','tab')
+  a.setAttribute('aria-controls',panels[i].id)
+  panels[i].setAttribute('role','tabpanel')
+  a.onclick=e=>{e.preventDefault();selectTab(i);history.replaceState(null,'',a.href)}
+  a.onkeydown=e=>{
+   const next={ArrowRight:(i+1)%tabs.length,ArrowLeft:(i+tabs.length-1)%tabs.length,Home:0,End:tabs.length-1}[e.key]
+   if(next!==undefined){e.preventDefault();selectTab(next,true);history.replaceState(null,'',tabs[next].href)}
+  }
+ })
+ function fromHash(){
+  const target=document.getElementById(location.hash.slice(1))
+  const index=panels.indexOf(target?.closest('.choices'))
+  selectTab(Math.max(index,0))
+  if(index>=0)requestAnimationFrame(()=>$('.explorer').scrollIntoView())
+ }
+ fromHash()
+ window.addEventListener('hashchange',fromHash)
+}
+
+;(()=>{
+ const people=all('.profile'), dots=all('[data-person]'), control=$('#rotate'), box=$('.roster')
+ let index=0, paused=matchMedia('(prefers-reduced-motion: reduce)').matches
+ function show(n){
+  index=n
+  people.forEach((a,j)=>{a.hidden=n!==j;dots[j].setAttribute('aria-pressed',String(j===n))})
+ }
+ function pause(value){
+  paused=value
+  control.setAttribute('aria-label',(value?'Play':'Pause')+' provider rotation')
+  control.classList.toggle('paused',value)
+ }
+ pause(paused)
+ dots.forEach((b,n)=>b.onclick=()=>{show(n);pause(true)})
+ control.onclick=()=>pause(!paused)
+ setInterval(()=>{if(!paused&&!document.hidden&&box.offsetWidth&&!box.matches(':hover')&&!people[index].matches(':focus'))show((index+1)%people.length)},6500)
+})()
