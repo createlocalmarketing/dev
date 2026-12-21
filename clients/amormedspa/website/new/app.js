@@ -185,3 +185,14 @@ if(tabs.length){
  control.onclick=()=>pause(!paused)
  setInterval(()=>{if(!paused&&!document.hidden&&box.offsetWidth&&!box.matches(':hover')&&!people[index].matches(':focus'))show((index+1)%people.length)},6500)
 })()
+;(()=>{
+ const bar=document.querySelector('.bar')
+ if(!bar.querySelector('.call-sticky')){
+ const tel=document.querySelector('aside a[href^="tel:"]').cloneNode(true)
+ tel.className="call-sticky";tel.lastChild.textContent="435-218-6340"
+ bar.querySelector('.btn').before(tel)
+ }
+ for(const b of document.querySelectorAll('.turn button,.controls button:not([data-dot])'))b.textContent=b===b.parentElement.firstElementChild?'Previous':'Next'
+ const tw=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT)
+ while(tw.nextNode())if(/[↑→↓←↗]/.test(tw.currentNode.data))tw.currentNode.data=tw.currentNode.data.replace(/[↑→↓←↗]/g,'').trimEnd()
+})()
