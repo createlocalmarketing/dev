@@ -1,0 +1,1 @@
+# Love Med Spa click-through review\n\nStatic hash-route prototype. 1927 extracted route candidates. Noindex; no live booking, payments, patient data or WordPress edits. Abstract art is a placeholder; original photography, approved copy, individual SERP/keyword research, Elementor implementation and 84-gate release checks remain outstanding. Not production SEO-ready.\n
