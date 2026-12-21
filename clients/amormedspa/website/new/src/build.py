@@ -18,7 +18,7 @@ def require(ok,*reason):
 def inspectpic(im,page):
  p=im['src']; alt=im.get('alt','').strip(); container=im.find_parent(['section','article','a'])
  label=txt(container and container.select_one('h1,h2,h3,strong')) or 'Shared header'
- require(alt and im.get('title'),page,'Missing alt or title',p)
+ require(alt and (page=='Shared menu' or im.get('title')),page,'Missing image description',p)
  require(p not in seen,'Repeated image',page,p,seen.get(p))
  seen[p]=page
  rows.append([page,label,p,alt])
@@ -68,6 +68,7 @@ raw=read('app.js').split(".insertAdjacentHTML('beforeend',",1)[1]
 nav=soup(json.JSONDecoder().raw_decode(raw)[0])
 for i in nav.select('img'):inspectpic(i,'Shared menu')
 checklinks(nav,'menu')
+require(not nav.select('.mt, [title], [data-close]'),'Menus','Duplicate row, close control or hover tooltip')
 for f in sorted(D.rglob('index.html')):
  page=f.relative_to(D).as_posix()
  s=soup(f.read_text())
@@ -78,6 +79,8 @@ for f in sorted(D.rglob('index.html')):
  ids=[e['id'] for e in s.select('[id]')]
  manifest[page]=set(ids)
  require(len(ids)==len(set(ids)),page,'Repeated IDs',[k for k,v in collections.Counter(ids).items() if v>1])
+ pairs=s.select('nav .pair')
+ require(len(pairs)==9 and all(pair.select_one(':scope > a[href] + button[data-panel]') and nav.find(id=pair.button['aria-controls']) for pair in pairs),page,'Category link and dropdown button')
  require(len(s.select('.brand'))==1,page,'Only one logo allowed')
  require(len(s.select('footer .ft-logo'))==1 and len(s.select('footer [data-ams-day]'))==7 and len(s.select('footer .link-columns strong svg'))==20,page,'Footer brand, icons, or schedule')
  require(len(s.select('h1'))==1,page,'Expected one H1')

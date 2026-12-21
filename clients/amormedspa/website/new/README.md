@@ -52,3 +52,9 @@ After editing, use the original checks above plus these steps.
 1. Run `python3 src/inventory.py` and `python3 src/check-topics.py` after a successful build. The latter checks query ownership, linked sections, canonical routes and page structure, then updates the review and audit files.
 2. Run `python3 src/check-inside.py` across six widths and `python3 src/check-redirects.py` to verify query and fragment handling over HTTP. Test forms with synthetic data only.
 3. Review banner-review.html, photo-list.html and representative pages on both screen sizes. Verify the deployed static files against the tested revision.
+
+## Navigation and sitemap review
+
+Keep each category icon and name inside its page anchor. The adjacent chevron has a thin, 1px circle and a separate button. Desktop hover previews the panel. Clicking the chevron keeps the panel open, and another click closes it. Arrow Down focuses the first link and Escape restores focus. The lower Menu button returns to the parent list on touchscreens. The dropdown starts with its first group.
+
+After the page audit, run `python3 src/check-scope.py` to regenerate src/sitemap-coverage.csv and `python3 src/check-scope.py --check` to check for drift. The development-only sitemap-review.html compares the checked-in blueprint with the preview, marks exact paths and redirects and suggests potential overlap for review. Each location query maps to a candidate path already in the blueprint. Keep draft aliases, unsupported service proposals and superseded patterns separate from confirmed destinations.

@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>Sitemap Review | Amor Med Spa</title>
+<link rel="stylesheet" href="review.css?v=2102">
+<style>
+#metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:0 0 22px}
+#metrics button{display:block;text-align:left;padding:16px;border-color:#d9d2d1;line-height:1.25;height:100%;font-size:15px}
+#metrics strong{display:block;font:normal 35px Georgia,serif;margin-bottom:7px}
+#metrics [aria-pressed=true]{background:#111;color:#f2ceca;border-color:#111}
+#results{margin-top:15px}.entry{background:#fff;padding:20px 22px;margin-bottom:10px;border:1px solid #e4dada;border-radius:10px;gap:16px}
+.entry>div{min-width:0}.entry strong{display:block;overflow-wrap:anywhere;font-weight:550}
+.entry b{display:inline-block;background:#f9e4e1;padding:3px 8px;border-radius:4px;font-size:11px;letter-spacing:.06em;margin-bottom:9px}
+.entry p{font-size:15px;margin-bottom:0}.entry small{margin-top:5px;overflow-wrap:anywhere}
+#more{display:block;margin:auto auto 32px}button[hidden]{display:none!important}
+@media(max-width:670px){#metrics{grid-template-columns:1fr 1fr;gap:8px}#metrics button{padding:12px;font-size:14px}.entry{padding:15px}}
+</style></head><body>
+<header><nav><b>Amor Med Spa · Development</b><div><a href="./">Homepage</a><a href="banner-review.html">Banners</a><a href="photo-list.html">Photos &amp; Videos</a><a href="src/sitemap-coverage.csv" download>Full Sitemap CSV</a></div></nav></header>
+<main>
+<div class="intro"><b>Website planning</b><h1>Sitemap Review</h1>
+<p>Compare the original website blueprint with the current development preview. Some proposed URLs cover the same topic or use an older name. The counts track paths, and a new page still needs a distinct purpose.</p></div>
+<div id="metrics" aria-label="Filter by coverage"></div>
+<div class="tools"><label>Find a path or search phrase<input type="search" id="query" placeholder="Try Botox or skin care"></label><label>Section<select id="family"><option value="">All sections</option></select></label>
+<label>Showing<select id="group"><option value="plan">Blueprint</option><option value="open">Unmatched paths</option><option value="overlap">Possible overlaps</option><option value="pages">All preview pages</option><option value="moved">Redirects</option><option value="extra">Outside the blueprint</option><option value="archive">Superseded only</option></select></label>
+<button id="clear">Reset</button></div>
+<div id="count" role="status">Checking the directory…</div>
+<div id="results"></div><button id="more" hidden>Show More Paths</button></main>
+<script>
+const byId=id=>document.getElementById(id)
+const make=(tag,t,cls)=>{const el=document.createElement(tag);if(t)el.textContent=t;if(cls)el.className=cls;return el}
+const group=byId('group'),query=byId('query'),family=byId('family'),list=byId('results')
+const plan=r=>r[0]==='Blueprint'
+const filters={plan,open:r=>plan(r)&&r[7]==='No exact path',overlap:r=>plan(r)&&!!r[11],pages:r=>r[7]==='Page',moved:r=>r[7]==='Redirect',extra:r=>r[0]==='Preview only',archive:r=>r[0]==='Superseded only'}
+const norm=t=>t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,' ').trim()
+let rows=[],limit=30
+function render(){
+ const words=norm(query.value).split(' ')
+ const view=rows.filter(r=>filters[group.value](r)&&(!family.value||r[2]===family.value)&&words.every(k=>norm([r[1],r[9],r[11]].join(' ')).includes(k)))
+ document.querySelectorAll('#metrics button').forEach(el=>el.setAttribute('aria-pressed',String(group.value===el.value)))
+ byId('count').textContent=view.length.toLocaleString()+' matching paths · '+view.filter(r=>r[7]==='Page').length+' pages · '+view.filter(r=>r[7]==='Redirect').length+' redirects'
+ list.replaceChildren()
+ for (const r of view.slice(0,limit)){
+  const entry=make('article','','entry'),info=make('div')
+  info.append(make('b',r[7]==='Page'?'Preview page':r[7]),make('strong',r[1]),make('p',r[12]))
+  if(r[9])info.append(make('small','Primary phrase · '+r[9]))
+  if(r[11])info.append(make('small','Possible overlap · '+r[11]))
+  if(r[7]==='Redirect')info.append(make('small','Destination · /'+r[8].split('/website/new/')[1]))
+  entry.append(info)
+  if(r[8]||r[11]){
+   const a=make('a',r[11]?'Compare Page':r[7]==='Redirect'?'Test Redirect':'Open Page','jump')
+   a.href='./'+(r[11]||r[1]).replace(/^\/+/, '')+'?v=2102';a.target='_blank';a.rel='noopener';entry.append(a)
+  }
+  list.append(entry)
+ }
+ byId('more').hidden=limit>=view.length
+}
+fetch('src/sitemap-coverage.csv',{cache:'no-store'}).then(r=>r.text()).then(raw=>{
+ // The generated register contains one record per line, with CSV quoting for embedded commas.
+ rows=raw.trimEnd().split(/\r?\n/).slice(1).map(line=>line.split(/,(?=(?:[^"]*"[^"]*")*[^"]*$)/).map(s=>s.replace(/^"|"$/g,'').replace(/""/g,'"')))
+ if(!rows.length||rows.some(r=>r.length!==14))throw Error('Unexpected register format')
+ for(const [key,label] of Object.entries({plan:'Blueprint paths',open:'Unmatched paths',overlap:'Possible overlaps',pages:'Preview pages'})){
+  const btn=make('button');btn.value=key
+  btn.append(make('strong',rows.filter(filters[key]).length.toLocaleString()),label)
+  btn.onclick=()=>{group.value=key;family.value=query.value='';limit=30;render()}
+  byId('metrics').append(btn)
+ }
+ for(const category of [...new Set(rows.map(r=>r[2]))].sort()){
+  const o=make('option',category.replaceAll('-',' ').replace(/\b\w/g,c=>c.toUpperCase()));o.value=category;family.append(o)
+ }
+ query.oninput=family.onchange=group.onchange=()=>{limit=30;render()}
+ byId('clear').onclick=()=>{group.value='plan';family.value=query.value='';limit=30;render()}
+ byId('more').onclick=()=>{limit+=50;render()}
+ render()
+}).catch(()=>{byId('count').textContent='The directory is unavailable. Open Full Sitemap CSV above.'})
+</script></body></html>

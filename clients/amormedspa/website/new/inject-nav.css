@@ -44,18 +44,25 @@
 @media (min-width:1001px) and (max-width:1199px) {
   body:not(.compact) header .bar {width:98%;gap:8px}
 }
-@media (min-width:1001px) and (max-width:1379px) {
+@media (min-width:1001px) and (max-width:1499px) {
   body.compact header .bar {height:auto;flex-wrap:wrap;padding:8px 0 0;gap:0 14px}
   body.compact header .bar nav {
-    flex-basis:100%;order:5;font-size:clamp(11.5px,1.13vw,15px);
+    flex-basis:100%;order:5;font-size:clamp(11px,1.1vw,15px);gap:5px;
     border-top:1px solid #555;margin:6px 0 0;
   }
   body.compact header .bar nav>a svg {display:inline-block}
   body.compact header .bar .brand {width:92px}
   body.compact header .bar #search {margin-left:auto}
 }
-@media(min-width:1380px) {
-  body.compact header .bar {gap:clamp(8px,.62vw,12px)}
-  body.compact header .bar nav {font-size:clamp(11px,.804vw,15px)}
+@media(min-width:1500px) {
+  body.compact header .bar {gap:clamp(8px,.55vw,12px)}
+  body.compact header .bar>.brand {width:clamp(96px,6.5vw,131px)}
+  body.compact header .bar nav .pair button[data-panel]{width:clamp(24px,1.54vw,30px)}
+  body.compact header .bar nav {font-size:clamp(12px,.79vw,15px);gap:5px}
 }
 #menu-injectables .inj-grid img[src$="/botox-consultation-amor.webp"] {object-position:9% 50%}
+@media(min-width:1001px) and (max-width:1110px){
+  body.compact header .bar nav{gap:3px}
+  body.compact header .bar nav .pair button[data-panel]{width:23px}
+  body:not(.compact) header .bar nav .pair button[data-panel]{width:23px}
+}

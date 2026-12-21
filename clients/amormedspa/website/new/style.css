@@ -152,7 +152,7 @@ nav{justify-content:space-between;flex:1;margin:0;font-size:clamp(12px,.93vw,16p
 .tile:hover span,.outline:hover{background:#111111;color:white}
 .rail{padding:10px 0;font-size:14px;gap:12px}
 .rail button{border:1px solid #4a4545;padding:5px 14px}
-.rail button:first-of-type{margin-left:auto}
+.rail [data-up]{margin-left:auto}
 .rail button:disabled{opacity:.4;cursor:default}
 .showcase{margin:27px auto 0}
 .slide{display:grid;grid-template-columns:1fr 1fr;min-height:clamp(420px,32vw,605px);border-radius:12px;overflow:hidden;background:#faf7f3;border:1px solid #e7ddd3}
@@ -793,40 +793,39 @@ body .mega .tile .card-action:after{border-color:currentColor}
 body .mast a.btn:hover svg,body .film a.btn:hover svg{color:var(--cardpink)}
 body.compact header .bar .btn svg{color:#111}
 
-/* Entire category, including its icon, opens one disclosure. */
-body header .bar nav .pair button[data-panel]{display:flex;align-items:center;gap:.33em;justify-content:space-between;color:inherit;font:inherit;line-height:1.4;padding-inline:0;border:0}
-body header .bar nav .pair button[data-panel] svg:first-child{width:1.14em;height:1.14em;stroke-width:1.7;transform:none}
-body header .bar nav .pair button[data-panel] svg:last-child{margin-left:.05em;flex:none}
-body header .bar nav .pair button[data-panel]:is(:hover,[aria-expanded=true],:focus-visible){text-decoration:none;text-underline-offset:5px}
+/* Category names navigate, the adjacent outlined chevrons disclose the panel. */
+body header .bar nav .pair{margin:0;flex:none;align-items:center}
+body header .bar nav .pair>a{display:inline-flex;align-items:center;gap:.31em;font:inherit;line-height:1.4;min-height:40px;padding:0}
+body header .bar nav .pair>a svg{stroke-width:1.7}
+body header .bar nav .pair button[data-panel]{display:grid;place-items:center;padding:0;min-height:40px;width:clamp(24px,1.84vw,32px);color:inherit;font:inherit;border:0;flex:none}
+html body header .bar nav .pair button[data-panel]>svg{width:clamp(17px,1.25vw,21px);height:auto;aspect-ratio:1;box-sizing:border-box;border-radius:50%;border:1px solid currentColor;padding:1px;margin:0;stroke-width:2.35;transition:transform .16s ease}
+html body header .bar nav .pair button[data-panel][aria-expanded=true]>svg{transform:rotate(180deg)}
 body.compact header .bar nav .pair button[data-panel]:is(:hover,[aria-expanded=true],:focus-visible){color:var(--cardpink)}
-body header .mega{display:flex;flex-direction:column;max-height:calc(100dvh - var(--barBottom,72px));box-shadow:0 10px 20px #0001}
-body header .mega :is(.mt,.rail){flex:none}
+body header .mega{display:flex;flex-direction:column;max-height:calc(100dvh - var(--barBottom,72px));box-shadow:0 10px 20px #0001;border-top:0}
 body header .mega .menu-scroll{min-height:0;max-height:none;overflow-y:auto}
-body header .mega .mt h2 a{display:inline-flex;align-items:center;gap:.45em}
-body header .mega .mt h2 a:after{content:"";display:inline-block;width:.3em;height:.3em;border-right:2px solid currentColor;border-top:2px solid currentColor;transform:rotate(45deg);flex-shrink:0}
-body header .mega .mt button{font:30px/1 Arial;height:44px;flex:none}
-body header .mega .rail{flex-wrap:nowrap}
+body header .mega .menu-scroll>.wrap{padding-top:clamp(14px,1.35vw,24px)}
+body header .mega .rail{flex:none;flex-wrap:nowrap}
+body header .mega .rail [data-back]{display:none}
+body header .mega .rail [data-up]{margin-left:auto}
 body header .mega .tile{min-width:0;overflow-wrap:anywhere}
 body header .mega .tile>div{min-width:0}
-body .bar .pair{margin:0}
 @media(max-width:1000px){
- body header .bar nav.open .pair button[data-panel]{width:100%;padding:13px 0;justify-content:flex-start;gap:9px;font:500 16px Arial,sans-serif}
- body header .bar nav.open .pair button[data-panel] svg:last-child{margin-left:auto}
+ body header .bar nav.open .pair>a{font:500 16px/1.4 Arial,sans-serif;align-self:stretch;gap:9px;flex:1;padding:0}
+ body header .bar nav.open .pair button[data-panel]{width:50px;min-height:50px;padding:0;display:grid;place-items:center}
+ html body header .bar nav.open .pair button[data-panel]>svg{width:24px;padding:2px}
  body header .bar nav.open[inert]{visibility:hidden}
- body header .mega .mt h2{font-size:clamp(20px,6.5vw,26px)}
  body header .mega .rail{gap:6px;font-size:12px}
- body header .mega .rail button{padding:8px}
+ body header .mega .rail span{display:none}
+ body header .mega .rail [data-back]{display:inline-flex;align-items:center;gap:3px;margin:0}
+ body header .mega .rail [data-back] svg{width:15px;height:15px;stroke-width:2.4}
+ body header .mega .rail button{padding:8px;min-height:42px;white-space:nowrap}
  body header .mega .row a{white-space:normal}
-}
-@media(max-height:510px){
- body header .mega .mt{height:44px}
- body header .mega .mt h2{font-size:21px}
- body header .mega .rail{padding-block:3px}
- body header .mega .rail button{padding-block:5px}
-}
-@media(max-width:1000px){
  body header .bar nav.open .mobile a{display:flex;align-items:center;gap:9px}
  body header .bar nav.open{overscroll-behavior:contain}
+}
+@media(max-height:510px){
+ body header .mega .rail{padding-block:3px}
+ body header .mega .rail button{padding-block:5px}
 }
 
 /* Amor local directory and cost guide */
@@ -992,9 +991,9 @@ body .mast .profile .owner,.profile:hover strong,html body header .bar nav :is(a
 body .profile .portrait{transition:box-shadow .16s,border-color .16s}
 html body .mast a.profile:is(:hover,:focus-visible) .portrait{border-color:var(--cardpink);box-shadow:0 0 0 2px var(--cardpink)}
 html body .mast a.profile .owner{font-weight:400;line-height:1.1;letter-spacing:-.03em}
-html body header .bar nav .pair button[data-panel] svg:is(.pmu-machine,.pick-hoop):first-child{width:1.32em;height:1.32em;stroke-width:1.8}
+html body header .bar nav .pair a svg:is(.pmu-machine,.pick-hoop):first-child{width:1.32em;height:1.32em;stroke-width:1.8}
 html body header .bar nav .pair button[data-panel]:is(:hover,[aria-expanded=true],:focus-visible) svg:last-child{stroke-width:3}
-html body header .bar nav .pair button[data-panel]:is(:hover,[aria-expanded=true],:focus-visible) svg:first-child{stroke-width:2.15}
+html body header .bar nav .pair a:is(:hover,:focus-visible) svg{stroke-width:2.15}
 html body .site-foot :is(.pmu-machine,.pick-hoop){height:22px;width:22px;stroke-width:1.85}
 html body .voices .voice-tiles{align-items:stretch}
 html body main :is(article.treatment,article.boxed,.voices .voice-tile,section.plan.paired-cards>div,.place-list article){border-radius:10px;overflow:hidden;border:1px solid #d2cecd;background:white;box-shadow:0 3px 12px #11111105;transition:box-shadow .16s,border-color .16s}
