@@ -11,13 +11,46 @@ with sync_playwright() as w:
  p=browser.new_page(reduced_motion="reduce")
  p.route('https://**/*',lambda r:r.abort())
  p.on('pageerror',lambda e:errors.append((p.url,str(e))))
+ # Compare against the Mary Love page using the same viewport and font environment.
+ layout = {}
+ for page in ('index.html', 'about/team/mary-love/index.html'):
+  p.goto((root/page).as_uri())
+  for width in (320,375,390,530,531,740,741,844,1001,1101,1440,1920):
+   p.set_viewport_size(dict(width=width,height=920))
+   p.wait_for_timeout(60)
+   result=p.evaluate("""async()=>{
+    const el=s=>document.querySelector(s)
+    const box=e=>e.getBoundingClientRect()
+    const logo=el('.brand'), label=el('.studio-name'), tag=label.firstElementChild
+    await logo.querySelector('img').decode()
+    const pink=getComputedStyle(tag).backgroundColor
+    const items=['.mast','.brand','.studio-name','header','.banner-stage','.topic-shortcuts']
+    const metrics=items.map(s=>[el(s).offsetWidth,el(s).offsetHeight])
+    const typo=['small','h2','.subtitle','p:not(.subtitle)','.actions .outline','.actions .btn'].map(s=>{
+     const style=getComputedStyle(el('.slide:not([hidden]) '+s))
+     return [style.font,style.letterSpacing,style.color,style.backgroundColor]
+    })
+    const correct=box(label).top>box(logo).bottom && box(label).bottom<box(el('header')).top &&
+      Math.abs(box(logo).left+box(logo).width/2-innerWidth/2)<1 &&
+      getComputedStyle(logo.querySelector('img')).filter==='brightness(0)' &&
+      pink==='rgb(242, 206, 202)' && getComputedStyle(tag).borderRadius==='5px' &&
+      el('.showcase .subtitle') && getComputedStyle(el('.showcase .subtitle')).fontStyle==='italic'
+    return [correct,metrics,typo]
+   }""")
+   verify(result[0],page,width,'Brand placement, label or subtitle')
+   if page=='index.html':
+    layout[width]=result[1:]
+    verify(p.locator('h1.studio-name').count()==1 and not p.locator('.home-page-title').count(),'Homepage heading')
+   else:
+    verify(result[1:]==layout[width],page,width,'Shared header or banner mismatch',layout[width],result[1:])
+ print('Checked the homepage and Mary Love page at',len(layout),'widths')
  p.goto((root/'index.html').as_uri())
  for size in (320,375,390,700,960,1001,1060,1130,1250,1271,1381,1450,1930):
   p.set_viewport_size({'width':size,'height':890})
   for y in (0,1550,0):
    p.evaluate('n=>scrollTo({top:n,behavior:"instant"})',y);p.wait_for_timeout(90)
    a=p.evaluate("""()=>[document.body.scrollWidth,document.querySelectorAll('.brand').length,!!document.querySelector('.bar>.brand'),document.querySelector('.brand').getBoundingClientRect().width]""")
-   verify(a[0]<=size+1 and a[1]==1 and a[2]==bool(size<=1000 or y>0) and a[3]>10,size,y,a)
+   verify(a[0]<=size+1 and a[1]==1 and a[2]==bool(y>0) and a[3]>10,size,y,a)
  p.set_viewport_size({'width':1560,'height':980})
  p.evaluate('''async()=>{const prev=window.fetch;window.fetch=async()=>({ok:true,json:async()=>({properties:{temperature:{value:7},timestamp:new Date().toISOString(),textDescription:'Clear'}})});await localWeather();window.fetch=prev}''')
  verify(p.locator('#weather svg').is_visible() and '45°F' in p.locator('#weather').inner_text(),'Weather update')
@@ -46,7 +79,7 @@ with sync_playwright() as w:
  for page in sorted(root.rglob('index.html')):
   if 'http-equiv="refresh"' in page.read_text():continue # check redirect targets separately via HTTP
   p.goto(page.as_uri(),wait_until='domcontentloaded')
-  absent=p.evaluate("""async()=>{const missing=[];for(const i of document.querySelectorAll('main img,footer img,header .brand img,.profile img')){i.loading='eager';try{await i.decode()}catch{missing.push(i.src)}};return missing}""")
+  absent=p.evaluate("""async()=>{const missing=[];for(const i of document.querySelectorAll('main img,footer img,.brand img,.profile img')){i.loading='eager';try{await i.decode()}catch{missing.push(i.src)}};return missing}""")
   verify(not absent,page,absent)
   for width in (360,768,1440):
    p.set_viewport_size({'width':width,'height':860})

@@ -1,5 +1,6 @@
 """Audit the checked-in static preview, including the shared navigation."""
 from pathlib import Path
+from header import sync
 from bs4 import BeautifulSoup
 from urllib.parse import urlsplit,unquote
 import csv,json,re,sys,collections
@@ -9,6 +10,7 @@ import numpy as np
 from scipy.fft import dctn
 from xml.etree import ElementTree as ET
 D=Path(__file__).resolve().parents[1]
+sync()
 def read(f):return (D/f).read_text(encoding="utf-8")
 def txt(e):return e.get_text(' ',strip=True) if e else ''
 def soup(raw):return BeautifulSoup(raw,'lxml')
@@ -69,6 +71,7 @@ nav=soup(json.JSONDecoder().raw_decode(raw)[0])
 for i in nav.select('img'):inspectpic(i,'Shared menu')
 checklinks(nav,'menu')
 require(not nav.select('.mt, [title], [data-close]'),'Menus','Duplicate row, close control or hover tooltip')
+require(not nav.select('.group .row a') and len(nav.select('.group > .section-actions:last-child > a.btn'))==len(nav.select('.group')),'Menus','Group action after cards')
 for f in sorted(D.rglob('index.html')):
  page=f.relative_to(D).as_posix()
  s=soup(f.read_text())

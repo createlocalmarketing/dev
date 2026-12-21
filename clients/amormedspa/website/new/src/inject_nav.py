@@ -67,6 +67,19 @@ def update(doc, routes):
                             f'{links(routes, paths)}</div></div>'))
 
 
+def place_group_actions(nav):
+    """Keep each menu action after its cards in both display and tab order."""
+    for group in nav.select('.mega .group'):
+        action = group.select_one(':scope > .row > a[href]')
+        if action is None:
+            continue
+        action['class'] = ['btn']
+        action.string = action.get_text(strip=True)
+        row = element('<div class="section-actions"></div>')
+        row.append(action.extract())
+        group.append(row)
+
+
 def update_app(raw, routes):
     """Preserve the existing app's hover, touch, keyboard and deep-link logic."""
     if 'id=\\"menu-injectables\\"' in raw:
@@ -140,4 +153,5 @@ def update_app(raw, routes):
         raise ValueError('Unassigned menu imagery: '+repr(shots.keys()))
     menu.select_one('.rail span').string = f'{len(routes)} resources'
     services.insert_after(menu)
+    place_group_actions(nav)
     return prefix + token + json.dumps(str(nav), ensure_ascii=False) + rest[index:]

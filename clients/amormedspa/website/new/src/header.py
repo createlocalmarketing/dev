@@ -1,0 +1,61 @@
+"""Render and verify the shared static site header and content-versioned assets."""
+import argparse
+from hashlib import sha256
+from pathlib import Path
+import re
+
+ROOT = Path(__file__).resolve().parents[1]
+TEMPLATE = (ROOT / 'src/header.html').read_text()
+HEADER = re.compile(r'<aside>.*?(?=<main\b)', re.S)
+ASSET = re.compile(r'(?P<file>[\w.-]+\.(?:css|js))\?v=[\w.-]+')
+SCRIPTS = ['app.js', 'guides.js']
+
+
+def versioned(text, versions):
+    def replace(match):
+        name = match['file']
+        if name not in versions:
+            versions[name] = sha256((ROOT / name).read_bytes()).hexdigest()[:12]
+        return name + '?v=' + versions[name]
+    return ASSET.sub(replace, text)
+
+
+def shared_page(page, raw, versions):
+    """Keep the route-specific skip link and base URL outside the common block."""
+    block = TEMPLATE.replace('{{tag}}', 'h1' if page == ROOT / 'index.html' else 'div')
+    result, count = HEADER.subn(lambda _: block, raw)
+    if count != 1:
+        raise ValueError(f'Expected one header preceding main in {page}')
+    for name in ('style.css', 'inject-nav.css', 'inside.css', 'app.js', 'catalog.js'):
+        if result.count('"' + name + '?v=') != 1:
+            raise ValueError(f'Expected one reference to {name} in {page}')
+    return versioned(result, versions)
+
+
+def sync(write=False):
+    versions = {}
+    changed = []
+    pages = 0
+    # Update dependencies before calculating their parents' asset versions.
+    for path in [ROOT / file for file in SCRIPTS] + sorted(ROOT.rglob('index.html')):
+        raw = path.read_text()
+        if path.suffix == '.js':
+            result = versioned(raw, versions)
+        elif 'http-equiv="refresh"' in raw:
+            continue
+        else:
+            pages += 1
+            result = shared_page(path, raw, versions)
+        if raw != result:
+            changed.append(str(path.relative_to(ROOT)))
+            if write:
+                path.write_text(result)
+    if changed and not write:
+        raise SystemExit('Outdated header or assets. Run python3 src/header.py --write\n' + '\n'.join(changed))
+    print(f'Shared header checked on {pages} pages. Updated {len(changed)} files.')
+
+
+if __name__ == '__main__':
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--write', action='store_true', help='Update the static HTML and asset references')
+    sync(parser.parse_args().write)

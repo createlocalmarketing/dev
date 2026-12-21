@@ -1,6 +1,10 @@
 # Amor Med Spa development preview
 
-The HTML files in this directory are the source for the 120 preview pages and six legacy redirects. Use directory URLs. The shared menu is defined once in app.js, the page index in catalog.js and the styles in style.css. The original PSV files and prior route research remain historical inputs. Running the old generator would remove later work. Its source remains in Git history.
+The HTML files in this directory are the source for the 120 preview pages and six legacy redirects. Use directory URLs. The static header lives in src/header.html, the mega menus in app.js, the page index in catalog.js and the banner styles in style.css and inside.css. The original PSV files and prior route research remain historical inputs. Running the old generator would remove later work. Its source remains in Git history.
+
+## Shared header
+
+Edit src/header.html once for the utility bar, provider carousel, branding, navigation or dialogs. Run `python3 src/header.py --write` after editing the template, shared scripts or styles, or regenerating guides. The command applies the header to the static pages, preserves skip targets and route-specific base URLs, and refreshes asset versions from their contents. Run `python3 src/header.py` to check for differences. The build also runs this check. The template uses an H1 for the studio name and location on the homepage and a div on other pages.
 
 ## Check changes
 
@@ -9,7 +13,7 @@ Use Python 3.11 or later with beautifulsoup4, lxml, numpy, scipy, Pillow and Pla
 1. Run `python3 src/build.py` to validate page and card structure, the footer, listing, external link attributes, titles, descriptions, media, JSON-LD and internal paths. Successful checks refresh src/pages.csv, src/placements.csv and src/shot-list.csv.
 2. Run `python3 src/check-browser.py` to exercise the moving logo, menus, search and account dialogs, rollover colors, responsive widths and image decoding in Chromium.
 3. Run `python3 src/check-menus.py` to test desktop hover, click, keys, touch, panel scroll and link activation. Review visual similarities, focal points, relevance, mobile crops and guest consent before release. The raster checker compares decoded pixels and perceptual signatures for common crops and reflections. Automated matches cannot establish that every possible pair is unrelated.
-4. Serve this folder over HTTP to review. Update related files together and bump the asset query version when changing scripts, styles or art. Compare the published preview to the reviewed files after deployment.
+4. Serve this folder over HTTP to review. Run the shared header command to update CSS and JS versions. Version art when changing it. Compare the published preview to the reviewed files after deployment.
 
 ## Review scope
 
@@ -41,7 +45,7 @@ After either menu or page changes, run `python3 src/build.py` and `python3 src/i
 
 The top-level Injectables menu includes a hub, three treatment families, ten brand pages and twelve treatment areas. Six former paths retain their queries and fragments through a client-side redirect. For the production migration, use server redirects from src/redirects.csv. Use the approved production domain for canonicals and metadata.
 
-Review all 117 interior carousels at banner-review.html. The homepage retains its own banner and the two legal documents stay free of promotions. The order in the review is editorial. Scheduled offers move to the front in their campaign month. When a dated offer ends it leaves normal rotation. Page dates follow America/Denver.
+Review all 117 interior carousels at banner-review.html. The homepage shares that carousel layout, with its own offers and shortcuts. The two legal documents stay free of promotions. The order in the review is editorial. Scheduled offers move to the front in their campaign month. When a dated offer ends it leaves normal rotation. Page dates follow America/Denver.
 
 The checked-in HTML is authoritative. The one-time src/interiors.py migration used a separate snapshot of 0a8dab2b. Never run it over newer content. The JSON files record inputs to that migration. Use src/page-intent.csv for the unique primary phrases and supporting searches. The five phrases describe the page as a whole. The banners answer visitor questions, so their order can differ from the query list. The product collection owns the shopping intent linked from Skin Care.
 

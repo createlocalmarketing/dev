@@ -122,7 +122,7 @@ footer .wrap{grid-template-columns:1fr 1fr;font-size:14px;gap:30px 8px}footer a{
 .mast{min-height:126px;padding:18px 0}
 .mast>div{width:33%;font-size:14px}
 .mast>div:last-child{text-align:right}
-.mast .brand{width:clamp(180px,15vw,226px)}
+
 .mast .owner{font:26px var(--serif);color:#111111}
 .mast span,.mast>div:last-child p{color:#111111}
 .mast .btn{margin-top:6px;padding:11px 19px}
@@ -557,9 +557,29 @@ body [data-person][aria-pressed="true"]:after{box-shadow:0 0 0 2px white,0 0 0 3
 #member .actions .btn{width:100%}
 #member .actions .btn+ .btn{background:white;border:1px solid #111}
 #member .actions .btn+ .btn:hover{background:#111;color:#fff}
-body .mast .brand-slot{display:flex;align-items:center;justify-content:center}
-body .mast .brand-slot img{height:auto}
-body .mast .brand-slot{min-height:77px}
+/* The original 580 x 221 artwork includes an old subtitle below row 140.
+   Show only the wordmark. Reserve its space when it moves to the sticky bar. */
+body .mast{padding:13px 0}
+body .brand{overflow:hidden;aspect-ratio:580/140}
+body .mast .brand-slot{--mark:clamp(194px,15vw,226px);display:grid;grid-template-rows:calc(var(--mark)*140/580) auto;justify-items:center;align-items:center;gap:9px}
+body .mast .brand{width:var(--mark);grid-row:1}
+body .mast .brand-slot img{height:auto;filter:brightness(0)}
+body .mast .studio-name{grid-row:2;display:grid;justify-items:center;gap:5px;margin:0;letter-spacing:normal;text-align:center;font:500 13px/1.15 "Helvetica Neue",Arial,sans-serif}
+body .mast .studio-name span:first-child{background:var(--cardpink);border-radius:5px;padding:6px 13px;font-size:clamp(13px,.92vw,15px);white-space:nowrap}
+body .mast .studio-name span:last-child{font-size:12px;letter-spacing:.035em}
+@media(max-width:1000px){
+ body .mast{display:flex;justify-content:center;padding:12px 0;min-height:0}
+ body .mast>div:not(.brand-slot){display:none}
+ body .mast .brand-slot{--mark:170px;width:100%;gap:6px}
+ body .mast .studio-name{gap:4px}
+ body .mast .studio-name span:first-child{padding:5px 11px}
+ body .bar:not(:has(.brand)) #search{margin-left:0}
+}
+@media(max-width:1000px) and (max-height:450px){
+ body .mast{padding:6px 0}
+ body .mast .brand-slot{--mark:116px;gap:4px}
+ body .mast .studio-name span:first-child{padding:3px 9px;font-size:12px}
+}
 body .bar a.btn{white-space:nowrap}
 @media(min-width:1001px) and (max-width:1165px){body.compact .bar a.btn{font-size:11px}body.compact .bar{gap:7px;width:98.5%}body.compact .bar>.brand{width:74px}body.compact .bar nav{font-size:11px}body.compact .bar nav>a svg{display:none}}
 .role-circle{display:grid;place-items:center;height:78px;width:78px;border-radius:50%;font:28px var(--serif);background:#f3dddb;color:#111!important;border:1px solid #111}
@@ -907,8 +927,9 @@ html body{--cardpink:#f2ceca;--ink:#111;--gold:var(--cardpink)}
 body aside svg,body .film small,body footer :is(svg,strong){color:var(--cardpink)}
 body .mast .brand,body .bar .brand,.site-foot .ft-logo{position:relative}
 @supports ((mask-image:url('media/amor-med-spa-aesthetics-logo.webp')) or (-webkit-mask-image:url('media/amor-med-spa-aesthetics-logo.webp'))){
- html body .brand img{opacity:0;filter:none}
- html body .brand:before,html body .ft-logo:before{content:"";position:absolute;inset:0;background:#f2ceca;mask:var(--amor-wordmark) center/contain no-repeat;-webkit-mask:var(--amor-wordmark) center/contain no-repeat}
+ html body .bar .brand img{opacity:0;filter:none}
+ html body .bar .brand:before{content:"";position:absolute;inset:0;background:var(--cardpink);mask:var(--amor-wordmark) top center/100% auto no-repeat;-webkit-mask:var(--amor-wordmark) top center/100% auto no-repeat}
+ html body .ft-logo:before{content:"";position:absolute;inset:0;background:#f2ceca;mask:var(--amor-wordmark) center/contain no-repeat;-webkit-mask:var(--amor-wordmark) center/contain no-repeat}
 }
 @supports not ((mask-image:url('media/amor-med-spa-aesthetics-logo.webp')) or (-webkit-mask-image:url('media/amor-med-spa-aesthetics-logo.webp'))){
  .site-foot .ft-logo{background:url('media/amor-med-spa-aesthetics-logo.webp') center/contain no-repeat}
@@ -970,12 +991,12 @@ body .site-foot .open-now{text-wrap:balance}
 body .site-foot .ft-times dl{font-size:15px}
 
 /* A section action is distinct from the pink action inside each card. */
-html body main#main section>.section-actions{clear:both;display:flex;align-items:stretch;justify-content:flex-end;flex-wrap:wrap;gap:12px;margin:26px 0 0;padding:0;width:100%}
-html body main#main section>.section-actions:has(>a+a){justify-content:center}
-html body main#main section>.section-actions>a.btn{display:inline-flex;align-items:center;justify-content:space-between;flex:0 1 auto;gap:21px;width:fit-content;max-width:100%;min-height:48px;white-space:normal;line-height:1.35;padding:13px 20px;margin:0;background:#111;color:white;border:0;border-radius:5px;text-decoration:none;box-shadow:none;font-size:15px;font-weight:600;transition:background-color .16s,color .16s}
-html body main#main section>.section-actions>a.btn:after{border-color:var(--cardpink)}
-html body main#main section>.section-actions>a.btn:is(:hover,:focus-visible){background:var(--cardpink);color:#111;box-shadow:none}
-html body main#main section>.section-actions>a.btn:is(:hover,:focus-visible):after{border-color:#111}
+html body :is(main#main,header .mega) section>.section-actions{clear:both;display:flex;align-items:stretch;justify-content:flex-end;flex-wrap:wrap;gap:12px;margin:26px 0 0;padding:0;width:100%}
+html body :is(main#main,header .mega) section>.section-actions:has(>a+a){justify-content:center}
+html body :is(main#main,header .mega) section>.section-actions>a.btn{display:inline-flex;align-items:center;justify-content:space-between;flex:0 1 auto;gap:21px;width:fit-content;max-width:100%;min-height:48px;white-space:normal;line-height:1.35;padding:13px 20px;margin:0;background:#111;color:white;border:0;border-radius:5px;text-decoration:none;box-shadow:none;font-size:15px;font-weight:600;transition:background-color .16s,color .16s}
+html body :is(main#main,header .mega) section>.section-actions>a.btn:after{border-color:var(--cardpink)}
+html body :is(main#main,header .mega) section>.section-actions>a.btn:is(:hover,:focus-visible){background:var(--cardpink);color:#111;box-shadow:none}
+html body :is(main#main,header .mega) section>.section-actions>a.btn:is(:hover,:focus-visible):after{border-color:#111}
 html body main#main .section-actions:has(>a+a)>a.btn{min-width:196px}
 html body .turn{gap:12px}
 html body .turn button{min-width:42px;height:42px;width:42px;display:grid;place-items:center;color:#111;border:1px solid #ddd;border-radius:50%}
@@ -1037,7 +1058,7 @@ html body main .paired-cards .pair-copy .btn:is(:hover,:focus-visible){backgroun
  #results-gallery figure{aspect-ratio:.74}
  html body .showcase .slide h1{font-size:clamp(32px,8.65vw,43px)}
  html body .section-actions:has(>a+a)>a.btn{flex-basis:100%;max-width:365px}
- html body main#main section>.section-actions{margin-top:20px}
+ html body :is(main#main,header .mega) section>.section-actions{margin-top:20px}
 }
 
 /* A single rule at every transition, including the two-sided guides. */
@@ -1064,7 +1085,7 @@ html body main #patient-library .voice-tile{background:white;border-color:#d2cec
 html body main #patient-library .voice-tile:is(:hover,:focus-within){border-color:#252525}
 #patient-library .voice-tiles .voice-tile .voice-photo img[data-voice-image="brow-restoration"]{object-fit:cover;object-position:50% 50%}
 @media(min-width:1231px){
- body[data-page=home] main .wrap{max-width:1498px}
+ body[data-page=home] main .wrap:not(.showcase,.topic-shortcuts){max-width:1498px}
  #treatment-menu .grid{grid-template-columns:repeat(4,minmax(0,357px));justify-content:space-between;gap:clamp(16px,1.4vw,24px)}
 }
 @media(max-width:1130px) and (min-width:741px){

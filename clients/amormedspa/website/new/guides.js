@@ -26,7 +26,7 @@
     if (!bundle) {
       bundle = new Promise((resolve, reject) => {
         const script = document.createElement('script')
-        const url = new URL('guide-preview.js?v=2076', document.baseURI)
+        const url = new URL('guide-preview.js?v=36c993417990', document.baseURI)
         if (url.origin !== location.origin) return reject()
         script.src = url.href
         script.referrerPolicy = 'no-referrer'
