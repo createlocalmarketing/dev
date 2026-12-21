@@ -44,6 +44,13 @@ def shared_page(page, raw, versions):
     for name in ('style.css', 'inject-nav.css', 'inside.css', 'app.js', 'catalog.js'):
         if result.count('"' + name + '?v=') != 1:
             raise ValueError(f'Expected one reference to {name} in {page}')
+    assets = ('<link href="interactions.css?v=auto" rel="stylesheet"/>'
+              '<script defer="" src="interactions.js?v=auto"></script>')
+    if 'src="interactions.js?' not in result:
+        result = result.replace('</head>', assets + '</head>')
+    for name in ('interactions.css', 'interactions.js'):
+        if result.count('"' + name + '?v=') != 1:
+            raise ValueError(f'Expected one reference to {name} in {page}')
     return versioned(result, versions)
 
 

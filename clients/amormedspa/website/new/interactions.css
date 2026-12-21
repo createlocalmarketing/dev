@@ -1,0 +1,324 @@
+/* Guided visits and comparisons share the site's existing type, pink and ink. */
+main#main .iv-icon { width:20px;height:20px;flex:none;stroke:currentColor;stroke-width:1.7;fill:none;stroke-linecap:round;stroke-linejoin:round }
+main#main :is(.visit-stage,.service-comparison,.detail-comparison) {
+  --edge:#dedbdc;--paper:#fff6f5;--touch:var(--cardpink);color:#111;min-width:0;
+  border-radius:12px;border:1px solid var(--edge);background:white;overflow-wrap:anywhere;
+}
+main#main .options>.visit-stage {
+  display:grid;grid-template-columns:minmax(0,38%) minmax(0,1fr);align-items:stretch;
+  margin:clamp(20px,2.1vw,34px) 0 0;gap:0;overflow:hidden;isolation:isolate;position:relative;
+}
+main#main .visit-stage>:is(img,.shot-gap){
+  display:block;width:38%;height:100%;max-height:none;position:absolute;inset:0 auto 0 0;
+  margin:0;border:none;border-radius:0;aspect-ratio:auto;object-fit:cover;object-position:center;
+}
+main#main .visit-stage>.shot-gap{display:grid;padding:24px;place-content:center;justify-items:center;text-align:center;line-height:1.5}
+main#main .visit-stage.iv-full>img{height:100%}
+main#main .options>.visit-stage.iv-full:has(>img){grid-template-columns:42% minmax(0,1fr)}
+main#main .options>.visit-stage.iv-full>img{width:42%}
+main#main .visit-stage:has(>.shot-gap){grid-template-columns:minmax(0,27%) minmax(0,1fr)}
+main#main .visit-stage>.shot-gap{width:27%}
+main#main .visit-stage>img#shot-AM-631{object-position:50% 45%}
+main#main .visit-stage .visit-copy {min-width:0;grid-column:2;display:flex;flex-direction:column;padding:clamp(20px,2.5vw,40px);gap:22px;background:white}
+main#main :is(.iv-switches,.service-comparison,.detail-comparison,[data-visit] [id],.amor-check li[id]){scroll-margin-top:clamp(148px,10vw,188px)}
+main#main [data-visit] h2[id]{scroll-margin-top:clamp(176px,12vw,220px)}
+@media(max-width:1100px){
+  main#main :is(.iv-switches,.service-comparison,.detail-comparison,[data-visit] [id],.amor-check li[id]){scroll-margin-top:96px}
+  main#main [data-visit] h2[id]{scroll-margin-top:122px}
+}
+main#main :is(.iv-top,.iv-controls,.iv-compare-title,.iv-compare-title>span,.iv-filters,.iv-all-label,.visit-ask b){display:flex;align-items:center;gap:10px}
+main#main .iv-top,main#main .iv-compare-title {justify-content:space-between;flex-wrap:wrap}
+main#main .iv-top{margin-bottom:14px}
+main#main .iv-count,main#main .iv-all-label,main#main .visit-ask b{font:700 11px/1.4 "Helvetica Neue",Arial,sans-serif;letter-spacing:.115em;text-transform:uppercase}
+main#main .iv-count {display:flex;align-items:center;gap:10px}
+main#main .iv-count:before{content:'';width:24px;height:3px;background:var(--touch)}
+main#main .iv-rail{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+main#main :is(.iv-picker,.iv-next,.iv-back,.iv-mode,.iv-view,.iv-filter){
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;position:relative;
+  font:600 14px/1.25 "Helvetica Neue",Arial,sans-serif;min-height:44px;white-space:normal;
+  border-radius:6px;color:#111;background:white;border:1px solid var(--edge);padding:10px 15px;
+  transition:background .18s ease,color .18s ease,border-color .18s ease
+}
+main#main :is(.iv-picker,.iv-next,.iv-back,.iv-mode,.iv-view,.iv-filter,.under,.compare-link):focus-visible {outline:2px solid #111;outline-offset:3px}
+main#main .iv-picker{padding:14px 6px;min-height:80px;flex-direction:column;text-align:center;overflow-wrap:break-word;border-radius:8px;gap:6px}
+main#main .iv-picker .iv-icon{width:24px;height:24px}
+main#main .iv-num{position:absolute;top:10px;left:12px;font:600 11px/1.2 Arial;letter-spacing:.035em;color:#565556}
+main#main .iv-picker[aria-pressed="true"],main#main .iv-filter[aria-pressed="true"] {color:white;background:#111;border-color:#111}
+main#main .iv-picker[aria-pressed="true"] :is(.iv-num,.iv-icon){color:var(--touch)}
+main#main .iv-picker:not([aria-pressed=true]):is(:hover,:focus-visible),main#main .iv-filter:not([aria-pressed=true]):is(:hover,:focus-visible),main#main :is(.iv-back:enabled,.iv-mode,.iv-view):is(:hover,:focus-visible){background:var(--touch);border-color:var(--touch);color:#111}
+main#main :is(.iv-mode,.iv-view) {font-size:13px;padding:9px 13px;background:#fff;border:1px solid #b8b5b6;min-height:40px}
+main#main :is(.iv-mode,.iv-view) svg{height:17px;width:17px}
+main#main .visit-copy section {margin:0;min-width:0}
+main#main .visit-copy .step {font:400 clamp(25px,2.2vw,36px)/1.16 var(--serif);letter-spacing:-.03em;margin:0 0 10px}
+main#main .visit-copy p{font:400 clamp(16px,1.13vw,18px)/1.53 "Helvetica Neue",Arial,sans-serif;max-width:69ch;margin:0}
+main#main .visit-copy .visit-ask{margin:18px 0 0;background:var(--paper);border-left:3px solid var(--touch);padding:15px 19px;max-width:none}
+main#main .visit-ask b{margin-bottom:6px;gap:7px}
+main#main .visit-ask span{font:italic clamp(18px,1.45vw,23px)/1.35 var(--serif)}
+main#main .iv-controls {margin-top:auto;justify-content:space-between}
+main#main .iv-next{background:var(--touch);border-color:var(--touch);gap:16px;min-width:min(180px,65%);justify-content:space-between}
+main#main .iv-next:is(:hover,:focus-visible){background:#111;color:white;border-color:#111}
+main#main .iv-next:is(:hover,:focus-visible) svg{color:var(--touch)}
+main#main .iv-back {border-color:#222}
+main#main .iv-back:disabled {background:#fff;color:#767376;border-color:#dedbdc;cursor:default}
+main#main .visit-copy section .iv-all-label{display:none}
+main#main .iv-full .visit-copy section .iv-all-label{display:flex;margin:0 0 10px}
+main#main .iv-full section+section{padding-top:22px;border-top:1px solid var(--edge)}
+main#main .visit-copy:not(:has(.iv-rail)) section+section {padding-top:18px;border-top:1px solid var(--edge)}
+/* True tables remain tables. Only hide the duplicate caption after controls exist. */
+.iv-visually-hidden{position:absolute!important;clip-path:inset(50%);width:1px;height:1px;overflow:hidden;padding:0!important;white-space:nowrap}
+main#main :is(.service-comparison,.detail-comparison){display:block;margin-block:28px;padding:clamp(18px,2.3vw,36px);clear:both}
+main#main .iv-compare-title{margin-bottom:14px;gap:16px}
+main#main .iv-compare-title>span{font:400 clamp(24px,2.1vw,35px)/1.2 var(--serif);letter-spacing:-.027em;flex:1 1 60%;gap:15px;text-wrap:balance}
+main#main .iv-compare-title>span>.iv-icon{background:var(--touch);border-radius:50%;width:44px;height:44px;padding:11px}
+main#main .iv-filters {flex-wrap:wrap;margin:20px 0 12px}
+main#main :is(.service-comparison,.detail-comparison) table{border-collapse:collapse;table-layout:fixed;width:100%;color:#111;text-align:left}
+main#main :is(.service-comparison,.detail-comparison) :is(th,td){
+  padding:20px 0;vertical-align:middle;text-align:left;width:auto;border:0;border-top:1px solid var(--edge);
+  line-height:1.55;overflow-wrap:anywhere;font-size:clamp(16px,1.14vw,18px)
+}
+main#main :is(.service-comparison,.detail-comparison) th{width:34%;font:400 clamp(20px,1.55vw,26px)/1.25 var(--serif);padding-right:clamp(20px,3vw,60px)}
+main#main .service-comparison>p,main#main .detail-comparison>p{margin:6px 0 0;font-size:16px;line-height:1.55;background:var(--paper);padding:17px 20px;border-radius:6px;max-width:none}
+main#main .heal-label{display:block;font:600 14px/1.4 Arial,sans-serif;margin:6px 0}
+main#main .heal-bar{position:relative;display:block;height:10px;background:#f2eeee;border-radius:4px}
+main#main .heal-bar:before{content:"";position:absolute;inset-block:0;left:calc((var(--start) - 1)*100%/14);width:calc(var(--length)*100%/14);background:#111;border-radius:4px}
+main#main tr:nth-child(2) .heal-bar:before{background:var(--touch);box-shadow:inset 0 0 0 1px #bb8285}
+main#main .iv-scale{margin-top:6px;display:flex;justify-content:space-between;font:500 11px/1.35 Arial,sans-serif;color:#514c4d}
+main#main .iv-index{
+  display:inline-grid;place-items:center;min-width:25px;height:25px;padding:2px;border-radius:50%;
+  font:600 13px/1 Arial,sans-serif;color:#111;background:var(--touch)
+}
+main#main [data-timing] th .iv-index{margin-right:10px;vertical-align:middle}
+main#main .iv-compare-title + .iv-filters .iv-filter{overflow-wrap:anywhere}
+main#main :is(.service-comparison,.detail-comparison) .iv-filter[aria-pressed=true] .iv-index{background:var(--touch);color:#111}
+main#main .compare-actions {display:flex;flex-wrap:wrap;align-items:stretch;justify-content:center;gap:12px;margin:24px 0 0}
+main#main .compare-actions:has(>a:only-child){justify-content:flex-end}
+/* Action links and pair treatments. Editorial references remain compact. */
+html body main#main :is(a.compare-link,.detail-comparison th a,a.under,.guide-conversation a) {
+  display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:46px;
+  padding:12px 18px;max-width:100%;text-align:center;text-decoration:none;white-space:normal;
+  font:600 15px/1.35 "Helvetica Neue",Arial,sans-serif;border-radius:5px;
+  background:#111;border:1px solid #111;color:white;transition:background .18s,color .18s,border-color .18s
+}
+html body main#main :is(.compare-link,a.under,.guide-conversation a) .iv-icon{color:var(--cardpink)}
+html body main#main :is(.compare-link,.detail-comparison th a,a.under,.guide-conversation a):after {
+  content:'';display:inline-block;width:7px;height:7px;flex:none;margin:0 3px 0 4px;
+  border:solid var(--cardpink);border-width:2px 2px 0 0;transform:rotate(45deg)
+}
+html body main#main :is(.compare-link,.detail-comparison th a,a.under,.guide-conversation a):is(:hover,:focus-visible) {
+  color:#111;background:var(--cardpink);border-color:var(--cardpink)
+}
+html body main#main :is(.compare-link,.detail-comparison th a,a.under,.guide-conversation a):is(:hover,:focus-visible):after{border-color:currentColor}
+html body main#main :is(.compare-link,a.under,.guide-conversation a):is(:hover,:focus-visible) .iv-icon{color:currentColor}
+html body main#main :is(.detail-comparison th a,.choices td a.under,.place-list .under) {
+  background:var(--cardpink);color:#111;border-color:var(--cardpink);justify-content:space-between;width:100%;font-size:14px;padding-inline:12px
+}
+html body main#main :is(.detail-comparison th a,.choices td a.under,.place-list .under):after{border-color:currentColor}
+html body main#main :is(.choices td a.under,.place-list .under) .iv-icon{color:currentColor}
+html body main#main :is(.detail-comparison th a,.choices td a.under,.place-list .under):is(:hover,:focus-visible){background:#111;color:white;border-color:#111}
+html body main#main :is(.detail-comparison th a,.choices td a.under,.place-list .under):is(:hover,:focus-visible):after{border-color:var(--cardpink)}
+html body main#main .actions:has(>a.under){flex-wrap:wrap;flex-direction:row;align-items:stretch;gap:12px}
+html body main#main .actions:has(>a.under)>a{min-width:0;white-space:normal}
+html body main#main .actions:has(>a.under+a.under){justify-content:center}
+html body main#main :is(p:not(.artist),dd,li strong,.note) a.under:not(.actions>a) {
+  color:#111;background:white;border:1px solid #cfcacb;min-height:36px;padding:6px 10px;margin:3px 1px;
+  font:600 14px/1.35 Arial,sans-serif;white-space:normal;overflow-wrap:anywhere
+}
+html body main#main :is(p:not(.artist),dd,li strong,.note) a.under:not(.actions>a):after{border-color:currentColor}
+html body main#main :is(p:not(.artist),dd,li strong,.note) a.under:not(.actions>a):is(:hover,:focus-visible){background:var(--cardpink);border-color:var(--cardpink)}
+html body main#main .detail-comparison table th,.service-comparison table th{width:35%}
+html body main#main .detail-comparison table th{padding-right:clamp(16px,2vw,30px)}
+html body main#main .detail-comparison th a:focus-visible{outline:2px solid #111;outline-offset:3px}
+html body main#main .choices:not(.service-comparison) th{vertical-align:middle}
+@media(max-width:960px){
+  main#main .options>.visit-stage{grid-template-columns:minmax(0,32%) minmax(0,1fr)}
+  main#main .visit-stage>img{width:32%}
+  main#main .visit-stage .visit-copy{padding:18px}
+  main#main .iv-picker .iv-num{position:static}
+  main#main .iv-rail{gap:6px}
+  html body main#main .detail-comparison table th{width:43%}
+}
+@media(max-width:740px){
+  main#main .options>.visit-stage,main#main .options>.visit-stage.iv-full:has(>img){grid-template-columns:minmax(0,1fr);background:white}
+  main#main .options>.visit-stage>:is(img,.shot-gap), main#main .options>.visit-stage.iv-full>img{position:static;width:100%;height:auto;aspect-ratio:1.95;max-height:280px}
+  main#main .options>.visit-stage>.shot-gap{aspect-ratio:auto;min-height:120px;gap:8px;padding:14px 18px}
+  main#main .visit-stage .visit-copy{grid-column:1;padding:16px;gap:17px}
+  main#main .iv-top{gap:6px}
+  main#main .iv-count{font-size:10px;letter-spacing:.05em}
+  main#main .iv-count:before{display:none}
+  main#main .iv-picker{font-size:13px;hyphens:auto;padding:10px 4px;gap:5px}
+  main#main .iv-picker .iv-icon{width:21px;height:21px}
+  main#main .iv-controls{gap:8px}
+  main#main :is(.iv-mode,.iv-back,.iv-view,.iv-next){font-size:13px;gap:6px;padding:10px}
+  main#main :is(.iv-mode,.iv-view){min-height:44px}
+  main#main :is(.service-comparison,.detail-comparison) :is(table,tbody,tr,td,th){display:block;width:100%!important;border:none;padding:0}
+  main#main :is(.service-comparison,.detail-comparison) tr{padding:19px 0;border-top:1px solid var(--edge)}
+  main#main :is(.service-comparison,.detail-comparison) th{margin-bottom:10px;padding-right:0}
+  main#main .iv-compare-title{gap:12px}
+  main#main .iv-compare-title>span {flex-basis:100%;align-items:flex-start;gap:10px}
+  main#main .iv-compare-title>span>.iv-icon{width:35px;height:35px;padding:8px}
+  main#main .iv-compare-title .iv-view{margin-left:auto}
+  html body main#main .compare-actions a.compare-link{width:100%;justify-content:space-between;font-size:14px;padding:12px}
+  main#main .iv-filters .iv-filter{flex:1 1 100%}
+  main#main .visit-copy .visit-ask{padding:12px}
+  html body main#main .actions:has(>a.under)>a{flex:1 1 100%;justify-content:center}
+}
+@media(prefers-reduced-motion:reduce){main#main :is(.iv-picker,.iv-view,.iv-next,.iv-back,.iv-filter,.iv-mode,.compare-link,.under){transition:none!important}}
+@media print{
+  main#main :is(.iv-switches,.iv-controls,.iv-filters,.iv-view){display:none!important}
+  main#main .iv-full .iv-rail {display:none}
+  main#main .visit-copy>section[hidden]{display:block!important}
+  main#main :is(.detail-comparison,.service-comparison) tr[hidden]{display:table-row!important}
+  main#main .visit-copy>section,main#main tr{break-inside:avoid}
+}
+/* Page-specific answers, local categories and editorial tables. */
+main#main .reader-panel .iv-compare-title{justify-content:flex-start;gap:10px;align-items:center}
+main#main .reader-panel .iv-compare-title strong{font:600 16px/1.3 Arial,sans-serif}
+main#main .reader-panel .iv-compare-title .iv-view span{font:inherit}
+main#main .reader-panel .iv-compare-title .iv-view{margin-left:auto}
+main#main .explorer .choose{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;border:none}
+main#main .explorer .choose a{
+  display:flex;align-items:center;justify-content:center;gap:9px;background:#fff;border:1px solid #cdcaca;
+  border-radius:6px;padding:12px 8px;text-align:center;color:#111;font:600 15px/1.3 Arial,sans-serif;
+  min-height:48px;text-decoration:none;transition:background .18s,color .18s
+}
+main#main .explorer .choose a:is(:hover,:focus-visible){background:var(--cardpink);border-color:var(--cardpink)}
+main#main .explorer .choose a[aria-selected=true]{background:#111;color:white;border-color:#111}
+main#main .explorer .choose a[aria-selected=true] svg{color:var(--cardpink)}
+main#main .explorer .choose a:focus-visible{outline:2px solid #111;outline-offset:3px}
+main#main .iv-faq-tools {
+  display:flex;align-items:center;flex-wrap:wrap;gap:10px;justify-content:space-between;
+  font:600 14px/1.4 Arial,sans-serif;margin:0 0 18px;color:#111
+}
+main#main .iv-faq-tools .iv-mode{min-height:44px}
+main#main .iv-faq-tools .iv-mode:disabled{opacity:.6;cursor:default}
+main#main .iv-find{
+  display:flex;align-items:center;gap:10px;padding:0 14px;min-height:44px;min-width:0;
+  flex:1 1 195px;border:1px solid #b8b5b6;border-radius:6px;background:white
+}
+main#main .iv-find:focus-within{outline:2px solid #111;outline-offset:2px}
+main#main .iv-find input{
+  color:#111;flex:auto;width:100%;padding:0;min-width:0;border:none;outline:none;
+  background:transparent;box-shadow:none;font:400 16px/1.4 Arial,sans-serif
+}
+main#main .iv-find input::placeholder{color:#595659}
+main#main .iv-faq-count{flex-basis:100%;font-weight:400}
+main#main .iv-faq-count:empty{display:none}
+@media(max-width:960px){
+  main#main .explorer .choose{grid-template-columns:repeat(2,minmax(0,1fr))}
+  main#main .explorer .choose a:first-child{grid-column:1/-1}
+  main#main .explorer .choose a{font-size:14px}
+  main#main .iv-find{flex-basis:100%}
+  main#main .iv-faq-tools .iv-mode{flex:auto}
+}
+@media(max-width:740px){
+  main#main .reader-panel table[aria-labelledby] :is(tbody,tr,td,th){display:block;width:100%;box-sizing:border-box}
+  main#main .reader-panel table[aria-labelledby] thead{position:absolute;clip-path:inset(100%);width:1px;overflow:hidden}
+  main#main .reader-panel table[aria-labelledby] th[scope=row]{border-bottom:none!important;background:#fff6f5}
+  main#main .reader-panel table[aria-labelledby] tbody tr[hidden]{display:none}
+  main#main .explorer .choose a{font-size:13px;gap:6px;overflow-wrap:anywhere}
+}
+@media print{
+  main#main .iv-faq-tools{display:none!important}
+  main#main .reader-panel tr[hidden]{display:table-row!important}
+  main#main .qa details[hidden]{display:block!important}
+  main#main .qa details::details-content{content-visibility:visible}
+}
+/* Local interactive checklists keep instructions and safety notices in the page. */
+main .amor-check {
+  --ac-blush: #f2ceca;
+  --ac-line: #ded9d6;
+  min-width:0;color:#111;
+  font:400 16px/1.5 "Helvetica Neue",Arial,sans-serif;
+}
+main .amor-check:not(.guide-prepare) {margin-block:20px}
+main :is(.reader-panel,.visit-checklist) .amor-check {margin-top:0}
+main .amor-check .ac-tools,main .amor-check .ac-status,main .amor-check .ac-control {
+  display:flex;align-items:center;gap:8px;
+  font:600 14px/1.3 "Helvetica Neue",Arial,sans-serif;
+}
+main .amor-check .ac-tools {flex-wrap:wrap;row-gap:6px;justify-content:flex-end}
+main .amor-check .ac-status {margin-right:auto;padding-block:5px}
+main .amor-check .ac-control {
+  background:#111;color:white;border-radius:5px;
+  padding:10px 12px;min-height:44px;gap:6px;
+}
+main .amor-check .ac-control:disabled {background:#eeeae9;color:#635f5f;cursor:default}
+main .amor-check svg {flex:none;stroke:currentColor;fill:none;stroke-width:1.9;width:20px;height:20px}
+main .amor-check .ac-control svg {width:17px;height:17px;color:var(--ac-blush)}
+main .amor-check .ac-control:enabled:is(:hover,:focus-visible) {background:var(--ac-blush);color:#111}
+main .amor-check .ac-control:is(:hover,:focus-visible,:disabled) svg {color:inherit}
+main .amor-check .ac-track {
+  display:flex;gap:4px;height:5px;position:relative;overflow:hidden;
+  margin:12px 0 17px;background:linear-gradient(90deg,#111 var(--done),#e4dedd var(--done));
+  border-radius:8px
+}
+main .amor-check .ac-track span {flex:1}
+main .amor-check .ac-track span+span {box-shadow:-4px 0 white}
+main .amor-check.guide-prepare .ac-tools {justify-content:space-between}
+main .amor-check.guide-prepare .ac-track {margin-bottom:24px}
+html body main .amor-check > :is(ul,ol) {margin:0;padding:0;list-style:none}
+main .amor-check li {
+  display:block;padding:0;margin:0;position:relative;scroll-margin-top:112px;
+  border:1px solid var(--ac-line);border-radius:9px;background:white;
+}
+main .amor-check li+li {margin-top:9px}
+main .amor-check .ac-heading {
+  display:grid;width:100%;align-items:center;gap:12px;
+  grid-template-columns:auto 1fr auto;padding:13px 15px;
+  text-align:left;border-radius:8px;background:white;color:#111
+}
+main .amor-check .ac-heading strong {
+  font:normal clamp(21px,1.52vw,27px)/1.18 var(--serif);letter-spacing:-.025em;
+  overflow-wrap:anywhere;
+}
+main .amor-check .ac-heading[aria-expanded=true] svg {transform:rotate(180deg)}
+main .amor-check .ac-pin {
+  display:grid;place-items:center;flex:none;white-space:nowrap;width:34px;height:34px;border-radius:50%;
+  font:600 14px/1 Arial,sans-serif;color:#111;background:var(--ac-blush)
+}
+main .amor-check .ac-heading:is(:hover,:focus-visible) {background:#fff5f4}
+main .amor-check li.ac-done .ac-pin {background:#111;color:var(--ac-blush)}
+main .amor-check .ac-details {padding:0 20px 18px 61px}
+main .amor-check .ac-description {display:block;max-width:64ch}
+main .amor-check .ac-item {
+  display:flex;align-items:center;gap:10px;cursor:pointer;min-height:44px;
+  border-radius:5px;overflow-wrap:anywhere;
+}
+main .amor-check .ac-item input {
+  flex:none;accent-color:#111;cursor:pointer;width:19px;height:19px;padding:0;margin:0;
+}
+main .amor-check .ac-details .ac-item {
+  width:fit-content;margin-top:14px;color:#111;background:var(--ac-blush);
+  font-size:14px;font-weight:600;padding:10px 15px;
+}
+main .amor-check li .ac-details .ac-item:is(:hover,:focus-within),
+main .amor-check .ac-done .ac-details .ac-item {background:#111;color:white}
+main .amor-check .ac-details .ac-item input {accent-color:var(--ac-blush)}
+main .amor-check :is(button,label):is(:focus-visible,:has(:focus-visible)) {outline:2px solid #111;outline-offset:3px}
+main .amor-check.guide-prepare .ac-item {padding:11px 14px;min-height:55px}
+main .amor-check.guide-prepare li:is(.ac-done,:hover) {border-color:#111}
+main .amor-check.guide-prepare .ac-item input {order:1;margin-left:auto}
+main .amor-check.guide-prepare h3 {margin-bottom:13px}
+main .visit-checklist>div>p>a:not(.btn) {
+  display:inline-flex;gap:14px;align-items:center;text-decoration:none!important;
+  font:600 15px/1.35 Arial,sans-serif;border-radius:5px;
+  min-height:48px;padding:13px 18px;background:#111;color:white
+}
+main .visit-checklist>div>p>a:not(.btn)::after {
+  content:'';width:8px;height:8px;flex:none;transform:rotate(45deg);
+  color:#f2ceca;border-top:2px solid;border-right:2px solid;
+}
+main .visit-checklist>div>p>a:not(.btn):is(:hover,:focus-visible) {color:#111;background:#f2ceca}
+main .visit-checklist>div>p>a:not(.btn):is(:hover,:focus-visible)::after {color:inherit}
+@media (max-width:530px){
+  main .amor-check:not(.guide-prepare) .ac-status {width:100%}
+  main .amor-check:not(.guide-prepare) .ac-control {flex:auto;justify-content:center}
+  main .amor-check .ac-details {padding-inline:15px}
+  main .amor-check.guide-prepare .ac-item {align-items:flex-start;padding:12px}
+  main .amor-check.guide-prepare .ac-item input {margin-top:3px}
+}
+@media print {
+  main .amor-check :is(.ac-tools,.ac-track,.ac-heading svg,.ac-details .ac-item) {display:none}
+  main .amor-check .ac-details[hidden] {display:block!important}
+  main .amor-check li {break-inside:avoid}
+}

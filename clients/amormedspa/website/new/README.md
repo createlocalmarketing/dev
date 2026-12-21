@@ -68,3 +68,9 @@ After editing, use the original checks above plus these steps.
 Keep each category icon and name inside its page anchor. The adjacent chevron has a thin, 1px circle and a separate button. Desktop hover previews the panel. Clicking the chevron keeps the panel open, and another click closes it. Arrow Down focuses the first link and Escape restores focus. The lower Menu button returns to the parent list on touchscreens. The dropdown starts with its first group.
 
 After the page audit, run `python3 src/check-scope.py` to regenerate src/sitemap-coverage.csv and `python3 src/check-scope.py --check` to check for drift. The development-only sitemap-review.html compares the checked-in blueprint with the preview, marks exact paths and redirects and suggests potential overlap for review. Each location query maps to a candidate path already in the blueprint. Keep draft aliases, unsupported service proposals and superseded patterns separate from confirmed destinations.
+
+## Guided visits and comparisons
+
+The page HTML holds the actual instructions, visit questions and links. Use data-visit="steps" for a sequence and data-visit="compare" for independent options. Each stage needs a short data-label, a matching data-icon and a stable id. Keep comparison actions inside .compare-actions and use .compare-link for each destination. State a source and any limitations with recovery ranges.
+
+The shared interactions.js and interactions.css enhance visit sections, comparison tables, ordered checklists, FAQ groups and city treatment tabs. No checklist state or FAQ text is saved or submitted. Keep original details elements and table headings intact. Run `python3 src/check-interactions.py` after refreshing asset versions and the media register. Open the Chemical Peels section, its second step and its recovery comparison by their direct links to confirm the sticky header leaves room.
