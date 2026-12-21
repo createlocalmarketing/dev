@@ -128,3 +128,6 @@ zo-toner-texture.webp — Drops showing the clear liquid texture of ZO Calming T
 skin-health-revival-amor.webp — Two profile views from Amor’s Skin Health Revival page. — https://amormedspa.com/wp-content/uploads/2023/02/skinhealthrevival.jpg
 
 ink-lovers-pmu-machine-cartridge-detail.jpg — Close-up of a cartridge tip for an Ink Lovers permanent makeup machine — https://static.wixstatic.com/media/266afb_aec3827c63da48faa26e7c703a4d7d57~mv2.jpeg
+facial-towel-wrap-amor-st-george.webp — Towel wrap, 15.5 seconds into Amor’s published facial video. — https://amormedspa.com/wp-content/uploads/2023/03/91c4cded82f046948a135ef5b289ee4b.mp4
+hydrafacial-cheek-downtown-st-george.webp — Cheek treatment, 11.5 seconds into Amor’s published HydraFacial video. — https://amormedspa.com/wp-content/uploads/2023/03/91c4cded82f046948a135ef5b289ee4b.mp4
+zo-body-emulsion.webp — ZO Skin Health Body Emulsion. — https://amormedspa.com/wp-content/uploads/2023/04/bodyem.full_.pdp_.gbl_-1536x864.png

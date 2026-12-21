@@ -26,3 +26,9 @@ These rules accumulate. A new request changes only the items it addresses. Prese
 
 - Show the pink Amor wordmark in the footer as well as the single moving header brand. Use pink outline icons for contact and navigation, all seven St. George weekdays, weekends, dated closures, and open or next-opening status in America/Denver.
 - Inspect the rendered scale and sharpness on wide and narrow screens. Never enlarge small sources into wide feature photos. Keep faces and treatment details in the frame. Use an explicit shot request when no sharp matching image exists.
+
+- Use black section actions below collections with white labels and a pink chevron. On hover and keyboard focus the full surface turns pink with dark text. Align one section action right and center two together. Retain pink actions inside cards, distinct hero actions and the pink booking treatment.
+- No rollover underline on any title, provider name or menu category. Keep keyboard focus visible. Use the same custom microneedle machine and hoop with rounded guitar pick in the navigation and footer. Use actual outline icons on review and story labels.
+- Keep related card surfaces white, with a soft thin border, equal corner radii, flush images, matching spacing, aligned buttons and questions below. Frame before and after photos to preserve both views without side gutters.
+- Separate consecutive homepage sections with a continuous rule aligned with their content, with balanced spacing on both sides. Both paired guides use the same outer border, rounded corners and full-height image treatment. Keep four distinct procedure photos in the primary treatment menu, in matching frames with no padding, placeholders, or hover tooltips.
+- Keep section button pairs inside all six hero slides centered in black with a pink hover. Keep header booking actions and individual card actions pink. Keep each FAQ and chevron inset to the same edges as the text block in its card on all routes.
