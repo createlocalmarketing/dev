@@ -12,7 +12,7 @@ D=Path(__file__).resolve().parents[1]
 def read(f):return (D/f).read_text(encoding="utf-8")
 def txt(e):return e.get_text(' ',strip=True) if e else ''
 def soup(raw):return BeautifulSoup(raw,'lxml')
-errors=[]; seen={};rows=[];inventory=[];manifest={};hashes={};signatures=[];links=collections.defaultdict(set);refs=collections.defaultdict(set);by_meta=collections.defaultdict(list)
+shots={};outside=[];errors=[]; seen={};rows=[];inventory=[];manifest={};hashes={};signatures=[];links=collections.defaultdict(set);refs=collections.defaultdict(set);by_meta=collections.defaultdict(list)
 def require(ok,*reason):
  if not ok:errors.append(' | '.join(map(str,reason)))
 def inspectpic(im,page):
@@ -44,8 +44,21 @@ def inspectpic(im,page):
  require(key not in hashes,'Matching decoded images',p,hashes.get(key))
  hashes[key]=p
 def checklinks(doc,page):
+ for slot in doc.select('.shot-gap'):
+  code=slot['data-shot']
+  require(code not in shots and txt(slot) and slot['id']=='shot-'+code,page,'Empty or duplicate shot slot',code)
+  parent=slot.find_parent(class_='mega')
+  kind='Video' if 'video-gap' in slot['class'] else 'Photo'
+  pos='Menu' if parent else 'Hero' if slot.find_parent(class_='intro') else 'FAQ' if slot.find_parent(class_='qa-context') else 'Review' if slot.find_parent(class_='voice-tile') else 'Card' if slot.find_parent('figure') else 'Section'
+  path='?menu='+parent['id'][5:] if parent else page.removesuffix('index.html')
+  title=parent['aria-label']+' menu' if parent else txt(doc.h1)
+  link='https://createlocalmarketing.github.io/dev/clients/amormedspa/website/new/'+path+'#'+slot['id']
+  shots[code]=[code,kind,title,pos,txt(slot),link]
  for el in doc.select('a[href]'):
   href=el['href'];u=urlsplit(href)
+  if u.netloc and u.netloc!='createlocalmarketing.github.io':
+   outside.append(href)
+   require(el.get('target')=='_blank' and {'nofollow','noopener'}.issubset(el.get('rel',[])),page,'Off-site link policy',href)
   if u.scheme or u.netloc:continue
   f=unquote(u.path).removeprefix('./') or ''
   if f.endswith('/') or not f:f+='index.html'
@@ -62,7 +75,7 @@ for f in sorted(D.rglob('index.html')):
  require(len(ids)==len(set(ids)),page,'Repeated IDs',[k for k,v in collections.Counter(ids).items() if v>1])
  require(len(s.select('.brand'))==1,page,'Only one logo allowed')
  require(len(s.select('h1'))==1,page,'Expected one H1')
- require(len(s.select('.profile img'))==6,page,'Missing carousel photo')
+ require(len(s.select('.profile .portrait img'))==6,page,'Missing carousel photo')
  head=[(i['src'],i['alt']) for i in s.select('.profile img')]
  if not inventory:
   fixed=head
@@ -71,17 +84,22 @@ for f in sorted(D.rglob('index.html')):
  for im in s.select('main img'):inspectpic(im,page)
  for e in s.select('main h1,main h2,main h3,main h4'):
   block=e.find_parent(['section','article','main'])
-  require(block.select_one('img,video') is not None,page,'Unillustrated section',txt(e))
+  require(block.select_one('img,video,.shot-gap') is not None,page,'Unillustrated section',txt(e))
  for e in s.select('main .treatment,main .boxed,main .slide,main .voice-tile,.place-list article,main .spread'):
-  require(e.img and e.select_one('small,.tag,.badge') and e.select_one('p,blockquote') and e.select_one('a[href],button'),page,'Incomplete card',txt(e)[:48])
+  require(e.select_one('img,.shot-gap') and e.select_one('small,.tag,.badge') and e.select_one('p,blockquote') and e.select_one('a[href],button'),page,'Incomplete card',txt(e)[:48])
  for e in s.select('main a'):
   require(not re.fullmatch(r'(view more|learn more|read more|read the guide|more|details|view details)',txt(e),re.I),page,'Generic link',txt(e))
  urls={a['href'] for a in s.select('header a[href],aside a[href],.mast a[href]')+nav.select('a[href]')}
  dests={a['href'] for a in s.select('footer a[href]')}
  require(not urls-dests,page,'Missing footer links',sorted(urls-dests))
- require(len(s.select('footer .credits a[href]'))==5 and not s.select('footer .credits [rel~=nofollow]'),page,'Marketing credits')
+ require(len(s.select('footer .credits a[href]'))==5,page,'Marketing credits')
  require(s.select_one('meta[name=robots]')['content']=='noindex,follow',page,'Preview indexing')
  checklinks(s,page)
+ require(not s.select('img[src$=".svg"]') and not s.select('meta[content$=".svg"]'),page,'Retired illustration')
+ require(len(s.select('footer .fo-local a[href^="areas-we-serve/"]'))==17,page,'Missing service area')
+ require(len(s.select('footer .fo-local a[href^="payment-plans/"]'))>=7,page,'Missing payment details')
+ require(s.select_one('aside a[href*="0x80ca45951a7baa53:0x31961980a2df9fe1"]'),page,'Business listing')
+ require(s.select_one('#weather svg') and 'udm=50' in s.select_one('#weather')['href'],page,'Weather')
  meta=s.select_one('meta[name=description]')['content']
  for k,v in [('title',txt(s.title)),('description',meta),('canonical',s.select_one('link[rel=canonical]')['href'])]:by_meta[(k,v)].append(page)
  schemas=[o for el in s.select('script[type="application/ld+json"]') for o in json.loads(el.string)['@graph']]
@@ -93,9 +111,14 @@ for a,(f,x) in enumerate(signatures):
  for g,y in signatures[:a]:
   diff=np.count_nonzero(x[:,None,:]!=y[None,:,:],axis=2).min()
   require(diff>5,'Near match, verify pixels',int(diff),f,g)
+print('Open media slots',len(shots),'External anchors',len(outside))
 print(len(inventory),'pages',len(rows),'image placements',len(signatures),'raster images',len(links),'internal destinations',len(errors),'errors')
 for e,n in collections.Counter(errors).most_common()[:50]:print(n,e)
 if errors:sys.exit(1)
 for file,labels,lines in [('pages.csv','page canonical title description H1 schema words FAQs images',inventory),('placements.csv','page section source alt',rows)]:
  with (D/'src'/file).open('w',newline='') as out:
   w=csv.writer(out);w.writerow(labels.split());w.writerows(lines)
+
+with (D/'src'/'shot-list.csv').open('w',newline='') as out:
+ w=csv.writer(out);w.writerow(['ID','Needed','Page','Placement','Subject','Preview'])
+ w.writerows(sorted(shots.values()))

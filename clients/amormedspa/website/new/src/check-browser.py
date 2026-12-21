@@ -19,11 +19,17 @@ with sync_playwright() as w:
    a=p.evaluate("""()=>[document.body.scrollWidth,document.querySelectorAll('.brand').length,!!document.querySelector('.bar>.brand'),document.querySelector('.brand').getBoundingClientRect().width]""")
    verify(a[0]<=size+1 and a[1]==1 and a[2]==bool(size<=1000 or y>0) and a[3]>10,size,y,a)
  p.set_viewport_size({'width':1560,'height':980})
+ p.evaluate('''async()=>{const prev=window.fetch;window.fetch=async()=>({ok:true,json:async()=>({properties:{temperature:{value:7},timestamp:new Date().toISOString(),textDescription:'Clear'}})});await localWeather();window.fetch=prev}''')
+ verify(p.locator('#weather svg').is_visible() and '45°F' in p.locator('#weather').inner_text(),'Weather update')
+ for i in range(6):
+  p.locator('[data-person]').nth(i).click()
+  verify(p.locator('.profile:visible .portrait').evaluate("e=>e.offsetWidth===78 && e.offsetHeight===92 && getComputedStyle(e).overflow==='hidden'"),'Portrait',i)
+
  p.locator('[data-panel=services]').click()
  verify(p.locator('#menu-services').is_visible(),'Menu')
  p.wait_for_timeout(300)
  verify(p.locator('#menu-services').is_visible(),'Menu stays open')
- verify(p.evaluate("""async()=>{for(const i of document.querySelectorAll('.mega img')){i.loading='eager';await i.decode()}return true}"""),'Menu illustrations')
+ verify(p.evaluate("""async()=>{for(const i of document.querySelectorAll('.mega img')){i.loading='eager';await i.decode()}return true}"""),'Menu photos')
  p.keyboard.press('Escape')
  p.locator('aside a[href="account/"]').click()
  verify(p.locator('#member [data-choice]').count()==5 and p.locator('#member').is_visible(),'Account preview')

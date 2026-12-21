@@ -28,7 +28,7 @@ header{position:sticky;top:0;background:white;z-index:6;box-shadow:0 1px #111111
 nav{margin:auto;gap:clamp(14px,1.6vw,34px);white-space:nowrap;font-size:clamp(14px,1vw,17px)}
 nav button,nav>a{padding:17px 0}
 nav button[aria-expanded=true]{color:#4a4545}
-i{display:inline-block;height:6px;width:6px;border:solid currentColor;border-width:0 1px 1px 0;transform:rotate(45deg);vertical-align:3px;margin-left:8px}
+.pair i{display:inline-block;height:6px;width:6px;border:solid currentColor;border-width:0 1px 1px 0;transform:rotate(45deg);vertical-align:3px;margin-left:8px}
 #toggle,.mobile{display:none}
 .btn{display:inline-flex;background:var(--gold);color:#231b16;gap:24px;justify-content:center;padding:15px 25px;letter-spacing:.015em;font-size:15px;line-height:1.35;font-weight:500;white-space:nowrap;transition:.2s}
 .btn span{font-size:18px}.bar .btn{padding:12px 22px;gap:16px}
@@ -528,7 +528,7 @@ body .bar .pair button{padding:14px 4px}
 @media(max-width:1000px){body .bar{gap:12px;height:72px;width:94%}body .bar>.brand{width:100px}body nav.open{height:calc(100dvh - var(--barBottom,72px))}body .mobile a{display:flex;align-items:center;gap:10px}}
 @media(max-width:570px){body .bar{height:65px;gap:8px;width:96%}body .bar>.brand{width:21vw}body .bar>.btn,.call-sticky{font-size:clamp(10px,2.8vw,13px);gap:3px}body .bar>.btn{padding:10px 6px}body .bar svg{width:15px;height:15px}body #toggle{font-size:21px}}
 @media(max-width:376px){body .bar{gap:4px}body .bar>.brand{width:19vw}body .bar>.btn{padding:11px 4px}}
-html{scroll-padding-top:132px}
+main [id]{scroll-margin-top:132px}
 body .turn button,body .controls button:not([data-dot]){font:500 13px Arial;border-radius:0;min-width:62px;height:40px;color:#111}
 @media(min-width:1001px){body:not(.compact) .bar>:is(.brand,.btn,.call-sticky){display:none}body:not(.compact) .bar{height:62px;width:92%;max-width:1580px;flex-wrap:nowrap;padding:0}body:not(.compact) .bar nav{font-size:clamp(12px,.93vw,16px);flex-basis:auto;margin:0;border:0;order:0}}
 @media(min-width:1001px) and (max-width:1380px){body.compact .bar{flex-wrap:nowrap;gap:10px;height:67px;padding:0}body.compact .bar nav{order:0;flex-basis:auto;margin:0;border:0;gap:4px;font-size:12px}body.compact .bar nav .contactlink{display:none}body.compact .bar nav :is(button,a){padding:9px 0}body.compact .bar>.btn{font-size:12px;padding:11px 8px}body.compact .bar>.brand{width:85px}body.compact .call-sticky{font-size:12px}}
@@ -625,9 +625,9 @@ body .under{white-space:normal}
 
 
 /* Amor primary booking, secondary exploration and card states */
-:root{--blush:#d4ad91;--gold:#d4ad91}
+:root{--blush:var(--cardpink);--gold:var(--cardpink)}
 body :is(.mast,.bar,.intro,.slide,.actions,.film-placeholder) .btn:not(.outline),
-body .btn:not(.outline):not(.treatment-link){background:var(--blush);color:#101010;border:1px solid #d4ad91;font-weight:600;box-shadow:none}
+body .btn:not(.outline):not(.treatment-link){background:var(--blush);color:#101010;border:1px solid var(--cardpink);font-weight:600;box-shadow:none}
 body .slide .btn.outline,body .actions .btn.outline{background:transparent;color:#141414;border:1px solid #171717;font-weight:500}
 body .btn:not(.outline):not(.treatment-link):is(:hover,:focus-visible),body #friends .story .treatment-link:is(:hover,:focus-visible),html body .chapter:nth-child(even) .treatment-link:is(:hover,:focus-visible),body .group:nth-child(even) .tile:is(:hover,:focus-visible) .card-action{background:#151515;color:#fff;border-color:#151515;box-shadow:none}
 body .slide .btn.outline:is(:hover,:focus-visible),body .actions .btn.outline:is(:hover,:focus-visible){background:var(--blush);color:#111;border-color:#151515;box-shadow:none}
@@ -703,8 +703,18 @@ main .qa .qa-context a.btn{white-space:normal;max-width:100%;text-align:center}
 main .qa-context+div{min-width:0;width:100%}
 @media(max-width:740px){main .qa-context img{margin:0 0 16px}main .qa-context .btn{width:100%;justify-content:center}main .qa-context p{margin-bottom:16px}}
 
-:root{--cardpink:#f2ceca;--booking:#d4ad91;--blush:#f2ceca;--gold:#f2ceca}
-body .profile img{width:78px;height:92px;background:#fff;box-sizing:border-box;border:1px solid #ddd;object-position:center 24%;object-fit:cover;border-radius:50% 50% 5px 5px / 42% 42% 5px 5px}
+:root{--cardpink:#f2ceca;--booking:var(--cardpink);--blush:var(--cardpink);--gold:var(--cardpink)}
+/* Frame stays still while each portrait is cropped within it. */
+body .profile .portrait{display:block;flex:0 0 78px;width:78px;height:92px;overflow:hidden;background:#fff;border:1px solid #ddd;border-radius:50% 50% 5px 5px / 42% 42% 5px 5px;isolation:isolate}
+body .portrait img{width:100%;height:100%;border-radius:0;object-position:center 24%;object-fit:cover;transform-origin:center top;transform:translate(var(--dx,0),var(--dy,0)) scale(var(--zoom,1))}
+.profile[href*="/mary-love/"] .portrait{--zoom:1.92;--dx:-1px;--dy:-55px}
+.profile[href*="/iris-wright/"] .portrait{--zoom:1.62;--dx:-1px;--dy:-29px}
+.profile[href*="/darcy-nappi/"] .portrait{--zoom:1.04;--dx:1px;--dy:0px}
+.profile[href*="/krystal-barton/"] .portrait{--zoom:1.07;--dx:1px;--dy:-5px}
+body .pager button:focus-visible{outline:2px solid #161616;outline-offset:-2px;border-radius:100%}
+body .brand{display:block}
+/* Apply the shared pink to the original logo's alpha channel. */
+body .brand img{width:100%;height:auto;filter:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='blush' color-interpolation-filters='sRGB'%3E%3CfeFlood flood-color='%23f2ceca'/%3E%3CfeComposite in2='SourceAlpha' operator='in'/%3E%3C/filter%3E%3C/svg%3E#blush")}
 body aside svg,body aside a:hover,body footer svg,body .site-foot .link-columns strong,body .film svg{color:var(--cardpink)}
 body .bar [data-panel]::after,body .bar [data-panel][aria-expanded=true]::after{content:none}
 body .bar [data-panel][aria-expanded=true] svg{transform:rotate(180deg)}
@@ -760,7 +770,7 @@ body :is(.treatment,.boxed,.place-list article):is(:focus-within,:hover){border-
 body .story .btn.treatment-link{width:100%}
 body .treatment:not([hidden]) .story>.treatment-link{margin-top:auto}
 body .slide .actions a{line-height:1.3;white-space:normal;text-align:center}
-body .mast .btn[href="book/"]{background:#d4ad91;border-color:#d4ad91}
+body .mast .btn[href="book/"]{background:var(--cardpink);border-color:var(--cardpink)}
 body .mast .btn[href="book/"]:is(:hover,:focus-visible){background:#111;color:white;border-color:#111}
 @media(min-width:741px){
  @supports (grid-template-rows:subgrid){
@@ -782,3 +792,101 @@ body .mega .group .tile small{line-height:1.35;white-space:normal}
 body .mega .tile .card-action:after{border-color:currentColor}
 body .mast a.btn:hover svg,body .film a.btn:hover svg{color:var(--cardpink)}
 body.compact header .bar .btn svg{color:#111}
+
+/* Entire category, including its icon, opens one disclosure. */
+body header .bar nav .pair button[data-panel]{display:flex;align-items:center;gap:.33em;justify-content:space-between;color:inherit;font:inherit;line-height:1.4;padding-inline:0;border:0}
+body header .bar nav .pair button[data-panel] svg:first-child{width:1.14em;height:1.14em;stroke-width:1.7;transform:none}
+body header .bar nav .pair button[data-panel] svg:last-child{margin-left:.05em;flex:none}
+body header .bar nav .pair button[data-panel]:is(:hover,[aria-expanded=true],:focus-visible){text-decoration:underline;text-underline-offset:5px}
+body.compact header .bar nav .pair button[data-panel]:is(:hover,[aria-expanded=true],:focus-visible){color:var(--cardpink)}
+body header .mega{display:flex;flex-direction:column;max-height:calc(100dvh - var(--barBottom,72px));box-shadow:0 10px 20px #0001}
+body header .mega :is(.mt,.rail){flex:none}
+body header .mega .menu-scroll{min-height:0;max-height:none;overflow-y:auto}
+body header .mega .mt h2 a{display:inline-flex;align-items:center;gap:.45em}
+body header .mega .mt h2 a:after{content:"";display:inline-block;width:.3em;height:.3em;border-right:2px solid currentColor;border-top:2px solid currentColor;transform:rotate(45deg);flex-shrink:0}
+body header .mega .mt button{font:30px/1 Arial;height:44px;flex:none}
+body header .mega .rail{flex-wrap:nowrap}
+body header .mega .tile{min-width:0;overflow-wrap:anywhere}
+body header .mega .tile>div{min-width:0}
+body .bar .pair{margin:0}
+@media(max-width:1000px){
+ body header .bar nav.open .pair button[data-panel]{width:100%;padding:13px 0;justify-content:flex-start;gap:9px;font:500 16px Arial,sans-serif}
+ body header .bar nav.open .pair button[data-panel] svg:last-child{margin-left:auto}
+ body header .bar nav.open[inert]{visibility:hidden}
+ body header .mega .mt h2{font-size:clamp(20px,6.5vw,26px)}
+ body header .mega .rail{gap:6px;font-size:12px}
+ body header .mega .rail button{padding:8px}
+ body header .mega .row a{white-space:normal}
+}
+@media(max-height:510px){
+ body header .mega .mt{height:44px}
+ body header .mega .mt h2{font-size:21px}
+ body header .mega .rail{padding-block:3px}
+ body header .mega .rail button{padding-block:5px}
+}
+@media(max-width:1000px){
+ body header .bar nav.open .mobile a{display:flex;align-items:center;gap:9px}
+ body header .bar nav.open{overscroll-behavior:contain}
+}
+
+/* Amor local directory and cost guide */
+.site-foot .link-columns.fo-local{border-top:1px solid #ffffff44}
+.site-foot .fo-local a{display:block;overflow-wrap:anywhere}
+.site-foot .fo-local strong{color:#F2CECA}
+.fin-guide [id],.fin-guide section[id],#costs-and-payment-plans{scroll-margin-top:135px}
+.fin-guide .fin-prices,.fin-guide .fin-methods{margin:24px 0 0;padding:0}
+.fin-guide .fin-prices>div,.fin-guide .fin-methods>div{border-top:1px solid #29252435;padding:20px 0}
+.fin-guide .fin-prices>div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 18px}
+.fin-guide dd{margin:0}
+.fin-guide dt{font-size:18px;font-weight:600}
+.fin-guide .fin-prices dd:nth-child(2){font-weight:600;font-variant-numeric:tabular-nums}
+.fin-guide .fin-prices dd:last-child{grid-column:1/-1}
+.fin-guide .fin-methods{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 5%}
+.fin-guide .fin-methods dt{font-family:var(--serif);font-size:clamp(24px,2.4vw,36px);margin:0 0 10px;line-height:1.2}
+.fin-guide .fin-methods dd{line-height:1.6}
+.fin-guide .fin-methods .actions{margin-top:18px}
+.fin-guide .fin-prices a,.fin-guide .fin-methods a:not(.btn),.fin-start p a{text-decoration:underline;text-underline-offset:4px}
+.fin-start h3{font:clamp(28px,3vw,44px)/1.1 var(--serif);margin:12px 0 16px}
+.fin-start .actions,.fin-guide .actions{display:flex;flex-wrap:wrap;align-items:center;gap:14px 18px}
+@media(max-width:740px){.fin-guide .fin-methods{grid-template-columns:1fr}.fin-guide .fin-prices dt{font-size:16px}.site-foot .fo-local a{padding:8px 0}}
+
+/* Review-only, deliberately blank photo slots. Never present these as photography. */
+html body .shot-gap{
+ display:flex;position:relative;align-items:center;justify-content:center;flex-direction:column;
+ gap:9px;min-width:0;width:100%;aspect-ratio:1.55;min-height:108px;margin:0;
+ padding:14px;box-sizing:border-box;border-radius:6px;border:1px dashed #938f91;
+ color:#39383a;background:#f4f3f3;font:500 clamp(14px,1.06vw,17px)/1.3 Arial,sans-serif;
+ letter-spacing:0;white-space:normal;overflow-wrap:anywhere;text-align:center;text-transform:none;
+}
+html body .shot-gap::before{content:"Photo needed";display:block;font:700 11px/1.25 Arial,sans-serif;text-transform:uppercase;letter-spacing:.13em;color:#171717;background:var(--cardpink);padding:6px 9px;border-radius:4px}
+html body .shot-gap::after{content:attr(data-shot);display:block;color:#57565a;letter-spacing:.06em;font:600 11px/1.2 ui-monospace,monospace}
+html body .shot-gap.video-gap::before{content:"Video needed"}
+html body figure>.shot-gap,html body .networks .shot-gap{height:100%;aspect-ratio:auto;border-radius:0}
+html body main .intro .shot-gap{align-self:center;max-height:490px;aspect-ratio:1.3}
+html body main .qa-context .shot-gap{aspect-ratio:2.35;margin:0 0 22px}
+html body main .section-gap{margin:0 0 22px;max-height:280px}
+html body main .map-figure .section-gap{margin:0;max-height:265px}
+html body main :is(.local-guide,.block,.booking).art-band>.section-gap{float:right;width:40%;margin:0 0 24px 4%}
+html body main .film-placeholder figure .shot-gap{position:absolute;inset:0;padding:6px 8px 28px}
+html body main .film-placeholder figure{min-height:155px}
+html body .mega .tile figure{width:100%;aspect-ratio:1.13;border-radius:5px;min-height:78px}
+html body .mega .tile figure img{height:100%;width:100%;object-fit:cover}
+html body .mega .tile .shot-gap{background:#eee;gap:6px;font-size:0;padding:3px;line-height:0;min-height:76px}
+html body .mega .tile .shot-gap:before{font:700 10px/1.28 Arial,sans-serif;width:100%;padding:0;background:transparent;letter-spacing:.03em;max-width:60px}
+html body .mega .tile .shot-gap:after{font-size:10px;letter-spacing:0}
+html body .mega .tile .shot-gap{grid-column:auto}
+body .shot-gap:target{outline:3px solid #111;outline-offset:-4px}
+@media(min-width:741px){body main .chapter:nth-child(even) .spread .shot-gap{order:2}}
+@media(max-width:740px){
+ html body main :is(.local-guide,.block,.booking).art-band>.section-gap{float:none;width:100%;margin:0 0 20px}
+ html body .shot-gap{gap:6px;padding:10px}
+ html body main .intro .shot-gap{aspect-ratio:1.64}
+}
+#weather [data-observation]{font-weight:inherit}
+#weather svg{flex:none;color:var(--cardpink);width:17px;height:17px}
+#weather{display:inline-flex;align-items:center;white-space:nowrap}
+@media(max-width:740px){#weather [data-observation]{overflow:hidden;text-overflow:ellipsis;max-width:48vw}#weather svg{width:14px;height:14px}}
+body main .stg-calendar#calendar .civic-event .stg-date img{object-fit:cover}
+html body .shot-gap{height:auto;transform:none;vertical-align:baseline;font-style:normal}
+html body .mega .tile .shot-gap{height:100%}
+@media(max-width:740px){body main .film-placeholder .wrap{grid-template-columns:minmax(0,1fr)}html body main .film-placeholder figure{width:100%;min-width:0;min-height:0;aspect-ratio:1.76}}
