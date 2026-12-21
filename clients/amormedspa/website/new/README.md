@@ -22,3 +22,17 @@ The 1,927-path planning inventory, original research samples, prior quality gate
 The public preview contains sourced photos and clearly labeled openings. Each entry in src/shot-list.csv has a direct preview URL. Confirm permission before production use of any brand, venue, or patient photo. A public source alone does not establish a license.
 
 Use photo-list.html on the preview server to filter, print or download the current photo and video requests. Click any entry to see its placement. The footer uses the St. George time zone, including holiday reception closures for December 2026 and January 1, 2027. Verify and update future exceptions in app.js when the office confirms them.
+
+## Treatment guides and banners
+
+The public development site is a form demonstration. Use sample data. The preview requires Name, Phone, Email and ZIP Code. Its browser checks each field, then loads the marked review copies. It sends no entries anywhere. Anyone with access to a public static site can inspect its files. Keep guide originals, submission records and server credentials off GitHub Pages. Do not carry guide-preview.js into a production build.
+
+The source for the eight guides is src/treatment-guides.json. Rebuild their HTML with `python3 src/guide-pages.py`. Check the corresponding titles, home cards and search entries in catalog.js. Run `GUIDE_DEMO=1 python3 src/guide-pdfs.py` to create the preview copy. Set CHROMIUM and GUIDE_FONTS to the Chromium executable and the directory containing DMSans_400Regular.ttf, DMSans_700Bold.ttf and Lora_400Regular.ttf. PyMuPDF and Playwright are required. Omitting GUIDE_DEMO creates private PDFs in a sibling directory outside the preview. Set GUIDE_OUTPUT to change that destination.
+
+Run `python3 src/check-guides.py` to verify the form, expected files and missing field checks without submitting any real data. Test the server separately on an approved private staging site. A server error must block the download.
+
+Assign a featured slide using data-feature-month in YYYY-MM format. The America/Denver calendar determines the first slide before paint. A direct slide link overrides that default. Use at most one active offer per month. If no offer is scheduled, the studio introduction leads.
+
+## Visual inventory
+
+After either menu or page changes, run `python3 src/build.py` and `python3 src/inventory.py`. The second script generates src/media-index.json and src/media-index.csv from published page and menu markup. Review photo-list.html over HTTP. Use the filters, links, thumbnails, video player or CSV export. Shared UI assets count once per placement in the register. Per-page decorative repeats of that UI are excluded.

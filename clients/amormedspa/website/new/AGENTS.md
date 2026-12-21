@@ -31,4 +31,12 @@ These rules accumulate. A new request changes only the items it addresses. Prese
 - No rollover underline on any title, provider name or menu category. Keep keyboard focus visible. Use the same custom microneedle machine and hoop with rounded guitar pick in the navigation and footer. Use actual outline icons on review and story labels.
 - Keep related card surfaces white, with a soft thin border, equal corner radii, flush images, matching spacing, aligned buttons and questions below. Frame before and after photos to preserve both views without side gutters.
 - Separate consecutive homepage sections with a continuous rule aligned with their content, with balanced spacing on both sides. Both paired guides use the same outer border, rounded corners and full-height image treatment. Keep four distinct procedure photos in the primary treatment menu, in matching frames with no padding, placeholders, or hover tooltips.
-- Keep section button pairs inside all six hero slides centered in black with a pink hover. Keep header booking actions and individual card actions pink. Keep each FAQ and chevron inset to the same edges as the text block in its card on all routes.
+- Each banner has a centered pair of equal buttons. The first uses a black outline and turns pink. The second starts pink and turns black. Keep the icon close to its centered label. Keep header booking actions and individual card actions pink. Keep each FAQ and chevron inset to the same edges as the text block in its card on all routes.
+
+
+## Banners, guides and media review
+
+- Keep one measured grid for all active banners on desktop and mobile. The St. George calendar month selects the first slide, held for 10 seconds. Advance every 6 seconds afterward. Exclude out-of-season specials from the normal rotation. Preserve manual controls, reduced motion and individual slide links.
+- Use title case for page, card, menu and section titles, preserving treatment brand spelling. Use sentence case for body copy, reviews and FAQ questions.
+- Keep the Med Spa Treatment Guides and Aesthetic Treatment Guides directory, page anchors, prepared handouts and searchable guides in sync. A PDF request requires one Name field, Phone, Email and ZIP Code. Never collect real contact data in this public preview. Serve private originals only through a validated server request after saving the submission.
+- Keep photo-list.html current. Show the available photos and videos as well as open requests by shared area, menu, page and section. Preserve exact targets in tabs, closed menus and carousels.

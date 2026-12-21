@@ -1,0 +1,410 @@
+{
+  "injectables": {
+    "title": "Cosmetic Injectables",
+    "intro": "Start with one change you would like to see and one feature you want to keep exactly as it is.",
+    "options": [
+      [
+        "Wrinkle Relaxers",
+        "Show Iris what happens to the line when you raise your brows, frown or smile."
+      ],
+      [
+        "Dermal Fillers",
+        "Point out where you would like more definition, such as the edge of your upper lip."
+      ],
+      [
+        "Sculptra & Radiesse",
+        "Compare the proposed areas, number of visits and total cost for each product."
+      ]
+    ],
+    "bring": [
+      "Past injection dates, products, amounts and areas, if you have them.",
+      "A list of medications, allergies and reactions to previous treatments.",
+      "Dates for photos, travel or events that could affect your timing."
+    ],
+    "steps": [
+      "Request an injectable consultation with Iris Wright, RN.",
+      "Review your history and show Iris your face at rest and in motion.",
+      "Ask about risks, alternatives, recovery and follow-up before deciding."
+    ],
+    "faqs": [
+      [
+        "Can I come in just to ask questions?",
+        "Yes. Book a consultation and let reception know you want time to consider your choices."
+      ],
+      [
+        "What if I liked only part of my last result?",
+        "Describe what you liked and what felt different. A dated photo can help Iris see the change you mean."
+      ],
+      [
+        "How do I compare quotes?",
+        "Request the product name, amount and price for each area. Ask which return visits cost extra."
+      ],
+      [
+        "Can I discuss lips and cheeks together?",
+        "Yes. Tell Iris which feature matters most so she can explain what she would prioritize and why."
+      ]
+    ],
+    "ask": "How would your plan change if I want to keep the way my eyes crinkle when I smile?",
+    "path": "med-spa-services/injectables-fillers/",
+    "pdf": "guides/injectables-guide.pdf",
+    "ink": false,
+    "name": "Cosmetic Injectables Guide"
+  },
+  "laser-light": {
+    "title": "Laser & Light Treatments",
+    "intro": "Tell us what you see in the mirror and what you feel under your fingertips. Color and texture may call for different approaches.",
+    "options": [
+      [
+        "BBL Photofacial",
+        "Ask about broadband light for visible redness or individual sun spots."
+      ],
+      [
+        "MOXI Laser",
+        "Discuss uneven tone and areas where makeup catches on rough skin."
+      ],
+      [
+        "Face, Neck & Chest",
+        "Compare treating one area with a plan that addresses all three."
+      ]
+    ],
+    "bring": [
+      "Dates of recent sun exposure, tanning and upcoming outdoor plans.",
+      "Photos of your skin care labels and a list of medications and supplements.",
+      "Details of prior laser visits and any lasting color changes."
+    ],
+    "steps": [
+      "Request a consultation with Janessa Johnson or Mary Love.",
+      "Point out each area and describe when you first noticed the change.",
+      "Review timing, risks, aftercare and the cost of each proposed visit."
+    ],
+    "faqs": [
+      [
+        "Is BBL a laser?",
+        "BBL delivers pulses of broad-spectrum light. MOXI is a fractional laser. Ask which fits your skin and the area you want to address."
+      ],
+      [
+        "Can I schedule after a sunny vacation?",
+        "Tell the team when you returned and whether you tanned. Ask the provider to check your skin before setting a treatment date."
+      ],
+      [
+        "What if I have both redness and rough texture?",
+        "Ask which concern to address first and when to reassess before scheduling a second procedure."
+      ],
+      [
+        "Does a facial treatment include my neck?",
+        "Check the areas listed on your quote. Ask for separate prices for the neck and chest before booking."
+      ]
+    ],
+    "ask": "I spend weekends outdoors. What would I need to change during recovery, and for how long?",
+    "path": "med-spa-services/laser-light-treatments/",
+    "pdf": "guides/laser-light-guide.pdf",
+    "ink": false,
+    "name": "Laser & Light Guide"
+  },
+  "facials": {
+    "title": "Facials & Skin Treatments",
+    "intro": "Tell your aesthetician how much time you have and whether you want massage, help with congestion or a closer look at texture.",
+    "options": [
+      [
+        "The Amor Facial",
+        "Choose hands-on care with a double cleanse, a personalized mask and massage."
+      ],
+      [
+        "HydraFacial",
+        "Compare device-assisted cleansing, extractions and hydration in three appointment lengths."
+      ],
+      [
+        "Other Skin Treatments",
+        "Ask about dermaplaning, chemical peels or SkinPen microneedling for a specific concern."
+      ]
+    ],
+    "bring": [
+      "Photos of your morning and evening products, including prescription creams.",
+      "Names of ingredients or products that have bothered your skin.",
+      "Dates of recent peels, laser visits and upcoming special occasions."
+    ],
+    "steps": [
+      "Book a facial and mention the time you need to leave and any extras you want.",
+      "At check-in, point out sensitive areas and explain what you use at home.",
+      "Confirm each step and its price, then ask what to use at home afterward."
+    ],
+    "faqs": [
+      [
+        "Which facial includes massage?",
+        "The Amor Facial includes massage for the face, neck and upper chest. Mention any areas you would like to skip."
+      ],
+      [
+        "How long is a HydraFacial?",
+        "Signature takes 30 minutes, Deluxe 45 and Platinum 60. Allow additional time for check-in and questions."
+      ],
+      [
+        "What does the extra time include?",
+        "Deluxe adds a booster and LED light. Platinum also includes lymphatic drainage."
+      ],
+      [
+        "Can I bring my entire skin care routine?",
+        "Yes. For a product-by-product review, request a separate skin care consultation so you have time to discuss each step."
+      ]
+    ],
+    "ask": "If I have 45 minutes and want to focus on extractions, which appointment would you book for me?",
+    "path": "med-spa-services/skincare-aesthetic-treatments/",
+    "pdf": "guides/facials-guide.pdf",
+    "ink": false,
+    "name": "Facial & Skin Treatment Guide"
+  },
+  "laser-hair-removal": {
+    "title": "Laser Hair Removal",
+    "intro": "Pick the area you shave most often and use it as the starting point for comparing visits, coverage and cost.",
+    "options": [
+      [
+        "Face & Neck",
+        "Point out the exact hairline or patch you want to discuss, including the upper lip or chin."
+      ],
+      [
+        "Underarms & Bikini",
+        "Compare bikini line and Brazilian coverage and ask about adding underarms."
+      ],
+      [
+        "Legs, Arms & Back",
+        "Ask for separate prices for partial and full areas and check exactly what each covers."
+      ]
+    ],
+    "bring": [
+      "Notes on where you shave, wax or tweeze and when you last did so.",
+      "Details of previous hair removal sessions and how each area responded.",
+      "A medication list and dates of recent tanning, sun exposure and upcoming trips."
+    ],
+    "steps": [
+      "Request a hair removal consultation with Jamie Tyler.",
+      "Map the areas together and discuss your hair color, skin tone and goals.",
+      "Ask for an area-by-area schedule, preparation instructions and a written quote."
+    ],
+    "faqs": [
+      [
+        "Which devices can I ask about?",
+        "Amor offers a diode laser and Forever BARE BBL. Ask Jamie what she would consider for each area and why."
+      ],
+      [
+        "Can I book my upper lip and legs together?",
+        "The timing can differ by area. Ask which visits can overlap and when you might need a separate appointment."
+      ],
+      [
+        "Should I shave before coming in?",
+        "Call ahead and say whether you booked a consultation or a treatment. Ask how to prepare the specific area."
+      ],
+      [
+        "Does a monthly plan mean monthly treatment?",
+        "Monthly dues describe billing. Confirm visit timing, minimum commitment and any fees for extra areas separately."
+      ]
+    ],
+    "ask": "Can you show me where coverage ends and what adding the next area would cost?",
+    "path": "med-spa-services/laser-hair-removal/",
+    "pdf": "guides/laser-hair-removal-guide.pdf",
+    "ink": false,
+    "name": "Laser Hair Removal Guide"
+  },
+  "skin-care": {
+    "title": "Skin Care",
+    "intro": "Which part of your routine leaves you guessing? Start with one concern, such as tight cheeks after washing or makeup catching on dry patches.",
+    "options": [
+      [
+        "Routine Review",
+        "Walk through the bottles you already own with an aesthetician."
+      ],
+      [
+        "Skin Health Revival",
+        "Follow one concern over time with a home routine and check-ins."
+      ],
+      [
+        "Facial Visit",
+        "Compare a hands-on facial with the different HydraFacial appointments."
+      ]
+    ],
+    "bring": [
+      "Photos of your morning and evening products in the order you use them.",
+      "Notes on products you skip, alternate or find uncomfortable.",
+      "Your monthly refill budget and the bottles that run out first."
+    ],
+    "steps": [
+      "Book a skin care consultation at Amor and name your top priority.",
+      "Show your aesthetician what you use on a busy weekday.",
+      "Write down your morning and evening steps, refill costs and next check-in."
+    ],
+    "faqs": [
+      [
+        "Can I start with one appointment?",
+        "Yes. A routine review can stand alone. Decide afterward whether you want ongoing support."
+      ],
+      [
+        "Should I bring my drugstore products?",
+        "Yes. Include your everyday cleanser, moisturizer and sunscreen so you can spot overlap before buying anything."
+      ],
+      [
+        "What if I spend most days outdoors?",
+        "Describe your work, swims or hikes. Ask to compare sunscreen textures and how you would reapply each one."
+      ],
+      [
+        "How can I tell what changed?",
+        "Date each change in your routine and track the same detail, such as how your cheeks feel after cleansing."
+      ]
+    ],
+    "ask": "If I buy just one refill this month, which one would you prioritize and why?",
+    "path": "skin-care/",
+    "pdf": "guides/skin-care-guide.pdf",
+    "ink": false,
+    "name": "Skin Care Guide"
+  },
+  "tattoo-removal": {
+    "title": "Laser Tattoo Removal",
+    "intro": "Bring a picture of the tattoo you have and a clear idea of what you want to keep, lighten or change.",
+    "options": [
+      [
+        "Body Tattoo",
+        "Review ink colors, size and location with your laser provider."
+      ],
+      [
+        "Cover-Up Planning",
+        "Use your artist’s sketch to identify lines outside the new design."
+      ],
+      [
+        "Cosmetic Brow Ink",
+        "Review old strokes, shading and any color corrections before a redesign."
+      ]
+    ],
+    "bring": [
+      "Earlier photos of the tattoo, especially before touch-ups or cover-ups.",
+      "Any ink names, treatment dates and notes from past removal attempts.",
+      "A proposed design with the areas you want lighter marked on a copy."
+    ],
+    "steps": [
+      "Request a Pico consultation at Amor and describe the tattoo when booking.",
+      "Review your ink history, goals, possible risks and alternatives with the provider.",
+      "Ask for a per-visit estimate and decide when to reassess fading."
+    ],
+    "faqs": [
+      [
+        "Will the tattoo disappear completely?",
+        "Some ink can remain after multiple sessions. Ask what degree of fading is realistic for your design."
+      ],
+      [
+        "What if I only want a cover-up?",
+        "Ask your artist which lines will show beyond the new outline. Bring those details to the laser consultation."
+      ],
+      [
+        "Should I mention a skin-colored correction?",
+        "Yes. Tell your provider about any color correction. Ask how each pigment might respond, including the possibility of darkening."
+      ],
+      [
+        "Why plan for more than one visit?",
+        "The skin needs time to heal between sessions. The number of visits depends in part on size and ink colors."
+      ]
+    ],
+    "ask": "How will we decide when the tattoo is light enough for my artist to review it?",
+    "path": "med-spa-services/tattoo-removal/",
+    "pdf": "guides/tattoo-removal-guide.pdf",
+    "ink": false,
+    "name": "Laser Tattoo Removal Guide"
+  },
+  "permanent-makeup": {
+    "title": "Permanent Makeup",
+    "intro": "Bring a photo of your everyday look. Show your artist which details to keep, from a soft brow arch to the outline of your favorite lip tint.",
+    "options": [
+      [
+        "Eyebrows",
+        "Compare individual strokes with soft shading in healed examples."
+      ],
+      [
+        "Lip Blushing",
+        "Use your everyday lip shade to talk through color and definition."
+      ],
+      [
+        "Permanent Eyeliner",
+        "Compare a single lash line, both lines or a wing."
+      ]
+    ],
+    "bring": [
+      "A daylight photo of your usual makeup and one without it.",
+      "Your favorite pencil, liner or tinted balm as a color reference.",
+      "Dates and details of any earlier cosmetic tattoo, refresh or removal."
+    ],
+    "steps": [
+      "Call Ink Lovers directly at 435-250-3151 and mention any existing pigment.",
+      "Confirm your artist, studio address and appointment length before traveling.",
+      "Review the proposed shape, color, fees and follow-up plan before deciding."
+    ],
+    "faqs": [
+      [
+        "What if another artist did my original work?",
+        "Ask Ink Lovers how to share three makeup-free views privately, one straight on and one from each side, before booking."
+      ],
+      [
+        "How long is a first visit?",
+        "Allow three to four hours for brows or lip blush and three to five hours for eyeliner. Confirm your time with the studio."
+      ],
+      [
+        "How do I explain a subtle look?",
+        "Show the artist how much space you like between brow strokes or how thin you wear your liner. Ask for healed examples."
+      ],
+      [
+        "Does the first price include a touch-up?",
+        "Ask your artist to quote the first session and any later color refresh separately."
+      ]
+    ],
+    "ask": "Can you show me a healed example that matches how I wear my makeup most days?",
+    "path": "permanent-makeup/",
+    "pdf": "guides/permanent-makeup-guide.pdf",
+    "ink": true,
+    "name": "Permanent Makeup Guide"
+  },
+  "piercings": {
+    "title": "Piercings",
+    "intro": "Plan your placement around the jewelry you already wear and the glasses, headphones or earbuds you reach for every day.",
+    "options": [
+      [
+        "Lobes",
+        "Compare a matching pair with two placements on one ear."
+      ],
+      [
+        "Cartilage",
+        "Ask about a helix, forward helix, tragus or flat piercing."
+      ],
+      [
+        "Nostril",
+        "Check the proposed placement from the front and in profile."
+      ]
+    ],
+    "bring": [
+      "The identification and any consent documents the studio confirms by phone.",
+      "A photo of the jewelry arrangement you want to build.",
+      "Your usual glasses or earbuds to show where they touch your ear."
+    ],
+    "steps": [
+      "Call Ink Lovers at 435-250-3151 to confirm availability, age rules and location.",
+      "Review placement and starter jewelry with the piercer in person.",
+      "Confirm the total before proceeding and ask for written care and follow-up instructions."
+    ],
+    "faqs": [
+      [
+        "Is the jewelry included in the quote?",
+        "Ask for separate amounts for the placement, starter piece and any later fitting."
+      ],
+      [
+        "Can I bring my own hoop?",
+        "Call first. Bring a reference photo so the piercer can discuss the size, material and style suitable for your placement."
+      ],
+      [
+        "Can I book for a child or teen?",
+        "Confirm the minimum age for that placement, who must attend and which documents each person needs."
+      ],
+      [
+        "What about a placement beyond the ear or nose?",
+        "Describe the exact location when you call. Ask whether the studio offers it and who can assess the fit."
+      ]
+    ],
+    "ask": "Can we check the spacing with my everyday jewelry before I decide?",
+    "path": "piercings/",
+    "pdf": "guides/piercings-guide.pdf",
+    "ink": true,
+    "name": "Piercing Guide"
+  }
+}

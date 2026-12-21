@@ -4,223 +4,426 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow,noarchive">
-<title>Photo &amp; video shot list | Amor Med Spa</title>
+<title>Photo &amp; Video Library | Amor Med Spa &amp; Aesthetics</title>
 <style>
 *{box-sizing:border-box}
-:root{--pink:#f2ceca;--ink:#111;--line:#dedede}
-body{margin:0;color:var(--ink);background:white;font:15px/1.5 Arial,Helvetica,sans-serif}
-.wrap{width:min(1190px,91%);margin:auto}
-header{background:black;color:white}
-header .wrap,.actions,.count,.heading{display:flex;align-items:center;justify-content:space-between;gap:16px}
-header .wrap{height:82px}
-header img{display:block;width:123px}
-@supports(mask-image:url("")) {
- header a:first-child{background:var(--pink);mask:url(./media/amor-med-spa-aesthetics-logo.webp) center/contain no-repeat}
- header img{opacity:0}
+:root{--pink:#f2ceca;--ink:#111;--line:#dedbd9;--soft:#fdf6f5;--muted:#5d5958;--serif:Georgia,"Times New Roman",serif}
+body{margin:0;color:var(--ink);background:white;font:15px/1.5 "Helvetica Neue",Arial,sans-serif}
+[hidden],.printonly{display:none!important}
+a,button{color:inherit;cursor:pointer;text-decoration:none}
+button,input,select{color:inherit;font:inherit;border:none;padding:0;background:none}
+button:disabled{cursor:default;opacity:.38}
+button,a{transition:color .15s,background .15s}
+:focus-visible{outline:3px solid #9e5054;outline-offset:3px}
+svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round;flex:none}
+h1,h2,h3,h4,p{margin:0}h1,h2{font:normal clamp(38px,4.4vw,66px)/1.05 var(--serif);letter-spacing:-.044em}
+.wrap{width:min(1440px,92%);margin:auto}
+.flex,.act,.actions,.summary,.pager,.thumb,.status,.status button,.line,.scope,.crumb,.location,.tools,.reset,.move,.caption{display:flex;align-items:center;gap:10px}
+.flex,.summary,.scope,.tools,.caption{justify-content:space-between}
+header{background:var(--ink);color:white}
+header .flex{height:78px}
+header img{display:block;width:131px}
+@supports(mask-image:url("")){header a:first-child{background:var(--pink);mask:url(./media/amor-med-spa-aesthetics-logo.webp) center/contain no-repeat}header img{opacity:0}}
+header a:last-child,.act{font-size:14px;font-weight:600;display:inline-flex;align-items:center;gap:10px}
+header a:last-child svg,header a:last-child:hover{color:var(--pink)}
+.heading{padding:40px 0 29px;gap:20px;align-items:flex-end}
+.heading p{color:var(--muted);margin-top:12px;font-size:16px}
+.act{min-height:43px;padding:10px 17px;justify-content:center;border-radius:5px;white-space:nowrap;background:var(--ink);color:white;border:1px solid var(--ink);line-height:1.3}
+.act svg{color:var(--pink)}
+.act:not(:disabled):hover,.act:focus-visible{background:var(--pink);color:var(--ink);border-color:var(--pink)}
+.act:not(:disabled):hover svg,.act:focus-visible svg{color:inherit}
+.act.light{color:var(--ink);background:white;border-color:var(--line)}
+.act.light svg{color:inherit}
+.tools{border-block:1px solid var(--line);padding:13px 0;gap:24px}
+.status{gap:6px}
+.status button{border-radius:5px;padding:11px 16px;font-size:14px;font-weight:600;min-height:44px;white-space:nowrap}
+.status button:hover,.scope:hover{background:var(--soft)}
+.status button[aria-pressed=true]{background:var(--ink);color:white}
+.status button span,.scope span,.pager,.crumb,.total,.ref{font-variant-numeric:tabular-nums}
+.status span{font-weight:500;font-size:13px;color:var(--muted)}
+.status button[aria-pressed=true] span{color:var(--pink)}
+.search{width:min(410px,42%);position:relative}
+.search svg{position:absolute;left:14px;top:13px;color:#595554}
+select,input{background:white;color:var(--ink);border:1px solid #c6c2c0;border-radius:5px;width:100%;height:45px;padding:7px 10px;font-size:15px;text-overflow:ellipsis;min-width:0;font-weight:400}
+input{padding-left:44px}select{cursor:pointer}
+.workspace{display:grid;grid-template-columns:clamp(222px,20vw,282px) minmax(0,1fr);gap:clamp(25px,4vw,66px);align-items:start;padding:24px 0 65px}
+aside{position:sticky;top:16px}
+aside h2,.crumb,.flag,.kicker{font:600 11px/1.4 Arial,sans-serif;letter-spacing:.11em;text-transform:uppercase}
+aside h2{color:var(--muted);padding:10px 0 13px}
+.scopes{display:grid;gap:2px;margin:0 0 19px;padding-bottom:19px;border-bottom:1px solid var(--line)}
+.scope{padding:10px 13px;border-radius:5px;justify-content:start;font-size:15px;min-height:44px;text-align:left}
+.scope span{margin-left:auto;font-size:13px}
+.scope[aria-pressed=true]{background:var(--pink);font-weight:600}
+.drop{display:grid;gap:16px}
+.drop label{display:block;min-width:0;font-size:13px;font-weight:600}
+.drop select{display:block;margin-top:6px}
+.reset{font-size:14px;gap:6px;min-height:40px;margin-top:12px;color:var(--muted)}
+.reset svg{width:16px}.reset:hover{color:var(--ink)}
+#results{min-width:0;scroll-margin-top:12px}
+.summary{min-height:37px;font-size:14px;flex-wrap:wrap}
+.summary strong{font-weight:600}
+.pager{font-size:13px;justify-content:flex-end;gap:12px}
+.move,.close{background:white;border:1px solid #ccc6c3;width:36px;height:36px;border-radius:50%;display:grid;place-content:center}
+.move svg{width:16px;height:16px;stroke-width:2.2}
+.move:not(:disabled):hover,.close:hover{background:var(--pink);border-color:var(--pink)}
+#bottom{margin-top:25px}
+.group{padding-top:24px}
+.group+.group{margin-top:32px;border-top:1px solid var(--ink)}
+.crumb{gap:7px;color:var(--muted);margin-bottom:7px}
+.crumb svg{width:15px;height:15px}
+.group h2{font-size:clamp(31px,3vw,43px);line-height:1.12;text-wrap:pretty;overflow-wrap:anywhere}
+.location{font-size:16px;letter-spacing:-.01em;gap:11px;font-weight:600;line-height:1.3;margin:22px 0 11px;text-wrap:pretty;overflow-wrap:anywhere}
+.location:after{content:'';height:1px;flex:1;background:var(--line)}
+.location span{font-size:13px;color:var(--muted);font-weight:400}
+.sheet{border:1px solid var(--line);border-radius:9px;overflow:hidden}
+.line{align-items:center;gap:clamp(16px,1.6vw,26px);padding:14px 20px 14px 14px;break-inside:avoid}
+.line+.line{border-top:1px solid var(--line)}
+.line:hover,.line:focus-within{background:#fffbfb}
+.thumb{flex:none;width:clamp(128px,12.2vw,180px);aspect-ratio:1.55;position:relative;justify-content:center;border-radius:5px;overflow:hidden;background:#f3f1ef}
+.thumb img,.thumb video{display:block;position:absolute;width:100%;height:100%;inset:0;object-fit:cover}
+.thumb .contain{object-fit:contain;background:white}
+.thumb .brand{background:var(--ink);object-fit:contain;padding:8px}
+.thumb .portrait{object-position:50% 15%}
+.thumb .portrait[src*="mary-love"]{object-position:50% 39%;transform:scale(1.47);transform-origin:50% 33%}
+.thumb .portrait[src*="iris-wright"]{object-position:50% 29%;transform:scale(1.32);transform-origin:50% 33%}
+.thumb .portrait[src*="janessa-"],.thumb .portrait[src*="darcy-"]{object-position:50% 7%}
+.thumb .overlay{position:absolute;right:7px;bottom:7px;border-radius:50%;padding:6px;display:grid;background:rgba(17,17,17,.83);color:white}
+.overlay svg{height:15px;width:15px}
+.thumb:hover .overlay{color:var(--ink);background:var(--pink)}
+.thumb.missing{border:1px dashed #b8afad;background:#f8f6f5;font:600 14px ui-monospace,monospace;color:#53504f;letter-spacing:.04em}
+.meta{min-width:0;flex:1;overflow-wrap:anywhere}
+.flag{display:inline-flex;align-items:center;gap:6px;padding:4px 8px;border-radius:3px;color:var(--pink);background:var(--ink);font-size:10px;letter-spacing:.08em;vertical-align:middle}
+.flag.needed{background:var(--pink);color:var(--ink)}
+.ref{font:12px ui-monospace,monospace;display:inline-block;color:var(--muted);margin-left:10px;vertical-align:middle}
+.subject{font:normal clamp(20px,1.68vw,26px)/1.13 var(--serif);letter-spacing:-.025em;margin-top:8px}
+.filename{font-size:13px;color:var(--muted);margin-top:5px;line-height:1.4}
+.line .act,.caption .act{background:var(--pink);color:var(--ink);border-color:var(--pink);font-size:14px;font-weight:500;gap:16px}
+.line .act svg,.caption .act svg{color:var(--ink);width:16px;height:16px;stroke-width:2.5}
+.line .act:hover,.caption .act:hover{background:var(--ink);border-color:var(--ink);color:white}
+.line .act:hover svg,.caption .act:hover svg{color:var(--pink)}
+#notice:not(:empty){padding:48px 0;font-size:17px}
+dialog{padding:0;border:0;border-radius:10px;width:min(860px,94vw);max-height:94dvh;overflow:auto}
+dialog::backdrop{background:rgba(12,11,10,.78)}
+.stage{display:grid;place-items:center;background:#151515}
+.stage img,.stage video{display:block;max-width:100%;max-height:65dvh;object-fit:contain}
+.close{position:absolute;top:13px;right:13px}
+.caption{padding:18px 22px;gap:16px;flex-wrap:wrap}
+.caption div{min-width:0;overflow-wrap:anywhere}
+.caption h2{font-size:27px}
+body:has(dialog[open]){overflow:hidden}
+@media(max-height:660px){aside{position:static}}
+@media(max-width:1010px){
+.heading{align-items:start;flex-direction:column;padding:25px 0 18px}
+.workspace{grid-template-columns:1fr;gap:6px;padding-top:14px}
+aside{position:static}aside h2{display:none}
+.scopes{grid-template-columns:repeat(4,minmax(0,1fr));margin-bottom:12px;padding-bottom:0;border:0}
+.drop{grid-template-columns:1.4fr 1.2fr .8fr;gap:12px}
+.reset{margin-top:4px}
+.group{padding-top:14px}
 }
-a{color:inherit;text-underline-offset:4px}
-header a:last-child{font-size:14px;color:var(--pink)}
-.heading{margin:44px 0 30px}
-h1{font:normal clamp(36px,4.5vw,62px)/1.1 Georgia,serif;letter-spacing:-.045em;margin:0 0 14px}
-p{margin:0;color:#444;max-width:65ch;text-wrap:pretty}
-button,input,select,.action{font:inherit;color:inherit;border:1px solid #aaa;border-radius:5px;background:white;min-height:44px;padding:8px 11px}
-button,select,.action{cursor:pointer}
-.action{display:inline-flex;align-items:center;justify-content:center;gap:9px;text-decoration:none;font-weight:600;font-size:14px;border-color:black;white-space:nowrap;padding:10px 16px}
-.action svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.7}
-.actions{gap:10px}
-#print{background:var(--pink);border-color:var(--pink)}
-.action:hover,#print:hover{color:white;background:black;border-color:black}
-:focus-visible{outline:3px solid #35668f;outline-offset:3px}
-form{display:grid;grid-template-columns:2fr 1fr 1.5fr 1fr auto;gap:14px;align-items:end;border-block:1px solid var(--line);padding:20px 0}
-label{display:block;min-width:0;font-size:13px;font-weight:bold}
-input,select{display:block;width:100%;font-weight:400;font-size:16px;margin-top:6px;text-overflow:ellipsis}
-input::placeholder{color:#666}
-#clear{border:none;text-decoration:underline;text-underline-offset:4px;font-size:14px;padding-right:1px}
-.count{margin:20px 0 13px;gap:6px 14px;flex-wrap:wrap;font-size:14px;font-variant-numeric:tabular-nums}
-#total{font-size:17px}
-table{width:100%;border-collapse:separate;border-spacing:0;table-layout:fixed;text-align:left;margin-bottom:48px}
-th{position:sticky;top:0;background:#111;color:white;font-size:12px;letter-spacing:.09em;text-transform:uppercase}
-td,th{padding:14px 12px}
-td{border-bottom:1px solid var(--line);overflow-wrap:anywhere;white-space:pre-line}
-th:nth-child(1){width:12%}th:nth-child(2){width:10%}th:nth-child(3){width:35%}th:nth-child(4){width:29%}th:nth-child(5){width:14%}
-td:first-child a{display:inline-flex;align-items:center;gap:4px;white-space:nowrap;font-size:14px;font-weight:bold;font-variant-numeric:tabular-nums}
-td:first-child a:after{content:"";width:7px;height:7px;border-top:1.5px solid;border-right:1.5px solid;background:linear-gradient(-45deg,transparent 43%,currentColor 44% 55%,transparent 56%)}
-td:nth-child(3){font-weight:600}
-td:nth-child(4),td:nth-child(5){color:#4b4b4b}
-.video{background:var(--pink);border-radius:4px;padding:4px 9px;font-weight:bold;font-size:13px}
-tbody tr:hover,tbody tr:focus-within{background:#fff5f4}
-#notice:not(:empty){margin:28px auto;text-align:center;padding-bottom:40px}
-.print{display:none}
-@media screen and (max-width:960px){
-.heading{align-items:flex-start;flex-direction:column;margin:30px 0 22px}
-form{grid-template-columns:1fr 1.5fr 1fr auto}
-label:first-child{grid-column:1/-1}
-th:nth-child(1){width:15%}th:nth-child(2){width:12%}th:nth-child(3){width:32%}th:nth-child(4){width:27%}
-td,th{padding:12px 7px}
+@media(max-width:740px){
+header .flex{height:66px}header img{width:102px}header a:last-child{font-size:13px}
+.heading{gap:14px;padding-top:22px}.heading p{font-size:14px;margin-top:8px}
+.actions{gap:8px;width:100%}.actions .act{font-size:13px;flex:1;padding:9px}
+.tools{flex-direction:column-reverse;align-items:stretch;gap:10px;padding-block:12px}
+.search{width:100%}.status{display:grid;grid-template-columns:auto 1fr 1fr;gap:0}
+.status button{font-size:13px;padding:8px;justify-content:center;gap:6px;min-height:38px}
+.scope{padding:7px 5px;gap:4px;font-size:13px;justify-content:center;min-height:38px}.scope span,.scope svg{display:none}
+.workspace{padding-top:8px}.scopes{margin-bottom:8px}
+.drop{grid-template-columns:minmax(0,1.5fr) minmax(0,.8fr);gap:9px}
+.drop label:nth-child(2){grid-column:1/-1;grid-row:2}
+input,select{font-size:16px}.drop select{height:42px;margin-top:4px}
+.line{display:grid;grid-template-columns:100px minmax(0,1fr);padding:12px;gap:10px 14px;align-items:start}
+.line .act{grid-column:1/-1;justify-content:space-between;padding:9px 12px;min-height:40px}
+.thumb{width:100%;aspect-ratio:1/1}
+.meta .ref{display:block;margin:4px 0 0}.filename{font-size:12px}.subject{font-size:19px;margin-top:5px}
+.flag{font-size:9px;letter-spacing:.04em;padding:4px 6px}
+.pager{gap:7px}.summary{font-size:13px}.group h2{font-size:29px}
+.caption{padding:16px}
 }
-@media screen and (max-width:720px){
-header .wrap{height:66px}header img{width:99px}
-h1{font-size:clamp(32px,7.9vw,46px);margin-bottom:9px}.heading{margin:22px 0 16px;gap:13px}form{padding:12px 0}
-.actions{width:100%}.action{flex:1;font-size:13px;padding:9px}
-form{grid-template-columns:1fr 1fr;gap:10px}
-label:nth-child(3){grid-column:1/-1;grid-row:2}
-#clear{grid-column:1/-1;min-height:36px;padding:2px}
-.count{margin:15px 0}#total{font-size:16px}
-table,tbody{display:block}thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
-tbody{border-top:2px solid black}
-tbody tr{display:grid;grid-template-columns:1fr auto;align-items:center;gap:7px;padding:14px 0;border-bottom:1px solid var(--line)}
-td{padding:0;border:0;font-size:14px}
-td:first-child a{min-height:32px}
-td:nth-child(3){grid-column:1/-1;font-size:17px}
-td:nth-child(4):before{content:"Page · "}td:nth-child(5):before{content:" / "}
-td:nth-child(2),td:nth-child(5){text-align:right}
-}
+@media(max-width:355px){.status button{font-size:12px;padding:6px 4px;gap:4px}.status span{font-size:11px}.scope{font-size:12px}.line{grid-template-columns:84px 1fr;gap:10px}}
 @page{margin:13mm}
 @media print{
 body{font:9pt/1.3 Arial,sans-serif;color:black}
-header,form,.actions,thead th:first-child:after,td:first-child a:after{display:none}
-.wrap{width:100%}.print{display:block}
-h1{font-size:24pt;margin:3pt 0}.heading{margin:0;display:block}
-.count{font-size:9pt;margin:10pt 0}#total{font-size:10pt}
-th{position:static;color:black;font-size:8pt;background:white;border-block:1pt solid black;letter-spacing:0}
-td,th{padding:5pt 3pt}
-th:nth-child(1){width:16%}th:nth-child(3){width:31%}
-td:first-child a{font-size:8.5pt;text-decoration:none;display:inline}
-td:first-child:before{content:"";display:inline-block;width:7pt;height:7pt;border:1px solid black;margin-right:4pt}
-.video{padding:0;font-size:9pt;background:none;text-decoration:underline}
-tr{break-inside:avoid}thead{display:table-header-group}table{margin:0}
+header,aside,.tools,.actions,.pager,.overlay,dialog,.heading p{display:none!important}
+.printonly{display:block!important}
+.wrap{width:100%}.workspace,.heading{display:block;padding:0}
+h1{font-size:23pt;margin:5pt 0}h2,h3,.crumb{break-after:avoid}
+.group+.group{margin-top:12pt}.group{padding-top:10pt}
+.group h2{font-size:17pt}.location{margin:8pt 0 3pt;font-size:11pt}.summary{font-size:9pt;min-height:0}
+.sheet{border:0;border-radius:0;overflow:visible}.line{padding:5pt 0;gap:9pt;display:flex;border-bottom:1pt solid #ddd}.line+.line{border-top:0}
+.thumb,.thumb.missing{width:67pt;height:40pt;aspect-ratio:auto;font-size:8pt}.line .act{font-size:8pt;background:white;color:black;border:0;gap:1pt;padding:0;min-height:0}
+.subject{font:600 10pt Arial,sans-serif;margin-top:2pt;letter-spacing:0}
+.flag,.flag.needed,.ref,.filename{background:white;color:black;font-size:8pt;padding:0}.flag.needed:before{content:'☐ '}.filename{margin-top:1pt}
 }
 </style>
 </head>
 <body>
-<header><div class="wrap">
+<header><div class="wrap flex">
 <a href="./"><img src="./media/amor-med-spa-aesthetics-logo.webp" alt="Amor Med Spa &amp; Aesthetics"></a>
-<a href="./">Website preview</a>
+<a href="./" target="_blank" rel="noopener noreferrer">Website Preview <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3h7v7m0-7L10 14m0-10H4v16h16v-6"/></svg></a>
 </div></header>
 <main class="wrap">
-<div class="heading">
+<div class="heading flex">
 <div>
-<strong class="print">Amor Med Spa &amp; Aesthetics</strong>
-<h1>Photo &amp; video shot list</h1>
-<p>Open a shot ID to see where it goes. Use a different photo or video for each ID and include the ID in the file name.</p>
+<strong class="printonly">Amor Med Spa &amp; Aesthetics</strong>
+<h1>Photo &amp; Video Library</h1>
+<p>Select a thumbnail to preview it. Open a placement to see exactly where it appears on the site.</p>
 </div>
 <div class="actions">
-<a href="./src/shot-list.csv" class="action" download><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M3 15v6h18v-6"/></svg>Full CSV</a>
-<button id="print" class="action" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8V3h12v5m0 9h3V8H3v9h3m0-4h12v8H6zM17 10.5h2"/></svg>Print list</button>
+<button class="act" id="export" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M3 15v6h18v-6"/></svg>Export CSV</button>
+<button class="act" id="print" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8V3h12v5m0 9h3V8H3v9h3m0-4h12v8H6zM17 10.5h2"/></svg>Print List</button>
 </div></div>
-<form id="filters" role="search">
-<label>Search<input type="search" id="query" placeholder="Subject, page or shot ID" autocomplete="off"></label>
-<label>Placement<select id="placement"><option value="">All placements</option><option value="Menu">Menus</option><option value="Hero">Heroes</option><option value="Card">Cards</option><option value="other">Other placements</option></select></label>
-<label>Page<select id="page"><option value="">All pages &amp; menus</option><option value="home">Home page</option><option value="inside">Interior pages</option><option value="menu">Shared menus</option></select></label>
-<label>Media<select id="type"><option value="">All media</option><option value="Photo">Photos</option><option value="Video">Videos</option></select></label>
-<button id="clear" type="reset">Clear filters</button>
-</form>
-<div class="count" role="status"><strong id="total">Loading shot list…</strong><span id="breakdown"></span></div>
-<p class="print" id="selection"></p>
-<table aria-label="Requested photos and videos" hidden>
-<thead><tr><th scope="col">Shot ID</th><th scope="col">Media</th><th scope="col">Subject</th><th scope="col">Page</th><th scope="col">Placement</th></tr></thead>
-<tbody></tbody>
-</table>
-<p id="notice"></p>
-<noscript>Enable JavaScript to filter the shot list or use the Full CSV link.</noscript>
+<div class="tools">
+<div class="status" role="group" aria-label="Availability">
+<button data-status="" aria-pressed="true">All <span></span></button>
+<button data-status="Available" aria-pressed="false">Available <span></span></button>
+<button data-status="Needed" aria-pressed="false">Needed <span></span></button>
+</div>
+<label class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input id="query" type="search" autocomplete="off" aria-label="Search the library" placeholder="Search by subject, file name or ID"></label>
+</div>
+<div class="workspace">
+<aside>
+<h2>Website Area</h2>
+<nav aria-label="Website area" class="scopes">
+<button class="scope" data-area="" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></svg>All Areas <span></span></button>
+<button class="scope" data-area="Shared" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 4h20v16H2zM2 8h20M2 16h20"/></svg>Shared <span></span></button>
+<button class="scope" data-area="Menus" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18M3 12h18M3 19h18"/></svg>Menus <span></span></button>
+<button class="scope" data-area="Pages" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 2h10l6 6v14H4zM14 2v6h6M8 13h8M8 17h5"/></svg>Pages <span></span></button>
+</nav>
+<div class="drop">
+<label>Page or Menu<select id="page"><option value="">All locations</option></select></label>
+<label>Section<select id="section"><option value="">All sections</option></select></label>
+<label>Media Type<select id="type"><option value="">All</option><option value="Photo">Photos</option><option value="Video">Videos</option></select></label>
+</div>
+<button type="button" class="reset" id="reset"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4v6h6M4 10a8 8 0 1 1 1 7"/></svg>Clear Filters</button>
+<p class="filename">For new shots, use the placement ID in the file name. Each placement needs a different photo or video.</p>
+</aside>
+<div id="results">
+<div class="summary"><div role="status" id="total">Loading library…</div><nav class="pager" aria-label="Result pages"></nav></div>
+<p class="printonly" id="selection"></p>
+<div id="groups"></div>
+<p id="notice" role="alert"></p>
+<nav class="pager" id="bottom" aria-label="Result pages at bottom"></nav>
+<noscript><a href="./src/media-index.csv" download>Download the full media inventory</a> or enable JavaScript to preview and filter the library.</noscript>
+</div>
+</div>
 </main>
+<dialog aria-labelledby="caption"><button class="close" aria-label="Close preview" autofocus><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button><div class="stage"></div><div class="caption"><div><h2 id="caption"></h2><p class="filename"></p></div></div></dialog>
 <script>
 'use strict';
-const $ = selector => document.querySelector(selector);
-const table = $('table'), rows = $('tbody'), query = $('#query'), page = $('#page'),
-      type = $('#type'), placement = $('#placement'), filters = $('#filters');
-let shots = [];
-function parseCSV(text) {
-  const records = [];
-  let row = [], value = '', quoted = false;
-  text = text.replace(/^\uFEFF/, '').replace(/\r\n?/g, '\n');
-  for (let i=0; i<=text.length; i++) {
-    const ch = text[i] ?? '\n';
-    if (ch === '"') {
-      if (quoted && text[i+1] === '"') { value += '"'; i++; }
-      else quoted = !quoted;
-    } else if (!quoted && (ch === ',' || ch === '\n')) {
-      row.push(value);
-      value = '';
-      if (ch === '\n') {
-        if (row.some(field => field.trim())) records.push(row);
-        row = [];
-      }
-    } else value += ch;
+const $=q=>document.querySelector(q), $$=q=>Array.from(document.querySelectorAll(q));
+const page=$('#page'), section=$('#section'), type=$('#type'), query=$('#query'), dialog=$('dialog');
+const areas=['Shared','Menus','Pages'], perPage=30;
+let all=[], filtered=[], area='', availability='', current=1, printing=false;
+const node=(tag,cls,text)=>{
+ const e=document.createElement(tag);
+ if(cls)e.className=cls;
+ if(text!=null)e.textContent=text;
+ return e;
+};
+function icon(d){
+ const svg=document.createElementNS('http://www.w3.org/2000/svg','svg');
+ const path=document.createElementNS(svg.namespaceURI,'path');
+ svg.setAttribute('viewBox','0 0 24 24');svg.setAttribute('aria-hidden','true');
+ path.setAttribute('d',d);svg.append(path);return svg;
+}
+const next=()=>icon('M9 5l7 7-7 7');
+const normal=s=>s.toLowerCase().replace(/[^a-z0-9]+/g,'');
+const title=text=>text.includes('?')?text:text.replace(/(^|[\s/(-])([a-z][A-Za-z]*)(?=\b)/g,(match,space,word,at)=>{
+ if(at&&/^(?:a|an|and|at|by|for|from|in|of|on|or|the|to|vs|with)$/.test(word))return match;
+ return space+word[0].toUpperCase()+word.slice(1);
+});
+const plural=(n,name)=>n+' '+name+(n===1?'':'s');
+const by=(items,key)=>{
+ const groups=new Map();
+ for(const item of items){
+  if(!groups.has(item[key]))groups.set(item[key],[]);
+  groups.get(item[key]).push(item);
+ }
+ return groups;
+};
+function locationLink(item){
+ const a=node('a','act','Open Placement');
+ a.href=item.href;a.target='_blank';a.rel='nofollow noopener noreferrer';
+ a.setAttribute('aria-label','Open '+item.subject+' in '+item.page+' in a new tab');
+ a.append(next());return a;
+}
+function preview(item){
+ const video=item.type==='Video';
+ const media=node(video?'video':'img');
+ if(video){media.controls=true;media.playsInline=true;media.setAttribute('aria-label',item.subject)}
+ else media.alt=item.alt||item.subject;
+ media.src=item.src;
+ $('.stage').replaceChildren(media);
+ $('#caption').textContent=title(item.subject);
+ $('.caption p').textContent=[title(item.page),title(item.section),item.id].join(' · ');
+ $('.caption a')?.remove();$('.caption').append(locationLink(item));
+ dialog.showModal();
+ if(video)media.play().catch(()=>{});
+}
+$('.close').onclick=()=>dialog.close();
+dialog.onclick=e=>{if(e.target===dialog)dialog.close()};
+dialog.onclose=()=>{dialog.querySelector('video')?.pause();$('.stage').replaceChildren()};
+function thumbnail(item,forPrint){
+ if(!item.src)return node('div','thumb missing',item.id);
+ const isVideo=item.type==='Video',holder=node('button','thumb');
+ holder.setAttribute('aria-label',(isVideo?'Play ':'Enlarge ')+item.subject);
+ holder.onclick=()=>preview(item);
+ const media=node(isVideo&&!item.poster?'video':'img');
+ if(media.tagName==='VIDEO'){
+  media.muted=true;media.playsInline=true;media.preload='metadata';media.src=item.src+'#t=0.2';
+ }else{
+  media.alt=item.alt||item.subject;media.loading=forPrint?'eager':'lazy';
+  media.src=item.poster||item.src;
+  if(item.src.endsWith('amor-med-spa-aesthetics-logo.webp'))media.className='brand';
+  else if(/logo|create-local-marketing|mobile-rewards/.test(item.src))media.className='contain';
+  else if(item.section==='Provider Carousel')media.className='portrait';
+ }
+ const overlay=node('span','overlay');
+ overlay.append(icon(isVideo?'M6 4l13 8-13 8z':'M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6'));
+ media.onerror=()=>{holder.replaceChildren(document.createTextNode('Preview unavailable'));holder.disabled=true};
+ holder.append(media,overlay);return holder;
+}
+function row(item,forPrint){
+ const line=node('article','line'), meta=node('div','meta');
+ const exists=item.status==='Available';
+ meta.append(node('span','flag'+(exists?'':' needed'),item.type+(exists?'':' Needed')));
+ if(exists)meta.append(node('span','ref',item.id));
+ meta.append(node('h4','subject',title(item.subject)));
+ if(exists)meta.append(node('p','filename',item.src.split('/').pop()));
+ line.append(thumbnail(item,forPrint),meta,locationLink(item));
+ return line;
+}
+function groupResults(items,forPrint=false){
+ const batch=document.createDocumentFragment();
+ for(const [locationKey,entries] of by(items,'locationKey')){
+  const group=node('section','group'),first=entries[0],crumb=node('div','crumb',first.area);
+  crumb.prepend($('[data-area="'+first.area+'"] svg').cloneNode(true));
+  group.append(crumb,node('h2','',title(first.page)));
+  for(const [name,rows] of by(entries,'section')){
+   const heading=node('h3','location',title(name));
+   heading.append(node('span','',rows.length));
+   const sheet=node('div','sheet');
+   for(const item of rows)sheet.append(row(item,forPrint));
+   group.append(heading,sheet);
   }
-  const columns = records.shift() || [];
-  if (quoted || !['ID','Needed','Page','Placement','Subject','Preview'].every(k => columns.includes(k))) throw Error('Invalid CSV');
-  return records.map(fields => Object.fromEntries(columns.map((key,i) => [key,fields[i] || ''])));
+  batch.append(group);
+ }
+ $('#groups').replaceChildren(batch);
 }
-const simplify = value => value.toLowerCase().replace(/[\s-]+/g,'');
-function makeRow(shot) {
-  const url = new URL(shot.Preview, location.href);
-  const link = document.createElement('a');
-  link.textContent = shot.ID;
-  if (['https:', 'http:'].includes(url.protocol)) {
-    link.href = url.href;
-    link.target = '_blank';
-    link.rel = 'nofollow noopener noreferrer';
-    link.setAttribute('aria-label', shot.ID+' · Preview '+shot.Subject+' in a new tab');
+function buildPages(){
+ page.replaceChildren(new Option('All locations',''));
+ for(const name of areas){
+  if(area&&area!==name)continue;
+  const group=node('optgroup');group.label=name;
+  const pages=Array.from(by(all.filter(x=>x.area===name),'locationKey').values(),entries=>entries[0]);
+  pages.sort((a,b)=>Number(b.page==='Homepage')-Number(a.page==='Homepage')||a.page.localeCompare(b.page));
+  for(const entry of pages)group.append(new Option(title(entry.page),entry.locationKey));
+  page.append(group);
+ }
+}
+function buildSections(){
+ const rows=all.filter(x=>(!area||x.area===area)&&(!page.value||x.locationKey===page.value));
+ const list=Array.from(by(rows,'section').keys());
+ if(!page.value)list.sort((a,b)=>a.localeCompare(b));
+ section.replaceChildren(new Option('All sections',''),...list.map(value=>new Option(title(value),value)));
+}
+function paginate(n){
+ const pages=Math.max(1,Math.ceil(filtered.length/perPage));
+ current=Math.min(Math.max(1,n),pages);
+ const start=(current-1)*perPage,end=Math.min(start+perPage,filtered.length);
+ for(const pager of $$('.pager')){
+  const prev=node('button','move'),forward=node('button','move');
+  for(const [b,dir] of [[prev,-1],[forward,1]]){
+   b.append(dir===1?next():icon('M15 5l-7 7 7 7'));
+   b.disabled=dir===1?current===pages:current===1;
+   b.setAttribute('aria-label',dir===1?'Next results':'Previous results');
+   b.onclick=()=>{paginate(current+dir);$('#results').scrollIntoView({block:'start'});};
   }
-  const tr = document.createElement('tr');
-  tr.insertCell().append(link);
-  const badge = document.createElement('span');
-  badge.textContent = shot.Needed;
-  if (shot.Needed === 'Video') badge.className = 'video';
-  tr.insertCell().append(badge);
-  for (const value of [shot.Subject,shot.Page,shot.Placement]) tr.insertCell().textContent = value;
-  shot.search = simplify([shot.ID, shot.Subject, shot.Page].join(' '));
-  const home = /^\/(?:index\.html)?$|\/new\/(?:index\.html)?$/.test(url.pathname);
-  shot.scope = shot.Placement === 'Menu' ? 'menu' : home ? 'home' : 'inside';
-  shot.node = tr;
+  pager.replaceChildren(prev,node('span','',current+' / '+pages),forward);
+  pager.hidden=pages===1;
+ }
+ $('#total').textContent=filtered.length>perPage?(start+1)+'–'+end+' of '+plural(filtered.length,'placement'):plural(filtered.length,'placement');
+ $('#notice').textContent=filtered.length?'':'No matching placements. Try another search or clear the filters.';
+ $('#export').disabled=$('#print').disabled=!filtered.length;
+ groupResults(filtered.slice(start,end));
+ const params=new URLSearchParams(location.search);
+ for(const [name,value] of Object.entries({area,page:page.value,section:section.value,type:type.value,status:availability,q:query.value,p:current>1?current:''})){
+  if(value)params.set(name,value);else params.delete(name);
+ }
+ const search=params.toString();
+ history.replaceState(null,'',location.pathname+(search?'?'+search:''));
 }
-function update() {
-  const needle = simplify(query.value);
-  const matches = shots.filter(shot => {
-    const position = ['Menu','Hero','Card'].includes(shot.Placement) ? shot.Placement : 'other';
-    return (!needle || shot.search.includes(needle)) &&
-      (!page.value || page.value === shot.scope || page.value === 'title:'+shot.Page) &&
-      (!type.value || type.value === shot.Needed) &&
-      (!placement.value || placement.value === position || placement.value === 'detail:'+shot.Placement);
-  });
-  const n = matches.length;
-  const video = matches.filter(s => s.Needed === 'Video').length;
-  $('#total').textContent = n+' of '+shots.length+' shots';
-  $('#breakdown').textContent = (n-video)+' photo'+(n-video===1?'':'s')+' · '+video+' video'+(video===1?'':'s');
-  $('#selection').textContent = [query.value,...[placement,page,type].map(el => el.value && el.selectedOptions[0].text)].filter(Boolean).join(' · ');
-  $('#notice').textContent = n ? '' : 'No shots match. Try a different search or clear the filters.';
-  rows.replaceChildren(...matches.map(s => s.node));
-  table.hidden = !n;
+function update(n=1){
+ const terms=query.value.toLowerCase().split(/\s+/).map(normal).filter(Boolean);
+ const base=all.filter(x=>(!type.value||type.value===x.type)&&terms.every(t=>x.search.includes(t)));
+ const selected=base.filter(x=>(!area||area===x.area)&&(!page.value||page.value===x.locationKey)&&(!section.value||section.value===x.section));
+ filtered=selected.filter(x=>!availability||x.status===availability);
+ for(const b of $$('[data-status]')){
+  b.setAttribute('aria-pressed',b.dataset.status===availability);
+  b.querySelector('span').textContent=selected.filter(x=>!b.dataset.status||x.status===b.dataset.status).length;
+ }
+ for(const b of $$('[data-area]')){
+  b.setAttribute('aria-pressed',b.dataset.area===area);
+  b.querySelector('span').textContent=base.filter(x=>(!availability||x.status===availability)&&(!b.dataset.area||x.area===b.dataset.area)).length;
+ }
+ $('#selection').textContent=[area,page.value&&page.selectedOptions[0].text,section.value,type.value,availability,query.value].filter(Boolean).join(' · ');
+ paginate(n);
 }
-function addChoices(select, title, field, prefix, include) {
-  const values = [...new Set(shots.filter(include).map(shot => shot[field]))].sort((a,b) => a.localeCompare(b));
-  if (!values.length) return;
-  const group = document.createElement('optgroup');
-  group.label = title;
-  for (const value of values) group.append(new Option(value,prefix+value));
-  select.append(group);
+function csv(){
+ const quote=value=>'"'+String(value).replace(/^[=+@-]/,"'$&").replaceAll('"','""')+'"';
+ const lines=[['ID','Media','Status','Area','Page or menu','Section','Subject','File','Alt text','Placement']];
+ for(const x of filtered)lines.push([x.id,x.type,x.status,x.area,x.page,x.section,x.subject,x.src?new URL(x.src,location.href).href:'',x.alt,new URL(x.href,location.href).href]);
+ const url=URL.createObjectURL(new Blob(['\uFEFF'+lines.map(row=>row.map(quote).join(',')).join('\r\n')],{type:'text/csv;charset=utf-8'}));
+ const a=node('a');a.href=url;a.download='Amor-Media-'+(availability||'All')+'.csv';
+ document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),3000);
 }
-$('#print').onclick = () => window.print();
-filters.onsubmit = event => event.preventDefault();
-async function loadList() {
-  try {
-    const response = await fetch('./src/shot-list.csv',{cache:'no-store'});
-    if (!response.ok) throw Error(response.status);
-    shots = parseCSV(await response.text());
-    shots.forEach(makeRow);
-    addChoices(page,'Individual pages','Page','title:',s => s.scope === 'inside');
-    addChoices(page,'Individual menus','Page','title:',s => s.scope === 'menu');
-    addChoices(placement,'Other placements','Placement','detail:',s => !['Menu','Hero','Card'].includes(s.Placement));
-    filters.addEventListener('input',update);
-    filters.addEventListener('reset',()=>requestAnimationFrame(update));
-    update();
-  } catch {
-    $('#total').textContent = 'Shot list unavailable';
-    $('#notice').textContent = 'Open this page from the website preview and reload it, or download the full CSV above.';
+function toPrint(){
+ if(printing||!filtered.length)return;
+ printing=true;$('#total').textContent=plural(filtered.length,'placement');groupResults(filtered,true);
+}
+function restore(){if(printing){printing=false;paginate(current)}}
+window.addEventListener('beforeprint',toPrint);
+window.addEventListener('afterprint',restore);
+$('#print').onclick=async()=>{
+ const b=$('#print');b.disabled=true;
+ toPrint();
+ await Promise.all($$('#groups img').map(i=>i.decode().catch(()=>{})));
+ window.print();restore();b.disabled=false;
+};
+$('#export').onclick=csv;
+async function start(){
+ try{
+  const response=await fetch('./src/media-index.json',{cache:'no-store'});
+  if(!response.ok)throw Error(response.status);
+  all=await response.json();
+  for(const x of all){
+   x.locationKey=x.area+' / '+x.page;
+   x.search=normal([x.id,x.subject,x.page,x.section,x.src,x.alt,x.path].join(' '));
   }
+  const params=new URLSearchParams(location.search);
+  if(areas.includes(params.get('area')))area=params.get('area');
+  if(['Available','Needed'].includes(params.get('status')))availability=params.get('status');
+  query.value=params.get('q')||'';
+  type.value=params.get('type')||'';
+  buildPages();page.value=params.get('page')||'';
+  buildSections();section.value=params.get('section')||'';
+  for(const el of [page,section,type])if(el.selectedIndex<0)el.selectedIndex=0;
+  for(const b of $$('[data-area]'))b.onclick=()=>{area=b.dataset.area;buildPages();buildSections();update()};
+  for(const b of $$('[data-status]'))b.onclick=()=>{availability=b.dataset.status;update()};
+  page.onchange=()=>{buildSections();update()};
+  section.onchange=type.onchange=query.oninput=()=>update();
+  $('#reset').onclick=()=>{area=availability=type.value=query.value='';buildPages();buildSections();update()};
+  update(parseInt(params.get('p'),10)||1);
+ }catch(error){
+  console.error(error);
+  $('#total').textContent='Library unavailable';
+  const link=node('a','act','Download Full CSV');link.href='./src/media-index.csv';link.download='';
+  $('#notice').append('Reload the website preview or download the inventory. ',link);
+ }
 }
-loadList();
+start();
 </script>
 </body>
 </html>

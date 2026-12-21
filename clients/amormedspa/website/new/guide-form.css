@@ -1,0 +1,93 @@
+/* Guide downloads share the site palette, with independent search and sign-in dialogs. */
+#amor-guide-dialog {
+  --guide-pink: var(--cardpink, #f2ceca);
+  --guide-error: #922134;
+  width: min(34rem, calc(100% - 24px));
+  max-width: none;
+  max-height: calc(100% - 24px);
+  max-height: calc(100dvh - 24px);
+  margin: auto;
+  padding: 0;
+  border: 1px solid #ded9d6;
+  border-radius: 12px;
+  color: #111;
+  background: #fff;
+  font: 1rem/1.45 "Helvetica Neue", Arial, sans-serif;
+  box-shadow: 0 16px 70px #180a0c30;
+  overflow: auto;
+  overscroll-behavior: contain;
+}
+#amor-guide-dialog::backdrop { background: rgb(17 13 13 / 54%); }
+#amor-guide-dialog .guide-inner { padding: clamp(16px, 4vw, 32px); }
+#amor-guide-dialog .guide-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin: -6px -6px 12px 0;
+  font-size: .7rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: .16em;
+}
+#amor-guide-dialog button { float: none; font: inherit; }
+#amor-guide-dialog svg { width: 21px; height: 21px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+#amor-guide-dialog .guide-close { display: grid; place-items: center; width: 42px; height: 42px; flex: none; border-radius: 50%; border: 1px solid #ddd; }
+#amor-guide-dialog .guide-close:is(:focus-visible,:hover) { background: var(--guide-pink); border-color: var(--guide-pink); color: #111; }
+#amor-guide-dialog h2 {
+  font: 400 clamp(1.8rem, 6vw, 2.65rem)/1.08 var(--serif, Georgia, serif);
+  letter-spacing: -.04em;
+  text-wrap: balance;
+  overflow-wrap: anywhere;
+  margin: 0 0 18px;
+}
+#amor-guide-dialog #amor-guide-notice {
+  margin: 0;
+  padding: 12px 14px;
+  background: #fff5f3;
+  border-left: 3px solid var(--guide-pink);
+  font-size: .95rem;
+}
+#amor-guide-dialog fieldset { padding: 0; margin: 18px 0 0; border: 0; min-width: 0; }
+#amor-guide-dialog legend { padding: 0; margin-bottom: 14px; font-size: .875rem; color: #514946; }
+#amor-guide-dialog .guide-fields { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 16px; }
+#amor-guide-dialog label { display: block; font: 600 .94rem/1.4 "Helvetica Neue", Arial, sans-serif; letter-spacing: normal; }
+#amor-guide-dialog input {
+  display: block;
+  width: 100%;
+  margin: 6px 0 0;
+  padding: 10px 12px;
+  border: 1px solid #948d8b;
+  border-radius: 5px;
+  color: #111;
+  background: #fff;
+  font: 1rem/1.45 "Helvetica Neue", Arial, sans-serif;
+}
+#amor-guide-dialog :is(input,button,a):focus-visible { outline: 2px solid #111; outline-offset: 2px; }
+#amor-guide-dialog input[aria-invalid="true"] { border-color: var(--guide-error); background: #fff6f6; }
+#amor-guide-dialog .guide-error:not(:empty) { display: block; margin-top: 6px; color: var(--guide-error); font-size: .875rem; }
+#amor-guide-dialog p:is([role=alert],[role=status]):not(:empty) { margin-top: 16px; }
+#amor-guide-dialog .guide-download {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  min-height: 48px;
+  margin-top: 22px;
+  padding: 12px;
+  border-radius: 5px;
+  background: #111;
+  color: #fff;
+  font: 600 1rem/1.4 "Helvetica Neue", Arial, sans-serif;
+  text-decoration: none;
+}
+#amor-guide-dialog .guide-download svg { color: var(--guide-pink); }
+#amor-guide-dialog .guide-download:is(:hover,:focus-visible) { background: var(--guide-pink); color: #111; }
+#amor-guide-dialog .guide-download:is(:hover,:focus-visible) svg { color: inherit; }
+#amor-guide-dialog :disabled { cursor: wait; }
+#amor-guide-dialog [hidden] { display: none; }
+@media (max-width: 510px) {
+  #amor-guide-dialog .guide-fields { grid-template-columns: minmax(0,1fr); gap: 12px; }
+  #amor-guide-dialog h2 { margin-bottom: 14px; }
+}
