@@ -1,0 +1,1000 @@
+            "icon": ""
+          },
+          "5": {
+            "label": "Correcting the client's primary concern",
+            "value": "Correcting the client's primary concern",
+            "image": "",
+            "icon": ""
+          },
+          "6": {
+            "label": "Evidence and science",
+            "value": "Evidence and science",
+            "image": "",
+            "icon": ""
+          },
+          "7": {
+            "label": "Working within their budget",
+            "value": "Working within their budget",
+            "image": "",
+            "icon": ""
+          },
+          "8": {
+            "label": "Preventing overtreatment",
+            "value": "Preventing overtreatment",
+            "image": "",
+            "icon": ""
+          },
+          "9": {
+            "label": "Longevity",
+            "value": "Longevity",
+            "image": "",
+            "icon": ""
+          },
+          "10": {
+            "label": "Immediate visible improvement",
+            "value": "Immediate visible improvement",
+            "image": "",
+            "icon": ""
+          },
+          "11": {
+            "label": "Building a long-term treatment plan",
+            "value": "Building a long-term treatment plan",
+            "image": "",
+            "icon": ""
+          },
+          "12": {
+            "label": "Client comfort",
+            "value": "Client comfort",
+            "image": "",
+            "icon": ""
+          },
+          "13": {
+            "label": "Recovery / downtime",
+            "value": "Recovery / downtime",
+            "image": "",
+            "icon": ""
+          },
+          "14": {
+            "label": "Other",
+            "value": "Other",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": "",
+        "choice_limit": "3",
+        "required": "1"
+      },
+      "25": {
+        "id": "25",
+        "type": "pagebreak",
+        "label": "",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "title": "How You Teach",
+        "next": "Continue",
+        "prev": "Back",
+        "prev_toggle": "1",
+        "position": ""
+      },
+      "26": {
+        "id": "26",
+        "type": "html",
+        "label": "",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "code": "<h2>How You Teach</h2>"
+      },
+      "27": {
+        "id": "27",
+        "type": "checkbox",
+        "label": "When you explain something complicated to a client, what do you naturally do?",
+        "description": "Select up to THREE.",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "Use an analogy",
+            "value": "Use an analogy",
+            "image": "",
+            "icon": ""
+          },
+          "2": {
+            "label": "Explain the science",
+            "value": "Explain the science",
+            "image": "",
+            "icon": ""
+          },
+          "3": {
+            "label": "Simplify it as much as possible",
+            "value": "Simplify it as much as possible",
+            "image": "",
+            "icon": ""
+          },
+          "4": {
+            "label": "Show them visually",
+            "value": "Show them visually",
+            "image": "",
+            "icon": ""
+          },
+          "5": {
+            "label": "Tell them what I have personally seen with clients",
+            "value": "Tell them what I have personally seen with clients",
+            "image": "",
+            "icon": ""
+          },
+          "6": {
+            "label": "Compare it to another treatment",
+            "value": "Compare it to another treatment",
+            "image": "",
+            "icon": ""
+          },
+          "7": {
+            "label": "Give them the bottom line first",
+            "value": "Give them the bottom line first",
+            "image": "",
+            "icon": ""
+          },
+          "8": {
+            "label": "Walk through it step by step",
+            "value": "Walk through it step by step",
+            "image": "",
+            "icon": ""
+          },
+          "9": {
+            "label": "Ask questions while I explain",
+            "value": "Ask questions while I explain",
+            "image": "",
+            "icon": ""
+          },
+          "10": {
+            "label": "Tell a story",
+            "value": "Tell a story",
+            "image": "",
+            "icon": ""
+          },
+          "11": {
+            "label": "Get fairly technical because I enjoy teaching the details",
+            "value": "Get fairly technical because I enjoy teaching the details",
+            "image": "",
+            "icon": ""
+          },
+          "12": {
+            "label": "Keep it short unless they ask for more information",
+            "value": "Keep it short unless they ask for more information",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": "",
+        "choice_limit": "3",
+        "required": "1"
+      },
+      "28": {
+        "id": "28",
+        "type": "radio",
+        "label": "How technical should something written in your voice normally sound?",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "1 — Extremely conversational / plain English",
+            "value": "1 — Extremely conversational / plain English",
+            "image": "",
+            "icon": ""
+          },
+          "2": {
+            "label": "2 — Mostly conversational",
+            "value": "2 — Mostly conversational",
+            "image": "",
+            "icon": ""
+          },
+          "3": {
+            "label": "3 — Conversational with some science",
+            "value": "3 — Conversational with some science",
+            "image": "",
+            "icon": ""
+          },
+          "4": {
+            "label": "4 — Educational and clinical",
+            "value": "4 — Educational and clinical",
+            "image": "",
+            "icon": ""
+          },
+          "5": {
+            "label": "5 — Highly technical / expert level",
+            "value": "5 — Highly technical / expert level",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": "",
+        "required": "1"
+      },
+      "29": {
+        "id": "29",
+        "type": "radio",
+        "label": "When you use a medical or technical term with a client, what sounds most like you?",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "I usually avoid technical terms unless they are necessary.",
+            "value": "I usually avoid technical terms unless they are necessary.",
+            "image": "",
+            "icon": ""
+          },
+          "2": {
+            "label": "I use the technical term and immediately explain it in normal language.",
+            "value": "I use the technical term and immediately explain it in normal language.",
+            "image": "",
+            "icon": ""
+          },
+          "3": {
+            "label": "I use professional terminology fairly often.",
+            "value": "I use professional terminology fairly often.",
+            "image": "",
+            "icon": ""
+          },
+          "4": {
+            "label": "I enjoy getting into the actual science and terminology.",
+            "value": "I enjoy getting into the actual science and terminology.",
+            "image": "",
+            "icon": ""
+          },
+          "5": {
+            "label": "It depends completely on the client.",
+            "value": "It depends completely on the client.",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": "",
+        "required": "1"
+      },
+      "30": {
+        "id": "30",
+        "type": "radio",
+        "label": "Which explanation sounds MOST like something you would say?",
+        "description": "Topic: collagen stimulation. Choose based on communication style.",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "Basically, we're reminding your skin how to do something it already knows how to do—make collagen.",
+            "value": "Basically, we're reminding your skin how to do something it already knows how to do—make collagen.",
+            "image": "",
+            "icon": ""
+          },
+          "2": {
+            "label": "Think of collagen like the support structure underneath your skin. As we age, we naturally make less of it, so these treatments help encourage your skin to rebuild some of that support.",
+            "value": "Think of collagen like the support structure underneath your skin. As we age, we naturally make less of it, so these treatments help encourage your skin to rebuild some of that support.",
+            "image": "",
+            "icon": ""
+          },
+          "3": {
+            "label": "The goal is to stimulate your body's natural wound-healing response and encourage increased collagen production over time.",
+            "value": "The goal is to stimulate your body's natural wound-healing response and encourage increased collagen production over time.",
+            "image": "",
+            "icon": ""
+          },
+          "4": {
+            "label": "This isn't an overnight treatment. We're asking your own body to build collagen, and that takes time.",
+            "value": "This isn't an overnight treatment. We're asking your own body to build collagen, and that takes time.",
+            "image": "",
+            "icon": ""
+          },
+          "5": {
+            "label": "This is honestly one of my favorite ways to treat aging because we're getting your own skin to do more of the work.",
+            "value": "This is honestly one of my favorite ways to treat aging because we're getting your own skin to do more of the work.",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": "",
+        "required": "1"
+      },
+      "31": {
+        "id": "31",
+        "type": "pagebreak",
+        "label": "",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "title": "Natural Language Fingerprint",
+        "next": "Continue",
+        "prev": "Back",
+        "prev_toggle": "1",
+        "position": ""
+      },
+      "32": {
+        "id": "32",
+        "type": "html",
+        "label": "",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "code": "<h2>Natural Language Fingerprint</h2>"
+      },
+      "33": {
+        "id": "33",
+        "type": "checkbox",
+        "label": "Which of these words could realistically come out of your mouth when talking with a client?",
+        "description": "Select all that apply. Select “None of these sound like me” by itself.",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "Babe",
+            "value": "Babe",
+            "image": "",
+            "icon": ""
+          },
+          "2": {
+            "label": "Girl",
+            "value": "Girl",
+            "image": "",
+            "icon": ""
+          },
+          "3": {
+            "label": "Love",
+            "value": "Love",
+            "image": "",
+            "icon": ""
+          },
+          "4": {
+            "label": "Honey",
+            "value": "Honey",
+            "image": "",
+            "icon": ""
+          },
+          "5": {
+            "label": "Hun",
+            "value": "Hun",
+            "image": "",
+            "icon": ""
+          },
+          "6": {
+            "label": "Friend",
+            "value": "Friend",
+            "image": "",
+            "icon": ""
+          },
+          "7": {
+            "label": "Gorgeous",
+            "value": "Gorgeous",
+            "image": "",
+            "icon": ""
+          },
+          "8": {
+            "label": "Beautiful",
+            "value": "Beautiful",
+            "image": "",
+            "icon": ""
+          },
+          "9": {
+            "label": "Obsessed",
+            "value": "Obsessed",
+            "image": "",
+            "icon": ""
+          },
+          "10": {
+            "label": "Literally",
+            "value": "Literally",
+            "image": "",
+            "icon": ""
+          },
+          "11": {
+            "label": "Honestly",
+            "value": "Honestly",
+            "image": "",
+            "icon": ""
+          },
+          "12": {
+            "label": "Amazing",
+            "value": "Amazing",
+            "image": "",
+            "icon": ""
+          },
+          "13": {
+            "label": "Incredible",
+            "value": "Incredible",
+            "image": "",
+            "icon": ""
+          },
+          "14": {
+            "label": "Cute",
+            "value": "Cute",
+            "image": "",
+            "icon": ""
+          },
+          "15": {
+            "label": "Perfect",
+            "value": "Perfect",
+            "image": "",
+            "icon": ""
+          },
+          "16": {
+            "label": "Stunning",
+            "value": "Stunning",
+            "image": "",
+            "icon": ""
+          },
+          "17": {
+            "label": "Subtle",
+            "value": "Subtle",
+            "image": "",
+            "icon": ""
+          },
+          "18": {
+            "label": "Natural",
+            "value": "Natural",
+            "image": "",
+            "icon": ""
+          },
+          "19": {
+            "label": "Balanced",
+            "value": "Balanced",
+            "image": "",
+            "icon": ""
+          },
+          "20": {
+            "label": "Refreshed",
+            "value": "Refreshed",
+            "image": "",
+            "icon": ""
+          },
+          "21": {
+            "label": "Healthy",
+            "value": "Healthy",
+            "image": "",
+            "icon": ""
+          },
+          "22": {
+            "label": "Glowy",
+            "value": "Glowy",
+            "image": "",
+            "icon": ""
+          },
+          "23": {
+            "label": "Bougie",
+            "value": "Bougie",
+            "image": "",
+            "icon": ""
+          },
+          "24": {
+            "label": "Badass",
+            "value": "Badass",
+            "image": "",
+            "icon": ""
+          },
+          "25": {
+            "label": "Wild",
+            "value": "Wild",
+            "image": "",
+            "icon": ""
+          },
+          "26": {
+            "label": "Crazy",
+            "value": "Crazy",
+            "image": "",
+            "icon": ""
+          },
+          "27": {
+            "label": "Science-y",
+            "value": "Science-y",
+            "image": "",
+            "icon": ""
+          },
+          "28": {
+            "label": "Anatomy",
+            "value": "Anatomy",
+            "image": "",
+            "icon": ""
+          },
+          "29": {
+            "label": "Evidence",
+            "value": "Evidence",
+            "image": "",
+            "icon": ""
+          },
+          "30": {
+            "label": "Treatment plan",
+            "value": "Treatment plan",
+            "image": "",
+            "icon": ""
+          },
+          "31": {
+            "label": "Here's the thing...",
+            "value": "Here's the thing...",
+            "image": "",
+            "icon": ""
+          },
+          "32": {
+            "label": "Trust the process",
+            "value": "Trust the process",
+            "image": "",
+            "icon": ""
+          },
+          "33": {
+            "label": "I love this for you",
+            "value": "I love this for you",
+            "image": "",
+            "icon": ""
+          },
+          "34": {
+            "label": "Other",
+            "value": "Other",
+            "image": "",
+            "icon": ""
+          },
+          "35": {
+            "label": "None of these sound like me",
+            "value": "None of these sound like me",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": "",
+        "choice_limit": "",
+        "required": "1"
+      },
+      "34": {
+        "id": "34",
+        "type": "radio",
+        "label": "How often do you naturally use emojis when texting or writing?",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "Never",
+            "value": "Never",
+            "image": "",
+            "icon": ""
+          },
+          "2": {
+            "label": "Rarely",
+            "value": "Rarely",
+            "image": "",
+            "icon": ""
+          },
+          "3": {
+            "label": "Sometimes",
+            "value": "Sometimes",
+            "image": "",
+            "icon": ""
+          },
+          "4": {
+            "label": "Frequently",
+            "value": "Frequently",
+            "image": "",
+            "icon": ""
+          },
+          "5": {
+            "label": "I'm basically fluent in emojis",
+            "value": "I'm basically fluent in emojis",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": "",
+        "required": "1"
+      },
+      "35": {
+        "id": "35",
+        "type": "checkbox",
+        "label": "Which emojis actually feel like YOU?",
+        "description": "Select all that apply. Select “None” by itself.",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "😂",
+            "value": "😂",
+            "image": "",
+            "icon": ""
+          },
+          "2": {
+            "label": "🤣",
+            "value": "🤣",
+            "image": "",
+            "icon": ""
+          },
+          "3": {
+            "label": "❤️",
+            "value": "❤️",
+            "image": "",
+            "icon": ""
+          },
+          "4": {
+            "label": "💕",
+            "value": "💕",
+            "image": "",
+            "icon": ""
+          },
+          "5": {
+            "label": "🩷",
+            "value": "🩷",
+            "image": "",
+            "icon": ""
+          },
+          "6": {
+            "label": "✨",
+            "value": "✨",
+            "image": "",
+            "icon": ""
+          },
+          "7": {
+            "label": "🤍",
+            "value": "🤍",
+            "image": "",
+            "icon": ""
+          },
+          "8": {
+            "label": "🙌",
+            "value": "🙌",
+            "image": "",
+            "icon": ""
+          },
+          "9": {
+            "label": "👏",
+            "value": "👏",
+            "image": "",
+            "icon": ""
+          },
+          "10": {
+            "label": "😍",
+            "value": "😍",
+            "image": "",
+            "icon": ""
+          },
+          "11": {
+            "label": "🥰",
+            "value": "🥰",
+            "image": "",
+            "icon": ""
+          },
+          "12": {
+            "label": "🔥",
+            "value": "🔥",
+            "image": "",
+            "icon": ""
+          },
+          "13": {
+            "label": "😬",
+            "value": "😬",
+            "image": "",
+            "icon": ""
+          },
+          "14": {
+            "label": "🤦‍♀️",
+            "value": "🤦‍♀️",
+            "image": "",
+            "icon": ""
+          },
+          "15": {
+            "label": "🤷‍♀️",
+            "value": "🤷‍♀️",
+            "image": "",
+            "icon": ""
+          },
+          "16": {
+            "label": "😅",
+            "value": "😅",
+            "image": "",
+            "icon": ""
+          },
+          "17": {
+            "label": "😉",
+            "value": "😉",
+            "image": "",
+            "icon": ""
+          },
+          "18": {
+            "label": "😘",
+            "value": "😘",
+            "image": "",
+            "icon": ""
+          },
+          "19": {
+            "label": "💀",
+            "value": "💀",
+            "image": "",
+            "icon": ""
+          },
+          "20": {
+            "label": "😭",
+            "value": "😭",
+            "image": "",
+            "icon": ""
+          },
+          "21": {
+            "label": "👀",
+            "value": "👀",
+            "image": "",
+            "icon": ""
+          },
+          "22": {
+            "label": "💅",
+            "value": "💅",
+            "image": "",
+            "icon": ""
+          },
+          "23": {
+            "label": "🫶",
+            "value": "🫶",
+            "image": "",
+            "icon": ""
+          },
+          "24": {
+            "label": "None",
+            "value": "None",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": "",
+        "choice_limit": "",
+        "required": "1"
+      },
+      "36": {
+        "id": "36",
+        "type": "checkbox",
+        "label": "How do you naturally emphasize something when you write?",
+        "description": "Select all that apply.",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "ALL CAPS",
+            "value": "ALL CAPS",
+            "image": "",
+            "icon": ""
+          },
+          "2": {
+            "label": "Exclamation points!",
+            "value": "Exclamation points!",
+            "image": "",
+            "icon": ""
+          },
+          "3": {
+            "label": "Multiple exclamation points!!!",
+            "value": "Multiple exclamation points!!!",
+            "image": "",
+            "icon": ""
+          },
+          "4": {
+            "label": "Ellipses...",
+            "value": "Ellipses...",
+            "image": "",
+            "icon": ""
+          },
+          "5": {
+            "label": "Parentheses",
+            "value": "Parentheses",
+            "image": "",
+            "icon": ""
+          },
+          "6": {
+            "label": "Dashes —",
+            "value": "Dashes —",
+            "image": "",
+            "icon": ""
+          },
+          "7": {
+            "label": "Very short sentences.",
+            "value": "Very short sentences.",
+            "image": "",
+            "icon": ""
+          },
+          "8": {
+            "label": "One-word sentences.",
+            "value": "One-word sentences.",
+            "image": "",
+            "icon": ""
+          },
+          "9": {
+            "label": "Repeating words: “so, so good”",
+            "value": "Repeating words: “so, so good”",
+            "image": "",
+            "icon": ""
+          },
+          "10": {
+            "label": "Emojis",
+            "value": "Emojis",
+            "image": "",
+            "icon": ""
+          },
+          "11": {
+            "label": "Questions???",
+            "value": "Questions???",
+            "image": "",
+            "icon": ""
+          },
+          "12": {
+            "label": "I don't emphasize things much",
+            "value": "I don't emphasize things much",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": "",
+        "choice_limit": "",
+        "required": "1"
+      },
+      "37": {
+        "id": "37",
+        "type": "radio",
+        "label": "Which sentence style sounds most like you?",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "Very short. Direct. To the point.",
+            "value": "Very short. Direct. To the point.",
+            "image": "",
+            "icon": ""
+          },
+          "2": {
+            "label": "Mostly short, conversational sentences.",
+            "value": "Mostly short, conversational sentences.",
+            "image": "",
+            "icon": ""
+          },
+          "3": {
+            "label": "A mixture of short sentences and longer explanations.",
+            "value": "A mixture of short sentences and longer explanations.",
+            "image": "",
+            "icon": ""
+          },
+          "4": {
+            "label": "Longer, thoughtful sentences.",
+            "value": "Longer, thoughtful sentences.",
+            "image": "",
+            "icon": ""
+          },
+          "5": {
+            "label": "Detailed explanations with lots of context.",
+            "value": "Detailed explanations with lots of context.",
+            "image": "",
+            "icon": ""
+          },
+          "6": {
+            "label": "It changes depending on what I'm explaining.",
+            "value": "It changes depending on what I'm explaining.",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": "",
+        "required": "1"
+      },
+      "38": {
+        "id": "38",
+        "type": "radio",
+        "label": "How polished should content written in your voice feel?",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "1 — Exactly like a casual text from me",
+            "value": "1 — Exactly like a casual text from me",
+            "image": "",
+            "icon": ""
+          },
+          "2": {
+            "label": "2 — Casual but cleaned up",
+            "value": "2 — Casual but cleaned up",
+            "image": "",
+            "icon": ""
+          },
+          "3": {
+            "label": "3 — Professional but unmistakably me",
+            "value": "3 — Professional but unmistakably me",
+            "image": "",
+            "icon": ""
+          },
+          "4": {
+            "label": "4 — Very polished and authoritative",
+            "value": "4 — Very polished and authoritative",
+            "image": "",
+            "icon": ""
+          },
+          "5": {
+            "label": "5 — Editorial / publication quality",
+            "value": "5 — Editorial / publication quality",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": "",
+        "required": "1"
+      },
+      "39": {
+        "id": "39",
+        "type": "pagebreak",
+        "label": "",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "title": "Personality & Humor",
+        "next": "Continue",
+        "prev": "Back",
+        "prev_toggle": "1",
+        "position": ""
+      },
+      "40": {
+        "id": "40",
+        "type": "html",
+        "label": "",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "code": "<h2>Personality &amp; Humor</h2>"
+      },
+      "41": {
+        "id": "41",
+        "type": "checkbox",
+        "label": "Which types of humor genuinely sound like you?",
+        "description": "Select all that apply.",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "Dry",
+            "value": "Dry",
+            "image": "",
+            "icon": ""
+          },
+          "2": {
+            "label": "Sarcastic",
+            "value": "Sarcastic",
+            "image": "",
+            "icon": ""
+          },
+          "3": {
+            "label": "Witty",
+            "value": "Witty",
+            "image": "",
+            "icon": ""
+          },
+          "4": {
+            "label": "Playfully dramatic",
+            "value": "Playfully dramatic",
+            "image": "",
+            "icon": ""
+          },
+          "5": {
+            "label": "Self-deprecating",
+            "value": "Self-deprecating",
+            "image": "",
+            "icon": ""

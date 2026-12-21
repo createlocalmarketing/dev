@@ -1,0 +1,1000 @@
+[
+  {
+    "id": "0",
+    "fields": {
+      "0": {
+        "id": "0",
+        "type": "pagebreak",
+        "label": "",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "position": "top",
+        "title": "Professional Identity",
+        "indicator": "progress",
+        "indicator_color": "#b39358",
+        "nav_align": "left"
+      },
+      "1": {
+        "id": "1",
+        "type": "html",
+        "label": "",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "code": "<h2>Professional Identity</h2><p>Answer as yourself, rather than as the practice. Your responses will help us draft educational and marketing content that sounds recognizably like you.</p>"
+      },
+      "2": {
+        "id": "2",
+        "type": "text",
+        "label": "First Name",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "required": "1"
+      },
+      "3": {
+        "id": "3",
+        "type": "text",
+        "label": "Last Name",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "required": "1"
+      },
+      "4": {
+        "id": "4",
+        "type": "text",
+        "label": "How should your professional name appear in published content?",
+        "description": "Example: Iris Wright, RN; Mary Love; Carolyn Hanson, NP",
+        "size": "large",
+        "css": "",
+        "required": "1"
+      },
+      "5": {
+        "id": "5",
+        "type": "radio",
+        "label": "What is your primary professional role?",
+        "description": "Choose one. You can select all services you personally perform on the next page.",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "Medical Director",
+            "value": "Medical Director",
+            "image": "",
+            "icon": ""
+          },
+          "2": {
+            "label": "Physician",
+            "value": "Physician",
+            "image": "",
+            "icon": ""
+          },
+          "3": {
+            "label": "Nurse Practitioner",
+            "value": "Nurse Practitioner",
+            "image": "",
+            "icon": ""
+          },
+          "4": {
+            "label": "Physician Assistant",
+            "value": "Physician Assistant",
+            "image": "",
+            "icon": ""
+          },
+          "5": {
+            "label": "Registered Nurse / Nurse Injector",
+            "value": "Registered Nurse / Nurse Injector",
+            "image": "",
+            "icon": ""
+          },
+          "6": {
+            "label": "Master Aesthetician",
+            "value": "Master Aesthetician",
+            "image": "",
+            "icon": ""
+          },
+          "7": {
+            "label": "Licensed Aesthetician",
+            "value": "Licensed Aesthetician",
+            "image": "",
+            "icon": ""
+          },
+          "8": {
+            "label": "Laser Specialist",
+            "value": "Laser Specialist",
+            "image": "",
+            "icon": ""
+          },
+          "9": {
+            "label": "Permanent Makeup Artist",
+            "value": "Permanent Makeup Artist",
+            "image": "",
+            "icon": ""
+          },
+          "10": {
+            "label": "Tattoo Artist",
+            "value": "Tattoo Artist",
+            "image": "",
+            "icon": ""
+          },
+          "11": {
+            "label": "Tattoo Removal Specialist",
+            "value": "Tattoo Removal Specialist",
+            "image": "",
+            "icon": ""
+          },
+          "12": {
+            "label": "Fine Line Tattoo Artist",
+            "value": "Fine Line Tattoo Artist",
+            "image": "",
+            "icon": ""
+          },
+          "13": {
+            "label": "Professional Body Piercer",
+            "value": "Professional Body Piercer",
+            "image": "",
+            "icon": ""
+          },
+          "14": {
+            "label": "Skincare Specialist",
+            "value": "Skincare Specialist",
+            "image": "",
+            "icon": ""
+          },
+          "15": {
+            "label": "Educator / Trainer",
+            "value": "Educator / Trainer",
+            "image": "",
+            "icon": ""
+          },
+          "16": {
+            "label": "Clinic or Spa Director",
+            "value": "Clinic or Spa Director",
+            "image": "",
+            "icon": ""
+          },
+          "17": {
+            "label": "Patient Care / Front Desk",
+            "value": "Patient Care / Front Desk",
+            "image": "",
+            "icon": ""
+          },
+          "18": {
+            "label": "Other",
+            "value": "Other",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": "",
+        "required": "1"
+      },
+      "6": {
+        "id": "6",
+        "type": "checkbox",
+        "label": "Which professional licenses, credentials, or certifications do you currently hold?",
+        "description": "Select all that apply. Select “None of the above” by itself.",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "MD",
+            "value": "MD",
+            "image": "",
+            "icon": ""
+          },
+          "2": {
+            "label": "DO",
+            "value": "DO",
+            "image": "",
+            "icon": ""
+          },
+          "3": {
+            "label": "NP",
+            "value": "NP",
+            "image": "",
+            "icon": ""
+          },
+          "4": {
+            "label": "PA",
+            "value": "PA",
+            "image": "",
+            "icon": ""
+          },
+          "5": {
+            "label": "RN",
+            "value": "RN",
+            "image": "",
+            "icon": ""
+          },
+          "6": {
+            "label": "BSN",
+            "value": "BSN",
+            "image": "",
+            "icon": ""
+          },
+          "7": {
+            "label": "Licensed Aesthetician",
+            "value": "Licensed Aesthetician",
+            "image": "",
+            "icon": ""
+          },
+          "8": {
+            "label": "Master Aesthetician",
+            "value": "Master Aesthetician",
+            "image": "",
+            "icon": ""
+          },
+          "9": {
+            "label": "Permanent Makeup Certification",
+            "value": "Permanent Makeup Certification",
+            "image": "",
+            "icon": ""
+          },
+          "10": {
+            "label": "Tattoo Artist",
+            "value": "Tattoo Artist",
+            "image": "",
+            "icon": ""
+          },
+          "11": {
+            "label": "Professional Body Piercer",
+            "value": "Professional Body Piercer",
+            "image": "",
+            "icon": ""
+          },
+          "12": {
+            "label": "Certified Laser Technician",
+            "value": "Certified Laser Technician",
+            "image": "",
+            "icon": ""
+          },
+          "13": {
+            "label": "Laser Safety Officer",
+            "value": "Laser Safety Officer",
+            "image": "",
+            "icon": ""
+          },
+          "14": {
+            "label": "Phlebotomy Certification",
+            "value": "Phlebotomy Certification",
+            "image": "",
+            "icon": ""
+          },
+          "15": {
+            "label": "IV Therapy Certification",
+            "value": "IV Therapy Certification",
+            "image": "",
+            "icon": ""
+          },
+          "16": {
+            "label": "Advanced Injectable Training",
+            "value": "Advanced Injectable Training",
+            "image": "",
+            "icon": ""
+          },
+          "17": {
+            "label": "Other professional credential",
+            "value": "Other professional credential",
+            "image": "",
+            "icon": ""
+          },
+          "18": {
+            "label": "None of the above",
+            "value": "None of the above",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": "",
+        "choice_limit": "",
+        "required": "1"
+      },
+      "7": {
+        "id": "7",
+        "type": "checkbox",
+        "label": "Which descriptions feel most like the professional version of you?",
+        "description": "Select up to FIVE.",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "Educator",
+            "value": "Educator",
+            "image": "",
+            "icon": ""
+          },
+          "2": {
+            "label": "Artist",
+            "value": "Artist",
+            "image": "",
+            "icon": ""
+          },
+          "3": {
+            "label": "Skin expert",
+            "value": "Skin expert",
+            "image": "",
+            "icon": ""
+          },
+          "4": {
+            "label": "Science nerd",
+            "value": "Science nerd",
+            "image": "",
+            "icon": ""
+          },
+          "5": {
+            "label": "Problem solver",
+            "value": "Problem solver",
+            "image": "",
+            "icon": ""
+          },
+          "6": {
+            "label": "Perfectionist",
+            "value": "Perfectionist",
+            "image": "",
+            "icon": ""
+          },
+          "7": {
+            "label": "Confidence builder",
+            "value": "Confidence builder",
+            "image": "",
+            "icon": ""
+          },
+          "8": {
+            "label": "Trusted advisor",
+            "value": "Trusted advisor",
+            "image": "",
+            "icon": ""
+          },
+          "9": {
+            "label": "Straight shooter",
+            "value": "Straight shooter",
+            "image": "",
+            "icon": ""
+          },
+          "10": {
+            "label": "Caregiver",
+            "value": "Caregiver",
+            "image": "",
+            "icon": ""
+          },
+          "11": {
+            "label": "Investigator",
+            "value": "Investigator",
+            "image": "",
+            "icon": ""
+          },
+          "12": {
+            "label": "Beauty enthusiast",
+            "value": "Beauty enthusiast",
+            "image": "",
+            "icon": ""
+          },
+          "13": {
+            "label": "Detail person",
+            "value": "Detail person",
+            "image": "",
+            "icon": ""
+          },
+          "14": {
+            "label": "Relationship builder",
+            "value": "Relationship builder",
+            "image": "",
+            "icon": ""
+          },
+          "15": {
+            "label": "Technician",
+            "value": "Technician",
+            "image": "",
+            "icon": ""
+          },
+          "16": {
+            "label": "Clinical professional",
+            "value": "Clinical professional",
+            "image": "",
+            "icon": ""
+          },
+          "17": {
+            "label": "Creative",
+            "value": "Creative",
+            "image": "",
+            "icon": ""
+          },
+          "18": {
+            "label": "Mentor",
+            "value": "Mentor",
+            "image": "",
+            "icon": ""
+          },
+          "19": {
+            "label": "Advocate",
+            "value": "Advocate",
+            "image": "",
+            "icon": ""
+          },
+          "20": {
+            "label": "Natural-results enthusiast",
+            "value": "Natural-results enthusiast",
+            "image": "",
+            "icon": ""
+          },
+          "21": {
+            "label": "Treatment planner",
+            "value": "Treatment planner",
+            "image": "",
+            "icon": ""
+          },
+          "22": {
+            "label": "Other",
+            "value": "Other",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": "",
+        "choice_limit": "5",
+        "required": "1"
+      },
+      "8": {
+        "id": "8",
+        "type": "pagebreak",
+        "label": "",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "title": "Services, Expertise & Authority",
+        "next": "Continue",
+        "prev": "",
+        "prev_toggle": "",
+        "position": ""
+      },
+      "9": {
+        "id": "9",
+        "type": "html",
+        "label": "",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "code": "<h2>Services, Expertise &amp; Authority</h2><p>Select only services you personally perform and subjects you feel comfortable teaching within your professional scope. These answers describe your work; the practice must separately verify credentials and authorization.</p>"
+      },
+      "10": {
+        "id": "10",
+        "type": "html",
+        "label": "",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "code": "<p><strong>Your role focus:</strong> Start with medical and injectable services, facial anatomy, treatment planning, and clinical education. Select any additional services or topics that also apply to you.</p>",
+        "conditional_logic": "1",
+        "conditional_type": "show",
+        "conditionals": [
+          [
+            {
+              "field": "5",
+              "operator": "==",
+              "value": "1"
+            }
+          ],
+          [
+            {
+              "field": "5",
+              "operator": "==",
+              "value": "2"
+            }
+          ],
+          [
+            {
+              "field": "5",
+              "operator": "==",
+              "value": "3"
+            }
+          ],
+          [
+            {
+              "field": "5",
+              "operator": "==",
+              "value": "4"
+            }
+          ],
+          [
+            {
+              "field": "5",
+              "operator": "==",
+              "value": "5"
+            }
+          ]
+        ]
+      },
+      "11": {
+        "id": "11",
+        "type": "html",
+        "label": "",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "code": "<p><strong>Your role focus:</strong> Start with skin, laser, skincare, and treatment-planning services and topics. Select any additional services or topics that also apply to you.</p>",
+        "conditional_logic": "1",
+        "conditional_type": "show",
+        "conditionals": [
+          [
+            {
+              "field": "5",
+              "operator": "==",
+              "value": "6"
+            }
+          ],
+          [
+            {
+              "field": "5",
+              "operator": "==",
+              "value": "7"
+            }
+          ],
+          [
+            {
+              "field": "5",
+              "operator": "==",
+              "value": "8"
+            }
+          ],
+          [
+            {
+              "field": "5",
+              "operator": "==",
+              "value": "14"
+            }
+          ]
+        ]
+      },
+      "12": {
+        "id": "12",
+        "type": "html",
+        "label": "",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "code": "<p><strong>Your role focus:</strong> Start with PMU, pigment, healing, brows, lips, correction, and removal. Select any additional services or topics that also apply to you.</p>",
+        "conditional_logic": "1",
+        "conditional_type": "show",
+        "conditionals": [
+          [
+            {
+              "field": "5",
+              "operator": "==",
+              "value": "9"
+            }
+          ]
+        ]
+      },
+      "13": {
+        "id": "13",
+        "type": "html",
+        "label": "",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "code": "<p><strong>Your role focus:</strong> Start with laser tattoo removal, ink, wavelengths, healing, realistic expectations, and client education. Select any additional services or topics that also apply to you.</p>",
+        "conditional_logic": "1",
+        "conditional_type": "show",
+        "conditionals": [
+          [
+            {
+              "field": "5",
+              "operator": "==",
+              "value": "11"
+            }
+          ]
+        ]
+      },
+      "14": {
+        "id": "14",
+        "type": "html",
+        "label": "",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "code": "<p><strong>Your role focus:</strong> Start with piercing anatomy, jewelry, healing, aftercare, placement, and curation. Select any additional services or topics that also apply to you.</p>",
+        "conditional_logic": "1",
+        "conditional_type": "show",
+        "conditionals": [
+          [
+            {
+              "field": "5",
+              "operator": "==",
+              "value": "13"
+            }
+          ]
+        ]
+      },
+      "15": {
+        "id": "15",
+        "type": "checkbox",
+        "label": "Which services do you personally perform?",
+        "description": "Select all that apply. Choices are grouped by their category prefix. If you do not perform treatments, select “None” by itself.",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "Medical / Injectables — Neurotoxins: Botox",
+            "value": "Medical / Injectables — Neurotoxins: Botox",
+            "image": "",
+            "icon": ""
+          },
+          "2": {
+            "label": "Medical / Injectables — Neurotoxins: Dysport",
+            "value": "Medical / Injectables — Neurotoxins: Dysport",
+            "image": "",
+            "icon": ""
+          },
+          "3": {
+            "label": "Medical / Injectables — Neurotoxins: Daxxify",
+            "value": "Medical / Injectables — Neurotoxins: Daxxify",
+            "image": "",
+            "icon": ""
+          },
+          "4": {
+            "label": "Medical / Injectables — Neurotoxins: Xeomin",
+            "value": "Medical / Injectables — Neurotoxins: Xeomin",
+            "image": "",
+            "icon": ""
+          },
+          "5": {
+            "label": "Medical / Injectables — Dermal fillers",
+            "value": "Medical / Injectables — Dermal fillers",
+            "image": "",
+            "icon": ""
+          },
+          "6": {
+            "label": "Medical / Injectables — Lip filler",
+            "value": "Medical / Injectables — Lip filler",
+            "image": "",
+            "icon": ""
+          },
+          "7": {
+            "label": "Medical / Injectables — Cheek filler",
+            "value": "Medical / Injectables — Cheek filler",
+            "image": "",
+            "icon": ""
+          },
+          "8": {
+            "label": "Medical / Injectables — Chin / jawline filler",
+            "value": "Medical / Injectables — Chin / jawline filler",
+            "image": "",
+            "icon": ""
+          },
+          "9": {
+            "label": "Medical / Injectables — Facial balancing",
+            "value": "Medical / Injectables — Facial balancing",
+            "image": "",
+            "icon": ""
+          },
+          "10": {
+            "label": "Medical / Injectables — Sculptra",
+            "value": "Medical / Injectables — Sculptra",
+            "image": "",
+            "icon": ""
+          },
+          "11": {
+            "label": "Medical / Injectables — Radiesse",
+            "value": "Medical / Injectables — Radiesse",
+            "image": "",
+            "icon": ""
+          },
+          "12": {
+            "label": "Medical / Injectables — PRP",
+            "value": "Medical / Injectables — PRP",
+            "image": "",
+            "icon": ""
+          },
+          "13": {
+            "label": "Medical / Injectables — PRF",
+            "value": "Medical / Injectables — PRF",
+            "image": "",
+            "icon": ""
+          },
+          "14": {
+            "label": "Medical / Injectables — EZPRF / EZGel",
+            "value": "Medical / Injectables — EZPRF / EZGel",
+            "image": "",
+            "icon": ""
+          },
+          "15": {
+            "label": "Medical / Injectables — IV therapy",
+            "value": "Medical / Injectables — IV therapy",
+            "image": "",
+            "icon": ""
+          },
+          "16": {
+            "label": "Medical / Injectables — Vitamin injections",
+            "value": "Medical / Injectables — Vitamin injections",
+            "image": "",
+            "icon": ""
+          },
+          "17": {
+            "label": "Medical / Injectables — Hormone replacement / optimization",
+            "value": "Medical / Injectables — Hormone replacement / optimization",
+            "image": "",
+            "icon": ""
+          },
+          "18": {
+            "label": "Medical / Injectables — Prescription skincare management",
+            "value": "Medical / Injectables — Prescription skincare management",
+            "image": "",
+            "icon": ""
+          },
+          "19": {
+            "label": "Laser / Energy-Based — BBL / BroadBand Light",
+            "value": "Laser / Energy-Based — BBL / BroadBand Light",
+            "image": "",
+            "icon": ""
+          },
+          "20": {
+            "label": "Laser / Energy-Based — Moxi",
+            "value": "Laser / Energy-Based — Moxi",
+            "image": "",
+            "icon": ""
+          },
+          "21": {
+            "label": "Laser / Energy-Based — BBL + Moxi combination treatments",
+            "value": "Laser / Energy-Based — BBL + Moxi combination treatments",
+            "image": "",
+            "icon": ""
+          },
+          "22": {
+            "label": "Laser / Energy-Based — Laser hair removal",
+            "value": "Laser / Energy-Based — Laser hair removal",
+            "image": "",
+            "icon": ""
+          },
+          "23": {
+            "label": "Laser / Energy-Based — Laser tattoo removal",
+            "value": "Laser / Energy-Based — Laser tattoo removal",
+            "image": "",
+            "icon": ""
+          },
+          "24": {
+            "label": "Laser / Energy-Based — PMU tattoo removal",
+            "value": "Laser / Energy-Based — PMU tattoo removal",
+            "image": "",
+            "icon": ""
+          },
+          "25": {
+            "label": "Laser / Energy-Based — Acne BBL",
+            "value": "Laser / Energy-Based — Acne BBL",
+            "image": "",
+            "icon": ""
+          },
+          "26": {
+            "label": "Laser / Energy-Based — Vascular / redness treatments",
+            "value": "Laser / Energy-Based — Vascular / redness treatments",
+            "image": "",
+            "icon": ""
+          },
+          "27": {
+            "label": "Laser / Energy-Based — Pigmentation treatments",
+            "value": "Laser / Energy-Based — Pigmentation treatments",
+            "image": "",
+            "icon": ""
+          },
+          "28": {
+            "label": "Laser / Energy-Based — Other laser treatment",
+            "value": "Laser / Energy-Based — Other laser treatment",
+            "image": "",
+            "icon": ""
+          },
+          "29": {
+            "label": "Skin / Aesthetics — Skin consultations",
+            "value": "Skin / Aesthetics — Skin consultations",
+            "image": "",
+            "icon": ""
+          },
+          "30": {
+            "label": "Skin / Aesthetics — Medical-grade skincare programs",
+            "value": "Skin / Aesthetics — Medical-grade skincare programs",
+            "image": "",
+            "icon": ""
+          },
+          "31": {
+            "label": "Skin / Aesthetics — Hydrafacial",
+            "value": "Skin / Aesthetics — Hydrafacial",
+            "image": "",
+            "icon": ""
+          },
+          "32": {
+            "label": "Skin / Aesthetics — Dermaplaning",
+            "value": "Skin / Aesthetics — Dermaplaning",
+            "image": "",
+            "icon": ""
+          },
+          "33": {
+            "label": "Skin / Aesthetics — Customized facials",
+            "value": "Skin / Aesthetics — Customized facials",
+            "image": "",
+            "icon": ""
+          },
+          "34": {
+            "label": "Skin / Aesthetics — Chemical peels",
+            "value": "Skin / Aesthetics — Chemical peels",
+            "image": "",
+            "icon": ""
+          },
+          "35": {
+            "label": "Skin / Aesthetics — Microneedling",
+            "value": "Skin / Aesthetics — Microneedling",
+            "image": "",
+            "icon": ""
+          },
+          "36": {
+            "label": "Skin / Aesthetics — SkinPen",
+            "value": "Skin / Aesthetics — SkinPen",
+            "image": "",
+            "icon": ""
+          },
+          "37": {
+            "label": "Skin / Aesthetics — Microneedling with PRP",
+            "value": "Skin / Aesthetics — Microneedling with PRP",
+            "image": "",
+            "icon": ""
+          },
+          "38": {
+            "label": "Skin / Aesthetics — Microneedling with PDRN",
+            "value": "Skin / Aesthetics — Microneedling with PDRN",
+            "image": "",
+            "icon": ""
+          },
+          "39": {
+            "label": "Skin / Aesthetics — Microneedling with PDGF",
+            "value": "Skin / Aesthetics — Microneedling with PDGF",
+            "image": "",
+            "icon": ""
+          },
+          "40": {
+            "label": "Skin / Aesthetics — Acne treatments",
+            "value": "Skin / Aesthetics — Acne treatments",
+            "image": "",
+            "icon": ""
+          },
+          "41": {
+            "label": "Skin / Aesthetics — Anti-aging / skin rejuvenation",
+            "value": "Skin / Aesthetics — Anti-aging / skin rejuvenation",
+            "image": "",
+            "icon": ""
+          },
+          "42": {
+            "label": "Skin / Aesthetics — Intimate skin lightening",
+            "value": "Skin / Aesthetics — Intimate skin lightening",
+            "image": "",
+            "icon": ""
+          },
+          "43": {
+            "label": "Skin / Aesthetics — Other aesthetic service",
+            "value": "Skin / Aesthetics — Other aesthetic service",
+            "image": "",
+            "icon": ""
+          },
+          "44": {
+            "label": "PMU / Cosmetic Tattoo — Microblading",
+            "value": "PMU / Cosmetic Tattoo — Microblading",
+            "image": "",
+            "icon": ""
+          },
+          "45": {
+            "label": "PMU / Cosmetic Tattoo — Powder brows",
+            "value": "PMU / Cosmetic Tattoo — Powder brows",
+            "image": "",
+            "icon": ""
+          },
+          "46": {
+            "label": "PMU / Cosmetic Tattoo — Combination brows",
+            "value": "PMU / Cosmetic Tattoo — Combination brows",
+            "image": "",
+            "icon": ""
+          },
+          "47": {
+            "label": "PMU / Cosmetic Tattoo — Nano brows / hair strokes",
+            "value": "PMU / Cosmetic Tattoo — Nano brows / hair strokes",
+            "image": "",
+            "icon": ""
+          },
+          "48": {
+            "label": "PMU / Cosmetic Tattoo — Lip blush",
+            "value": "PMU / Cosmetic Tattoo — Lip blush",
+            "image": "",
+            "icon": ""
+          },
+          "49": {
+            "label": "PMU / Cosmetic Tattoo — Permanent eyeliner",
+            "value": "PMU / Cosmetic Tattoo — Permanent eyeliner",
+            "image": "",
+            "icon": ""
+          },
+          "50": {
+            "label": "PMU / Cosmetic Tattoo — PMU correction",
+            "value": "PMU / Cosmetic Tattoo — PMU correction",
+            "image": "",
+            "icon": ""
+          },
+          "51": {
+            "label": "PMU / Cosmetic Tattoo — PMU removal",
+            "value": "PMU / Cosmetic Tattoo — PMU removal",
+            "image": "",
+            "icon": ""
+          },
+          "52": {
+            "label": "PMU / Cosmetic Tattoo — Scar camouflage",
+            "value": "PMU / Cosmetic Tattoo — Scar camouflage",
+            "image": "",
+            "icon": ""
+          },
+          "53": {
+            "label": "PMU / Cosmetic Tattoo — Areola restoration",
+            "value": "PMU / Cosmetic Tattoo — Areola restoration",
+            "image": "",
+            "icon": ""
+          },
+          "54": {
+            "label": "PMU / Cosmetic Tattoo — Other PMU service",
+            "value": "PMU / Cosmetic Tattoo — Other PMU service",
+            "image": "",
+            "icon": ""
+          },
+          "55": {
+            "label": "Body Art / Piercing — Fine line tattoos",
+            "value": "Body Art / Piercing — Fine line tattoos",
+            "image": "",
+            "icon": ""
+          },
+          "56": {
+            "label": "Body Art / Piercing — Tiny tattoos",
+            "value": "Body Art / Piercing — Tiny tattoos",
+            "image": "",
+            "icon": ""
+          },
+          "57": {
+            "label": "Body Art / Piercing — Ear piercing",
+            "value": "Body Art / Piercing — Ear piercing",
+            "image": "",
+            "icon": ""
+          },
+          "58": {
+            "label": "Body Art / Piercing — Ear curation",
+            "value": "Body Art / Piercing — Ear curation",
+            "image": "",
+            "icon": ""
+          },
+          "59": {
+            "label": "Body Art / Piercing — Facial piercing",
+            "value": "Body Art / Piercing — Facial piercing",
+            "image": "",
+            "icon": ""
+          },
+          "60": {
+            "label": "Body Art / Piercing — Body piercing",
+            "value": "Body Art / Piercing — Body piercing",
+            "image": "",
+            "icon": ""
+          },
+          "61": {
+            "label": "Body Art / Piercing — Other body art service",
+            "value": "Body Art / Piercing — Other body art service",
+            "image": "",
+            "icon": ""
+          },
+          "62": {
+            "label": "None — I do not personally perform treatments",
+            "value": "None — I do not personally perform treatments",
+            "image": "",
+            "icon": ""
+          },
+          "63": {
+            "label": "Other service",
+            "value": "Other service",
+            "image": "",

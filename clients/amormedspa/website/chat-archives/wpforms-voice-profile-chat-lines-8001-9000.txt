@@ -1,0 +1,1000 @@
+    "55": {
+      "field_id": "87",
+      "label": "Which one sounds MORE like something you would say? — Pair 11",
+      "page": "A/B Voice Calibration 3 of 3",
+      "profile_categories": [
+        "voice_calibration"
+      ]
+    },
+    "56": {
+      "field_id": "88",
+      "label": "Which one sounds MORE like something you would say? — Pair 12",
+      "page": "A/B Voice Calibration 3 of 3",
+      "profile_categories": [
+        "voice_calibration"
+      ]
+    },
+    "57": {
+      "field_id": "89",
+      "label": "Which one sounds MORE like something you would say? — Pair 13",
+      "page": "A/B Voice Calibration 3 of 3",
+      "profile_categories": [
+        "voice_calibration"
+      ]
+    },
+    "58": {
+      "field_id": "90",
+      "label": "Which one sounds MORE like something you would say? — Pair 14",
+      "page": "A/B Voice Calibration 3 of 3",
+      "profile_categories": [
+        "voice_calibration"
+      ]
+    },
+    "59": {
+      "field_id": "91",
+      "label": "Which one sounds MORE like something you would say? — Pair 15",
+      "page": "A/B Voice Calibration 3 of 3",
+      "profile_categories": [
+        "voice_calibration"
+      ]
+    },
+    "60": {
+      "field_id": "94",
+      "label": "Which types of content would you actually enjoy having published under your name?",
+      "page": "Content Preferences",
+      "profile_categories": [
+        "preferred_content_types"
+      ]
+    },
+    "61": {
+      "field_id": "95",
+      "label": "What type of opening catches your attention?",
+      "page": "Content Preferences",
+      "profile_categories": [
+        "preferred_hooks"
+      ]
+    },
+    "62": {
+      "field_id": "96",
+      "label": "What style should most blogs written under your name have?",
+      "page": "Content Preferences",
+      "profile_categories": [
+        "preferred_blog_style"
+      ]
+    },
+    "63": {
+      "field_id": "97",
+      "label": "When someone finishes one of your articles, what would you most like them to think?",
+      "page": "Content Preferences",
+      "profile_categories": [
+        "desired_reader_perception"
+      ]
+    },
+    "64": {
+      "field_id": "100",
+      "label": "Which words or phrases would make you cringe if you saw them in something supposedly written by you?",
+      "page": "Cringe Words, Hard NOs & AI Guardrails",
+      "profile_categories": [
+        "banned_words",
+        "banned_phrases"
+      ]
+    },
+    "65": {
+      "field_id": "101",
+      "label": "What should NEVER be written under your name?",
+      "page": "Cringe Words, Hard NOs & AI Guardrails",
+      "profile_categories": [
+        "publishing_boundaries"
+      ]
+    },
+    "matrix_1": {
+      "field_id": "104",
+      "label": "I'd rather educate someone than sell them.",
+      "page": "This Is Me / This Is Not Me 1 of 4",
+      "profile_categories": [
+        "voice_calibration"
+      ]
+    },
+    "matrix_2": {
+      "field_id": "105",
+      "label": "I tend to explain the WHY behind my recommendations.",
+      "page": "This Is Me / This Is Not Me 1 of 4",
+      "profile_categories": [
+        "voice_calibration"
+      ]
+    },
+    "matrix_3": {
+      "field_id": "106",
+      "label": "I sometimes over-explain because I want people to really understand.",
+      "page": "This Is Me / This Is Not Me 1 of 4",
+      "profile_categories": [
+        "voice_calibration"
+      ]
+    },
+    "matrix_4": {
+      "field_id": "107",
+      "label": "I use humor when someone is nervous.",
+      "page": "This Is Me / This Is Not Me 1 of 4",
+      "profile_categories": [
+        "voice_calibration"
+      ]
+    },
+    "matrix_5": {
+      "field_id": "108",
+      "label": "I will tell someone no even if it costs me the sale.",
+      "page": "This Is Me / This Is Not Me 1 of 4",
+      "profile_categories": [
+        "voice_calibration"
+      ]
+    },
+    "matrix_6": {
+      "field_id": "109",
+      "label": "I love getting nerdy about science.",
+      "page": "This Is Me / This Is Not Me 1 of 4",
+      "profile_categories": [
+        "voice_calibration"
+      ]
+    },
+    "matrix_7": {
+      "field_id": "110",
+      "label": "I speak pretty directly.",
+      "page": "This Is Me / This Is Not Me 1 of 4",
+      "profile_categories": [
+        "voice_calibration"
+      ]
+    },
+    "matrix_8": {
+      "field_id": "113",
+      "label": "I'm naturally nurturing.",
+      "page": "This Is Me / This Is Not Me 2 of 4",
+      "profile_categories": [
+        "voice_calibration"
+      ]
+    },
+    "matrix_9": {
+      "field_id": "114",
+      "label": "I want clients to feel like they're talking to a friend.",
+      "page": "This Is Me / This Is Not Me 2 of 4",
+      "profile_categories": [
+        "voice_calibration"
+      ]
+    },
+    "matrix_10": {
+      "field_id": "115",
+      "label": "I want my expertise to come through strongly.",
+      "page": "This Is Me / This Is Not Me 2 of 4",
+      "profile_categories": [
+        "voice_calibration"
+      ]
+    },
+    "matrix_11": {
+      "field_id": "116",
+      "label": "I like sharing pieces of my personal life.",
+      "page": "This Is Me / This Is Not Me 2 of 4",
+      "profile_categories": [
+        "voice_calibration"
+      ]
+    },
+    "matrix_12": {
+      "field_id": "117",
+      "label": "I have strong professional opinions about aesthetics.",
+      "page": "This Is Me / This Is Not Me 2 of 4",
+      "profile_categories": [
+        "voice_calibration"
+      ]
+    },
+    "matrix_13": {
+      "field_id": "118",
+      "label": "I'd rather sound approachable than impressive.",
+      "page": "This Is Me / This Is Not Me 2 of 4",
+      "profile_categories": [
+        "voice_calibration"
+      ]
+    },
+    "matrix_14": {
+      "field_id": "119",
+      "label": "I hate fluffy marketing language.",
+      "page": "This Is Me / This Is Not Me 2 of 4",
+      "profile_categories": [
+        "voice_calibration"
+      ]
+    },
+    "matrix_15": {
+      "field_id": "122",
+      "label": "I enjoy beautiful, elevated language.",
+      "page": "This Is Me / This Is Not Me 3 of 4",
+      "profile_categories": [
+        "voice_calibration"
+      ]
+    },
+    "matrix_16": {
+      "field_id": "123",
+      "label": "I naturally tell stories.",
+      "page": "This Is Me / This Is Not Me 3 of 4",
+      "profile_categories": [
+        "voice_calibration"
+      ]
+    },
+    "matrix_17": {
+      "field_id": "124",
+      "label": "I use analogies frequently.",
+      "page": "This Is Me / This Is Not Me 3 of 4",
+      "profile_categories": [
+        "voice_calibration"
+      ]
+    },
+    "matrix_18": {
+      "field_id": "125",
+      "label": "I don't take myself too seriously.",
+      "page": "This Is Me / This Is Not Me 3 of 4",
+      "profile_categories": [
+        "voice_calibration"
+      ]
+    },
+    "matrix_19": {
+      "field_id": "126",
+      "label": "I am extremely particular about details.",
+      "page": "This Is Me / This Is Not Me 3 of 4",
+      "profile_categories": [
+        "voice_calibration"
+      ]
+    },
+    "matrix_20": {
+      "field_id": "127",
+      "label": "I'd rather underpromise and overdeliver.",
+      "page": "This Is Me / This Is Not Me 3 of 4",
+      "profile_categories": [
+        "voice_calibration"
+      ]
+    },
+    "matrix_21": {
+      "field_id": "128",
+      "label": "Aging should be treated with respect rather than fear.",
+      "page": "This Is Me / This Is Not Me 3 of 4",
+      "profile_categories": [
+        "voice_calibration"
+      ]
+    },
+    "matrix_22": {
+      "field_id": "131",
+      "label": "Natural-looking does not necessarily mean doing nothing.",
+      "page": "This Is Me / This Is Not Me 4 of 4",
+      "profile_categories": [
+        "voice_calibration"
+      ]
+    },
+    "matrix_23": {
+      "field_id": "132",
+      "label": "Clients deserve to understand what they are spending their money on.",
+      "page": "This Is Me / This Is Not Me 4 of 4",
+      "profile_categories": [
+        "voice_calibration"
+      ]
+    },
+    "matrix_24": {
+      "field_id": "133",
+      "label": "I am comfortable correcting misinformation.",
+      "page": "This Is Me / This Is Not Me 4 of 4",
+      "profile_categories": [
+        "voice_calibration"
+      ]
+    },
+    "matrix_25": {
+      "field_id": "134",
+      "label": "I would rather recommend fewer treatments than recommend something unnecessary.",
+      "page": "This Is Me / This Is Not Me 4 of 4",
+      "profile_categories": [
+        "voice_calibration"
+      ]
+    },
+    "matrix_26": {
+      "field_id": "135",
+      "label": "I want my personality to be noticeable in my writing.",
+      "page": "This Is Me / This Is Not Me 4 of 4",
+      "profile_categories": [
+        "voice_calibration"
+      ]
+    },
+    "matrix_27": {
+      "field_id": "136",
+      "label": "I want my content to make complicated topics feel simple.",
+      "page": "This Is Me / This Is Not Me 4 of 4",
+      "profile_categories": [
+        "voice_calibration"
+      ]
+    },
+    "matrix_28": {
+      "field_id": "137",
+      "label": "Trust is more important than making a sale.",
+      "page": "This Is Me / This Is Not Me 4 of 4",
+      "profile_categories": [
+        "voice_calibration"
+      ]
+    },
+    "66": {
+      "field_id": "140",
+      "label": "What are you most likely listening to?",
+      "page": "Personal Flavor — OPTIONAL",
+      "profile_categories": [
+        "personal_flavor"
+      ]
+    },
+    "67": {
+      "field_id": "141",
+      "label": "Which kinds of entertainment actually feel like you?",
+      "page": "Personal Flavor — OPTIONAL",
+      "profile_categories": [
+        "personal_flavor"
+      ]
+    },
+    "68": {
+      "field_id": "142",
+      "label": "Which kinds of cultural references are fair game in your content?",
+      "page": "Personal Flavor — OPTIONAL",
+      "profile_categories": [
+        "personal_flavor"
+      ]
+    },
+    "69": {
+      "field_id": "145",
+      "label": "Acknowledgment",
+      "page": "Consent & Review",
+      "profile_categories": [
+        "consent"
+      ]
+    },
+    "70": {
+      "field_id": "146",
+      "label": "Would you like to personally review content before it is published under your name?",
+      "page": "Consent & Review",
+      "profile_categories": [
+        "review_preference"
+      ]
+    }
+  },
+  "pages": [
+    "Professional Identity",
+    "Services, Expertise & Authority",
+    "Professional Philosophy",
+    "How You Teach",
+    "Natural Language Fingerprint",
+    "Personality & Humor",
+    "Emotional Voice",
+    "Your Selling & Recommendation Style",
+    "Professional Opinions & Point of View",
+    "Storytelling & Personal Content",
+    "Real Voice Samples",
+    "A/B Voice Calibration 1 of 3",
+    "A/B Voice Calibration 2 of 3",
+    "A/B Voice Calibration 3 of 3",
+    "Content Preferences",
+    "Cringe Words, Hard NOs & AI Guardrails",
+    "This Is Me / This Is Not Me 1 of 4",
+    "This Is Me / This Is Not Me 2 of 4",
+    "This Is Me / This Is Not Me 3 of 4",
+    "This Is Me / This Is Not Me 4 of 4",
+    "Personal Flavor — OPTIONAL",
+    "Consent & Review"
+  ],
+  "notes": [
+    "Services and teaching topics are self-reported; credentialing and actual professional authorization require practice verification.",
+    "The 28-item matrix is implemented as separate required five-point radio fields to avoid an additional Surveys and Polls addon dependency.",
+    "Selection limits enforce a maximum, not an exact minimum.",
+    "Role-conditional guidance prioritizes relevant categories without hiding choices from people with multiple specialties.",
+    "Exclusive None choices are explained in field descriptions; automatic exclusivity is not enforced.",
+    "Profile extraction and AI writing automation are not part of this form import."
+  ]
+}
+
+
+======================================================================
+APPENDIX D — COMPLETE GENERATED FILE
+amor-ai-voice-profile-short-wpforms.json
+======================================================================
+[
+  {
+    "id": "0",
+    "fields": {
+      "0": {
+        "id": "0",
+        "type": "pagebreak",
+        "position": "top",
+        "title": "1. About Your Work",
+        "indicator": "progress",
+        "indicator_color": "#b39358",
+        "nav_align": "left"
+      },
+      "1": {
+        "id": "1",
+        "type": "html",
+        "label": "",
+        "code": "<h2>1. About Your Work</h2><p>Four quick steps. Allow about 5–7 minutes. Your answers help us draft content in your voice. Choose what actually fits you; there are no right answers.</p>"
+      },
+      "2": {
+        "id": "2",
+        "type": "text",
+        "label": "What name should we publish your content under?",
+        "description": "Include your credentials if you use them. Example: Iris Wright, RN.",
+        "required": "1",
+        "size": "large",
+        "css": ""
+      },
+      "3": {
+        "id": "3",
+        "type": "radio",
+        "label": "What is your primary role?",
+        "description": "",
+        "required": "1",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "Medical Director",
+            "value": "Medical Director",
+            "image": "",
+            "icon": ""
+          },
+          "2": {
+            "label": "Physician",
+            "value": "Physician",
+            "image": "",
+            "icon": ""
+          },
+          "3": {
+            "label": "Nurse Practitioner",
+            "value": "Nurse Practitioner",
+            "image": "",
+            "icon": ""
+          },
+          "4": {
+            "label": "Physician Assistant",
+            "value": "Physician Assistant",
+            "image": "",
+            "icon": ""
+          },
+          "5": {
+            "label": "Registered Nurse / Nurse Injector",
+            "value": "Registered Nurse / Nurse Injector",
+            "image": "",
+            "icon": ""
+          },
+          "6": {
+            "label": "Master Aesthetician",
+            "value": "Master Aesthetician",
+            "image": "",
+            "icon": ""
+          },
+          "7": {
+            "label": "Licensed Aesthetician",
+            "value": "Licensed Aesthetician",
+            "image": "",
+            "icon": ""
+          },
+          "8": {
+            "label": "Laser Specialist",
+            "value": "Laser Specialist",
+            "image": "",
+            "icon": ""
+          },
+          "9": {
+            "label": "Skincare Specialist",
+            "value": "Skincare Specialist",
+            "image": "",
+            "icon": ""
+          },
+          "10": {
+            "label": "Permanent Makeup Artist",
+            "value": "Permanent Makeup Artist",
+            "image": "",
+            "icon": ""
+          },
+          "11": {
+            "label": "Tattoo Artist / Fine Line Tattoo Artist",
+            "value": "Tattoo Artist / Fine Line Tattoo Artist",
+            "image": "",
+            "icon": ""
+          },
+          "12": {
+            "label": "Tattoo Removal Specialist",
+            "value": "Tattoo Removal Specialist",
+            "image": "",
+            "icon": ""
+          },
+          "13": {
+            "label": "Professional Body Piercer",
+            "value": "Professional Body Piercer",
+            "image": "",
+            "icon": ""
+          },
+          "14": {
+            "label": "Educator / Trainer",
+            "value": "Educator / Trainer",
+            "image": "",
+            "icon": ""
+          },
+          "15": {
+            "label": "Clinic or Spa Director",
+            "value": "Clinic or Spa Director",
+            "image": "",
+            "icon": ""
+          },
+          "16": {
+            "label": "Patient Care / Front Desk",
+            "value": "Patient Care / Front Desk",
+            "image": "",
+            "icon": ""
+          },
+          "17": {
+            "label": "Other",
+            "value": "Other",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": ""
+      },
+      "4": {
+        "id": "4",
+        "type": "checkbox",
+        "label": "Which licenses or credentials do you hold?",
+        "description": "Select all that apply. Select “None of these” by itself.",
+        "required": "1",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "MD",
+            "value": "MD",
+            "image": "",
+            "icon": ""
+          },
+          "2": {
+            "label": "DO",
+            "value": "DO",
+            "image": "",
+            "icon": ""
+          },
+          "3": {
+            "label": "NP",
+            "value": "NP",
+            "image": "",
+            "icon": ""
+          },
+          "4": {
+            "label": "PA",
+            "value": "PA",
+            "image": "",
+            "icon": ""
+          },
+          "5": {
+            "label": "RN",
+            "value": "RN",
+            "image": "",
+            "icon": ""
+          },
+          "6": {
+            "label": "BSN",
+            "value": "BSN",
+            "image": "",
+            "icon": ""
+          },
+          "7": {
+            "label": "Licensed Aesthetician",
+            "value": "Licensed Aesthetician",
+            "image": "",
+            "icon": ""
+          },
+          "8": {
+            "label": "Master Aesthetician",
+            "value": "Master Aesthetician",
+            "image": "",
+            "icon": ""
+          },
+          "9": {
+            "label": "Permanent Makeup Certification",
+            "value": "Permanent Makeup Certification",
+            "image": "",
+            "icon": ""
+          },
+          "10": {
+            "label": "Tattoo Artist",
+            "value": "Tattoo Artist",
+            "image": "",
+            "icon": ""
+          },
+          "11": {
+            "label": "Professional Body Piercer",
+            "value": "Professional Body Piercer",
+            "image": "",
+            "icon": ""
+          },
+          "12": {
+            "label": "Certified Laser Technician",
+            "value": "Certified Laser Technician",
+            "image": "",
+            "icon": ""
+          },
+          "13": {
+            "label": "Laser Safety Officer",
+            "value": "Laser Safety Officer",
+            "image": "",
+            "icon": ""
+          },
+          "14": {
+            "label": "Phlebotomy Certification",
+            "value": "Phlebotomy Certification",
+            "image": "",
+            "icon": ""
+          },
+          "15": {
+            "label": "IV Therapy Certification",
+            "value": "IV Therapy Certification",
+            "image": "",
+            "icon": ""
+          },
+          "16": {
+            "label": "Advanced Injectable Training",
+            "value": "Advanced Injectable Training",
+            "image": "",
+            "icon": ""
+          },
+          "17": {
+            "label": "Other",
+            "value": "Other",
+            "image": "",
+            "icon": ""
+          },
+          "18": {
+            "label": "None of these",
+            "value": "None of these",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": "",
+        "choice_limit": ""
+      },
+      "5": {
+        "id": "5",
+        "type": "checkbox",
+        "label": "Which services do you personally provide?",
+        "description": "Select all that apply within your role. This describes your work; the practice separately verifies credentials and treatment authorization. Select “None of these” by itself.",
+        "required": "1",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "Neurotoxins: Botox / Dysport / Daxxify / Xeomin",
+            "value": "Neurotoxins: Botox / Dysport / Daxxify / Xeomin",
+            "image": "",
+            "icon": ""
+          },
+          "2": {
+            "label": "Dermal fillers / facial balancing",
+            "value": "Dermal fillers / facial balancing",
+            "image": "",
+            "icon": ""
+          },
+          "3": {
+            "label": "Biostimulators: Sculptra / Radiesse",
+            "value": "Biostimulators: Sculptra / Radiesse",
+            "image": "",
+            "icon": ""
+          },
+          "4": {
+            "label": "PRP / PRF / EZPRF / EZGel",
+            "value": "PRP / PRF / EZPRF / EZGel",
+            "image": "",
+            "icon": ""
+          },
+          "5": {
+            "label": "IV therapy / vitamin injections",
+            "value": "IV therapy / vitamin injections",
+            "image": "",
+            "icon": ""
+          },
+          "6": {
+            "label": "Hormone care",
+            "value": "Hormone care",
+            "image": "",
+            "icon": ""
+          },
+          "7": {
+            "label": "Prescription skincare management",
+            "value": "Prescription skincare management",
+            "image": "",
+            "icon": ""
+          },
+          "8": {
+            "label": "BBL / Moxi",
+            "value": "BBL / Moxi",
+            "image": "",
+            "icon": ""
+          },
+          "9": {
+            "label": "Laser hair removal",
+            "value": "Laser hair removal",
+            "image": "",
+            "icon": ""
+          },
+          "10": {
+            "label": "Laser tattoo / PMU removal",
+            "value": "Laser tattoo / PMU removal",
+            "image": "",
+            "icon": ""
+          },
+          "11": {
+            "label": "Skin consultations / skincare programs",
+            "value": "Skin consultations / skincare programs",
+            "image": "",
+            "icon": ""
+          },
+          "12": {
+            "label": "Hydrafacial",
+            "value": "Hydrafacial",
+            "image": "",
+            "icon": ""
+          },
+          "13": {
+            "label": "Dermaplaning",
+            "value": "Dermaplaning",
+            "image": "",
+            "icon": ""
+          },
+          "14": {
+            "label": "Customized facials",
+            "value": "Customized facials",
+            "image": "",
+            "icon": ""
+          },
+          "15": {
+            "label": "Chemical peels",
+            "value": "Chemical peels",
+            "image": "",
+            "icon": ""
+          },
+          "16": {
+            "label": "Microneedling / SkinPen, including enhancements",
+            "value": "Microneedling / SkinPen, including enhancements",
+            "image": "",
+            "icon": ""
+          },
+          "17": {
+            "label": "Intimate skin lightening",
+            "value": "Intimate skin lightening",
+            "image": "",
+            "icon": ""
+          },
+          "18": {
+            "label": "Brow PMU",
+            "value": "Brow PMU",
+            "image": "",
+            "icon": ""
+          },
+          "19": {
+            "label": "Lip blush",
+            "value": "Lip blush",
+            "image": "",
+            "icon": ""
+          },
+          "20": {
+            "label": "Permanent eyeliner",
+            "value": "Permanent eyeliner",
+            "image": "",
+            "icon": ""
+          },
+          "21": {
+            "label": "PMU correction / camouflage / restoration",
+            "value": "PMU correction / camouflage / restoration",
+            "image": "",
+            "icon": ""
+          },
+          "22": {
+            "label": "Fine line / tiny tattoos",
+            "value": "Fine line / tiny tattoos",
+            "image": "",
+            "icon": ""
+          },
+          "23": {
+            "label": "Piercing / ear curation",
+            "value": "Piercing / ear curation",
+            "image": "",
+            "icon": ""
+          },
+          "24": {
+            "label": "Education / training",
+            "value": "Education / training",
+            "image": "",
+            "icon": ""
+          },
+          "25": {
+            "label": "Patient care / front desk",
+            "value": "Patient care / front desk",
+            "image": "",
+            "icon": ""
+          },
+          "26": {
+            "label": "Other",
+            "value": "Other",
+            "image": "",
+            "icon": ""
+          },
+          "27": {
+            "label": "None of these",
+            "value": "None of these",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": "",
+        "choice_limit": ""
+      },
+      "6": {
+        "id": "6",
+        "type": "pagebreak",
+        "position": "",
+        "title": "2. How You Sound",
+        "next": "Continue",
+        "prev": "",
+        "prev_toggle": ""
+      },
+      "7": {
+        "id": "7",
+        "type": "html",
+        "label": "",
+        "code": "<h2>2. How You Sound</h2><p>Go with your first instinct. Select the words and habits someone who knows you would recognize.</p>"
+      },
+      "8": {
+        "id": "8",
+        "type": "checkbox",
+        "label": "Which three traits sound most like you?",
+        "description": "Choose up to THREE.",
+        "required": "1",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "Warm",
+            "value": "Warm",
+            "image": "",
+            "icon": ""
+          },
+          "2": {
+            "label": "Calm",
+            "value": "Calm",
+            "image": "",
+            "icon": ""
+          },
+          "3": {
+            "label": "Energetic",
+            "value": "Energetic",
+            "image": "",
+            "icon": ""
+          },
+          "4": {
+            "label": "Direct",
+            "value": "Direct",
+            "image": "",
+            "icon": ""
+          },
+          "5": {
+            "label": "Nurturing",
+            "value": "Nurturing",
+            "image": "",
+            "icon": ""
+          },
+          "6": {
+            "label": "Analytical",
+            "value": "Analytical",
+            "image": "",
+            "icon": ""
+          },
+          "7": {
+            "label": "Funny",
+            "value": "Funny",
+            "image": "",
+            "icon": ""
+          },
+          "8": {
+            "label": "Sarcastic",
+            "value": "Sarcastic",
+            "image": "",
+            "icon": ""
+          },
+          "9": {
+            "label": "Reserved",
+            "value": "Reserved",
+            "image": "",
+            "icon": ""
+          },
+          "10": {
+            "label": "Confident",
+            "value": "Confident",
+            "image": "",
+            "icon": ""
+          },
+          "11": {
+            "label": "Artistic",
+            "value": "Artistic",
+            "image": "",
+            "icon": ""
+          },
+          "12": {
+            "label": "Practical",
+            "value": "Practical",
+            "image": "",
+            "icon": ""
+          },
+          "13": {
+            "label": "Playful",
+            "value": "Playful",
+            "image": "",
+            "icon": ""
+          },
+          "14": {
+            "label": "Sophisticated",
+            "value": "Sophisticated",
+            "image": "",
+            "icon": ""
+          },
+          "15": {
+            "label": "Detail-oriented",
+            "value": "Detail-oriented",
+            "image": "",
+            "icon": ""
+          },
+          "16": {
+            "label": "Empathetic",
+            "value": "Empathetic",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": "",
+        "choice_limit": "3"
+      },
+      "9": {
+        "id": "9",
+        "type": "checkbox",
+        "label": "How do you usually explain a treatment or service?",
+        "description": "Choose up to TWO.",
+        "required": "1",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "Use an everyday analogy",
+            "value": "Use an everyday analogy",
+            "image": "",
+            "icon": ""
+          },
+          "2": {
+            "label": "Explain the science, then translate it into plain English",
+            "value": "Explain the science, then translate it into plain English",
+            "image": "",
+            "icon": ""
+          },
+          "3": {
+            "label": "Give the short answer first",
+            "value": "Give the short answer first",
+            "image": "",
+            "icon": ""
+          },
+          "4": {
+            "label": "Show a picture or demonstrate",
+            "value": "Show a picture or demonstrate",
+            "image": "",
+            "icon": ""
+          },
+          "5": {
+            "label": "Walk through it step by step",
+            "value": "Walk through it step by step",
+            "image": "",

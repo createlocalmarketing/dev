@@ -1,0 +1,1000 @@
+          },
+          "3": {
+            "label": "3 — Clear invitation to schedule",
+            "value": "3 — Clear invitation to schedule",
+            "image": "",
+            "icon": ""
+          },
+          "4": {
+            "label": "4 — Strong call to action",
+            "value": "4 — Strong call to action",
+            "image": "",
+            "icon": ""
+          },
+          "5": {
+            "label": "5 — Very comfortable actively selling",
+            "value": "5 — Very comfortable actively selling",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": "",
+        "required": "1"
+      },
+      "53": {
+        "id": "53",
+        "type": "radio",
+        "label": "Which call-to-action sounds MOST like you?",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "Come see me.",
+            "value": "Come see me.",
+            "image": "",
+            "icon": ""
+          },
+          "2": {
+            "label": "Ready to get started? Book your appointment.",
+            "value": "Ready to get started? Book your appointment.",
+            "image": "",
+            "icon": ""
+          },
+          "3": {
+            "label": "If you're curious whether this would work for you, come in and let's talk about it.",
+            "value": "If you're curious whether this would work for you, come in and let's talk about it.",
+            "image": "",
+            "icon": ""
+          },
+          "4": {
+            "label": "If you've been wondering what would actually make sense for your skin, let's sit down and build a plan together.",
+            "value": "If you've been wondering what would actually make sense for your skin, let's sit down and build a plan together.",
+            "image": "",
+            "icon": ""
+          },
+          "5": {
+            "label": "You don't have to know exactly what you need before you come in. That's what the consultation is for.",
+            "value": "You don't have to know exactly what you need before you come in. That's what the consultation is for.",
+            "image": "",
+            "icon": ""
+          },
+          "6": {
+            "label": "I'd love to help you figure out your next step.",
+            "value": "I'd love to help you figure out your next step.",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": "",
+        "required": "1"
+      },
+      "54": {
+        "id": "54",
+        "type": "pagebreak",
+        "label": "",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "title": "Professional Opinions & Point of View",
+        "next": "Continue",
+        "prev": "Back",
+        "prev_toggle": "1",
+        "position": ""
+      },
+      "55": {
+        "id": "55",
+        "type": "html",
+        "label": "",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "code": "<h2>Professional Opinions &amp; Point of View</h2>"
+      },
+      "56": {
+        "id": "56",
+        "type": "radio",
+        "label": "How comfortable are you expressing professional opinions publicly?",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "1 — I prefer neutral educational content",
+            "value": "1 — I prefer neutral educational content",
+            "image": "",
+            "icon": ""
+          },
+          "2": {
+            "label": "2 — Mild opinions occasionally",
+            "value": "2 — Mild opinions occasionally",
+            "image": "",
+            "icon": ""
+          },
+          "3": {
+            "label": "3 — Comfortable giving professional recommendations",
+            "value": "3 — Comfortable giving professional recommendations",
+            "image": "",
+            "icon": ""
+          },
+          "4": {
+            "label": "4 — Comfortable disagreeing with trends or popular ideas",
+            "value": "4 — Comfortable disagreeing with trends or popular ideas",
+            "image": "",
+            "icon": ""
+          },
+          "5": {
+            "label": "5 — Strong professional opinions are an important part of my voice",
+            "value": "5 — Strong professional opinions are an important part of my voice",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": "",
+        "required": "1"
+      },
+      "57": {
+        "id": "57",
+        "type": "checkbox",
+        "label": "Which kinds of opinion content would you be comfortable publishing?",
+        "description": "Select all that apply. Select “None of these” by itself.",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "Treatments I love",
+            "value": "Treatments I love",
+            "image": "",
+            "icon": ""
+          },
+          "2": {
+            "label": "Treatments I personally would not choose",
+            "value": "Treatments I personally would not choose",
+            "image": "",
+            "icon": ""
+          },
+          "3": {
+            "label": "Treatments I think are overused",
+            "value": "Treatments I think are overused",
+            "image": "",
+            "icon": ""
+          },
+          "4": {
+            "label": "Treatments I think are underrated",
+            "value": "Treatments I think are underrated",
+            "image": "",
+            "icon": ""
+          },
+          "5": {
+            "label": "Common industry misconceptions",
+            "value": "Common industry misconceptions",
+            "image": "",
+            "icon": ""
+          },
+          "6": {
+            "label": "Skincare products or ingredients I love",
+            "value": "Skincare products or ingredients I love",
+            "image": "",
+            "icon": ""
+          },
+          "7": {
+            "label": "Mistakes I commonly see",
+            "value": "Mistakes I commonly see",
+            "image": "",
+            "icon": ""
+          },
+          "8": {
+            "label": "Trends I disagree with",
+            "value": "Trends I disagree with",
+            "image": "",
+            "icon": ""
+          },
+          "9": {
+            "label": "Things social media gets wrong",
+            "value": "Things social media gets wrong",
+            "image": "",
+            "icon": ""
+          },
+          "10": {
+            "label": "Realistic before-and-after expectations",
+            "value": "Realistic before-and-after expectations",
+            "image": "",
+            "icon": ""
+          },
+          "11": {
+            "label": "“What I would personally do if...”",
+            "value": "“What I would personally do if...”",
+            "image": "",
+            "icon": ""
+          },
+          "12": {
+            "label": "Professional hot takes",
+            "value": "Professional hot takes",
+            "image": "",
+            "icon": ""
+          },
+          "13": {
+            "label": "Treatment comparisons",
+            "value": "Treatment comparisons",
+            "image": "",
+            "icon": ""
+          },
+          "14": {
+            "label": "Why I recommend one approach over another",
+            "value": "Why I recommend one approach over another",
+            "image": "",
+            "icon": ""
+          },
+          "15": {
+            "label": "None of these",
+            "value": "None of these",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": "",
+        "choice_limit": "",
+        "required": "1"
+      },
+      "58": {
+        "id": "58",
+        "type": "radio",
+        "label": "When you disagree with an industry trend, how would you most naturally communicate it?",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "Very diplomatically",
+            "value": "Very diplomatically",
+            "image": "",
+            "icon": ""
+          },
+          "2": {
+            "label": "Explain the evidence without criticizing anyone",
+            "value": "Explain the evidence without criticizing anyone",
+            "image": "",
+            "icon": ""
+          },
+          "3": {
+            "label": "Say directly that I disagree and explain why",
+            "value": "Say directly that I disagree and explain why",
+            "image": "",
+            "icon": ""
+          },
+          "4": {
+            "label": "Be playful or funny about it",
+            "value": "Be playful or funny about it",
+            "image": "",
+            "icon": ""
+          },
+          "5": {
+            "label": "Give a strong professional opinion",
+            "value": "Give a strong professional opinion",
+            "image": "",
+            "icon": ""
+          },
+          "6": {
+            "label": "I would rather not create this type of content",
+            "value": "I would rather not create this type of content",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": "",
+        "required": "1"
+      },
+      "59": {
+        "id": "59",
+        "type": "pagebreak",
+        "label": "",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "title": "Storytelling & Personal Content",
+        "next": "Continue",
+        "prev": "Back",
+        "prev_toggle": "1",
+        "position": ""
+      },
+      "60": {
+        "id": "60",
+        "type": "html",
+        "label": "",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "code": "<h2>Storytelling &amp; Personal Content</h2>"
+      },
+      "61": {
+        "id": "61",
+        "type": "checkbox",
+        "label": "Which kinds of stories are you comfortable weaving into content written under your name?",
+        "description": "Select all that apply. Select “None” by itself.",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "Experiences from my career",
+            "value": "Experiences from my career",
+            "image": "",
+            "icon": ""
+          },
+          "2": {
+            "label": "Things clients have taught me",
+            "value": "Things clients have taught me",
+            "image": "",
+            "icon": ""
+          },
+          "3": {
+            "label": "Anonymous client experiences",
+            "value": "Anonymous client experiences",
+            "image": "",
+            "icon": ""
+          },
+          "4": {
+            "label": "Treatments I personally receive",
+            "value": "Treatments I personally receive",
+            "image": "",
+            "icon": ""
+          },
+          "5": {
+            "label": "My own skin journey",
+            "value": "My own skin journey",
+            "image": "",
+            "icon": ""
+          },
+          "6": {
+            "label": "Training and continuing education experiences",
+            "value": "Training and continuing education experiences",
+            "image": "",
+            "icon": ""
+          },
+          "7": {
+            "label": "Mistakes I've made and learned from",
+            "value": "Mistakes I've made and learned from",
+            "image": "",
+            "icon": ""
+          },
+          "8": {
+            "label": "Funny treatment-room moments",
+            "value": "Funny treatment-room moments",
+            "image": "",
+            "icon": ""
+          },
+          "9": {
+            "label": "Family or personal-life stories",
+            "value": "Family or personal-life stories",
+            "image": "",
+            "icon": ""
+          },
+          "10": {
+            "label": "My experience with aging",
+            "value": "My experience with aging",
+            "image": "",
+            "icon": ""
+          },
+          "11": {
+            "label": "Confidence and self-image",
+            "value": "Confidence and self-image",
+            "image": "",
+            "icon": ""
+          },
+          "12": {
+            "label": "Business / entrepreneurship",
+            "value": "Business / entrepreneurship",
+            "image": "",
+            "icon": ""
+          },
+          "13": {
+            "label": "Behind-the-scenes moments",
+            "value": "Behind-the-scenes moments",
+            "image": "",
+            "icon": ""
+          },
+          "14": {
+            "label": "Career journey",
+            "value": "Career journey",
+            "image": "",
+            "icon": ""
+          },
+          "15": {
+            "label": "Why I entered this industry",
+            "value": "Why I entered this industry",
+            "image": "",
+            "icon": ""
+          },
+          "16": {
+            "label": "None",
+            "value": "None",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": "",
+        "choice_limit": "",
+        "required": "1"
+      },
+      "62": {
+        "id": "62",
+        "type": "radio",
+        "label": "How personal should your published content feel?",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "1 — Expertise only",
+            "value": "1 — Expertise only",
+            "image": "",
+            "icon": ""
+          },
+          "2": {
+            "label": "2 — Mostly professional",
+            "value": "2 — Mostly professional",
+            "image": "",
+            "icon": ""
+          },
+          "3": {
+            "label": "3 — Some personality and personal stories",
+            "value": "3 — Some personality and personal stories",
+            "image": "",
+            "icon": ""
+          },
+          "4": {
+            "label": "4 — Readers should genuinely get to know me",
+            "value": "4 — Readers should genuinely get to know me",
+            "image": "",
+            "icon": ""
+          },
+          "5": {
+            "label": "5 — My personality and life experiences should be a meaningful part of my content",
+            "value": "5 — My personality and life experiences should be a meaningful part of my content",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": "",
+        "required": "1"
+      },
+      "63": {
+        "id": "63",
+        "type": "pagebreak",
+        "label": "",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "title": "Real Voice Samples",
+        "next": "Continue",
+        "prev": "Back",
+        "prev_toggle": "1",
+        "position": ""
+      },
+      "64": {
+        "id": "64",
+        "type": "html",
+        "label": "",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "code": "<h2>Real Voice Samples</h2><p>THIS SECTION IS VERY IMPORTANT. Please do NOT use ChatGPT and do NOT polish these answers. We are trying to capture the way you actually communicate. Write naturally. Use your normal grammar, slang, punctuation, emojis, humor, sentence fragments, or expressions. There is no ‘professional’ answer we are looking for. Do not include identifying client information.</p>"
+      },
+      "65": {
+        "id": "65",
+        "type": "textarea",
+        "label": "Client reassurance sample",
+        "description": "A client texts you: ‘I'm freaking out. Is this normal?’ Imagine they are experiencing a normal but concerning-looking reaction following a treatment you personally perform. Type EXACTLY what you would naturally text back. If you do not perform treatments, respond as you would within your role.",
+        "size": "large",
+        "css": "",
+        "required": "1"
+      },
+      "66": {
+        "id": "66",
+        "type": "textarea",
+        "label": "Explain-it-to-a-friend sample",
+        "description": "Choose a treatment or service you genuinely love. Your best friend asks: ‘Okay, but what does it actually DO?’ Explain it exactly the way you would explain it to them in real life.",
+        "size": "large",
+        "css": "",
+        "required": "1"
+      },
+      "67": {
+        "id": "67",
+        "type": "textarea",
+        "label": "Recommendation sample",
+        "description": "A client tells you: ‘I just look tired and older lately, but I don't want to look fake or overdone.’ Type what you would naturally say back within your role.",
+        "size": "large",
+        "css": "",
+        "required": "1"
+      },
+      "68": {
+        "id": "68",
+        "type": "textarea",
+        "label": "Professional opinion sample",
+        "description": "What is ONE thing you wish more people understood about your area of aesthetics? Explain it exactly the way you would tell a client.",
+        "size": "large",
+        "css": "",
+        "required": "1"
+      },
+      "69": {
+        "id": "69",
+        "type": "textarea",
+        "label": "Story sample",
+        "description": "Tell us about a client experience, treatment, training, career moment, or realization that reminded you why you love what you do. Don't turn it into an essay. Tell the story the way you would naturally tell someone.",
+        "size": "large",
+        "css": "",
+        "required": "1"
+      },
+      "70": {
+        "id": "70",
+        "type": "textarea",
+        "label": "Optional signature language",
+        "description": "Are there any phrases, sayings, expressions, analogies, jokes, or little things you say all the time that we haven't captured? Write them here exactly how you would normally say them.",
+        "size": "large",
+        "css": ""
+      },
+      "71": {
+        "id": "71",
+        "type": "pagebreak",
+        "label": "",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "title": "A/B Voice Calibration 1 of 3",
+        "next": "Continue",
+        "prev": "Back",
+        "prev_toggle": "1",
+        "position": ""
+      },
+      "72": {
+        "id": "72",
+        "type": "html",
+        "label": "",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "code": "<h2>A/B Voice Calibration 1 of 3</h2><p>Choose the wording that sounds more like you. These questions compare voice, rather than test treatment knowledge.</p>"
+      },
+      "73": {
+        "id": "73",
+        "type": "radio",
+        "label": "Which one sounds MORE like something you would say? — Pair 1",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "A: Let's talk about what your skin actually needs.",
+            "value": "A: Let's talk about what your skin actually needs.",
+            "image": "",
+            "icon": ""
+          },
+          "2": {
+            "label": "B: Let's evaluate your skin concerns and determine the most appropriate treatment plan.",
+            "value": "B: Let's evaluate your skin concerns and determine the most appropriate treatment plan.",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": "",
+        "required": "1"
+      },
+      "74": {
+        "id": "74",
+        "type": "radio",
+        "label": "Which one sounds MORE like something you would say? — Pair 2",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "A: Girl, please stop picking at it. 😂",
+            "value": "A: Girl, please stop picking at it. 😂",
+            "image": "",
+            "icon": ""
+          },
+          "2": {
+            "label": "B: I know it's tempting, but please leave it alone and let your skin heal.",
+            "value": "B: I know it's tempting, but please leave it alone and let your skin heal.",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": "",
+        "required": "1"
+      },
+      "75": {
+        "id": "75",
+        "type": "radio",
+        "label": "Which one sounds MORE like something you would say? — Pair 3",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "A: Here's the science behind why this works.",
+            "value": "A: Here's the science behind why this works.",
+            "image": "",
+            "icon": ""
+          },
+          "2": {
+            "label": "B: Here's the easiest way to think about it.",
+            "value": "B: Here's the easiest way to think about it.",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": "",
+        "required": "1"
+      },
+      "76": {
+        "id": "76",
+        "type": "radio",
+        "label": "Which one sounds MORE like something you would say? — Pair 4",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "A: I'm obsessed with this treatment.",
+            "value": "A: I'm obsessed with this treatment.",
+            "image": "",
+            "icon": ""
+          },
+          "2": {
+            "label": "B: This is one of my favorite treatments—and there's a reason.",
+            "value": "B: This is one of my favorite treatments—and there's a reason.",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": "",
+        "required": "1"
+      },
+      "77": {
+        "id": "77",
+        "type": "radio",
+        "label": "Which one sounds MORE like something you would say? — Pair 5",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "A: You don't need more filler.",
+            "value": "A: You don't need more filler.",
+            "image": "",
+            "icon": ""
+          },
+          "2": {
+            "label": "B: I actually think we'd get a better result by treating something else first.",
+            "value": "B: I actually think we'd get a better result by treating something else first.",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": "",
+        "required": "1"
+      },
+      "78": {
+        "id": "78",
+        "type": "pagebreak",
+        "label": "",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "title": "A/B Voice Calibration 2 of 3",
+        "next": "Continue",
+        "prev": "Back",
+        "prev_toggle": "1",
+        "position": ""
+      },
+      "79": {
+        "id": "79",
+        "type": "html",
+        "label": "",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "code": "<h2>A/B Voice Calibration 2 of 3</h2><p>Choose the wording that sounds more like you. These questions compare voice, rather than test treatment knowledge.</p>"
+      },
+      "80": {
+        "id": "80",
+        "type": "radio",
+        "label": "Which one sounds MORE like something you would say? — Pair 6",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "A: Aging is normal. Our goal isn't to erase it.",
+            "value": "A: Aging is normal. Our goal isn't to erase it.",
+            "image": "",
+            "icon": ""
+          },
+          "2": {
+            "label": "B: Our goal is to help you look refreshed, balanced, and like the best version of yourself.",
+            "value": "B: Our goal is to help you look refreshed, balanced, and like the best version of yourself.",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": "",
+        "required": "1"
+      },
+      "81": {
+        "id": "81",
+        "type": "radio",
+        "label": "Which one sounds MORE like something you would say? — Pair 7",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "A: Let me nerd out for a second, because this part is actually really cool.",
+            "value": "A: Let me nerd out for a second, because this part is actually really cool.",
+            "image": "",
+            "icon": ""
+          },
+          "2": {
+            "label": "B: Here's what you really need to know.",
+            "value": "B: Here's what you really need to know.",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": "",
+        "required": "1"
+      },
+      "82": {
+        "id": "82",
+        "type": "radio",
+        "label": "Which one sounds MORE like something you would say? — Pair 8",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "A: This is where people get confused.",
+            "value": "A: This is where people get confused.",
+            "image": "",
+            "icon": ""
+          },
+          "2": {
+            "label": "B: One of the most common misconceptions I hear is...",
+            "value": "B: One of the most common misconceptions I hear is...",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": "",
+        "required": "1"
+      },
+      "83": {
+        "id": "83",
+        "type": "radio",
+        "label": "Which one sounds MORE like something you would say? — Pair 9",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "A: I would personally spend my money on this before I spent it on that.",
+            "value": "A: I would personally spend my money on this before I spent it on that.",
+            "image": "",
+            "icon": ""
+          },
+          "2": {
+            "label": "B: There are benefits to both treatments, but they address different concerns.",
+            "value": "B: There are benefits to both treatments, but they address different concerns.",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": "",
+        "required": "1"
+      },
+      "84": {
+        "id": "84",
+        "type": "radio",
+        "label": "Which one sounds MORE like something you would say? — Pair 10",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "A: Okay, here's the deal.",
+            "value": "A: Okay, here's the deal.",
+            "image": "",
+            "icon": ""
+          },
+          "2": {
+            "label": "B: Let's break this down.",
+            "value": "B: Let's break this down.",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": "",
+        "required": "1"
+      },
+      "85": {
+        "id": "85",
+        "type": "pagebreak",
+        "label": "",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "title": "A/B Voice Calibration 3 of 3",
+        "next": "Continue",
+        "prev": "Back",
+        "prev_toggle": "1",
+        "position": ""
+      },
+      "86": {
+        "id": "86",
+        "type": "html",
+        "label": "",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "code": "<h2>A/B Voice Calibration 3 of 3</h2><p>Choose the wording that sounds more like you. These questions compare voice, rather than test treatment knowledge.</p>"
+      },
+      "87": {
+        "id": "87",
+        "type": "radio",
+        "label": "Which one sounds MORE like something you would say? — Pair 11",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "A: The results can be SO good when we choose the right patient.",
+            "value": "A: The results can be SO good when we choose the right patient.",
+            "image": "",
+            "icon": ""
+          },
+          "2": {
+            "label": "B: Patient selection is extremely important when determining whether this treatment is appropriate.",
+            "value": "B: Patient selection is extremely important when determining whether this treatment is appropriate.",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": "",
+        "required": "1"
+      },
+      "88": {
+        "id": "88",
+        "type": "radio",
+        "label": "Which one sounds MORE like something you would say? — Pair 12",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "A: Please don't let TikTok convince you that everybody needs this.",
+            "value": "A: Please don't let TikTok convince you that everybody needs this.",
+            "image": "",
+            "icon": ""
+          },
+          "2": {
+            "label": "B: Social media trends do not always reflect what is clinically appropriate for every patient.",
+            "value": "B: Social media trends do not always reflect what is clinically appropriate for every patient.",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": "",
+        "required": "1"
+      },
+      "89": {
+        "id": "89",
+        "type": "radio",
+        "label": "Which one sounds MORE like something you would say? — Pair 13",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "A: This isn't magic. It takes time.",
+            "value": "A: This isn't magic. It takes time.",
+            "image": "",
+            "icon": ""
+          },
+          "2": {
+            "label": "B: Results develop gradually, so realistic expectations are important.",
+            "value": "B: Results develop gradually, so realistic expectations are important.",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": "",
+        "required": "1"
+      },
+      "90": {
+        "id": "90",
+        "type": "radio",
+        "label": "Which one sounds MORE like something you would say? — Pair 14",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "A: I want you to understand WHY I'm recommending this.",
+            "value": "A: I want you to understand WHY I'm recommending this.",
+            "image": "",
+            "icon": ""
+          },
+          "2": {
+            "label": "B: My recommendation is based on several factors specific to your skin and treatment goals.",
+            "value": "B: My recommendation is based on several factors specific to your skin and treatment goals.",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": "",
+        "required": "1"
+      },
+      "91": {
+        "id": "91",
+        "type": "radio",
+        "label": "Which one sounds MORE like something you would say? — Pair 15",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "A: If you're confused, you're not alone.",
+            "value": "A: If you're confused, you're not alone.",
+            "image": "",
+            "icon": ""
+          },
+          "2": {
+            "label": "B: This is a topic that can understandably be confusing.",
+            "value": "B: This is a topic that can understandably be confusing.",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",

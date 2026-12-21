@@ -1,0 +1,1000 @@
+          "5": {
+            "label": "ABSOLUTELY NOT ME",
+            "value": "ABSOLUTELY NOT ME",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": "",
+        "required": "1"
+      },
+      "136": {
+        "id": "136",
+        "type": "radio",
+        "label": "I want my content to make complicated topics feel simple.",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "VERY ME",
+            "value": "VERY ME",
+            "image": "",
+            "icon": ""
+          },
+          "2": {
+            "label": "SOMEWHAT ME",
+            "value": "SOMEWHAT ME",
+            "image": "",
+            "icon": ""
+          },
+          "3": {
+            "label": "NEUTRAL",
+            "value": "NEUTRAL",
+            "image": "",
+            "icon": ""
+          },
+          "4": {
+            "label": "NOT REALLY ME",
+            "value": "NOT REALLY ME",
+            "image": "",
+            "icon": ""
+          },
+          "5": {
+            "label": "ABSOLUTELY NOT ME",
+            "value": "ABSOLUTELY NOT ME",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": "",
+        "required": "1"
+      },
+      "137": {
+        "id": "137",
+        "type": "radio",
+        "label": "Trust is more important than making a sale.",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "VERY ME",
+            "value": "VERY ME",
+            "image": "",
+            "icon": ""
+          },
+          "2": {
+            "label": "SOMEWHAT ME",
+            "value": "SOMEWHAT ME",
+            "image": "",
+            "icon": ""
+          },
+          "3": {
+            "label": "NEUTRAL",
+            "value": "NEUTRAL",
+            "image": "",
+            "icon": ""
+          },
+          "4": {
+            "label": "NOT REALLY ME",
+            "value": "NOT REALLY ME",
+            "image": "",
+            "icon": ""
+          },
+          "5": {
+            "label": "ABSOLUTELY NOT ME",
+            "value": "ABSOLUTELY NOT ME",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": "",
+        "required": "1"
+      },
+      "138": {
+        "id": "138",
+        "type": "pagebreak",
+        "label": "",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "title": "Personal Flavor — OPTIONAL",
+        "next": "Continue",
+        "prev": "Back",
+        "prev_toggle": "1",
+        "position": ""
+      },
+      "139": {
+        "id": "139",
+        "type": "html",
+        "label": "",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "code": "<h2>Personal Flavor — OPTIONAL</h2><p>These questions aren&#x27;t used to determine your professional expertise. They simply help us understand some of the personality and cultural flavor that may occasionally make your content feel more like you.</p>"
+      },
+      "140": {
+        "id": "140",
+        "type": "checkbox",
+        "label": "What are you most likely listening to?",
+        "description": "Optional. Select up to THREE.",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "Pop",
+            "value": "Pop",
+            "image": "",
+            "icon": ""
+          },
+          "2": {
+            "label": "Country",
+            "value": "Country",
+            "image": "",
+            "icon": ""
+          },
+          "3": {
+            "label": "Hip-hop / R&B",
+            "value": "Hip-hop / R&B",
+            "image": "",
+            "icon": ""
+          },
+          "4": {
+            "label": "Rock",
+            "value": "Rock",
+            "image": "",
+            "icon": ""
+          },
+          "5": {
+            "label": "Alternative / indie",
+            "value": "Alternative / indie",
+            "image": "",
+            "icon": ""
+          },
+          "6": {
+            "label": "Classic rock",
+            "value": "Classic rock",
+            "image": "",
+            "icon": ""
+          },
+          "7": {
+            "label": "80s / 90s / 2000s nostalgia",
+            "value": "80s / 90s / 2000s nostalgia",
+            "image": "",
+            "icon": ""
+          },
+          "8": {
+            "label": "Classical",
+            "value": "Classical",
+            "image": "",
+            "icon": ""
+          },
+          "9": {
+            "label": "Instrumental / ambient",
+            "value": "Instrumental / ambient",
+            "image": "",
+            "icon": ""
+          },
+          "10": {
+            "label": "True crime",
+            "value": "True crime",
+            "image": "",
+            "icon": ""
+          },
+          "11": {
+            "label": "Comedy podcasts",
+            "value": "Comedy podcasts",
+            "image": "",
+            "icon": ""
+          },
+          "12": {
+            "label": "Educational podcasts",
+            "value": "Educational podcasts",
+            "image": "",
+            "icon": ""
+          },
+          "13": {
+            "label": "Audiobooks",
+            "value": "Audiobooks",
+            "image": "",
+            "icon": ""
+          },
+          "14": {
+            "label": "Silence",
+            "value": "Silence",
+            "image": "",
+            "icon": ""
+          },
+          "15": {
+            "label": "Other",
+            "value": "Other",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": "",
+        "choice_limit": "3"
+      },
+      "141": {
+        "id": "141",
+        "type": "checkbox",
+        "label": "Which kinds of entertainment actually feel like you?",
+        "description": "Optional. Select all that apply.",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "Romantic comedies",
+            "value": "Romantic comedies",
+            "image": "",
+            "icon": ""
+          },
+          "2": {
+            "label": "Reality TV",
+            "value": "Reality TV",
+            "image": "",
+            "icon": ""
+          },
+          "3": {
+            "label": "True crime",
+            "value": "True crime",
+            "image": "",
+            "icon": ""
+          },
+          "4": {
+            "label": "Documentaries",
+            "value": "Documentaries",
+            "image": "",
+            "icon": ""
+          },
+          "5": {
+            "label": "Thrillers",
+            "value": "Thrillers",
+            "image": "",
+            "icon": ""
+          },
+          "6": {
+            "label": "Horror",
+            "value": "Horror",
+            "image": "",
+            "icon": ""
+          },
+          "7": {
+            "label": "Comedy",
+            "value": "Comedy",
+            "image": "",
+            "icon": ""
+          },
+          "8": {
+            "label": "Drama",
+            "value": "Drama",
+            "image": "",
+            "icon": ""
+          },
+          "9": {
+            "label": "Fantasy",
+            "value": "Fantasy",
+            "image": "",
+            "icon": ""
+          },
+          "10": {
+            "label": "Science fiction",
+            "value": "Science fiction",
+            "image": "",
+            "icon": ""
+          },
+          "11": {
+            "label": "Historical stories",
+            "value": "Historical stories",
+            "image": "",
+            "icon": ""
+          },
+          "12": {
+            "label": "Action",
+            "value": "Action",
+            "image": "",
+            "icon": ""
+          },
+          "13": {
+            "label": "Podcasts",
+            "value": "Podcasts",
+            "image": "",
+            "icon": ""
+          },
+          "14": {
+            "label": "Books more than television",
+            "value": "Books more than television",
+            "image": "",
+            "icon": ""
+          },
+          "15": {
+            "label": "I don't really care about entertainment",
+            "value": "I don't really care about entertainment",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": "",
+        "choice_limit": ""
+      },
+      "142": {
+        "id": "142",
+        "type": "checkbox",
+        "label": "Which kinds of cultural references are fair game in your content?",
+        "description": "Optional. Select all that apply. Select “None” by itself.",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "Movies",
+            "value": "Movies",
+            "image": "",
+            "icon": ""
+          },
+          "2": {
+            "label": "Television",
+            "value": "Television",
+            "image": "",
+            "icon": ""
+          },
+          "3": {
+            "label": "Music",
+            "value": "Music",
+            "image": "",
+            "icon": ""
+          },
+          "4": {
+            "label": "Celebrities",
+            "value": "Celebrities",
+            "image": "",
+            "icon": ""
+          },
+          "5": {
+            "label": "Reality TV",
+            "value": "Reality TV",
+            "image": "",
+            "icon": ""
+          },
+          "6": {
+            "label": "80s / 90s nostalgia",
+            "value": "80s / 90s nostalgia",
+            "image": "",
+            "icon": ""
+          },
+          "7": {
+            "label": "2000s nostalgia",
+            "value": "2000s nostalgia",
+            "image": "",
+            "icon": ""
+          },
+          "8": {
+            "label": "Current internet culture",
+            "value": "Current internet culture",
+            "image": "",
+            "icon": ""
+          },
+          "9": {
+            "label": "Memes",
+            "value": "Memes",
+            "image": "",
+            "icon": ""
+          },
+          "10": {
+            "label": "TikTok / social media trends",
+            "value": "TikTok / social media trends",
+            "image": "",
+            "icon": ""
+          },
+          "11": {
+            "label": "Local references",
+            "value": "Local references",
+            "image": "",
+            "icon": ""
+          },
+          "12": {
+            "label": "Parenting / family",
+            "value": "Parenting / family",
+            "image": "",
+            "icon": ""
+          },
+          "13": {
+            "label": "Dating / relationships",
+            "value": "Dating / relationships",
+            "image": "",
+            "icon": ""
+          },
+          "14": {
+            "label": "None — keep cultural references out of my professional content",
+            "value": "None — keep cultural references out of my professional content",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": "",
+        "choice_limit": ""
+      },
+      "143": {
+        "id": "143",
+        "type": "pagebreak",
+        "label": "",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "title": "Consent & Review",
+        "next": "Continue",
+        "prev": "Back",
+        "prev_toggle": "1",
+        "position": ""
+      },
+      "144": {
+        "id": "144",
+        "type": "html",
+        "label": "",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "code": "<h2>Consent &amp; Review</h2>"
+      },
+      "145": {
+        "id": "145",
+        "type": "checkbox",
+        "label": "Acknowledgment",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "I understand that my responses will be used to create an AI-assisted writing profile intended to help draft content that reflects my communication style, expertise, personality, and professional point of view. AI-generated content may still be edited, reviewed, or approved before publication.",
+            "value": "I understand that my responses will be used to create an AI-assisted writing profile intended to help draft content that reflects my communication style, expertise, personality, and professional point of view. AI-generated content may still be edited, reviewed, or approved before publication.",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": "",
+        "choice_limit": "",
+        "required": "1"
+      },
+      "146": {
+        "id": "146",
+        "type": "radio",
+        "label": "Would you like to personally review content before it is published under your name?",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "Yes, every time",
+            "value": "Yes, every time",
+            "image": "",
+            "icon": ""
+          },
+          "2": {
+            "label": "Yes, at least while the AI voice is being trained",
+            "value": "Yes, at least while the AI voice is being trained",
+            "image": "",
+            "icon": ""
+          },
+          "3": {
+            "label": "Only for clinical / medical topics",
+            "value": "Only for clinical / medical topics",
+            "image": "",
+            "icon": ""
+          },
+          "4": {
+            "label": "Only when specifically requested",
+            "value": "Only when specifically requested",
+            "image": "",
+            "icon": ""
+          },
+          "5": {
+            "label": "No preference / follow company workflow",
+            "value": "No preference / follow company workflow",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": "",
+        "required": "1"
+      },
+      "147": {
+        "id": "147",
+        "type": "pagebreak",
+        "label": "",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "position": "bottom",
+        "title": "",
+        "prev": "Back",
+        "prev_toggle": "1"
+      }
+    },
+    "field_id": 148,
+    "settings": {
+      "form_title": "AI Ghostwriter Voice + Expertise Profile",
+      "form_desc": "An individual voice and expertise questionnaire for the Amor Med Spa, PMU, skincare, laser, tattoo removal, and piercing team.",
+      "submit_text": "Submit My Voice Profile",
+      "submit_text_processing": "Saving your profile…",
+      "ajax_submit": "1",
+      "antispam_v3": "1",
+      "notification_enable": "0",
+      "store_spam_entries": "1",
+      "confirmations": {
+        "1": {
+          "type": "message",
+          "message": "<p>Thank you! Your answers will be used to build your individual AI Voice + Expertise Profile.</p><p>The goal isn't to make AI write like ‘a provider.’</p><p>The goal is to teach it to write like YOU.</p>",
+          "message_scroll": "1"
+        }
+      }
+    },
+    "meta": {
+      "template": "blank"
+    }
+  }
+]
+
+
+======================================================================
+APPENDIX C — COMPLETE GENERATED FILE
+amor-ai-voice-profile-field-map.json
+======================================================================
+{
+  "form_title": "AI Ghostwriter Voice + Expertise Profile",
+  "source_questions": {
+    "1": {
+      "field_id": "2",
+      "label": "First Name",
+      "page": "Professional Identity",
+      "profile_categories": [
+        "identity"
+      ]
+    },
+    "2": {
+      "field_id": "3",
+      "label": "Last Name",
+      "page": "Professional Identity",
+      "profile_categories": [
+        "identity"
+      ]
+    },
+    "3": {
+      "field_id": "4",
+      "label": "How should your professional name appear in published content?",
+      "page": "Professional Identity",
+      "profile_categories": [
+        "identity"
+      ]
+    },
+    "4": {
+      "field_id": "5",
+      "label": "What is your primary professional role?",
+      "page": "Professional Identity",
+      "profile_categories": [
+        "primary_role"
+      ]
+    },
+    "5": {
+      "field_id": "6",
+      "label": "Which professional licenses, credentials, or certifications do you currently hold?",
+      "page": "Professional Identity",
+      "profile_categories": [
+        "credentials"
+      ]
+    },
+    "6": {
+      "field_id": "7",
+      "label": "Which descriptions feel most like the professional version of you?",
+      "page": "Professional Identity",
+      "profile_categories": [
+        "professional_identity"
+      ]
+    },
+    "7": {
+      "field_id": "15",
+      "label": "Which services do you personally perform?",
+      "page": "Services, Expertise & Authority",
+      "profile_categories": [
+        "authorized_services"
+      ]
+    },
+    "8": {
+      "field_id": "16",
+      "label": "Which subjects would you feel comfortable personally teaching a client about?",
+      "page": "Services, Expertise & Authority",
+      "profile_categories": [
+        "authorized_topics"
+      ]
+    },
+    "9": {
+      "field_id": "17",
+      "label": "Which THREE subjects could you happily talk about all day?",
+      "page": "Services, Expertise & Authority",
+      "profile_categories": [
+        "expertise_strengths"
+      ]
+    },
+    "10": {
+      "field_id": "18",
+      "label": "Are there any subjects you do NOT want articles or content published under your name about?",
+      "page": "Services, Expertise & Authority",
+      "profile_categories": [
+        "prohibited_topics"
+      ]
+    },
+    "11": {
+      "field_id": "21",
+      "label": "Which statement sounds MOST like your philosophy about aesthetics?",
+      "page": "Professional Philosophy",
+      "profile_categories": [
+        "professional_philosophy",
+        "treatment_philosophy"
+      ]
+    },
+    "12": {
+      "field_id": "22",
+      "label": "Which statement sounds LEAST like you?",
+      "page": "Professional Philosophy",
+      "profile_categories": [
+        "professional_philosophy",
+        "treatment_philosophy"
+      ]
+    },
+    "13": {
+      "field_id": "23",
+      "label": "A client asks for something you genuinely do not think they need. What sounds most like you?",
+      "page": "Professional Philosophy",
+      "profile_categories": [
+        "decision_style",
+        "communication_directness"
+      ]
+    },
+    "14": {
+      "field_id": "24",
+      "label": "What matters MOST when you recommend a treatment?",
+      "page": "Professional Philosophy",
+      "profile_categories": [
+        "treatment_philosophy",
+        "decision_style"
+      ]
+    },
+    "15": {
+      "field_id": "27",
+      "label": "When you explain something complicated to a client, what do you naturally do?",
+      "page": "How You Teach",
+      "profile_categories": [
+        "educational_style",
+        "plain_language_preference"
+      ]
+    },
+    "16": {
+      "field_id": "28",
+      "label": "How technical should something written in your voice normally sound?",
+      "page": "How You Teach",
+      "profile_categories": [
+        "technicality_level"
+      ]
+    },
+    "17": {
+      "field_id": "29",
+      "label": "When you use a medical or technical term with a client, what sounds most like you?",
+      "page": "How You Teach",
+      "profile_categories": [
+        "plain_language_preference"
+      ]
+    },
+    "18": {
+      "field_id": "30",
+      "label": "Which explanation sounds MOST like something you would say?",
+      "page": "How You Teach",
+      "profile_categories": [
+        "educational_style",
+        "voice_calibration"
+      ]
+    },
+    "19": {
+      "field_id": "33",
+      "label": "Which of these words could realistically come out of your mouth when talking with a client?",
+      "page": "Natural Language Fingerprint",
+      "profile_categories": [
+        "vocabulary",
+        "signature_language"
+      ]
+    },
+    "20": {
+      "field_id": "34",
+      "label": "How often do you naturally use emojis when texting or writing?",
+      "page": "Natural Language Fingerprint",
+      "profile_categories": [
+        "emoji_style"
+      ]
+    },
+    "21": {
+      "field_id": "35",
+      "label": "Which emojis actually feel like YOU?",
+      "page": "Natural Language Fingerprint",
+      "profile_categories": [
+        "emoji_style"
+      ]
+    },
+    "22": {
+      "field_id": "36",
+      "label": "How do you naturally emphasize something when you write?",
+      "page": "Natural Language Fingerprint",
+      "profile_categories": [
+        "punctuation_style"
+      ]
+    },
+    "23": {
+      "field_id": "37",
+      "label": "Which sentence style sounds most like you?",
+      "page": "Natural Language Fingerprint",
+      "profile_categories": [
+        "sentence_style"
+      ]
+    },
+    "24": {
+      "field_id": "38",
+      "label": "How polished should content written in your voice feel?",
+      "page": "Natural Language Fingerprint",
+      "profile_categories": [
+        "writing_polish"
+      ]
+    },
+    "25": {
+      "field_id": "41",
+      "label": "Which types of humor genuinely sound like you?",
+      "page": "Personality & Humor",
+      "profile_categories": [
+        "humor_style"
+      ]
+    },
+    "26": {
+      "field_id": "42",
+      "label": "How bold can content written in your voice be?",
+      "page": "Personality & Humor",
+      "profile_categories": [
+        "boldness"
+      ]
+    },
+    "27": {
+      "field_id": "43",
+      "label": "What about mild profanity or swearing?",
+      "page": "Personality & Humor",
+      "profile_categories": [
+        "profanity_boundary"
+      ]
+    },
+    "28": {
+      "field_id": "44",
+      "label": "Which personality traits describe you?",
+      "page": "Personality & Humor",
+      "profile_categories": [
+        "personality_traits"
+      ]
+    },
+    "29": {
+      "field_id": "47",
+      "label": "What do you MOST want someone to feel after reading something written by you?",
+      "page": "Emotional Voice",
+      "profile_categories": [
+        "emotional_objectives"
+      ]
+    },
+    "30": {
+      "field_id": "48",
+      "label": "Which feelings do you NOT want your content creating?",
+      "page": "Emotional Voice",
+      "profile_categories": [
+        "emotional_guardrails"
+      ]
+    },
+    "31": {
+      "field_id": "51",
+      "label": "When you recommend something to a client, which statement sounds MOST like you?",
+      "page": "Your Selling & Recommendation Style",
+      "profile_categories": [
+        "recommendation_style",
+        "sales_style"
+      ]
+    },
+    "32": {
+      "field_id": "52",
+      "label": "How comfortable are you directly asking someone to book after educational content?",
+      "page": "Your Selling & Recommendation Style",
+      "profile_categories": [
+        "sales_style"
+      ]
+    },
+    "33": {
+      "field_id": "53",
+      "label": "Which call-to-action sounds MOST like you?",
+      "page": "Your Selling & Recommendation Style",
+      "profile_categories": [
+        "CTA_style"
+      ]
+    },
+    "34": {
+      "field_id": "56",
+      "label": "How comfortable are you expressing professional opinions publicly?",
+      "page": "Professional Opinions & Point of View",
+      "profile_categories": [
+        "opinion_strength"
+      ]
+    },
+    "35": {
+      "field_id": "57",
+      "label": "Which kinds of opinion content would you be comfortable publishing?",
+      "page": "Professional Opinions & Point of View",
+      "profile_categories": [
+        "opinion_topics"
+      ]
+    },
+    "36": {
+      "field_id": "58",
+      "label": "When you disagree with an industry trend, how would you most naturally communicate it?",
+      "page": "Professional Opinions & Point of View",
+      "profile_categories": [
+        "disagreement_style"
+      ]
+    },
+    "37": {
+      "field_id": "61",
+      "label": "Which kinds of stories are you comfortable weaving into content written under your name?",
+      "page": "Storytelling & Personal Content",
+      "profile_categories": [
+        "storytelling_style"
+      ]
+    },
+    "38": {
+      "field_id": "62",
+      "label": "How personal should your published content feel?",
+      "page": "Storytelling & Personal Content",
+      "profile_categories": [
+        "personal_disclosure_level"
+      ]
+    },
+    "39": {
+      "field_id": "65",
+      "label": "Client reassurance sample",
+      "page": "Real Voice Samples",
+      "profile_categories": [
+        "authentic_voice_samples"
+      ]
+    },
+    "40": {
+      "field_id": "66",
+      "label": "Explain-it-to-a-friend sample",
+      "page": "Real Voice Samples",
+      "profile_categories": [
+        "authentic_voice_samples"
+      ]
+    },
+    "41": {
+      "field_id": "67",
+      "label": "Recommendation sample",
+      "page": "Real Voice Samples",
+      "profile_categories": [
+        "authentic_voice_samples"
+      ]
+    },
+    "42": {
+      "field_id": "68",
+      "label": "Professional opinion sample",
+      "page": "Real Voice Samples",
+      "profile_categories": [
+        "authentic_voice_samples"
+      ]
+    },
+    "43": {
+      "field_id": "69",
+      "label": "Story sample",
+      "page": "Real Voice Samples",
+      "profile_categories": [
+        "authentic_voice_samples"
+      ]
+    },
+    "44": {
+      "field_id": "70",
+      "label": "Optional signature language",
+      "page": "Real Voice Samples",
+      "profile_categories": [
+        "signature_language"
+      ]
+    },
+    "45": {
+      "field_id": "73",
+      "label": "Which one sounds MORE like something you would say? — Pair 1",
+      "page": "A/B Voice Calibration 1 of 3",
+      "profile_categories": [
+        "voice_calibration"
+      ]
+    },
+    "46": {
+      "field_id": "74",
+      "label": "Which one sounds MORE like something you would say? — Pair 2",
+      "page": "A/B Voice Calibration 1 of 3",
+      "profile_categories": [
+        "voice_calibration"
+      ]
+    },
+    "47": {
+      "field_id": "75",
+      "label": "Which one sounds MORE like something you would say? — Pair 3",
+      "page": "A/B Voice Calibration 1 of 3",
+      "profile_categories": [
+        "voice_calibration"
+      ]
+    },
+    "48": {
+      "field_id": "76",
+      "label": "Which one sounds MORE like something you would say? — Pair 4",
+      "page": "A/B Voice Calibration 1 of 3",
+      "profile_categories": [
+        "voice_calibration"
+      ]
+    },
+    "49": {
+      "field_id": "77",
+      "label": "Which one sounds MORE like something you would say? — Pair 5",
+      "page": "A/B Voice Calibration 1 of 3",
+      "profile_categories": [
+        "voice_calibration"
+      ]
+    },
+    "50": {
+      "field_id": "80",
+      "label": "Which one sounds MORE like something you would say? — Pair 6",
+      "page": "A/B Voice Calibration 2 of 3",
+      "profile_categories": [
+        "voice_calibration"
+      ]
+    },
+    "51": {
+      "field_id": "81",
+      "label": "Which one sounds MORE like something you would say? — Pair 7",
+      "page": "A/B Voice Calibration 2 of 3",
+      "profile_categories": [
+        "voice_calibration"
+      ]
+    },
+    "52": {
+      "field_id": "82",
+      "label": "Which one sounds MORE like something you would say? — Pair 8",
+      "page": "A/B Voice Calibration 2 of 3",
+      "profile_categories": [
+        "voice_calibration"
+      ]
+    },
+    "53": {
+      "field_id": "83",
+      "label": "Which one sounds MORE like something you would say? — Pair 9",
+      "page": "A/B Voice Calibration 2 of 3",
+      "profile_categories": [
+        "voice_calibration"
+      ]
+    },
+    "54": {
+      "field_id": "84",
+      "label": "Which one sounds MORE like something you would say? — Pair 10",
+      "page": "A/B Voice Calibration 2 of 3",
+      "profile_categories": [
+        "voice_calibration"
+      ]
+    },

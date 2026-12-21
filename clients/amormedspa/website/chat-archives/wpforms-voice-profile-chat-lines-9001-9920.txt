@@ -1,0 +1,920 @@
+            "icon": ""
+          },
+          "6": {
+            "label": "Share a relevant example from my experience",
+            "value": "Share a relevant example from my experience",
+            "image": "",
+            "icon": ""
+          },
+          "7": {
+            "label": "Ask questions and adapt to the person",
+            "value": "Ask questions and adapt to the person",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": "",
+        "choice_limit": "2"
+      },
+      "10": {
+        "id": "10",
+        "type": "checkbox",
+        "label": "Which words or phrases would you actually say?",
+        "description": "Choose up to FIVE. Select “None of these” by itself.",
+        "required": "1",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "Love",
+            "value": "Love",
+            "image": "",
+            "icon": ""
+          },
+          "2": {
+            "label": "Girl",
+            "value": "Girl",
+            "image": "",
+            "icon": ""
+          },
+          "3": {
+            "label": "Babe",
+            "value": "Babe",
+            "image": "",
+            "icon": ""
+          },
+          "4": {
+            "label": "Friend",
+            "value": "Friend",
+            "image": "",
+            "icon": ""
+          },
+          "5": {
+            "label": "Gorgeous",
+            "value": "Gorgeous",
+            "image": "",
+            "icon": ""
+          },
+          "6": {
+            "label": "Obsessed",
+            "value": "Obsessed",
+            "image": "",
+            "icon": ""
+          },
+          "7": {
+            "label": "Honestly",
+            "value": "Honestly",
+            "image": "",
+            "icon": ""
+          },
+          "8": {
+            "label": "Amazing",
+            "value": "Amazing",
+            "image": "",
+            "icon": ""
+          },
+          "9": {
+            "label": "Natural",
+            "value": "Natural",
+            "image": "",
+            "icon": ""
+          },
+          "10": {
+            "label": "Balanced",
+            "value": "Balanced",
+            "image": "",
+            "icon": ""
+          },
+          "11": {
+            "label": "Refreshed",
+            "value": "Refreshed",
+            "image": "",
+            "icon": ""
+          },
+          "12": {
+            "label": "Healthy",
+            "value": "Healthy",
+            "image": "",
+            "icon": ""
+          },
+          "13": {
+            "label": "Glowy",
+            "value": "Glowy",
+            "image": "",
+            "icon": ""
+          },
+          "14": {
+            "label": "Bougie",
+            "value": "Bougie",
+            "image": "",
+            "icon": ""
+          },
+          "15": {
+            "label": "Let’s make a plan",
+            "value": "Let’s make a plan",
+            "image": "",
+            "icon": ""
+          },
+          "16": {
+            "label": "Here’s the thing…",
+            "value": "Here’s the thing…",
+            "image": "",
+            "icon": ""
+          },
+          "17": {
+            "label": "Trust the process",
+            "value": "Trust the process",
+            "image": "",
+            "icon": ""
+          },
+          "18": {
+            "label": "I love this for you",
+            "value": "I love this for you",
+            "image": "",
+            "icon": ""
+          },
+          "19": {
+            "label": "None of these",
+            "value": "None of these",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": "",
+        "choice_limit": "5"
+      },
+      "11": {
+        "id": "11",
+        "type": "radio",
+        "label": "Which writing style feels most like you?",
+        "description": "",
+        "required": "1",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "Short and direct.",
+            "value": "Short and direct.",
+            "image": "",
+            "icon": ""
+          },
+          "2": {
+            "label": "Friendly, conversational sentences.",
+            "value": "Friendly, conversational sentences.",
+            "image": "",
+            "icon": ""
+          },
+          "3": {
+            "label": "Thoughtful explanations with a little detail.",
+            "value": "Thoughtful explanations with a little detail.",
+            "image": "",
+            "icon": ""
+          },
+          "4": {
+            "label": "Detailed, clinical explanations.",
+            "value": "Detailed, clinical explanations.",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": ""
+      },
+      "12": {
+        "id": "12",
+        "type": "checkbox",
+        "label": "What humor sounds like you?",
+        "description": "Choose up to TWO.",
+        "required": "1",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "Warm and lighthearted",
+            "value": "Warm and lighthearted",
+            "image": "",
+            "icon": ""
+          },
+          "2": {
+            "label": "Dry and witty",
+            "value": "Dry and witty",
+            "image": "",
+            "icon": ""
+          },
+          "3": {
+            "label": "Sarcastic / playful banter",
+            "value": "Sarcastic / playful banter",
+            "image": "",
+            "icon": ""
+          },
+          "4": {
+            "label": "Goofy / self-deprecating",
+            "value": "Goofy / self-deprecating",
+            "image": "",
+            "icon": ""
+          },
+          "5": {
+            "label": "Pop-culture references",
+            "value": "Pop-culture references",
+            "image": "",
+            "icon": ""
+          },
+          "6": {
+            "label": "I usually keep professional content serious",
+            "value": "I usually keep professional content serious",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": "",
+        "choice_limit": "2"
+      },
+      "13": {
+        "id": "13",
+        "type": "radio",
+        "label": "How should we use emojis in your content?",
+        "description": "",
+        "required": "1",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "No emojis",
+            "value": "No emojis",
+            "image": "",
+            "icon": ""
+          },
+          "2": {
+            "label": "Rarely — an occasional ❤️ or ✨",
+            "value": "Rarely — an occasional ❤️ or ✨",
+            "image": "",
+            "icon": ""
+          },
+          "3": {
+            "label": "Sometimes — a few to add warmth",
+            "value": "Sometimes — a few to add warmth",
+            "image": "",
+            "icon": ""
+          },
+          "4": {
+            "label": "Often — expressive emojis are part of my voice",
+            "value": "Often — expressive emojis are part of my voice",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": ""
+      },
+      "14": {
+        "id": "14",
+        "type": "pagebreak",
+        "position": "",
+        "title": "3. Your Preferences & Boundaries",
+        "next": "Continue",
+        "prev": "Back",
+        "prev_toggle": "1"
+      },
+      "15": {
+        "id": "15",
+        "type": "html",
+        "label": "",
+        "code": "<h2>3. Your Preferences &amp; Boundaries</h2><p>Tell us what feels comfortable for content published under your name.</p>"
+      },
+      "16": {
+        "id": "16",
+        "type": "radio",
+        "label": "How polished should your writing feel?",
+        "description": "",
+        "required": "1",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "Like a casual text from me",
+            "value": "Like a casual text from me",
+            "image": "",
+            "icon": ""
+          },
+          "2": {
+            "label": "Casual, but cleaned up",
+            "value": "Casual, but cleaned up",
+            "image": "",
+            "icon": ""
+          },
+          "3": {
+            "label": "Professional, with my personality clearly showing",
+            "value": "Professional, with my personality clearly showing",
+            "image": "",
+            "icon": ""
+          },
+          "4": {
+            "label": "Very polished and authoritative",
+            "value": "Very polished and authoritative",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": ""
+      },
+      "17": {
+        "id": "17",
+        "type": "radio",
+        "label": "Which recommendation sounds most like you?",
+        "description": "",
+        "required": "1",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "Come see me. I think you’d love this.",
+            "value": "Come see me. I think you’d love this.",
+            "image": "",
+            "icon": ""
+          },
+          "2": {
+            "label": "Here’s what I recommend and why.",
+            "value": "Here’s what I recommend and why.",
+            "image": "",
+            "icon": ""
+          },
+          "3": {
+            "label": "You have options. Let’s figure out what makes sense for you.",
+            "value": "You have options. Let’s figure out what makes sense for you.",
+            "image": "",
+            "icon": ""
+          },
+          "4": {
+            "label": "We don’t have to do everything at once. Let’s make a plan.",
+            "value": "We don’t have to do everything at once. Let’s make a plan.",
+            "image": "",
+            "icon": ""
+          },
+          "5": {
+            "label": "Ready to get started? Book your appointment.",
+            "value": "Ready to get started? Book your appointment.",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": ""
+      },
+      "18": {
+        "id": "18",
+        "type": "checkbox",
+        "label": "What should we keep OUT of your content?",
+        "description": "Select all that apply. The practice’s normal standards still apply, including accurate claims, no guarantees, and no identifiable client information without permission. Select “None” by itself.",
+        "required": "1",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "Profanity",
+            "value": "Profanity",
+            "image": "",
+            "icon": ""
+          },
+          "2": {
+            "label": "Sarcasm",
+            "value": "Sarcasm",
+            "image": "",
+            "icon": ""
+          },
+          "3": {
+            "label": "Strong opinions / hot takes",
+            "value": "Strong opinions / hot takes",
+            "image": "",
+            "icon": ""
+          },
+          "4": {
+            "label": "Criticism of other providers",
+            "value": "Criticism of other providers",
+            "image": "",
+            "icon": ""
+          },
+          "5": {
+            "label": "Political commentary",
+            "value": "Political commentary",
+            "image": "",
+            "icon": ""
+          },
+          "6": {
+            "label": "Religious commentary",
+            "value": "Religious commentary",
+            "image": "",
+            "icon": ""
+          },
+          "7": {
+            "label": "Family or personal-life details",
+            "value": "Family or personal-life details",
+            "image": "",
+            "icon": ""
+          },
+          "8": {
+            "label": "Pressure / artificial urgency",
+            "value": "Pressure / artificial urgency",
+            "image": "",
+            "icon": ""
+          },
+          "9": {
+            "label": "Negative language about aging or appearance",
+            "value": "Negative language about aging or appearance",
+            "image": "",
+            "icon": ""
+          },
+          "10": {
+            "label": "Trendy slang",
+            "value": "Trendy slang",
+            "image": "",
+            "icon": ""
+          },
+          "11": {
+            "label": "Sexual humor",
+            "value": "Sexual humor",
+            "image": "",
+            "icon": ""
+          },
+          "12": {
+            "label": "Topics outside my expertise",
+            "value": "Topics outside my expertise",
+            "image": "",
+            "icon": ""
+          },
+          "13": {
+            "label": "None beyond the practice’s normal publishing standards",
+            "value": "None beyond the practice’s normal publishing standards",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": "",
+        "choice_limit": ""
+      },
+      "19": {
+        "id": "19",
+        "type": "checkbox",
+        "label": "Which phrases would you NEVER want us to use in your voice?",
+        "description": "Select all that apply. Select “None of these bother me” by itself.",
+        "required": "1",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "Delve",
+            "value": "Delve",
+            "image": "",
+            "icon": ""
+          },
+          "2": {
+            "label": "Unlock the secrets",
+            "value": "Unlock the secrets",
+            "image": "",
+            "icon": ""
+          },
+          "3": {
+            "label": "Transformative journey",
+            "value": "Transformative journey",
+            "image": "",
+            "icon": ""
+          },
+          "4": {
+            "label": "Elevate your…",
+            "value": "Elevate your…",
+            "image": "",
+            "icon": ""
+          },
+          "5": {
+            "label": "Game changer",
+            "value": "Game changer",
+            "image": "",
+            "icon": ""
+          },
+          "6": {
+            "label": "Revolutionary",
+            "value": "Revolutionary",
+            "image": "",
+            "icon": ""
+          },
+          "7": {
+            "label": "Say goodbye to…",
+            "value": "Say goodbye to…",
+            "image": "",
+            "icon": ""
+          },
+          "8": {
+            "label": "Snatched",
+            "value": "Snatched",
+            "image": "",
+            "icon": ""
+          },
+          "9": {
+            "label": "Glow-up",
+            "value": "Glow-up",
+            "image": "",
+            "icon": ""
+          },
+          "10": {
+            "label": "Flawless",
+            "value": "Flawless",
+            "image": "",
+            "icon": ""
+          },
+          "11": {
+            "label": "Anti-aging",
+            "value": "Anti-aging",
+            "image": "",
+            "icon": ""
+          },
+          "12": {
+            "label": "Best version of yourself",
+            "value": "Best version of yourself",
+            "image": "",
+            "icon": ""
+          },
+          "13": {
+            "label": "Pamper yourself",
+            "value": "Pamper yourself",
+            "image": "",
+            "icon": ""
+          },
+          "14": {
+            "label": "None of these bother me",
+            "value": "None of these bother me",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": "",
+        "choice_limit": ""
+      },
+      "20": {
+        "id": "20",
+        "type": "pagebreak",
+        "position": "",
+        "title": "4. A Little of Your Real Voice",
+        "next": "Continue",
+        "prev": "Back",
+        "prev_toggle": "1"
+      },
+      "21": {
+        "id": "21",
+        "type": "html",
+        "label": "",
+        "code": "<h2>4. A Little of Your Real Voice</h2><p>Two quick choices, then two short samples. A few natural sentences are enough. Please don’t use AI or polish your answers. Keep client details anonymous.</p>"
+      },
+      "22": {
+        "id": "22",
+        "type": "radio",
+        "label": "How personal should your published content be?",
+        "description": "",
+        "required": "1",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "Keep it focused on my expertise",
+            "value": "Keep it focused on my expertise",
+            "image": "",
+            "icon": ""
+          },
+          "2": {
+            "label": "Include my personality, but little about my personal life",
+            "value": "Include my personality, but little about my personal life",
+            "image": "",
+            "icon": ""
+          },
+          "3": {
+            "label": "Include occasional approved personal stories",
+            "value": "Include occasional approved personal stories",
+            "image": "",
+            "icon": ""
+          },
+          "4": {
+            "label": "My personality and life experiences should be a noticeable part of it",
+            "value": "My personality and life experiences should be a noticeable part of it",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": ""
+      },
+      "23": {
+        "id": "23",
+        "type": "radio",
+        "label": "When would you like to review content before publication?",
+        "description": "Your answers will be used to create an AI-assisted writing profile. Drafts follow the practice’s review process and your preferences.",
+        "required": "1",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "Every time",
+            "value": "Every time",
+            "image": "",
+            "icon": ""
+          },
+          "2": {
+            "label": "Every time at first, while we learn my voice",
+            "value": "Every time at first, while we learn my voice",
+            "image": "",
+            "icon": ""
+          },
+          "3": {
+            "label": "For clinical / medical topics",
+            "value": "For clinical / medical topics",
+            "image": "",
+            "icon": ""
+          },
+          "4": {
+            "label": "Only when I specifically request it",
+            "value": "Only when I specifically request it",
+            "image": "",
+            "icon": ""
+          },
+          "5": {
+            "label": "Follow the practice’s normal review process",
+            "value": "Follow the practice’s normal review process",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": ""
+      },
+      "24": {
+        "id": "24",
+        "type": "textarea",
+        "label": "Explain a service you love to a friend.",
+        "description": "They ask: “Okay, but what does it actually DO?” Write what you would really say. Just 2–3 sentences, in your normal voice.",
+        "required": "1",
+        "size": "large",
+        "css": ""
+      },
+      "25": {
+        "id": "25",
+        "type": "textarea",
+        "label": "Reply to a nervous client in your own words.",
+        "description": "They say: “I’m interested, but I’m nervous. I don’t know what I need or where to start.” Write the 2–3 sentences you would naturally text back within your role.",
+        "required": "1",
+        "size": "large",
+        "css": ""
+      },
+      "26": {
+        "id": "26",
+        "type": "pagebreak",
+        "position": "bottom",
+        "title": "",
+        "prev": "Back",
+        "prev_toggle": "1"
+      }
+    },
+    "field_id": 27,
+    "settings": {
+      "form_title": "My Voice & Expertise — Quick Team Profile",
+      "form_desc": "18 questions · 4 short steps · About 5–7 minutes",
+      "submit_text": "Finish My Profile",
+      "submit_text_processing": "Saving your profile…",
+      "ajax_submit": "1",
+      "antispam_v3": "1",
+      "notification_enable": "0",
+      "store_spam_entries": "1",
+      "confirmations": {
+        "1": {
+          "type": "message",
+          "message": "<p>Thank you! This gives us a starting point for writing in your voice. We’ll refine it with your feedback on actual drafts.</p>",
+          "message_scroll": "1"
+        }
+      }
+    },
+    "meta": {
+      "template": "blank"
+    }
+  }
+]
+
+
+======================================================================
+APPENDIX E — COMPLETE GENERATED FILE
+amor-ai-voice-profile-short-field-map.json
+======================================================================
+{
+  "form_title": "My Voice & Expertise — Quick Team Profile",
+  "questions": [
+    {
+      "question_number": 1,
+      "field_id": "2",
+      "label": "What name should we publish your content under?",
+      "step": 1,
+      "profile_categories": [
+        "identity"
+      ]
+    },
+    {
+      "question_number": 2,
+      "field_id": "3",
+      "label": "What is your primary role?",
+      "step": 1,
+      "profile_categories": [
+        "primary_role"
+      ]
+    },
+    {
+      "question_number": 3,
+      "field_id": "4",
+      "label": "Which licenses or credentials do you hold?",
+      "step": 1,
+      "profile_categories": [
+        "credentials"
+      ]
+    },
+    {
+      "question_number": 4,
+      "field_id": "5",
+      "label": "Which services do you personally provide?",
+      "step": 1,
+      "profile_categories": [
+        "services",
+        "expertise"
+      ]
+    },
+    {
+      "question_number": 5,
+      "field_id": "8",
+      "label": "Which three traits sound most like you?",
+      "step": 2,
+      "profile_categories": [
+        "personality_traits",
+        "communication_directness"
+      ]
+    },
+    {
+      "question_number": 6,
+      "field_id": "9",
+      "label": "How do you usually explain a treatment or service?",
+      "step": 2,
+      "profile_categories": [
+        "educational_style",
+        "technicality_level",
+        "plain_language_preference"
+      ]
+    },
+    {
+      "question_number": 7,
+      "field_id": "10",
+      "label": "Which words or phrases would you actually say?",
+      "step": 2,
+      "profile_categories": [
+        "vocabulary",
+        "signature_language"
+      ]
+    },
+    {
+      "question_number": 8,
+      "field_id": "11",
+      "label": "Which writing style feels most like you?",
+      "step": 2,
+      "profile_categories": [
+        "sentence_style",
+        "technicality_level"
+      ]
+    },
+    {
+      "question_number": 9,
+      "field_id": "12",
+      "label": "What humor sounds like you?",
+      "step": 2,
+      "profile_categories": [
+        "humor_style"
+      ]
+    },
+    {
+      "question_number": 10,
+      "field_id": "13",
+      "label": "How should we use emojis in your content?",
+      "step": 2,
+      "profile_categories": [
+        "emoji_style"
+      ]
+    },
+    {
+      "question_number": 11,
+      "field_id": "16",
+      "label": "How polished should your writing feel?",
+      "step": 3,
+      "profile_categories": [
+        "writing_polish",
+        "boldness"
+      ]
+    },
+    {
+      "question_number": 12,
+      "field_id": "17",
+      "label": "Which recommendation sounds most like you?",
+      "step": 3,
+      "profile_categories": [
+        "recommendation_style",
+        "sales_style",
+        "CTA_style",
+        "treatment_philosophy"
+      ]
+    },
+    {
+      "question_number": 13,
+      "field_id": "18",
+      "label": "What should we keep OUT of your content?",
+      "step": 3,
+      "profile_categories": [
+        "publishing_boundaries",
+        "prohibited_topics",
+        "profanity_boundary",
+        "emotional_guardrails"
+      ]
+    },
+    {
+      "question_number": 14,
+      "field_id": "19",
+      "label": "Which phrases would you NEVER want us to use in your voice?",
+      "step": 3,
+      "profile_categories": [
+        "banned_words",
+        "banned_phrases"
+      ]
+    },
+    {
+      "question_number": 15,
+      "field_id": "22",
+      "label": "How personal should your published content be?",
+      "step": 4,
+      "profile_categories": [
+        "personal_disclosure_level",
+        "storytelling_style"
+      ]
+    },
+    {
+      "question_number": 16,
+      "field_id": "23",
+      "label": "When would you like to review content before publication?",
+      "step": 4,
+      "profile_categories": [
+        "review_preference"
+      ]
+    },
+    {
+      "question_number": 17,
+      "field_id": "24",
+      "label": "Explain a service you love to a friend.",
+      "step": 4,
+      "profile_categories": [
+        "authentic_voice_samples",
+        "educational_style",
+        "signature_language"
+      ]
+    },
+    {
+      "question_number": 18,
+      "field_id": "25",
+      "label": "Reply to a nervous client in your own words.",
+      "step": 4,
+      "profile_categories": [
+        "authentic_voice_samples",
+        "emotional_objectives",
+        "recommendation_style"
+      ]
+    }
+  ],
+  "steps": [
+    "1. About Your Work",
+    "2. How You Sound",
+    "3. Your Preferences & Boundaries",
+    "4. A Little of Your Real Voice"
+  ],
+  "notes": [
+    "Completion time is a design target, not a measured result.",
+    "No native Likert, survey addon, or role-dependent question expansion is used.",
+    "Services are self-reported, not verified authorization.",
+    "Checkbox limits enforce a maximum. Exclusive None choices rely on instructions.",
+    "This is a starter profile. Narrow specialties, missing vocabulary, and conflicting preferences should be refined through review of drafts.",
+    "Import creates a new form; it does not replace an already imported long form.",
+    "Submissions are stored as entries; email notifications are disabled. No AI profile automation or external integration is configured.",
+    "Import has not been tested on the user’s WordPress installation."
+  ]
+}

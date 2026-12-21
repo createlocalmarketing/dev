@@ -1,0 +1,1000 @@
+          "5": {
+            "label": "ABSOLUTELY NOT ME",
+            "value": "ABSOLUTELY NOT ME",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": "",
+        "required": "1"
+      },
+      "117": {
+        "id": "117",
+        "type": "radio",
+        "label": "I have strong professional opinions about aesthetics.",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "VERY ME",
+            "value": "VERY ME",
+            "image": "",
+            "icon": ""
+          },
+          "2": {
+            "label": "SOMEWHAT ME",
+            "value": "SOMEWHAT ME",
+            "image": "",
+            "icon": ""
+          },
+          "3": {
+            "label": "NEUTRAL",
+            "value": "NEUTRAL",
+            "image": "",
+            "icon": ""
+          },
+          "4": {
+            "label": "NOT REALLY ME",
+            "value": "NOT REALLY ME",
+            "image": "",
+            "icon": ""
+          },
+          "5": {
+            "label": "ABSOLUTELY NOT ME",
+            "value": "ABSOLUTELY NOT ME",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": "",
+        "required": "1"
+      },
+      "118": {
+        "id": "118",
+        "type": "radio",
+        "label": "I'd rather sound approachable than impressive.",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "VERY ME",
+            "value": "VERY ME",
+            "image": "",
+            "icon": ""
+          },
+          "2": {
+            "label": "SOMEWHAT ME",
+            "value": "SOMEWHAT ME",
+            "image": "",
+            "icon": ""
+          },
+          "3": {
+            "label": "NEUTRAL",
+            "value": "NEUTRAL",
+            "image": "",
+            "icon": ""
+          },
+          "4": {
+            "label": "NOT REALLY ME",
+            "value": "NOT REALLY ME",
+            "image": "",
+            "icon": ""
+          },
+          "5": {
+            "label": "ABSOLUTELY NOT ME",
+            "value": "ABSOLUTELY NOT ME",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": "",
+        "required": "1"
+      },
+      "119": {
+        "id": "119",
+        "type": "radio",
+        "label": "I hate fluffy marketing language.",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "VERY ME",
+            "value": "VERY ME",
+            "image": "",
+            "icon": ""
+          },
+          "2": {
+            "label": "SOMEWHAT ME",
+            "value": "SOMEWHAT ME",
+            "image": "",
+            "icon": ""
+          },
+          "3": {
+            "label": "NEUTRAL",
+            "value": "NEUTRAL",
+            "image": "",
+            "icon": ""
+          },
+          "4": {
+            "label": "NOT REALLY ME",
+            "value": "NOT REALLY ME",
+            "image": "",
+            "icon": ""
+          },
+          "5": {
+            "label": "ABSOLUTELY NOT ME",
+            "value": "ABSOLUTELY NOT ME",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": "",
+        "required": "1"
+      },
+      "120": {
+        "id": "120",
+        "type": "pagebreak",
+        "label": "",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "title": "This Is Me / This Is Not Me 3 of 4",
+        "next": "Continue",
+        "prev": "Back",
+        "prev_toggle": "1",
+        "position": ""
+      },
+      "121": {
+        "id": "121",
+        "type": "html",
+        "label": "",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "code": "<h2>This Is Me / This Is Not Me 3 of 4</h2><p>How accurately does each statement describe you? Choose one response per statement.</p>"
+      },
+      "122": {
+        "id": "122",
+        "type": "radio",
+        "label": "I enjoy beautiful, elevated language.",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "VERY ME",
+            "value": "VERY ME",
+            "image": "",
+            "icon": ""
+          },
+          "2": {
+            "label": "SOMEWHAT ME",
+            "value": "SOMEWHAT ME",
+            "image": "",
+            "icon": ""
+          },
+          "3": {
+            "label": "NEUTRAL",
+            "value": "NEUTRAL",
+            "image": "",
+            "icon": ""
+          },
+          "4": {
+            "label": "NOT REALLY ME",
+            "value": "NOT REALLY ME",
+            "image": "",
+            "icon": ""
+          },
+          "5": {
+            "label": "ABSOLUTELY NOT ME",
+            "value": "ABSOLUTELY NOT ME",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": "",
+        "required": "1"
+      },
+      "123": {
+        "id": "123",
+        "type": "radio",
+        "label": "I naturally tell stories.",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "VERY ME",
+            "value": "VERY ME",
+            "image": "",
+            "icon": ""
+          },
+          "2": {
+            "label": "SOMEWHAT ME",
+            "value": "SOMEWHAT ME",
+            "image": "",
+            "icon": ""
+          },
+          "3": {
+            "label": "NEUTRAL",
+            "value": "NEUTRAL",
+            "image": "",
+            "icon": ""
+          },
+          "4": {
+            "label": "NOT REALLY ME",
+            "value": "NOT REALLY ME",
+            "image": "",
+            "icon": ""
+          },
+          "5": {
+            "label": "ABSOLUTELY NOT ME",
+            "value": "ABSOLUTELY NOT ME",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": "",
+        "required": "1"
+      },
+      "124": {
+        "id": "124",
+        "type": "radio",
+        "label": "I use analogies frequently.",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "VERY ME",
+            "value": "VERY ME",
+            "image": "",
+            "icon": ""
+          },
+          "2": {
+            "label": "SOMEWHAT ME",
+            "value": "SOMEWHAT ME",
+            "image": "",
+            "icon": ""
+          },
+          "3": {
+            "label": "NEUTRAL",
+            "value": "NEUTRAL",
+            "image": "",
+            "icon": ""
+          },
+          "4": {
+            "label": "NOT REALLY ME",
+            "value": "NOT REALLY ME",
+            "image": "",
+            "icon": ""
+          },
+          "5": {
+            "label": "ABSOLUTELY NOT ME",
+            "value": "ABSOLUTELY NOT ME",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": "",
+        "required": "1"
+      },
+      "125": {
+        "id": "125",
+        "type": "radio",
+        "label": "I don't take myself too seriously.",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "VERY ME",
+            "value": "VERY ME",
+            "image": "",
+            "icon": ""
+          },
+          "2": {
+            "label": "SOMEWHAT ME",
+            "value": "SOMEWHAT ME",
+            "image": "",
+            "icon": ""
+          },
+          "3": {
+            "label": "NEUTRAL",
+            "value": "NEUTRAL",
+            "image": "",
+            "icon": ""
+          },
+          "4": {
+            "label": "NOT REALLY ME",
+            "value": "NOT REALLY ME",
+            "image": "",
+            "icon": ""
+          },
+          "5": {
+            "label": "ABSOLUTELY NOT ME",
+            "value": "ABSOLUTELY NOT ME",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": "",
+        "required": "1"
+      },
+      "126": {
+        "id": "126",
+        "type": "radio",
+        "label": "I am extremely particular about details.",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "VERY ME",
+            "value": "VERY ME",
+            "image": "",
+            "icon": ""
+          },
+          "2": {
+            "label": "SOMEWHAT ME",
+            "value": "SOMEWHAT ME",
+            "image": "",
+            "icon": ""
+          },
+          "3": {
+            "label": "NEUTRAL",
+            "value": "NEUTRAL",
+            "image": "",
+            "icon": ""
+          },
+          "4": {
+            "label": "NOT REALLY ME",
+            "value": "NOT REALLY ME",
+            "image": "",
+            "icon": ""
+          },
+          "5": {
+            "label": "ABSOLUTELY NOT ME",
+            "value": "ABSOLUTELY NOT ME",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": "",
+        "required": "1"
+      },
+      "127": {
+        "id": "127",
+        "type": "radio",
+        "label": "I'd rather underpromise and overdeliver.",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "VERY ME",
+            "value": "VERY ME",
+            "image": "",
+            "icon": ""
+          },
+          "2": {
+            "label": "SOMEWHAT ME",
+            "value": "SOMEWHAT ME",
+            "image": "",
+            "icon": ""
+          },
+          "3": {
+            "label": "NEUTRAL",
+            "value": "NEUTRAL",
+            "image": "",
+            "icon": ""
+          },
+          "4": {
+            "label": "NOT REALLY ME",
+            "value": "NOT REALLY ME",
+            "image": "",
+            "icon": ""
+          },
+          "5": {
+            "label": "ABSOLUTELY NOT ME",
+            "value": "ABSOLUTELY NOT ME",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": "",
+        "required": "1"
+      },
+      "128": {
+        "id": "128",
+        "type": "radio",
+        "label": "Aging should be treated with respect rather than fear.",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "VERY ME",
+            "value": "VERY ME",
+            "image": "",
+            "icon": ""
+          },
+          "2": {
+            "label": "SOMEWHAT ME",
+            "value": "SOMEWHAT ME",
+            "image": "",
+            "icon": ""
+          },
+          "3": {
+            "label": "NEUTRAL",
+            "value": "NEUTRAL",
+            "image": "",
+            "icon": ""
+          },
+          "4": {
+            "label": "NOT REALLY ME",
+            "value": "NOT REALLY ME",
+            "image": "",
+            "icon": ""
+          },
+          "5": {
+            "label": "ABSOLUTELY NOT ME",
+            "value": "ABSOLUTELY NOT ME",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": "",
+        "required": "1"
+      },
+      "129": {
+        "id": "129",
+        "type": "pagebreak",
+        "label": "",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "title": "This Is Me / This Is Not Me 4 of 4",
+        "next": "Continue",
+        "prev": "Back",
+        "prev_toggle": "1",
+        "position": ""
+      },
+      "130": {
+        "id": "130",
+        "type": "html",
+        "label": "",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "code": "<h2>This Is Me / This Is Not Me 4 of 4</h2><p>How accurately does each statement describe you? Choose one response per statement.</p>"
+      },
+      "131": {
+        "id": "131",
+        "type": "radio",
+        "label": "Natural-looking does not necessarily mean doing nothing.",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "VERY ME",
+            "value": "VERY ME",
+            "image": "",
+            "icon": ""
+          },
+          "2": {
+            "label": "SOMEWHAT ME",
+            "value": "SOMEWHAT ME",
+            "image": "",
+            "icon": ""
+          },
+          "3": {
+            "label": "NEUTRAL",
+            "value": "NEUTRAL",
+            "image": "",
+            "icon": ""
+          },
+          "4": {
+            "label": "NOT REALLY ME",
+            "value": "NOT REALLY ME",
+            "image": "",
+            "icon": ""
+          },
+          "5": {
+            "label": "ABSOLUTELY NOT ME",
+            "value": "ABSOLUTELY NOT ME",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": "",
+        "required": "1"
+      },
+      "132": {
+        "id": "132",
+        "type": "radio",
+        "label": "Clients deserve to understand what they are spending their money on.",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "VERY ME",
+            "value": "VERY ME",
+            "image": "",
+            "icon": ""
+          },
+          "2": {
+            "label": "SOMEWHAT ME",
+            "value": "SOMEWHAT ME",
+            "image": "",
+            "icon": ""
+          },
+          "3": {
+            "label": "NEUTRAL",
+            "value": "NEUTRAL",
+            "image": "",
+            "icon": ""
+          },
+          "4": {
+            "label": "NOT REALLY ME",
+            "value": "NOT REALLY ME",
+            "image": "",
+            "icon": ""
+          },
+          "5": {
+            "label": "ABSOLUTELY NOT ME",
+            "value": "ABSOLUTELY NOT ME",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": "",
+        "required": "1"
+      },
+      "133": {
+        "id": "133",
+        "type": "radio",
+        "label": "I am comfortable correcting misinformation.",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "VERY ME",
+            "value": "VERY ME",
+            "image": "",
+            "icon": ""
+          },
+          "2": {
+            "label": "SOMEWHAT ME",
+            "value": "SOMEWHAT ME",
+            "image": "",
+            "icon": ""
+          },
+          "3": {
+            "label": "NEUTRAL",
+            "value": "NEUTRAL",
+            "image": "",
+            "icon": ""
+          },
+          "4": {
+            "label": "NOT REALLY ME",
+            "value": "NOT REALLY ME",
+            "image": "",
+            "icon": ""
+          },
+          "5": {
+            "label": "ABSOLUTELY NOT ME",
+            "value": "ABSOLUTELY NOT ME",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": "",
+        "required": "1"
+      },
+      "134": {
+        "id": "134",
+        "type": "radio",
+        "label": "I would rather recommend fewer treatments than recommend something unnecessary.",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "VERY ME",
+            "value": "VERY ME",
+            "image": "",
+            "icon": ""
+          },
+          "2": {
+            "label": "SOMEWHAT ME",
+            "value": "SOMEWHAT ME",
+            "image": "",
+            "icon": ""
+          },
+          "3": {
+            "label": "NEUTRAL",
+            "value": "NEUTRAL",
+            "image": "",
+            "icon": ""
+          },
+          "4": {
+            "label": "NOT REALLY ME",
+            "value": "NOT REALLY ME",
+            "image": "",
+            "icon": ""
+          },
+          "5": {
+            "label": "ABSOLUTELY NOT ME",
+            "value": "ABSOLUTELY NOT ME",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": "",
+        "required": "1"
+      },
+      "135": {
+        "id": "135",
+        "type": "radio",
+        "label": "I want my personality to be noticeable in my writing.",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "VERY ME",
+            "value": "VERY ME",
+            "image": "",
+            "icon": ""
+          },
+          "2": {
+            "label": "SOMEWHAT ME",
+            "value": "SOMEWHAT ME",
+            "image": "",
+            "icon": ""
+          },
+          "3": {
+            "label": "NEUTRAL",
+            "value": "NEUTRAL",
+            "image": "",
+            "icon": ""
+          },
+          "4": {
+            "label": "NOT REALLY ME",
+            "value": "NOT REALLY ME",
+            "image": "",
+            "icon": ""
+          },
+          "5": {
+            "label": "ABSOLUTELY NOT ME",
+            "value": "ABSOLUTELY NOT ME",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": "",
+        "required": "1"
+      },
+      "136": {
+        "id": "136",
+        "type": "radio",
+        "label": "I want my content to make complicated topics feel simple.",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "VERY ME",
+            "value": "VERY ME",
+            "image": "",
+            "icon": ""
+          },
+          "2": {
+            "label": "SOMEWHAT ME",
+            "value": "SOMEWHAT ME",
+            "image": "",
+            "icon": ""
+          },
+          "3": {
+            "label": "NEUTRAL",
+            "value": "NEUTRAL",
+            "image": "",
+            "icon": ""
+          },
+          "4": {
+            "label": "NOT REALLY ME",
+            "value": "NOT REALLY ME",
+            "image": "",
+            "icon": ""
+          },
+          "5": {
+            "label": "ABSOLUTELY NOT ME",
+            "value": "ABSOLUTELY NOT ME",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": "",
+        "required": "1"
+      },
+      "137": {
+        "id": "137",
+        "type": "radio",
+        "label": "Trust is more important than making a sale.",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "VERY ME",
+            "value": "VERY ME",
+            "image": "",
+            "icon": ""
+          },
+          "2": {
+            "label": "SOMEWHAT ME",
+            "value": "SOMEWHAT ME",
+            "image": "",
+            "icon": ""
+          },
+          "3": {
+            "label": "NEUTRAL",
+            "value": "NEUTRAL",
+            "image": "",
+            "icon": ""
+          },
+          "4": {
+            "label": "NOT REALLY ME",
+            "value": "NOT REALLY ME",
+            "image": "",
+            "icon": ""
+          },
+          "5": {
+            "label": "ABSOLUTELY NOT ME",
+            "value": "ABSOLUTELY NOT ME",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": "",
+        "required": "1"
+      },
+      "138": {
+        "id": "138",
+        "type": "pagebreak",
+        "label": "",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "title": "Personal Flavor — OPTIONAL",
+        "next": "Continue",
+        "prev": "Back",
+        "prev_toggle": "1",
+        "position": ""
+      },
+      "139": {
+        "id": "139",
+        "type": "html",
+        "label": "",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "code": "<h2>Personal Flavor — OPTIONAL</h2><p>These questions aren&#x27;t used to determine your professional expertise. They simply help us understand some of the personality and cultural flavor that may occasionally make your content feel more like you.</p>"
+      },
+      "140": {
+        "id": "140",
+        "type": "checkbox",
+        "label": "What are you most likely listening to?",
+        "description": "Optional. Select up to THREE.",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "Pop",
+            "value": "Pop",
+            "image": "",
+            "icon": ""
+          },
+          "2": {
+            "label": "Country",
+            "value": "Country",
+            "image": "",
+            "icon": ""
+          },
+          "3": {
+            "label": "Hip-hop / R&B",
+            "value": "Hip-hop / R&B",
+            "image": "",
+            "icon": ""
+          },
+          "4": {
+            "label": "Rock",
+            "value": "Rock",
+            "image": "",
+            "icon": ""
+          },
+          "5": {
+            "label": "Alternative / indie",
+            "value": "Alternative / indie",
+            "image": "",
+            "icon": ""
+          },
+          "6": {
+            "label": "Classic rock",
+            "value": "Classic rock",
+            "image": "",
+            "icon": ""
+          },
+          "7": {
+            "label": "80s / 90s / 2000s nostalgia",
+            "value": "80s / 90s / 2000s nostalgia",
+            "image": "",
+            "icon": ""
+          },
+          "8": {
+            "label": "Classical",
+            "value": "Classical",
+            "image": "",
+            "icon": ""
+          },
+          "9": {
+            "label": "Instrumental / ambient",
+            "value": "Instrumental / ambient",
+            "image": "",
+            "icon": ""
+          },
+          "10": {
+            "label": "True crime",
+            "value": "True crime",
+            "image": "",
+            "icon": ""
+          },
+          "11": {
+            "label": "Comedy podcasts",
+            "value": "Comedy podcasts",
+            "image": "",
+            "icon": ""
+          },
+          "12": {
+            "label": "Educational podcasts",
+            "value": "Educational podcasts",
+            "image": "",
+            "icon": ""
+          },
+          "13": {
+            "label": "Audiobooks",
+            "value": "Audiobooks",
+            "image": "",
+            "icon": ""
+          },
+          "14": {
+            "label": "Silence",
+            "value": "Silence",
+            "image": "",
+            "icon": ""
+          },
+          "15": {
+            "label": "Other",
+            "value": "Other",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": "",
+        "choice_limit": "3"
+      },
+      "141": {
+        "id": "141",
+        "type": "checkbox",
+        "label": "Which kinds of entertainment actually feel like you?",
+        "description": "Optional. Select all that apply.",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "Romantic comedies",
+            "value": "Romantic comedies",
+            "image": "",
+            "icon": ""
+          },
+          "2": {
+            "label": "Reality TV",
+            "value": "Reality TV",
+            "image": "",
+            "icon": ""
+          },
+          "3": {
+            "label": "True crime",
+            "value": "True crime",
+            "image": "",
+            "icon": ""
+          },
+          "4": {
+            "label": "Documentaries",
+            "value": "Documentaries",
+            "image": "",
+            "icon": ""
+          },
+          "5": {
+            "label": "Thrillers",
+            "value": "Thrillers",
+            "image": "",
+            "icon": ""
+          },
+          "6": {
+            "label": "Horror",
+            "value": "Horror",
+            "image": "",
+            "icon": ""
+          },
+          "7": {
+            "label": "Comedy",
+            "value": "Comedy",
+            "image": "",
+            "icon": ""
+          },
+          "8": {
+            "label": "Drama",
+            "value": "Drama",
+            "image": "",
+            "icon": ""
+          },
+          "9": {
+            "label": "Fantasy",
+            "value": "Fantasy",
+            "image": "",
+            "icon": ""
+          },
+          "10": {
+            "label": "Science fiction",
+            "value": "Science fiction",
+            "image": "",
+            "icon": ""
+          },
+          "11": {
+            "label": "Historical stories",

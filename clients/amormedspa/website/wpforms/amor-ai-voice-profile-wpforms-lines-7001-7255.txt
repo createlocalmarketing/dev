@@ -1,0 +1,255 @@
+            "value": "Historical stories",
+            "image": "",
+            "icon": ""
+          },
+          "12": {
+            "label": "Action",
+            "value": "Action",
+            "image": "",
+            "icon": ""
+          },
+          "13": {
+            "label": "Podcasts",
+            "value": "Podcasts",
+            "image": "",
+            "icon": ""
+          },
+          "14": {
+            "label": "Books more than television",
+            "value": "Books more than television",
+            "image": "",
+            "icon": ""
+          },
+          "15": {
+            "label": "I don't really care about entertainment",
+            "value": "I don't really care about entertainment",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": "",
+        "choice_limit": ""
+      },
+      "142": {
+        "id": "142",
+        "type": "checkbox",
+        "label": "Which kinds of cultural references are fair game in your content?",
+        "description": "Optional. Select all that apply. Select “None” by itself.",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "Movies",
+            "value": "Movies",
+            "image": "",
+            "icon": ""
+          },
+          "2": {
+            "label": "Television",
+            "value": "Television",
+            "image": "",
+            "icon": ""
+          },
+          "3": {
+            "label": "Music",
+            "value": "Music",
+            "image": "",
+            "icon": ""
+          },
+          "4": {
+            "label": "Celebrities",
+            "value": "Celebrities",
+            "image": "",
+            "icon": ""
+          },
+          "5": {
+            "label": "Reality TV",
+            "value": "Reality TV",
+            "image": "",
+            "icon": ""
+          },
+          "6": {
+            "label": "80s / 90s nostalgia",
+            "value": "80s / 90s nostalgia",
+            "image": "",
+            "icon": ""
+          },
+          "7": {
+            "label": "2000s nostalgia",
+            "value": "2000s nostalgia",
+            "image": "",
+            "icon": ""
+          },
+          "8": {
+            "label": "Current internet culture",
+            "value": "Current internet culture",
+            "image": "",
+            "icon": ""
+          },
+          "9": {
+            "label": "Memes",
+            "value": "Memes",
+            "image": "",
+            "icon": ""
+          },
+          "10": {
+            "label": "TikTok / social media trends",
+            "value": "TikTok / social media trends",
+            "image": "",
+            "icon": ""
+          },
+          "11": {
+            "label": "Local references",
+            "value": "Local references",
+            "image": "",
+            "icon": ""
+          },
+          "12": {
+            "label": "Parenting / family",
+            "value": "Parenting / family",
+            "image": "",
+            "icon": ""
+          },
+          "13": {
+            "label": "Dating / relationships",
+            "value": "Dating / relationships",
+            "image": "",
+            "icon": ""
+          },
+          "14": {
+            "label": "None — keep cultural references out of my professional content",
+            "value": "None — keep cultural references out of my professional content",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": "",
+        "choice_limit": ""
+      },
+      "143": {
+        "id": "143",
+        "type": "pagebreak",
+        "label": "",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "title": "Consent & Review",
+        "next": "Continue",
+        "prev": "Back",
+        "prev_toggle": "1",
+        "position": ""
+      },
+      "144": {
+        "id": "144",
+        "type": "html",
+        "label": "",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "code": "<h2>Consent &amp; Review</h2>"
+      },
+      "145": {
+        "id": "145",
+        "type": "checkbox",
+        "label": "Acknowledgment",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "I understand that my responses will be used to create an AI-assisted writing profile intended to help draft content that reflects my communication style, expertise, personality, and professional point of view. AI-generated content may still be edited, reviewed, or approved before publication.",
+            "value": "I understand that my responses will be used to create an AI-assisted writing profile intended to help draft content that reflects my communication style, expertise, personality, and professional point of view. AI-generated content may still be edited, reviewed, or approved before publication.",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": "",
+        "choice_limit": "",
+        "required": "1"
+      },
+      "146": {
+        "id": "146",
+        "type": "radio",
+        "label": "Would you like to personally review content before it is published under your name?",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "Yes, every time",
+            "value": "Yes, every time",
+            "image": "",
+            "icon": ""
+          },
+          "2": {
+            "label": "Yes, at least while the AI voice is being trained",
+            "value": "Yes, at least while the AI voice is being trained",
+            "image": "",
+            "icon": ""
+          },
+          "3": {
+            "label": "Only for clinical / medical topics",
+            "value": "Only for clinical / medical topics",
+            "image": "",
+            "icon": ""
+          },
+          "4": {
+            "label": "Only when specifically requested",
+            "value": "Only when specifically requested",
+            "image": "",
+            "icon": ""
+          },
+          "5": {
+            "label": "No preference / follow company workflow",
+            "value": "No preference / follow company workflow",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": "",
+        "required": "1"
+      },
+      "147": {
+        "id": "147",
+        "type": "pagebreak",
+        "label": "",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "position": "bottom",
+        "title": "",
+        "prev": "Back",
+        "prev_toggle": "1"
+      }
+    },
+    "field_id": 148,
+    "settings": {
+      "form_title": "AI Ghostwriter Voice + Expertise Profile",
+      "form_desc": "An individual voice and expertise questionnaire for the Amor Med Spa, PMU, skincare, laser, tattoo removal, and piercing team.",
+      "submit_text": "Submit My Voice Profile",
+      "submit_text_processing": "Saving your profile…",
+      "ajax_submit": "1",
+      "antispam_v3": "1",
+      "notification_enable": "0",
+      "store_spam_entries": "1",
+      "confirmations": {
+        "1": {
+          "type": "message",
+          "message": "<p>Thank you! Your answers will be used to build your individual AI Voice + Expertise Profile.</p><p>The goal isn't to make AI write like ‘a provider.’</p><p>The goal is to teach it to write like YOU.</p>",
+          "message_scroll": "1"
+        }
+      }
+    },
+    "meta": {
+      "template": "blank"
+    }
+  }
+]

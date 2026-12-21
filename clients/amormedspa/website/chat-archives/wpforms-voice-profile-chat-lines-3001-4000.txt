@@ -1,0 +1,1000 @@
+          },
+          "17": {
+            "label": "😉",
+            "value": "😉",
+            "image": "",
+            "icon": ""
+          },
+          "18": {
+            "label": "😘",
+            "value": "😘",
+            "image": "",
+            "icon": ""
+          },
+          "19": {
+            "label": "💀",
+            "value": "💀",
+            "image": "",
+            "icon": ""
+          },
+          "20": {
+            "label": "😭",
+            "value": "😭",
+            "image": "",
+            "icon": ""
+          },
+          "21": {
+            "label": "👀",
+            "value": "👀",
+            "image": "",
+            "icon": ""
+          },
+          "22": {
+            "label": "💅",
+            "value": "💅",
+            "image": "",
+            "icon": ""
+          },
+          "23": {
+            "label": "🫶",
+            "value": "🫶",
+            "image": "",
+            "icon": ""
+          },
+          "24": {
+            "label": "None",
+            "value": "None",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": "",
+        "choice_limit": "",
+        "required": "1"
+      },
+      "36": {
+        "id": "36",
+        "type": "checkbox",
+        "label": "How do you naturally emphasize something when you write?",
+        "description": "Select all that apply.",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "ALL CAPS",
+            "value": "ALL CAPS",
+            "image": "",
+            "icon": ""
+          },
+          "2": {
+            "label": "Exclamation points!",
+            "value": "Exclamation points!",
+            "image": "",
+            "icon": ""
+          },
+          "3": {
+            "label": "Multiple exclamation points!!!",
+            "value": "Multiple exclamation points!!!",
+            "image": "",
+            "icon": ""
+          },
+          "4": {
+            "label": "Ellipses...",
+            "value": "Ellipses...",
+            "image": "",
+            "icon": ""
+          },
+          "5": {
+            "label": "Parentheses",
+            "value": "Parentheses",
+            "image": "",
+            "icon": ""
+          },
+          "6": {
+            "label": "Dashes —",
+            "value": "Dashes —",
+            "image": "",
+            "icon": ""
+          },
+          "7": {
+            "label": "Very short sentences.",
+            "value": "Very short sentences.",
+            "image": "",
+            "icon": ""
+          },
+          "8": {
+            "label": "One-word sentences.",
+            "value": "One-word sentences.",
+            "image": "",
+            "icon": ""
+          },
+          "9": {
+            "label": "Repeating words: “so, so good”",
+            "value": "Repeating words: “so, so good”",
+            "image": "",
+            "icon": ""
+          },
+          "10": {
+            "label": "Emojis",
+            "value": "Emojis",
+            "image": "",
+            "icon": ""
+          },
+          "11": {
+            "label": "Questions???",
+            "value": "Questions???",
+            "image": "",
+            "icon": ""
+          },
+          "12": {
+            "label": "I don't emphasize things much",
+            "value": "I don't emphasize things much",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": "",
+        "choice_limit": "",
+        "required": "1"
+      },
+      "37": {
+        "id": "37",
+        "type": "radio",
+        "label": "Which sentence style sounds most like you?",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "Very short. Direct. To the point.",
+            "value": "Very short. Direct. To the point.",
+            "image": "",
+            "icon": ""
+          },
+          "2": {
+            "label": "Mostly short, conversational sentences.",
+            "value": "Mostly short, conversational sentences.",
+            "image": "",
+            "icon": ""
+          },
+          "3": {
+            "label": "A mixture of short sentences and longer explanations.",
+            "value": "A mixture of short sentences and longer explanations.",
+            "image": "",
+            "icon": ""
+          },
+          "4": {
+            "label": "Longer, thoughtful sentences.",
+            "value": "Longer, thoughtful sentences.",
+            "image": "",
+            "icon": ""
+          },
+          "5": {
+            "label": "Detailed explanations with lots of context.",
+            "value": "Detailed explanations with lots of context.",
+            "image": "",
+            "icon": ""
+          },
+          "6": {
+            "label": "It changes depending on what I'm explaining.",
+            "value": "It changes depending on what I'm explaining.",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": "",
+        "required": "1"
+      },
+      "38": {
+        "id": "38",
+        "type": "radio",
+        "label": "How polished should content written in your voice feel?",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "1 — Exactly like a casual text from me",
+            "value": "1 — Exactly like a casual text from me",
+            "image": "",
+            "icon": ""
+          },
+          "2": {
+            "label": "2 — Casual but cleaned up",
+            "value": "2 — Casual but cleaned up",
+            "image": "",
+            "icon": ""
+          },
+          "3": {
+            "label": "3 — Professional but unmistakably me",
+            "value": "3 — Professional but unmistakably me",
+            "image": "",
+            "icon": ""
+          },
+          "4": {
+            "label": "4 — Very polished and authoritative",
+            "value": "4 — Very polished and authoritative",
+            "image": "",
+            "icon": ""
+          },
+          "5": {
+            "label": "5 — Editorial / publication quality",
+            "value": "5 — Editorial / publication quality",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": "",
+        "required": "1"
+      },
+      "39": {
+        "id": "39",
+        "type": "pagebreak",
+        "label": "",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "title": "Personality & Humor",
+        "next": "Continue",
+        "prev": "Back",
+        "prev_toggle": "1",
+        "position": ""
+      },
+      "40": {
+        "id": "40",
+        "type": "html",
+        "label": "",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "code": "<h2>Personality &amp; Humor</h2>"
+      },
+      "41": {
+        "id": "41",
+        "type": "checkbox",
+        "label": "Which types of humor genuinely sound like you?",
+        "description": "Select all that apply.",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "Dry",
+            "value": "Dry",
+            "image": "",
+            "icon": ""
+          },
+          "2": {
+            "label": "Sarcastic",
+            "value": "Sarcastic",
+            "image": "",
+            "icon": ""
+          },
+          "3": {
+            "label": "Witty",
+            "value": "Witty",
+            "image": "",
+            "icon": ""
+          },
+          "4": {
+            "label": "Playfully dramatic",
+            "value": "Playfully dramatic",
+            "image": "",
+            "icon": ""
+          },
+          "5": {
+            "label": "Self-deprecating",
+            "value": "Self-deprecating",
+            "image": "",
+            "icon": ""
+          },
+          "6": {
+            "label": "Goofy",
+            "value": "Goofy",
+            "image": "",
+            "icon": ""
+          },
+          "7": {
+            "label": "Dark humor",
+            "value": "Dark humor",
+            "image": "",
+            "icon": ""
+          },
+          "8": {
+            "label": "Slightly inappropriate",
+            "value": "Slightly inappropriate",
+            "image": "",
+            "icon": ""
+          },
+          "9": {
+            "label": "Pop-culture references",
+            "value": "Pop-culture references",
+            "image": "",
+            "icon": ""
+          },
+          "10": {
+            "label": "Dad jokes",
+            "value": "Dad jokes",
+            "image": "",
+            "icon": ""
+          },
+          "11": {
+            "label": "Observational humor",
+            "value": "Observational humor",
+            "image": "",
+            "icon": ""
+          },
+          "12": {
+            "label": "Warm and lighthearted",
+            "value": "Warm and lighthearted",
+            "image": "",
+            "icon": ""
+          },
+          "13": {
+            "label": "I rarely use humor",
+            "value": "I rarely use humor",
+            "image": "",
+            "icon": ""
+          },
+          "14": {
+            "label": "My humor changes depending on who I'm talking to",
+            "value": "My humor changes depending on who I'm talking to",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": "",
+        "choice_limit": "",
+        "required": "1"
+      },
+      "42": {
+        "id": "42",
+        "type": "radio",
+        "label": "How bold can content written in your voice be?",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "1 — Keep me extremely safe and professional",
+            "value": "1 — Keep me extremely safe and professional",
+            "image": "",
+            "icon": ""
+          },
+          "2": {
+            "label": "2 — A little personality is good",
+            "value": "2 — A little personality is good",
+            "image": "",
+            "icon": ""
+          },
+          "3": {
+            "label": "3 — Playful and personable",
+            "value": "3 — Playful and personable",
+            "image": "",
+            "icon": ""
+          },
+          "4": {
+            "label": "4 — Bold and memorable",
+            "value": "4 — Bold and memorable",
+            "image": "",
+            "icon": ""
+          },
+          "5": {
+            "label": "5 — If I would say it in real life, I am comfortable saying it publicly",
+            "value": "5 — If I would say it in real life, I am comfortable saying it publicly",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": "",
+        "required": "1"
+      },
+      "43": {
+        "id": "43",
+        "type": "radio",
+        "label": "What about mild profanity or swearing?",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "Absolutely never",
+            "value": "Absolutely never",
+            "image": "",
+            "icon": ""
+          },
+          "2": {
+            "label": "Very rarely",
+            "value": "Very rarely",
+            "image": "",
+            "icon": ""
+          },
+          "3": {
+            "label": "Mild words are okay",
+            "value": "Mild words are okay",
+            "image": "",
+            "icon": ""
+          },
+          "4": {
+            "label": "Occasionally, especially if it makes something funny or authentic",
+            "value": "Occasionally, especially if it makes something funny or authentic",
+            "image": "",
+            "icon": ""
+          },
+          "5": {
+            "label": "Yes, because that is genuinely how I talk",
+            "value": "Yes, because that is genuinely how I talk",
+            "image": "",
+            "icon": ""
+          },
+          "6": {
+            "label": "Only in informal social content, never blogs or educational content",
+            "value": "Only in informal social content, never blogs or educational content",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": "",
+        "required": "1"
+      },
+      "44": {
+        "id": "44",
+        "type": "checkbox",
+        "label": "Which personality traits describe you?",
+        "description": "Select up to SEVEN.",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "Warm",
+            "value": "Warm",
+            "image": "",
+            "icon": ""
+          },
+          "2": {
+            "label": "Calm",
+            "value": "Calm",
+            "image": "",
+            "icon": ""
+          },
+          "3": {
+            "label": "Energetic",
+            "value": "Energetic",
+            "image": "",
+            "icon": ""
+          },
+          "4": {
+            "label": "Direct",
+            "value": "Direct",
+            "image": "",
+            "icon": ""
+          },
+          "5": {
+            "label": "Nurturing",
+            "value": "Nurturing",
+            "image": "",
+            "icon": ""
+          },
+          "6": {
+            "label": "Analytical",
+            "value": "Analytical",
+            "image": "",
+            "icon": ""
+          },
+          "7": {
+            "label": "Funny",
+            "value": "Funny",
+            "image": "",
+            "icon": ""
+          },
+          "8": {
+            "label": "Sarcastic",
+            "value": "Sarcastic",
+            "image": "",
+            "icon": ""
+          },
+          "9": {
+            "label": "Curious",
+            "value": "Curious",
+            "image": "",
+            "icon": ""
+          },
+          "10": {
+            "label": "Confident",
+            "value": "Confident",
+            "image": "",
+            "icon": ""
+          },
+          "11": {
+            "label": "Reserved",
+            "value": "Reserved",
+            "image": "",
+            "icon": ""
+          },
+          "12": {
+            "label": "Bold",
+            "value": "Bold",
+            "image": "",
+            "icon": ""
+          },
+          "13": {
+            "label": "Empathetic",
+            "value": "Empathetic",
+            "image": "",
+            "icon": ""
+          },
+          "14": {
+            "label": "Artistic",
+            "value": "Artistic",
+            "image": "",
+            "icon": ""
+          },
+          "15": {
+            "label": "Detail-oriented",
+            "value": "Detail-oriented",
+            "image": "",
+            "icon": ""
+          },
+          "16": {
+            "label": "Perfectionistic",
+            "value": "Perfectionistic",
+            "image": "",
+            "icon": ""
+          },
+          "17": {
+            "label": "Optimistic",
+            "value": "Optimistic",
+            "image": "",
+            "icon": ""
+          },
+          "18": {
+            "label": "Practical",
+            "value": "Practical",
+            "image": "",
+            "icon": ""
+          },
+          "19": {
+            "label": "Rebellious",
+            "value": "Rebellious",
+            "image": "",
+            "icon": ""
+          },
+          "20": {
+            "label": "Sophisticated",
+            "value": "Sophisticated",
+            "image": "",
+            "icon": ""
+          },
+          "21": {
+            "label": "Playful",
+            "value": "Playful",
+            "image": "",
+            "icon": ""
+          },
+          "22": {
+            "label": "Protective",
+            "value": "Protective",
+            "image": "",
+            "icon": ""
+          },
+          "23": {
+            "label": "Patient",
+            "value": "Patient",
+            "image": "",
+            "icon": ""
+          },
+          "24": {
+            "label": "Blunt",
+            "value": "Blunt",
+            "image": "",
+            "icon": ""
+          },
+          "25": {
+            "label": "Sentimental",
+            "value": "Sentimental",
+            "image": "",
+            "icon": ""
+          },
+          "26": {
+            "label": "Competitive",
+            "value": "Competitive",
+            "image": "",
+            "icon": ""
+          },
+          "27": {
+            "label": "Introverted",
+            "value": "Introverted",
+            "image": "",
+            "icon": ""
+          },
+          "28": {
+            "label": "Extroverted",
+            "value": "Extroverted",
+            "image": "",
+            "icon": ""
+          },
+          "29": {
+            "label": "Grounded",
+            "value": "Grounded",
+            "image": "",
+            "icon": ""
+          },
+          "30": {
+            "label": "Enthusiastic",
+            "value": "Enthusiastic",
+            "image": "",
+            "icon": ""
+          },
+          "31": {
+            "label": "Independent",
+            "value": "Independent",
+            "image": "",
+            "icon": ""
+          },
+          "32": {
+            "label": "Thoughtful",
+            "value": "Thoughtful",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": "",
+        "choice_limit": "7",
+        "required": "1"
+      },
+      "45": {
+        "id": "45",
+        "type": "pagebreak",
+        "label": "",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "title": "Emotional Voice",
+        "next": "Continue",
+        "prev": "Back",
+        "prev_toggle": "1",
+        "position": ""
+      },
+      "46": {
+        "id": "46",
+        "type": "html",
+        "label": "",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "code": "<h2>Emotional Voice</h2>"
+      },
+      "47": {
+        "id": "47",
+        "type": "checkbox",
+        "label": "What do you MOST want someone to feel after reading something written by you?",
+        "description": "Choose up to FOUR.",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "Educated",
+            "value": "Educated",
+            "image": "",
+            "icon": ""
+          },
+          "2": {
+            "label": "Reassured",
+            "value": "Reassured",
+            "image": "",
+            "icon": ""
+          },
+          "3": {
+            "label": "Excited",
+            "value": "Excited",
+            "image": "",
+            "icon": ""
+          },
+          "4": {
+            "label": "Understood",
+            "value": "Understood",
+            "image": "",
+            "icon": ""
+          },
+          "5": {
+            "label": "Empowered",
+            "value": "Empowered",
+            "image": "",
+            "icon": ""
+          },
+          "6": {
+            "label": "Curious",
+            "value": "Curious",
+            "image": "",
+            "icon": ""
+          },
+          "7": {
+            "label": "Hopeful",
+            "value": "Hopeful",
+            "image": "",
+            "icon": ""
+          },
+          "8": {
+            "label": "Confident",
+            "value": "Confident",
+            "image": "",
+            "icon": ""
+          },
+          "9": {
+            "label": "Motivated",
+            "value": "Motivated",
+            "image": "",
+            "icon": ""
+          },
+          "10": {
+            "label": "Comfortable",
+            "value": "Comfortable",
+            "image": "",
+            "icon": ""
+          },
+          "11": {
+            "label": "Less intimidated",
+            "value": "Less intimidated",
+            "image": "",
+            "icon": ""
+          },
+          "12": {
+            "label": "Inspired",
+            "value": "Inspired",
+            "image": "",
+            "icon": ""
+          },
+          "13": {
+            "label": "Like they know me personally",
+            "value": "Like they know me personally",
+            "image": "",
+            "icon": ""
+          },
+          "14": {
+            "label": "Like they can trust me",
+            "value": "Like they can trust me",
+            "image": "",
+            "icon": ""
+          },
+          "15": {
+            "label": "Like they finally understand their options",
+            "value": "Like they finally understand their options",
+            "image": "",
+            "icon": ""
+          },
+          "16": {
+            "label": "Ready to take action",
+            "value": "Ready to take action",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": "",
+        "choice_limit": "4",
+        "required": "1"
+      },
+      "48": {
+        "id": "48",
+        "type": "checkbox",
+        "label": "Which feelings do you NOT want your content creating?",
+        "description": "Select all that apply. Select “None of these” by itself.",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "Fear",
+            "value": "Fear",
+            "image": "",
+            "icon": ""
+          },
+          "2": {
+            "label": "Pressure",
+            "value": "Pressure",
+            "image": "",
+            "icon": ""
+          },
+          "3": {
+            "label": "Artificial urgency",
+            "value": "Artificial urgency",
+            "image": "",
+            "icon": ""
+          },
+          "4": {
+            "label": "FOMO",
+            "value": "FOMO",
+            "image": "",
+            "icon": ""
+          },
+          "5": {
+            "label": "Insecurity",
+            "value": "Insecurity",
+            "image": "",
+            "icon": ""
+          },
+          "6": {
+            "label": "Shame about aging",
+            "value": "Shame about aging",
+            "image": "",
+            "icon": ""
+          },
+          "7": {
+            "label": "Shame about appearance",
+            "value": "Shame about appearance",
+            "image": "",
+            "icon": ""
+          },
+          "8": {
+            "label": "Confusion",
+            "value": "Confusion",
+            "image": "",
+            "icon": ""
+          },
+          "9": {
+            "label": "Unrealistic expectations",
+            "value": "Unrealistic expectations",
+            "image": "",
+            "icon": ""
+          },
+          "10": {
+            "label": "Feeling sold to",
+            "value": "Feeling sold to",
+            "image": "",
+            "icon": ""
+          },
+          "11": {
+            "label": "Feeling talked down to",
+            "value": "Feeling talked down to",
+            "image": "",
+            "icon": ""
+          },
+          "12": {
+            "label": "Feeling like everyone needs a procedure",
+            "value": "Feeling like everyone needs a procedure",
+            "image": "",
+            "icon": ""
+          },
+          "13": {
+            "label": "Feeling judged",
+            "value": "Feeling judged",
+            "image": "",
+            "icon": ""
+          },
+          "14": {
+            "label": "Other",
+            "value": "Other",
+            "image": "",
+            "icon": ""
+          },
+          "15": {
+            "label": "None of these",
+            "value": "None of these",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": "",
+        "choice_limit": "",
+        "required": "1"
+      },
+      "49": {
+        "id": "49",
+        "type": "pagebreak",
+        "label": "",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "title": "Your Selling & Recommendation Style",
+        "next": "Continue",
+        "prev": "Back",
+        "prev_toggle": "1",
+        "position": ""
+      },
+      "50": {
+        "id": "50",
+        "type": "html",
+        "label": "",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "code": "<h2>Your Selling &amp; Recommendation Style</h2>"
+      },
+      "51": {
+        "id": "51",
+        "type": "radio",
+        "label": "When you recommend something to a client, which statement sounds MOST like you?",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "You NEED this.",
+            "value": "You NEED this.",
+            "image": "",
+            "icon": ""
+          },
+          "2": {
+            "label": "I think you'd really love this.",
+            "value": "I think you'd really love this.",
+            "image": "",
+            "icon": ""
+          },
+          "3": {
+            "label": "Here's what I would recommend and why.",
+            "value": "Here's what I would recommend and why.",
+            "image": "",
+            "icon": ""
+          },
+          "4": {
+            "label": "If this were my skin, here's what I would do.",
+            "value": "If this were my skin, here's what I would do.",
+            "image": "",
+            "icon": ""
+          },
+          "5": {
+            "label": "You have several options. Let me walk you through them.",
+            "value": "You have several options. Let me walk you through them.",
+            "image": "",
+            "icon": ""
+          },
+          "6": {
+            "label": "We don't need to do everything at once. Let's make a plan.",
+            "value": "We don't need to do everything at once. Let's make a plan.",
+            "image": "",
+            "icon": ""
+          },
+          "7": {
+            "label": "Honestly, I don't think you need this treatment.",
+            "value": "Honestly, I don't think you need this treatment.",
+            "image": "",
+            "icon": ""
+          },
+          "8": {
+            "label": "Let's start with your biggest concern and work from there.",
+            "value": "Let's start with your biggest concern and work from there.",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": "",
+        "required": "1"
+      },
+      "52": {
+        "id": "52",
+        "type": "radio",
+        "label": "How comfortable are you directly asking someone to book after educational content?",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "1 — Very soft invitation",
+            "value": "1 — Very soft invitation",
+            "image": "",
+            "icon": ""
+          },
+          "2": {
+            "label": "2 — Gentle recommendation",
+            "value": "2 — Gentle recommendation",
+            "image": "",
+            "icon": ""

@@ -1,0 +1,1000 @@
+            "value": "Medical / Injectables — EZPRF / EZGel",
+            "image": "",
+            "icon": ""
+          },
+          "15": {
+            "label": "Medical / Injectables — IV therapy",
+            "value": "Medical / Injectables — IV therapy",
+            "image": "",
+            "icon": ""
+          },
+          "16": {
+            "label": "Medical / Injectables — Vitamin injections",
+            "value": "Medical / Injectables — Vitamin injections",
+            "image": "",
+            "icon": ""
+          },
+          "17": {
+            "label": "Medical / Injectables — Hormone replacement / optimization",
+            "value": "Medical / Injectables — Hormone replacement / optimization",
+            "image": "",
+            "icon": ""
+          },
+          "18": {
+            "label": "Medical / Injectables — Prescription skincare management",
+            "value": "Medical / Injectables — Prescription skincare management",
+            "image": "",
+            "icon": ""
+          },
+          "19": {
+            "label": "Laser / Energy-Based — BBL / BroadBand Light",
+            "value": "Laser / Energy-Based — BBL / BroadBand Light",
+            "image": "",
+            "icon": ""
+          },
+          "20": {
+            "label": "Laser / Energy-Based — Moxi",
+            "value": "Laser / Energy-Based — Moxi",
+            "image": "",
+            "icon": ""
+          },
+          "21": {
+            "label": "Laser / Energy-Based — BBL + Moxi combination treatments",
+            "value": "Laser / Energy-Based — BBL + Moxi combination treatments",
+            "image": "",
+            "icon": ""
+          },
+          "22": {
+            "label": "Laser / Energy-Based — Laser hair removal",
+            "value": "Laser / Energy-Based — Laser hair removal",
+            "image": "",
+            "icon": ""
+          },
+          "23": {
+            "label": "Laser / Energy-Based — Laser tattoo removal",
+            "value": "Laser / Energy-Based — Laser tattoo removal",
+            "image": "",
+            "icon": ""
+          },
+          "24": {
+            "label": "Laser / Energy-Based — PMU tattoo removal",
+            "value": "Laser / Energy-Based — PMU tattoo removal",
+            "image": "",
+            "icon": ""
+          },
+          "25": {
+            "label": "Laser / Energy-Based — Acne BBL",
+            "value": "Laser / Energy-Based — Acne BBL",
+            "image": "",
+            "icon": ""
+          },
+          "26": {
+            "label": "Laser / Energy-Based — Vascular / redness treatments",
+            "value": "Laser / Energy-Based — Vascular / redness treatments",
+            "image": "",
+            "icon": ""
+          },
+          "27": {
+            "label": "Laser / Energy-Based — Pigmentation treatments",
+            "value": "Laser / Energy-Based — Pigmentation treatments",
+            "image": "",
+            "icon": ""
+          },
+          "28": {
+            "label": "Laser / Energy-Based — Other laser treatment",
+            "value": "Laser / Energy-Based — Other laser treatment",
+            "image": "",
+            "icon": ""
+          },
+          "29": {
+            "label": "Skin / Aesthetics — Skin consultations",
+            "value": "Skin / Aesthetics — Skin consultations",
+            "image": "",
+            "icon": ""
+          },
+          "30": {
+            "label": "Skin / Aesthetics — Medical-grade skincare programs",
+            "value": "Skin / Aesthetics — Medical-grade skincare programs",
+            "image": "",
+            "icon": ""
+          },
+          "31": {
+            "label": "Skin / Aesthetics — Hydrafacial",
+            "value": "Skin / Aesthetics — Hydrafacial",
+            "image": "",
+            "icon": ""
+          },
+          "32": {
+            "label": "Skin / Aesthetics — Dermaplaning",
+            "value": "Skin / Aesthetics — Dermaplaning",
+            "image": "",
+            "icon": ""
+          },
+          "33": {
+            "label": "Skin / Aesthetics — Customized facials",
+            "value": "Skin / Aesthetics — Customized facials",
+            "image": "",
+            "icon": ""
+          },
+          "34": {
+            "label": "Skin / Aesthetics — Chemical peels",
+            "value": "Skin / Aesthetics — Chemical peels",
+            "image": "",
+            "icon": ""
+          },
+          "35": {
+            "label": "Skin / Aesthetics — Microneedling",
+            "value": "Skin / Aesthetics — Microneedling",
+            "image": "",
+            "icon": ""
+          },
+          "36": {
+            "label": "Skin / Aesthetics — SkinPen",
+            "value": "Skin / Aesthetics — SkinPen",
+            "image": "",
+            "icon": ""
+          },
+          "37": {
+            "label": "Skin / Aesthetics — Microneedling with PRP",
+            "value": "Skin / Aesthetics — Microneedling with PRP",
+            "image": "",
+            "icon": ""
+          },
+          "38": {
+            "label": "Skin / Aesthetics — Microneedling with PDRN",
+            "value": "Skin / Aesthetics — Microneedling with PDRN",
+            "image": "",
+            "icon": ""
+          },
+          "39": {
+            "label": "Skin / Aesthetics — Microneedling with PDGF",
+            "value": "Skin / Aesthetics — Microneedling with PDGF",
+            "image": "",
+            "icon": ""
+          },
+          "40": {
+            "label": "Skin / Aesthetics — Acne treatments",
+            "value": "Skin / Aesthetics — Acne treatments",
+            "image": "",
+            "icon": ""
+          },
+          "41": {
+            "label": "Skin / Aesthetics — Anti-aging / skin rejuvenation",
+            "value": "Skin / Aesthetics — Anti-aging / skin rejuvenation",
+            "image": "",
+            "icon": ""
+          },
+          "42": {
+            "label": "Skin / Aesthetics — Intimate skin lightening",
+            "value": "Skin / Aesthetics — Intimate skin lightening",
+            "image": "",
+            "icon": ""
+          },
+          "43": {
+            "label": "Skin / Aesthetics — Other aesthetic service",
+            "value": "Skin / Aesthetics — Other aesthetic service",
+            "image": "",
+            "icon": ""
+          },
+          "44": {
+            "label": "PMU / Cosmetic Tattoo — Microblading",
+            "value": "PMU / Cosmetic Tattoo — Microblading",
+            "image": "",
+            "icon": ""
+          },
+          "45": {
+            "label": "PMU / Cosmetic Tattoo — Powder brows",
+            "value": "PMU / Cosmetic Tattoo — Powder brows",
+            "image": "",
+            "icon": ""
+          },
+          "46": {
+            "label": "PMU / Cosmetic Tattoo — Combination brows",
+            "value": "PMU / Cosmetic Tattoo — Combination brows",
+            "image": "",
+            "icon": ""
+          },
+          "47": {
+            "label": "PMU / Cosmetic Tattoo — Nano brows / hair strokes",
+            "value": "PMU / Cosmetic Tattoo — Nano brows / hair strokes",
+            "image": "",
+            "icon": ""
+          },
+          "48": {
+            "label": "PMU / Cosmetic Tattoo — Lip blush",
+            "value": "PMU / Cosmetic Tattoo — Lip blush",
+            "image": "",
+            "icon": ""
+          },
+          "49": {
+            "label": "PMU / Cosmetic Tattoo — Permanent eyeliner",
+            "value": "PMU / Cosmetic Tattoo — Permanent eyeliner",
+            "image": "",
+            "icon": ""
+          },
+          "50": {
+            "label": "PMU / Cosmetic Tattoo — PMU correction",
+            "value": "PMU / Cosmetic Tattoo — PMU correction",
+            "image": "",
+            "icon": ""
+          },
+          "51": {
+            "label": "PMU / Cosmetic Tattoo — PMU removal",
+            "value": "PMU / Cosmetic Tattoo — PMU removal",
+            "image": "",
+            "icon": ""
+          },
+          "52": {
+            "label": "PMU / Cosmetic Tattoo — Scar camouflage",
+            "value": "PMU / Cosmetic Tattoo — Scar camouflage",
+            "image": "",
+            "icon": ""
+          },
+          "53": {
+            "label": "PMU / Cosmetic Tattoo — Areola restoration",
+            "value": "PMU / Cosmetic Tattoo — Areola restoration",
+            "image": "",
+            "icon": ""
+          },
+          "54": {
+            "label": "PMU / Cosmetic Tattoo — Other PMU service",
+            "value": "PMU / Cosmetic Tattoo — Other PMU service",
+            "image": "",
+            "icon": ""
+          },
+          "55": {
+            "label": "Body Art / Piercing — Fine line tattoos",
+            "value": "Body Art / Piercing — Fine line tattoos",
+            "image": "",
+            "icon": ""
+          },
+          "56": {
+            "label": "Body Art / Piercing — Tiny tattoos",
+            "value": "Body Art / Piercing — Tiny tattoos",
+            "image": "",
+            "icon": ""
+          },
+          "57": {
+            "label": "Body Art / Piercing — Ear piercing",
+            "value": "Body Art / Piercing — Ear piercing",
+            "image": "",
+            "icon": ""
+          },
+          "58": {
+            "label": "Body Art / Piercing — Ear curation",
+            "value": "Body Art / Piercing — Ear curation",
+            "image": "",
+            "icon": ""
+          },
+          "59": {
+            "label": "Body Art / Piercing — Facial piercing",
+            "value": "Body Art / Piercing — Facial piercing",
+            "image": "",
+            "icon": ""
+          },
+          "60": {
+            "label": "Body Art / Piercing — Body piercing",
+            "value": "Body Art / Piercing — Body piercing",
+            "image": "",
+            "icon": ""
+          },
+          "61": {
+            "label": "Body Art / Piercing — Other body art service",
+            "value": "Body Art / Piercing — Other body art service",
+            "image": "",
+            "icon": ""
+          },
+          "62": {
+            "label": "None — I do not personally perform treatments",
+            "value": "None — I do not personally perform treatments",
+            "image": "",
+            "icon": ""
+          },
+          "63": {
+            "label": "Other service",
+            "value": "Other service",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": "",
+        "choice_limit": "",
+        "required": "1"
+      },
+      "16": {
+        "id": "16",
+        "type": "checkbox",
+        "label": "Which subjects would you feel comfortable personally teaching a client about?",
+        "description": "Select all that apply within your scope. Select “None” by itself.",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "Treatment planning",
+            "value": "Treatment planning",
+            "image": "",
+            "icon": ""
+          },
+          "2": {
+            "label": "Combination therapies",
+            "value": "Combination therapies",
+            "image": "",
+            "icon": ""
+          },
+          "3": {
+            "label": "Healing and aftercare",
+            "value": "Healing and aftercare",
+            "image": "",
+            "icon": ""
+          },
+          "4": {
+            "label": "Skin preparation",
+            "value": "Skin preparation",
+            "image": "",
+            "icon": ""
+          },
+          "5": {
+            "label": "Medical-grade skincare",
+            "value": "Medical-grade skincare",
+            "image": "",
+            "icon": ""
+          },
+          "6": {
+            "label": "Product ingredients",
+            "value": "Product ingredients",
+            "image": "",
+            "icon": ""
+          },
+          "7": {
+            "label": "Aging skin",
+            "value": "Aging skin",
+            "image": "",
+            "icon": ""
+          },
+          "8": {
+            "label": "Acne",
+            "value": "Acne",
+            "image": "",
+            "icon": ""
+          },
+          "9": {
+            "label": "Pigmentation",
+            "value": "Pigmentation",
+            "image": "",
+            "icon": ""
+          },
+          "10": {
+            "label": "Melasma",
+            "value": "Melasma",
+            "image": "",
+            "icon": ""
+          },
+          "11": {
+            "label": "Redness / rosacea",
+            "value": "Redness / rosacea",
+            "image": "",
+            "icon": ""
+          },
+          "12": {
+            "label": "Collagen",
+            "value": "Collagen",
+            "image": "",
+            "icon": ""
+          },
+          "13": {
+            "label": "Skin barrier",
+            "value": "Skin barrier",
+            "image": "",
+            "icon": ""
+          },
+          "14": {
+            "label": "Facial anatomy",
+            "value": "Facial anatomy",
+            "image": "",
+            "icon": ""
+          },
+          "15": {
+            "label": "Natural-looking aesthetics",
+            "value": "Natural-looking aesthetics",
+            "image": "",
+            "icon": ""
+          },
+          "16": {
+            "label": "Regenerative aesthetics",
+            "value": "Regenerative aesthetics",
+            "image": "",
+            "icon": ""
+          },
+          "17": {
+            "label": "Laser technology",
+            "value": "Laser technology",
+            "image": "",
+            "icon": ""
+          },
+          "18": {
+            "label": "Neurotoxins",
+            "value": "Neurotoxins",
+            "image": "",
+            "icon": ""
+          },
+          "19": {
+            "label": "Dermal fillers",
+            "value": "Dermal fillers",
+            "image": "",
+            "icon": ""
+          },
+          "20": {
+            "label": "Biostimulators",
+            "value": "Biostimulators",
+            "image": "",
+            "icon": ""
+          },
+          "21": {
+            "label": "PRP / PRF",
+            "value": "PRP / PRF",
+            "image": "",
+            "icon": ""
+          },
+          "22": {
+            "label": "IV therapy",
+            "value": "IV therapy",
+            "image": "",
+            "icon": ""
+          },
+          "23": {
+            "label": "Vitamin injections",
+            "value": "Vitamin injections",
+            "image": "",
+            "icon": ""
+          },
+          "24": {
+            "label": "Hormone replacement / optimization",
+            "value": "Hormone replacement / optimization",
+            "image": "",
+            "icon": ""
+          },
+          "25": {
+            "label": "Prescription skincare management",
+            "value": "Prescription skincare management",
+            "image": "",
+            "icon": ""
+          },
+          "26": {
+            "label": "Microneedling",
+            "value": "Microneedling",
+            "image": "",
+            "icon": ""
+          },
+          "27": {
+            "label": "BBL",
+            "value": "BBL",
+            "image": "",
+            "icon": ""
+          },
+          "28": {
+            "label": "Moxi",
+            "value": "Moxi",
+            "image": "",
+            "icon": ""
+          },
+          "29": {
+            "label": "Laser hair removal",
+            "value": "Laser hair removal",
+            "image": "",
+            "icon": ""
+          },
+          "30": {
+            "label": "Hydrafacial",
+            "value": "Hydrafacial",
+            "image": "",
+            "icon": ""
+          },
+          "31": {
+            "label": "Dermaplaning",
+            "value": "Dermaplaning",
+            "image": "",
+            "icon": ""
+          },
+          "32": {
+            "label": "Customized facials",
+            "value": "Customized facials",
+            "image": "",
+            "icon": ""
+          },
+          "33": {
+            "label": "Chemical peels",
+            "value": "Chemical peels",
+            "image": "",
+            "icon": ""
+          },
+          "34": {
+            "label": "Intimate skin lightening",
+            "value": "Intimate skin lightening",
+            "image": "",
+            "icon": ""
+          },
+          "35": {
+            "label": "Cosmetic tattooing",
+            "value": "Cosmetic tattooing",
+            "image": "",
+            "icon": ""
+          },
+          "36": {
+            "label": "Cosmetic tattoo healing",
+            "value": "Cosmetic tattoo healing",
+            "image": "",
+            "icon": ""
+          },
+          "37": {
+            "label": "PMU correction",
+            "value": "PMU correction",
+            "image": "",
+            "icon": ""
+          },
+          "38": {
+            "label": "PMU removal",
+            "value": "PMU removal",
+            "image": "",
+            "icon": ""
+          },
+          "39": {
+            "label": "Scar camouflage",
+            "value": "Scar camouflage",
+            "image": "",
+            "icon": ""
+          },
+          "40": {
+            "label": "Areola restoration",
+            "value": "Areola restoration",
+            "image": "",
+            "icon": ""
+          },
+          "41": {
+            "label": "Fine line tattoos",
+            "value": "Fine line tattoos",
+            "image": "",
+            "icon": ""
+          },
+          "42": {
+            "label": "Tiny tattoos",
+            "value": "Tiny tattoos",
+            "image": "",
+            "icon": ""
+          },
+          "43": {
+            "label": "Tattoo removal",
+            "value": "Tattoo removal",
+            "image": "",
+            "icon": ""
+          },
+          "44": {
+            "label": "Ink and pigment",
+            "value": "Ink and pigment",
+            "image": "",
+            "icon": ""
+          },
+          "45": {
+            "label": "Laser wavelengths",
+            "value": "Laser wavelengths",
+            "image": "",
+            "icon": ""
+          },
+          "46": {
+            "label": "Body piercing",
+            "value": "Body piercing",
+            "image": "",
+            "icon": ""
+          },
+          "47": {
+            "label": "Piercing anatomy",
+            "value": "Piercing anatomy",
+            "image": "",
+            "icon": ""
+          },
+          "48": {
+            "label": "Jewelry selection",
+            "value": "Jewelry selection",
+            "image": "",
+            "icon": ""
+          },
+          "49": {
+            "label": "Piercing placement",
+            "value": "Piercing placement",
+            "image": "",
+            "icon": ""
+          },
+          "50": {
+            "label": "Ear curation",
+            "value": "Ear curation",
+            "image": "",
+            "icon": ""
+          },
+          "51": {
+            "label": "Other",
+            "value": "Other",
+            "image": "",
+            "icon": ""
+          },
+          "52": {
+            "label": "None — I do not teach clients about treatment topics",
+            "value": "None — I do not teach clients about treatment topics",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": "",
+        "choice_limit": "",
+        "required": "1"
+      },
+      "17": {
+        "id": "17",
+        "type": "checkbox",
+        "label": "Which THREE subjects could you happily talk about all day?",
+        "description": "Choose up to THREE.",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "Treatment planning",
+            "value": "Treatment planning",
+            "image": "",
+            "icon": ""
+          },
+          "2": {
+            "label": "Combination therapies",
+            "value": "Combination therapies",
+            "image": "",
+            "icon": ""
+          },
+          "3": {
+            "label": "Healing and aftercare",
+            "value": "Healing and aftercare",
+            "image": "",
+            "icon": ""
+          },
+          "4": {
+            "label": "Skin preparation",
+            "value": "Skin preparation",
+            "image": "",
+            "icon": ""
+          },
+          "5": {
+            "label": "Medical-grade skincare",
+            "value": "Medical-grade skincare",
+            "image": "",
+            "icon": ""
+          },
+          "6": {
+            "label": "Product ingredients",
+            "value": "Product ingredients",
+            "image": "",
+            "icon": ""
+          },
+          "7": {
+            "label": "Aging skin",
+            "value": "Aging skin",
+            "image": "",
+            "icon": ""
+          },
+          "8": {
+            "label": "Acne",
+            "value": "Acne",
+            "image": "",
+            "icon": ""
+          },
+          "9": {
+            "label": "Pigmentation",
+            "value": "Pigmentation",
+            "image": "",
+            "icon": ""
+          },
+          "10": {
+            "label": "Melasma",
+            "value": "Melasma",
+            "image": "",
+            "icon": ""
+          },
+          "11": {
+            "label": "Redness / rosacea",
+            "value": "Redness / rosacea",
+            "image": "",
+            "icon": ""
+          },
+          "12": {
+            "label": "Collagen",
+            "value": "Collagen",
+            "image": "",
+            "icon": ""
+          },
+          "13": {
+            "label": "Skin barrier",
+            "value": "Skin barrier",
+            "image": "",
+            "icon": ""
+          },
+          "14": {
+            "label": "Facial anatomy",
+            "value": "Facial anatomy",
+            "image": "",
+            "icon": ""
+          },
+          "15": {
+            "label": "Natural-looking aesthetics",
+            "value": "Natural-looking aesthetics",
+            "image": "",
+            "icon": ""
+          },
+          "16": {
+            "label": "Regenerative aesthetics",
+            "value": "Regenerative aesthetics",
+            "image": "",
+            "icon": ""
+          },
+          "17": {
+            "label": "Laser technology",
+            "value": "Laser technology",
+            "image": "",
+            "icon": ""
+          },
+          "18": {
+            "label": "Neurotoxins",
+            "value": "Neurotoxins",
+            "image": "",
+            "icon": ""
+          },
+          "19": {
+            "label": "Dermal fillers",
+            "value": "Dermal fillers",
+            "image": "",
+            "icon": ""
+          },
+          "20": {
+            "label": "Biostimulators",
+            "value": "Biostimulators",
+            "image": "",
+            "icon": ""
+          },
+          "21": {
+            "label": "PRP / PRF",
+            "value": "PRP / PRF",
+            "image": "",
+            "icon": ""
+          },
+          "22": {
+            "label": "IV therapy",
+            "value": "IV therapy",
+            "image": "",
+            "icon": ""
+          },
+          "23": {
+            "label": "Vitamin injections",
+            "value": "Vitamin injections",
+            "image": "",
+            "icon": ""
+          },
+          "24": {
+            "label": "Hormone replacement / optimization",
+            "value": "Hormone replacement / optimization",
+            "image": "",
+            "icon": ""
+          },
+          "25": {
+            "label": "Prescription skincare management",
+            "value": "Prescription skincare management",
+            "image": "",
+            "icon": ""
+          },
+          "26": {
+            "label": "Microneedling",
+            "value": "Microneedling",
+            "image": "",
+            "icon": ""
+          },
+          "27": {
+            "label": "BBL",
+            "value": "BBL",
+            "image": "",
+            "icon": ""
+          },
+          "28": {
+            "label": "Moxi",
+            "value": "Moxi",
+            "image": "",
+            "icon": ""
+          },
+          "29": {
+            "label": "Laser hair removal",
+            "value": "Laser hair removal",
+            "image": "",
+            "icon": ""
+          },
+          "30": {
+            "label": "Hydrafacial",
+            "value": "Hydrafacial",
+            "image": "",
+            "icon": ""
+          },
+          "31": {
+            "label": "Dermaplaning",
+            "value": "Dermaplaning",
+            "image": "",
+            "icon": ""
+          },
+          "32": {
+            "label": "Customized facials",
+            "value": "Customized facials",
+            "image": "",
+            "icon": ""
+          },
+          "33": {
+            "label": "Chemical peels",
+            "value": "Chemical peels",
+            "image": "",
+            "icon": ""
+          },
+          "34": {
+            "label": "Intimate skin lightening",
+            "value": "Intimate skin lightening",
+            "image": "",
+            "icon": ""
+          },
+          "35": {
+            "label": "Cosmetic tattooing",
+            "value": "Cosmetic tattooing",
+            "image": "",
+            "icon": ""
+          },
+          "36": {
+            "label": "Cosmetic tattoo healing",
+            "value": "Cosmetic tattoo healing",
+            "image": "",
+            "icon": ""
+          },
+          "37": {
+            "label": "PMU correction",
+            "value": "PMU correction",
+            "image": "",
+            "icon": ""
+          },
+          "38": {
+            "label": "PMU removal",
+            "value": "PMU removal",
+            "image": "",
+            "icon": ""
+          },
+          "39": {
+            "label": "Scar camouflage",
+            "value": "Scar camouflage",
+            "image": "",
+            "icon": ""
+          },
+          "40": {
+            "label": "Areola restoration",
+            "value": "Areola restoration",
+            "image": "",
+            "icon": ""
+          },
+          "41": {
+            "label": "Fine line tattoos",
+            "value": "Fine line tattoos",
+            "image": "",
+            "icon": ""
+          },
+          "42": {
+            "label": "Tiny tattoos",
+            "value": "Tiny tattoos",
+            "image": "",
+            "icon": ""
+          },
+          "43": {
+            "label": "Tattoo removal",
+            "value": "Tattoo removal",
+            "image": "",
+            "icon": ""
+          },
+          "44": {
+            "label": "Ink and pigment",
+            "value": "Ink and pigment",
+            "image": "",
+            "icon": ""
+          },
+          "45": {
+            "label": "Laser wavelengths",
+            "value": "Laser wavelengths",
+            "image": "",
+            "icon": ""
+          },
+          "46": {
+            "label": "Body piercing",
+            "value": "Body piercing",
+            "image": "",
+            "icon": ""
+          },
+          "47": {
+            "label": "Piercing anatomy",
+            "value": "Piercing anatomy",
+            "image": "",
+            "icon": ""
+          },
+          "48": {
+            "label": "Jewelry selection",
+            "value": "Jewelry selection",
+            "image": "",
+            "icon": ""
+          },
+          "49": {
+            "label": "Piercing placement",
+            "value": "Piercing placement",
+            "image": "",
+            "icon": ""
+          },
+          "50": {
+            "label": "Ear curation",
+            "value": "Ear curation",
+            "image": "",
+            "icon": ""
+          },
+          "51": {
+            "label": "Other",
+            "value": "Other",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": "",
+        "choice_limit": "3",
+        "required": "1"
+      },
+      "18": {
+        "id": "18",
+        "type": "checkbox",
+        "label": "Are there any subjects you do NOT want articles or content published under your name about?",
+        "description": "Select all that apply. Select “No restrictions beyond my professional scope” by itself.",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "Medical advice outside my scope",
+            "value": "Medical advice outside my scope",
+            "image": "",
+            "icon": ""
+          },
+          "2": {
+            "label": "Weight loss",
+            "value": "Weight loss",
+            "image": "",
+            "icon": ""
+          },
+          "3": {
+            "label": "Hormones",
+            "value": "Hormones",
+            "image": "",
+            "icon": ""
+          },
+          "4": {
+            "label": "Injectables",
+            "value": "Injectables",
+            "image": "",
+            "icon": ""
+          },
+          "5": {
+            "label": "Skincare",
+            "value": "Skincare",
+            "image": "",
+            "icon": ""
+          },
+          "6": {
+            "label": "Lasers",
+            "value": "Lasers",
+            "image": "",
+            "icon": ""
+          },
+          "7": {
+            "label": "PMU",
+            "value": "PMU",

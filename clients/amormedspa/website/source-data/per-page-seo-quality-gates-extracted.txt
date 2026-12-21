@@ -1,0 +1,207 @@
+# Extracted text from original XLSX workbook; not binary XLSX.
+
+<PARSED TEXT FOR SHEET: 1 / 11 TABS
+TAB NAME: Page QA Gates>
+index,Gate ID,Discipline,Acceptance criterion,Category,Status,Page URL,Evidence URL / artifact,Fact source or owner,Reviewer,Verified date,Notes / issue
+0,INT-01,Intent & SERP,Exact page intent and target service are documented; one canonical destination serves close variants,Editorial / quality / operations control,Not checked,,,,,,
+1,INT-02,Intent & SERP,Live St. George device-specific SERP capture records organic #1 URL separately from ads/local/AI/PAA,Editorial / quality / operations control,Not checked,,,,,,
+2,INT-03,Intent & SERP,"Five leading relevant local results are inspected for topics, firsthand evidence, page structure and booking paths",Editorial / quality / operations control,Not checked,,,,,,
+3,INT-04,Intent & SERP,"Autocomplete, People also ask and related-search observations have query, locale, device and date",Editorial / quality / operations control,Not checked,,,,,,
+4,INT-05,Intent & SERP,"Each question maps to an existing page section or a distinct justified page, with no doorway duplicates",Editorial / quality / operations control,Not checked,,,,,,
+5,INT-06,Intent & SERP,"Competitor gap table records specific missing facts or usability gaps with source URLs, not a numeric ranking formula",Editorial / quality / operations control,Not checked,,,,,,
+6,INT-07,Intent & SERP,Primary and secondary keywords are assigned without cannibalizing a sibling page,Editorial / quality / operations control,Not checked,,,,,,
+7,FAC-01,Facts & clinical,Every medical claim has a clinical source and named reviewer with review date,Editorial / quality / operations control,Not checked,,,,,,
+8,FAC-02,Facts & clinical,"Actual treatment scope, approved indications and provider eligibility are verified; off-label claims get review",Editorial / quality / operations control,Not checked,,,,,,
+9,FAC-03,Facts & clinical,"Named injector, credentials and medical oversight are verified against current practice records",Editorial / quality / operations control,Not checked,,,,,,
+10,FAC-04,Facts & clinical,"Service areas, dates, costs, durations and offers match live approved catalog and current terms",Editorial / quality / operations control,Not checked,,,,,,
+11,FAC-05,Facts & clinical,The consultation and any good-faith-exam/clearance steps reflect actual workflow,Editorial / quality / operations control,Not checked,,,,,,
+12,FAC-06,Facts & clinical,"Safety, limitations, candidacy and when to seek help are reviewed without outcome guarantees",Editorial / quality / operations control,Not checked,,,,,,
+13,FAC-07,Facts & clinical,Before/after imagery has appropriate written public-use permission and truthful context,Editorial / quality / operations control,Not checked,,,,,,
+14,FAC-08,Facts & clinical,"No client record, form, progress photo or protected detail enters public HTML or tracking",Editorial / quality / operations control,Not checked,,,,,,
+15,FAC-09,Facts & clinical,Every comparison describes alternatives fairly and distinguishes different procedures,Editorial / quality / operations control,Not checked,,,,,,
+16,ON-01,On-page content,"Unique H1, clear answer near the start, specific scope and next step match intent",Editorial / quality / operations control,Not checked,,,,,,
+17,ON-02,On-page content,Headings form a logical hierarchy and answer verified real questions in original language,Editorial / quality / operations control,Not checked,,,,,,
+18,ON-03,On-page content,"Service explanation, process, limitations, price approach, provider and booking answer the user journey",Editorial / quality / operations control,Not checked,,,,,,
+19,ON-04,On-page content,"Local facts are true and useful; no cloned city paragraph, city keyword lists or fake locations",Editorial / quality / operations control,Not checked,,,,,,
+20,ON-05,On-page content,FAQ is concise and page-specific; shared answers are linked/queried without duplicating entire page body,Editorial / quality / operations control,Not checked,,,,,,
+21,ON-06,On-page content,"Images are owned/licensed and descriptively named, cropped, optimized and given relevant alternatives",Editorial / quality / operations control,Not checked,,,,,,
+22,ON-07,On-page content,Offer and event references are dated and removed or updated when expired,Editorial / quality / operations control,Not checked,,,,,,
+23,ON-08,On-page content,Author/editor/reviewer and meaningful update dates are displayed where appropriate,Editorial / quality / operations control,Not checked,,,,,,
+24,TEC-01,Technical SEO,"Final URL is descriptive, stable and resolves with expected HTTP status",Google technical/policy + site test,Not checked,,,,,,
+25,TEC-02,Technical SEO,Canonical points to the intended page; obsolete URLs have reviewed intent-matched redirects,Google technical/policy + site test,Not checked,,,,,,
+26,TEC-03,Technical SEO,Indexing and snippet controls permit the intended public page; portal and booking private routes are excluded,Google technical/policy + site test,Not checked,,,,,,
+27,TEC-04,Technical SEO,Public page is reachable by crawlable links and appears in XML sitemap and relevant navigation/cards,Google technical/policy + site test,Not checked,,,,,,
+28,TEC-05,Technical SEO,Descriptive unique title and meta description reflect current offering and location accurately,Google technical/policy + site test,Not checked,,,,,,
+29,TEC-06,Technical SEO,No broken service/product/provider links or misleading redirects,Google technical/policy + site test,Not checked,,,,,,
+30,TEC-07,Technical SEO,Legacy Amor and Ink Lovers backlinks/URLs are mapped to relevant final destinations,Google technical/policy + site test,Not checked,,,,,,
+31,TEC-08,Technical SEO,Page source renders essential text/links without requiring carousel or blocked JavaScript,Google technical/policy + site test,Not checked,,,,,,
+32,MOB-01,Mobile & conversion,"Phone-width first-screen shows real H1, service value, location and booking CTA without obstruction",Editorial / quality / operations control,Not checked,,,,,,
+33,MOB-02,Mobile & conversion,"Touch targets, text, contrast, keyboard navigation and reduced motion work on mobile",Editorial / quality / operations control,Not checked,,,,,,
+34,MOB-03,Mobile & conversion,Hero and product/provider images do not cause avoidable layout shifts or excessive load time,Editorial / quality / operations control,Not checked,,,,,,
+35,MOB-04,Mobile & conversion,Book service opens correct live service/consult with availability and one shared calendar,Editorial / quality / operations control,Not checked,,,,,,
+36,MOB-05,Mobile & conversion,Booked/unavailable slot and payment/confirmation errors have tested recoverable messages,Editorial / quality / operations control,Not checked,,,,,,
+37,MOB-06,Mobile & conversion,"Phone, directions and contact alternatives work on real devices",Editorial / quality / operations control,Not checked,,,,,,
+38,STR-01,Structured data,Choose schema only for visible and verified facts and eligible page types,Google technical/policy + site test,Not checked,,,,,,
+39,STR-02,Structured data,LocalBusiness/Organization identifiers and address are consistent with real location and GBP,Google technical/policy + site test,Not checked,,,,,,
+40,STR-03,Structured data,Product/Offer only on eligible real product/offer pages with current availability and terms,Google technical/policy + site test,Not checked,,,,,,
+41,STR-04,Structured data,Breadcrumbs and Article/Event types used only when page content supports them,Google technical/policy + site test,Not checked,,,,,,
+42,STR-05,Structured data,"No conflicting duplicate schema from theme, Elementor, WooCommerce and SEO plugins",Google technical/policy + site test,Not checked,,,,,,
+43,STR-06,Structured data,Rich Results Test and Schema validator run; no expectation of FAQ/AI Overview inclusion,Google technical/policy + site test,Not checked,,,,,,
+44,AI-01,AI & answer features,"Useful short visible answer is followed by original details, evidence and context",Editorial / quality / operations control,Not checked,,,,,,
+45,AI-02,AI & answer features,Page eligible for indexing and snippets; no invented AI-specific schema or hidden AI text,Editorial / quality / operations control,Not checked,,,,,,
+46,AI-03,AI & answer features,"Question sections reflect real visitor intent and clinical review, not copied AI Overview text",Editorial / quality / operations control,Not checked,,,,,,
+47,AI-04,AI & answer features,"Relevant products, GBP, media and local details are accurate and available to crawlers",Editorial / quality / operations control,Not checked,,,,,,
+48,AI-05,AI & answer features,"Search Console baseline and follow-up records queries, impressions, clicks, index state and AI report when available",Editorial / quality / operations control,Not checked,,,,,,
+49,REL-01,Release & measurement,"Editor verifies page-specific Elementor fields, shared records and template effects",Editorial / quality / operations control,Not checked,,,,,,
+50,REL-02,Release & measurement,Clinical editor and owner approve final rendered mobile and desktop page,Editorial / quality / operations control,Not checked,,,,,,
+51,REL-03,Release & measurement,"Production booking, forms and commerce flows tested without real PHI in public logs",Editorial / quality / operations control,Not checked,,,,,,
+52,REL-04,Release & measurement,Post-launch Search Console inspection and scheduled content/offer review have owners and dates,Editorial / quality / operations control,Not checked,,,,,,
+53,FCT-01,Facts & clinical,"High-impact factual claims in public copy have exact source URL/document, quote or record, owner, and recheck date",Editorial / quality / operations control,Not checked,,,,,,
+54,FCT-02,Facts & clinical,Who wrote and who clinically reviewed this page are recorded; public attribution reflects the actual people and roles,Editorial / quality / operations control,Not checked,,,,,,
+55,AIO-06,AI & answer features,"Any statistics or expert quotations are accurate, relevant, attributable and useful, with no insertion quota",Editorial / quality / operations control,Not checked,,,,,,
+56,SRP-08,Intent & SERP,"SERP snapshot and competitor notes distinguish organic link, map pack, paid result, PAA and AI Overview",Editorial / quality / operations control,Not checked,,,,,,
+57,GOV-01,Release & measurement,"Page facts have accountable refresh triggers for new policies, service changes, stock, offers or evidence",Editorial / quality / operations control,Not checked,,,,,,
+58,INT-09,Intent & SERP,"Every grouped phrase maps to one canonical page and to a specific answer/section or is explicitly excluded; record volume, SERP evidence and owner decision",Editorial / quality / operations control,Not checked,,,,,,
+59,INT-10,Intent & SERP,"Cluster is checked against sibling pages so Botox treatment, lip flip, filler, migraine and brand comparisons do not cannibalize or misstate offering",Editorial / quality / operations control,Not checked,,,,,,
+60,ON-09,On-page content,Page has one clear primary H1 and a reviewed H2/H3 outline that follows visitor questions and actual parent-child meaning,Editorial / quality / operations control,Not checked,,,,,,
+61,ON-10,On-page content,H4/H5 are used only for genuinely nested subsections; no quota or forced H1-to-H5 keyword ladder,Editorial / quality / operations control,Not checked,,,,,,
+62,ON-11,On-page content,Every visible heading/subtitle has a purpose and natural phrase; no repeated keyword stuffing or false promise,Editorial / quality / operations control,Not checked,,,,,,
+63,ON-12,On-page content,"Each section has unique useful content, a verified claim source and logical internal link/CTA where appropriate",Editorial / quality / operations control,Not checked,,,,,,
+64,TEC-09,Technical SEO,"One page-level title element and one page-level meta description are reviewed; section subtitles are visible copy, not separate meta descriptions",Editorial / quality / operations control,Not checked,,,,,,
+65,FAC-12,Facts & clinical,Potentially medical/off-label subtopics are approved for actual business scope or removed/linked to an appropriate separate clinically reviewed page,Editorial / quality / operations control,Not checked,,,,,,
+66,REL-06,Release & measurement,Owner and clinical/editorial reviewers sign off the keyword-to-section map and rendered heading outline before building/publishing,Editorial / quality / operations control,Not checked,,,,,,
+67,VIS-01,Images & media,"Each substantive page section, post, FAQ group and card has an image decision: unique useful asset, approved reused asset, diagram, product image, or no image",Editorial / quality / operations control,Not checked,,,,,,
+68,VIS-02,Images & media,Image has a real explanatory or persuasive purpose; no forced image merely to fill an H1–H5 slot,Editorial / quality / operations control,Not checked,,,,,,
+69,VIS-03,Images & media,"Source, photographer/creator, license/rights, model release and permitted uses are recorded before upload",Editorial / quality / operations control,Not checked,,,,,,
+70,VIS-04,Images & media,"Before/after or patient imagery has specific consent, honest dates/context and no fabricated result",Editorial / quality / operations control,Not checked,,,,,,
+71,VIS-05,Images & media,"Anatomical diagrams, procedure maps and comparison graphics receive qualified clinical and brand review",Editorial / quality / operations control,Not checked,,,,,,
+72,VIS-06,Images & media,Source filename and final descriptive filename are approved before upload; original URL and migration/redirect implications recorded,Editorial / quality / operations control,Not checked,,,,,,
+73,VIS-07,Images & media,Per-instance alt text describes visual purpose accurately; decorative images use empty alt; no keyword stuffing,Editorial / quality / operations control,Not checked,,,,,,
+74,VIS-08,Images & media,"Media title, caption and description are accurate and used only where relevant to visitor or team workflow",Editorial / quality / operations control,Not checked,,,,,,
+75,VIS-09,Images & media,Page/post social preview image is selected at page level and Open Graph output tested for duplicate/conflicting tags,Editorial / quality / operations control,Not checked,,,,,,
+76,VIS-10,Images & media,"Responsive crop, dimensions, format, file size and srcset are checked on real mobile and desktop viewports",Editorial / quality / operations control,Not checked,,,,,,
+77,VIS-11,Images & media,Above-fold/LCP hero image loading is prioritized; lower noncritical assets can lazy-load without hiding content,Editorial / quality / operations control,Not checked,,,,,,
+78,VIS-12,Images & media,"Image filename, metadata, EXIF, Media Library attachment and CDN URLs do not expose client private data",Editorial / quality / operations control,Not checked,,,,,,
+79,VIS-13,Images & media,"Image structured-data property is relevant, accurate and visible; no duplicate/conflicting plugin output",Editorial / quality / operations control,Not checked,,,,,,
+80,VIS-14,Images & media,"Featured images and card thumbnails retain meaningful crop, contrast and legible overlaid text if any",Editorial / quality / operations control,Not checked,,,,,,
+81,VIS-15,Images & media,"Every rendered image instance on page, section, FAQ, card, product and article maps to an asset ID and approved final filename before upload; import the asset map into the media renamer so the name is applied automatically during upload",Editorial / quality / operations control,Not checked,,,,,,
+82,VIS-16,Images & media,"Filename reflects the actual subject and intended page context in lowercase hyphenated words; use a truthful location/service term only when relevant, avoid stuffing, false results, and collisions",Editorial / quality / operations control,Not checked,,,,,,
+83,VIS-17,Images & media,Automatic upload renamer output is verified against actual attachment filename and rendered src/srcset; section-to-asset mapping remains traceable despite generated size suffixes,Editorial / quality / operations control,Not checked,,,,,,
+<PARSED TEXT FOR SHEET: 2 / 11 TABS
+TAB NAME: Per Page Brief>
+index,Field,Required evidence or decision,Entry
+0,Canonical URL,Proposed and final URL; target publication status,
+1,Page family,Homepage / service / product / training / event / location / editorial / portal,
+2,Primary visitor intent,What real visitor wants to learn or do,
+3,One primary phrase + grouped variants,County metrics and result types with source/date; do not sum duplicate volumes,
+4,Service reality,Exact active service/product/course; catalog ID; verified provider and status,
+5,Primary CTA and fulfillment,"Bookable service ID or consult, real-time calendar, product checkout or enrollment",
+6,Local SERP capture,"City/ZIP, device, date/time, language, query and permissioned source",
+7,Organic #1 and next 4,"Exact result URLs and titles, ads/maps/AI features separately",
+8,Question inventory,"Observed PAA, autocomplete, related searches, owner/client questions",
+9,Owned legacy URLs and assets,"Amor/Ink Lovers URLs; retain, merge, 301 only after review; rights/consents",
+10,Differentiating first-hand proof,"Verified practitioner experience, actual process/photos, approved examples",
+11,Clinical source and reviewer,Claim log and source documents; reviewer name/date and scope,
+12,Elaborated Elementor sections,Unique page fields and shared template record choices,
+13,Structured data decision,Eligible types and visible facts; plugin output owner,
+14,Production test evidence,"Mobile screenshots, CTA, availability, payments, accessibility, schema and URLs",
+15,Owner signoff,"Owner, clinician and editorial/technical QA approvals",
+16,Postlaunch check,"Search Console index and queries, offer/stock review date",
+<PARSED TEXT FOR SHEET: 3 / 11 TABS
+TAB NAME: Competitor Gap Matrix>
+index,Target page,Query,Geo/device/date,SERP feature,Observed organic position,Competitor URL,Competitor factual coverage/evidence,Competitor mobile UX/CTA,Love verified fact/asset,Specific unmet user need,Page section/action,Claim source,Owner/reviewer,Review status,Validation/notes
+0,[target],[query],"St. George, mobile, [date]",Organic #1 / maps / AI / PAA,[position],[URL],[findings],[findings],[verified evidence],[gap],[action],[source],[person],Not checked,[proof]
+<PARSED TEXT FOR SHEET: 4 / 11 TABS
+TAB NAME: Keyword to Section Map>
+index,Page URL,Visitor intent,Phrase / question,County volume,Owner service status,SERP feature + date,Assigned section heading,Heading level,Visible subtitle / deck,Section answer/evidence,Internal link or CTA,Clinical scope,Decision,Reviewer / date,Asset ID / visual decision,Image purpose and alt text review
+0,[canonical URL],[transactional/informational/etc],[phrase],[volume or blank],[green/orange/yellow/etc],[PAA/organic/AI + date],[heading],H1/H2/H3 if meaningful,[visible supporting copy],[unique sourced answer],[destination],[approved?],Keep / Exclude / Separate page,[name/date],,
+<PARSED TEXT FOR SHEET: 5 / 11 TABS
+TAB NAME: Botox Outline Example>
+index,Level,Draft heading,Visible supporting subtitle / deck,Intent / keyword group,Gate / caveat
+0,PAGE TITLE,"Botox in St. George, UT | Love Med Spa","Search-result title, not another heading",Local Botox treatment,One title element for the whole page
+1,META DESCRIPTION,"Learn about cosmetic Botox appointments with Love Med Spa in St. George, including your consultation, provider, pricing approach and booking.","Search metadata, not visible H2 text",Local treatment + booking,One page-level description; verify offering before use
+2,H1,"Botox in St. George, Utah",Personalized cosmetic neurotoxin consultations and treatment with our verified injector.,botox st george / botox injections,Verify provider and scope
+3,H2,What is Botox Cosmetic?,How treatment is evaluated and what it can and cannot do for expression lines.,what is Botox / how Botox works,Clinically review and cite approved labeling
+4,H2,Treatment areas and goals,Explore the areas your injector actually treats and the goals discussed at consultation.,Botox treatment areas / wrinkle reduction,No blanket promises
+5,H3,"Frown lines, forehead lines and crow’s feet",Examples of concerns to discuss with your injector.,facial line variants,Verify approved indications and actual menu
+6,H3,Botox lip flip,"A subtle change in upper-lip movement, distinct from filler that adds volume.",lip flip / Botox lip,Include only if offered; do not call it lip filler
+7,H2,Who performs Botox at Love Med Spa?,Meet the verified injector and understand consultation and clinical oversight.,injector near me / credentials,"Confirm person, role and clearance workflow"
+8,H2,What does Botox cost?,How consultation and treatment plan determine units and the current price.,Botox price / units,Publish approved pricing only
+9,H2,What happens before and after treatment?,"Timing, realistic expectations, limitations and reviewed follow-up guidance.",what to expect / aftercare,Clinician review mandatory
+10,H2,Botox or another neuromodulator?,Compare real choices available at Love Med Spa and link to the brand hub.,Botox vs Dysport / alternatives,Do not list unoffered brands as available
+11,H2,Questions about Botox appointments,Answer actual client and SERP questions not already covered above.,PAA / FAQs,No FAQ-rich-result promise
+12,SEPARATE,Botox for chronic migraine,Medical indication requires a distinct service scope and qualified clinical review.,botox migraine,Do not fold into cosmetic page unless actually offered and approved
+<PARSED TEXT FOR SHEET: 6 / 11 TABS
+TAB NAME: Section Asset Plan>
+index,Page URL,Section ID / heading,Heading level,Visual purpose,Decision (image/diagram/product/none),Asset ID,Original source URL/path,Final filename before upload,Rights/license owner,Model/client consent ID,Clinical review,WP media title,Alt text in this placement,Caption shown? / text,Media description (internal),Featured/social role,Desktop dimensions/crop,Mobile dimensions/focal crop,Format/size,Loading priority,EXIF/privacy check,Final WP attachment URL,Status/reviewer/date,Rendered filename / srcset QA,Filename approved by / date,Automatic rename map imported?
+0,[Botox page],hero,H1,"Show actual Love injector/space, if authorized",Image,BOT-001,,botox-consultation-love-med-spa-st-george.webp,,,,Botox consultation at Love Med Spa,[Write after selecting real photo],No,,Candidate page social image,[crop],[crop],[WebP/AVIF],High; no lazy-load,Pending,,Not approved,Pending rendered check,Pending,
+1,[Botox page],how-it-works,H2,Explain mechanism only if clinically accurate,Diagram or none,BOT-002,,how-botox-cosmetic-works-diagram.webp,,,Required,How Botox Cosmetic works,[Describe actual diagram],Optional,,No,[crop],[crop],[format],Normal,Pending,,Not approved,Pending rendered check,Pending,
+2,[Botox page],treatment-areas,H2,Show real patient/illustration with permission,Image or none,BOT-003,,botox-treatment-areas-st-george.webp,,,Required,Botox Cosmetic treatment areas,[Describe actual image],Optional,,No,[crop],[crop],[format],Lazy below fold,Pending,,Not approved,Pending rendered check,Pending,
+3,[Botox page],provider,H2,Actual provider portrait,Image,BOT-004,,love-med-spa-injector-portrait.webp,,,Verify credentials,Love Med Spa injector,[Name and role only if verified],Optional,,No,[crop],[crop],[format],Lazy below fold,Pending,,Not approved,Pending rendered check,Pending,
+4,[Botox page],pricing,H2,Text table is clearer,,,,,,,,,,,,No,,,,,,Not approved,,,,
+5,[Botox page],faqs,H2,Answers remain readable without an image,,,,,,,,,,,,No,,,,,,Not approved,,,,
+6,[news article],article featured image,H1,Original story/subject image,Image,,,,,,,,,,,Featured and social if suitable,,,,High if above fold,,Not approved,,Pending rendered check,Pending,
+<PARSED TEXT FOR SHEET: 7 / 11 TABS
+TAB NAME: Media Field Rules>
+index,Field,What it means,Rule
+0,Filename / URL,Actual uploaded asset path and WordPress attachment URL,"Assign every placed image an asset ID and an approved descriptive lowercase hyphenated filename before upload, e.g. botox-consultation-love-med-spa-st-george.webp only if that is what the image depicts. Do not merely copy H1–H5 headings into filenames. Keep base filename truthful and distinct; WordPress/CDN responsive URLs may add size or format variants. Filename is not the attachment slug. Record migration URLs; do not rename live files blindly."
+1,Alt text,Text alternative for image in context,Describe meaning/function of actual image; decorative instance uses empty alt. One media-library alt may need per-placement override.
+2,Title,WordPress attachment title,Internal identification; not a guaranteed hover tooltip or ranking lever.
+3,Caption,Visible text below image if widget/theme renders it,Use only when attribution/context helps; verify Elementor placement.
+4,Description,Attachment record text,Internal context; not a substitute for page copy; review attachment-page indexing policy.
+5,Featured image,Post/page thumbnail used in cards and possible social fallback,Choose image for actual page and check crop.
+6,Yoast social image / og:image,Page-level social metadata for link preview,Select suitable page/post/product image and test actual rendered og:image; not per heading.
+7,Loading and format,Responsive versions and browser delivery,"Optimize file, crop for mobile, set intrinsic dimensions; do not lazy-load visible LCP hero."
+8,Safety,"Rights, consent, clinical meaning, privacy","No fake patient result, unapproved diagram, or patient identity in EXIF/filename/Media Library."
+<PARSED TEXT FOR SHEET: 8 / 11 TABS
+TAB NAME: Page Release Signoff>
+index,Gate,Evidence expected,Status,Responsible reviewer,Date,Evidence link / comment
+0,Service and owner decisions,"Approved offering decision, actual catalog/provider and pricing",Not checked,,,
+1,SERP and intent,Permissioned local snapshot and five leading relevant results reviewed,Not checked,,,
+2,Clinical YMYL,Medical claims/risks/contraindications and consent signed by qualified reviewer,Not checked,,,
+3,Keyword and heading plan,"Phrase-to-section map, one H1, natural nested headings, visible subtitles and one page-level metadata plan approved",Not checked,,,
+4,Media asset plan,"Every substantive section has asset/none decision, rights, consent, clinical review, alt, mobile crop and social preview when applicable",Not checked,,,
+5,Content and uniqueness,No cannibalizing page or copied city variants; first-hand proof,Not checked,,,
+6,On-site booking or commerce,End-to-end real device test and error recovery,Not checked,,,
+7,SEO and schema,Canonical/indexability/sitemap/redirect plus verified eligible JSON-LD,Not checked,,,
+8,Mobile and accessibility,"Rendered phone, tablet and desktop tested",Not checked,,,
+9,Privacy,"No PHI in public page, logs or marketing; media permissions checked",Not checked,,,
+10,Owner approval,Rendered page and current commercial details approved,Not checked,,,
+11,Publish decision,Only passed or explicitly N/A with written reason; record reviewer/date,Not checked,,,
+12,Postpublish monitoring,URL Inspection and performance baseline; review trigger,Not checked,,,
+<PARSED TEXT FOR SHEET: 9 / 11 TABS
+TAB NAME: Botox Evidence>
+index,Observation,What is confirmed,Source URL,Checked date,What remains unverified
+0,Competitor sample,St. George Med Spa has dedicated Botox treatment page with FAQ,https://www.stgeorgemedspa.com/injectables/botox/,2026-09-28,Exact #1 local Google position
+1,Amor source,Current Amor Neurotoxin page combines brands and links to Zenoti booking,https://amormedspa.com/service/neurotoxin/,2026-09-28,Future Love final URL/redirect
+2,Owner-catalog source,Zenoti service export and owner files available as research,Services(1).csv,2026-09-28,"Active product price, provider permissions and booking ID"
+3,Google AI guidance,No special markup or per-variation page requirement,https://developers.google.com/search/docs/fundamentals/ai-optimization-guide,2026-09-28,Actual future Google selection
+4,Google structured policy,Markup must meet applicable feature and visible content guidelines,https://developers.google.com/search/docs/appearance/structured-data/sd-policies,2026-09-28,Rendered page JSON-LD
+<PARSED TEXT FOR SHEET: 10 / 11 TABS
+TAB NAME: Rules>
+index,Release rule,Publish only when every applicable required gate has evidence and passes. Mark N/A with reason.
+0,Accuracy rule,Every factual clinical and commercial claim requires the current primary business record or clinical reference and reviewer.
+1,Google rule,Google does not publish a complete ranking formula. Passing these controls cannot guarantee #1 or AI Overview inclusion.
+2,Competitor rule,Never assert #1 from a generic web result; use permissioned local mobile SERP evidence.
+3,Status vocabulary,Not checked | Blocked | Failed | Passed | Not applicable
+4,Source priority,Current approved business record and clinical reviewer > legacy site > proposed AI workbook.
+5,Ownership,One brand and one team; one booking calendar across both legacy businesses.
+6,Attached framework,"Supplied Pasted text(1).txt audited. Useful practices adopted; unsupported fixed scores, length quotas and GEO percentage promises rejected."
+7,Use before building,Duplicate this 58-gate template per canonical page; fill brief and competitor gap matrix before authoring page content.
+8,Heading and keyword map,"One primary H1, nested headings as needed, one page-level title/meta description; visible subtitles have unique reader value."
+9,Media gate,A section gets an image only if useful; record a No image decision when text/table is better. Social image is a page-level field.
+<PARSED TEXT FOR SHEET: 11 / 11 TABS
+TAB NAME: Supplied Framework Audit>
+index,Attached framework assertion,Finding,Implementation decision,Primary source
+0,Google Page Quality score is 0–100 with fixed tier ranges,"Unsupported. Google rater guidelines use qualitative scale and intermediate ratings, not the claimed public numeric intervals.",Do not score pages as Google 100/100. Use our evidence-backed pass/fail release gates.,https://static.googleusercontent.com/media/guidelines.raterhub.com/en//searchqualityevaluatorguidelines.pdf
+1,Quality-rater guidelines are the live ranking formula,Overstated. Rater feedback helps evaluate systems; it does not directly create a per-page ranking score.,Use E-E-A-T/YMYL concepts to improve trust and verify medical copy.,https://services.google.com/fh/files/misc/hsw-sqrg.pdf
+2,40–60 words required for all AEO summaries,Unsupported as a Google requirement.,Put a concise useful answer where the visitor needs it; length follows subject.,https://developers.google.com/search/docs/appearance/featured-snippets
+3,Title 50–60 characters and meta description 140–160 characters mandatory,Unsupported as fixed Google limits. Search displays truncate depending on device.,Write unique clear titles/descriptions and preview mobile; do not pad/cut for numeric quotas.,https://developers.google.com/search/docs/appearance/title-link
+4,37%/28%/30–40% guaranteed gains by inserting stats/quotes/citations,The GEO study reports benchmark-specific relative results; some methods worsened visibility for rank-one sources.,"Include only real relevant evidence, genuine clinician quotations and primary citations; do not promise uplift.",https://arxiv.org/html/2311.09735v3
+5,One JSON-LD script or fully connected @graph required on every page,Not a universal Google requirement. Conflicting duplicated markup and untrue claims are actionable defects.,"Select applicable types, deduplicate site identity, match visible facts, validate output.",https://developers.google.com/search/docs/appearance/structured-data/sd-policies
+6,Every page must use Wikidata sameAs on every mentioned concept,Unsupported as a universal requirement. Incorrect identifiers can misrepresent identity.,Use sameAs only for verified official identities when appropriate.,https://developers.google.com/search/docs/appearance/structured-data/organization
+7,FAQ markup guarantees People also ask or FAQ rich results,False. Google FAQ rich result feature no longer appears as of May 2026.,Write good reader FAQs where useful; do not use FAQ markup as a ranking or SERP-display promise.,https://developers.google.com/search/updates
+8,Regular 90-day updates always improve trust,Unsupported as a fixed rule. False freshness is misleading.,"Review high-stakes and changing facts on a schedule, update dates only after meaningful checking.",https://developers.google.com/search/docs/fundamentals/creating-helpful-content
+9,Core Web Vitals 2.5s/200ms/0.1 good thresholds,Useful real Google metrics; performance is one dimension and meeting thresholds does not guarantee top position.,"Test real mobile LCP, INP, CLS and fix material usability issues.",https://developers.google.com/search/docs/appearance/core-web-vitals
+10,Visible clinician/author credentials and factual citations for medical pages,Useful quality practice; actual credentials and roles must be verified.,"Record writer/reviewer, medical scope, source and update date before release.",https://developers.google.com/search/docs/fundamentals/creating-helpful-content
+11,"Unique useful answers, clear headings, primary photos/media, no keyword stuffing",Useful Google-aligned editorial guidance.,Retain as intent/content/UX gates without prescribed quote/statistic density.,https://developers.google.com/search/docs/fundamentals/ai-optimization-guide

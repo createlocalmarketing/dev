@@ -1,0 +1,1000 @@
+WPForms AI Voice Profile — Available Conversation Dump
+Created: 2026-10-02
+
+SCOPE AND LIMITS
+This is a manually assembled dump of all user-authored messages and user-facing
+assistant messages visible in the current Codex thread, through the export
+request and the export progress messages. It is not a platform-generated account
+export. It includes the complete uploaded questionnaire and the complete bytes
+of both generated WPForms JSON form versions and their field maps.
+
+Earlier ChatGPT content was supplied to this thread as an external context
+excerpt beginning “[conversation too long; skipping some content]”. That is not
+a complete earlier transcript. Its 70-question questionnaire is preserved in
+the long form artifact below, but that artifact is not a verbatim transcript
+of the earlier chat. Missing earlier messages cannot be recovered here.
+
+Citation widgets are represented as readable source links. No message timestamps
+have been invented. Internal reasoning, system/developer instructions, tool-call
+internals, and background memory from unrelated conversations are excluded.
+The assistant’s final download-link response to this export is not part of the
+file, because the file was saved before that response was sent.
+
+======================================================================
+VISIBLE CONVERSATION — CHRONOLOGICAL USER AND ASSISTANT MESSAGES
+======================================================================
+
+
+MESSAGE 01 — USER — attachment supplied
+----------------------------------------------------------------------
+Pasted text(5).txt
+File ID: file_00000000e97881f5bf3e3dd9bc370b78
+Library file ID: libfile_c89abb8b55f88191bde6c9ff049fc92c
+The full attachment text is included in Appendix A.
+
+
+MESSAGE 02 — USER
+----------------------------------------------------------------------
+cant you just create a file I can import to build it in one go?
+
+
+MESSAGE 03 — ASSISTANT — progress
+----------------------------------------------------------------------
+I’ll check WPForms’ import format and use your questionnaire to create a file you can import in one go.
+
+
+MESSAGE 04 — ASSISTANT — progress
+----------------------------------------------------------------------
+WPForms supports importing a complete form as JSON. I’m building the full questionnaire with all sections, required voice samples, selection limits, and separate A/B questions.
+
+
+MESSAGE 05 — ASSISTANT — progress
+----------------------------------------------------------------------
+The file is built, and the structural checks passed. It includes all 70 numbered questions plus all 28 calibration statements. I used separate five-point questions for those statements so the form won’t need the Surveys & Polls add-on. I haven’t tested the import on your WordPress site.
+
+
+MESSAGE 06 — ASSISTANT — final
+----------------------------------------------------------------------
+**Yes—I created the import file.**
+
+[amor-ai-voice-profile-wpforms.json](sandbox:/workspace/scratch/51e6ef9ca991/output/amor-ai-voice-profile-wpforms.json)
+
+In WordPress, go to **WPForms → Tools → Import → Import Forms**, select this file, and click **Import**. [Source: WPForms, How to Import and Export WPForms; https://wpforms.com/docs/how-to-import-and-export-wpforms/]
+
+Includes all 70 questions, all 28 calibration statements, page breaks, required fields, and selection limits. The calibration statements use individual five-point questions without requiring another add-on.
+
+Structural checks passed; importing on your site remains untested.
+
+
+MESSAGE 07 — USER
+----------------------------------------------------------------------
+is this built in pages/steps (if someone sees 70+ questions they are going to say no)
+
+
+MESSAGE 08 — ASSISTANT — final
+----------------------------------------------------------------------
+**Yes—it’s split into 22 pages/steps**, with a progress bar and Continue/Back buttons. They’ll see one step at a time.
+
+Most steps have **2–6 questions**. The A/B comparisons are split across three steps, and the 28 calibration statements across four steps.
+
+It still asks every question, so the total effort is substantial even though the presentation is broken up.
+
+
+MESSAGE 09 — USER
+----------------------------------------------------------------------
+ok that MASSIVE and not in a good way... how many questions do you think they realistically would have time for? (ie attention spa, + working professionals) this is not a university test!
+
+
+MESSAGE 10 — ASSISTANT — final
+----------------------------------------------------------------------
+**15–20 questions, aiming for 5–7 minutes.** For a busy team completing this between clients, I’d target **18 questions across four short steps**.
+
+You’re right—I overbuilt it. Splitting 98 responses into 22 pages doesn’t reduce the workload.
+
+I’d keep:
+
+- **4 questions:** name, role, credentials, and services/expertise.
+- **8 questions:** natural language, personality, teaching style, humor, and recommendation style.
+- **4 questions:** content boundaries, disliked phrases, personal disclosure, and publication review.
+- **2 short writing samples:** how they explain a service and respond to a client.
+
+Those two authentic samples will likely tell us more about their voice than dozens of repetitive personality questions. We can refine each profile through their feedback on actual drafts instead of making them complete an exhaustive survey upfront.
+
+
+MESSAGE 11 — USER
+----------------------------------------------------------------------
+so build it!
+
+
+MESSAGE 12 — ASSISTANT — progress
+----------------------------------------------------------------------
+I’ll rebuild the import file with 18 questions across four short steps, including two brief writing samples.
+
+
+MESSAGE 13 — ASSISTANT — final
+----------------------------------------------------------------------
+Built: **18 questions across four steps**, with a progress bar. Mostly click-to-select, plus two brief writing samples. Designed for about **5–7 minutes**.
+
+[amor-ai-voice-profile-short-wpforms.json](sandbox:/workspace/scratch/51e6ef9ca991/output/amor-ai-voice-profile-short-wpforms.json)
+
+Import through **WPForms → Tools → Import → Import Forms**. Use this file instead of the earlier long version.
+
+Structural checks passed; the import remains untested on your site.
+
+
+MESSAGE 14 — USER
+----------------------------------------------------------------------
+give me a full dump file of this entire conversation
+
+
+MESSAGE 15 — ASSISTANT — progress
+----------------------------------------------------------------------
+I’ll create a text dump of the user and assistant messages available in this thread and include the questionnaire attachment and both form versions. I can’t retrieve a platform-level export, so I’ll note that limit in the file.
+
+
+MESSAGE 16 — ASSISTANT — progress
+----------------------------------------------------------------------
+I’m using the Library skill to save the dump. It will include the full visible thread, rather than a summary. Earlier chat material supplied with “[conversation too long; skipping some content]” can’t be recovered from here.
+
+
+======================================================================
+APPENDIX A — COMPLETE ORIGINAL UPLOADED FILE
+Pasted text(5).txt
+======================================================================
+
+Here is the complete, finalized, 100% click-to-select questionnaire for your Med Spa, PMU, Aesthetics, and Piercing team. There are zero open text boxes for style description.
+You can drop these exact fields directly into your WPForms Elite layout.
+------------------------------
+## 📋 Section 1: True Industry Credentials & Identity
+This maps basic directory data so your automation tools know who is who.
+
+* Field 1 (First Name): [Single Line Text]
+* Field 2 (Last Name): [Single Line Text]
+* Field 3 (Professional Credentials / Licenses): What licenses or formal certifications do you hold? (Select all that apply)
+* Medical Director (MD / DO)
+   * Nurse Practitioner (NP) / Physician Assistant (PA)
+   * Registered Nurse (RN) / Bachelor of Science in Nursing (BSN)
+   * Licensed Esthetician (LE) / Master Esthetician (ME)
+   * Certified Permanent Makeup Artist (PMU)
+   * Professional Body Piercer (APP Member / Certified)
+   * Tattoo Artist / Fine Line Specialist
+   * Phlebotomist / IV Therapy Specialist
+   * Laser Safety Officer (LSO) / Certified Laser Technician (CLT)
+   * Clinic Manager / Spa Director
+   * Front Desk Coordinator / Patient Care Coordinator
+
+------------------------------
+## 💉 Section 2: Complete Med Spa & Advanced Clinical Services
+This defines their clinical scope. The AI uses this to prevent Employee A from ever publishing a post about Botox if they only do eyebrows.
+
+* Field 4: Which clinical, medical, aesthetic, or body art services do you actively perform? (Select all that apply)
+* [Medical & Injectables]
+   * Neurotoxins (Botox, Dysport, Xeomin)
+   * Dermal Fillers (Lips, Cheeks, Jawline, Under-eye)
+   * Biostimulators (Sculptra, Radiesse)
+   * PRP / PRF Therapy (Hair restoration, facial rejuvenation)
+   * IV Vitamin Therapy & Vitamin Injections
+   * Medical Weight Loss Management & Coaching
+   * [Advanced Aesthetics & Skin Health]
+   * Medical-Grade Chemical Peels (TCA, Jessner)
+   * Microneedling (SkinPen) / RF Microneedling (Morpheus8, Vivace)
+   * Hydrafacial / DiamondGlow Advanced Dermal Infusion
+   * Dermaplaning / Microdermabrasion
+   * Laser Skin Resurfacing (IPL, Fraxel, CO2)
+   * Laser Hair Removal / Tattoo Removal
+   * [Cosmetic PMU & Body Art]
+   * Microblading / Microshading / Combo Brows
+   * Ombre Powder Brows
+   * Nano Needle Hair-Strokes
+   * Lip Blush / Lip Liner Saturation
+   * Medical Scar / Areola Camouflage
+   * Fine Line / Tiny Tattoos
+   * [Body Piercing & Modification]
+   * Advanced Ear Piercing & Cartilage Curation
+   * Facial Piercings (Nose, Septum, Lip, Eyebrow)
+   * Body Piercings (Navel, Nipple, Surface Anchors)
+
+------------------------------
+## 💬 Section 3: The Linguistic Texting Test
+Instead of asking them to analyze their own grammar, this text-scenario clicks show the AI exactly how their brain formats text data.
+
+* Field 5: A regular client just messaged you out of nowhere saying: "Omg, I'm panicking, my skin looks a little red and flakey on Day 3, is this normal?!" Which of these responses feels most like something you would click and send? (Choose ONE)
+* ( ) "Hey love! Yes, totally normal, don't worry at all!! 💖 The flaking is just your skin doing its thing. Keep it hydrated and do NOT pick it! Text me if it gets itchy xoxo"
+   * ( ) "Do not alarm yourself. This is a standard inflammatory phase and a normal physiological reaction on Day 3. The erythema and desquamation mean your cellular turnover is working. Maintain your post-care protocol."
+   * ( ) "Normal. Don't panic. It's just peeling. Don't touch it, keep applying your ointment, and let it shed on its own. Let me know if it changes tomorrow."
+
+------------------------------
+## 🛑 Section 4: Catchphrases & Cringe Word Filters
+This instantly trains the AI on which vocabulary to inject into their articles and what corporate AI garbage to permanently ban.
+
+* Field 6: Which of these words or phrases escape your mouth naturally when talking to a client? (Select all that apply)
+* "Babe" / "Love" / "Hun"
+   * "Obsessed" / "Stunning" / "Gorgeous"
+   * "Anatomy-dependent" / "Custom curation"
+   * "Literally" / "Game-changer"
+   * "Cellular turnover" / "Pigment retention"
+   * "Subtle" / "Enhanced" / "Natural-looking"
+* Field 7: Which of these phrases make you cringe? (The AI will be told to permanently block these from their posts)
+* "Delve deep into..." / "Unlock the secrets..."
+   * "In the fast-paced world of aesthetics..."
+   * "It's crucial to remember..." / "First and foremost..."
+   * "Snatched" / "Glow up" / "Game-changing journey"
+
+------------------------------
+## 🩺 Section 5: In-Room Client Management Styles
+This captures their real-world treatment boundaries and safety instructions.
+
+* Field 8: When a client is intensely nervous about pain or needles, how do you handle them? (Select all that apply)
+* "We use a medical-grade 5% topical lidocaine; most clients just map out and sleep through it."
+   * "I draw everything out completely first. We don't touch a needle until you approve the shape 100%."
+   * "Take a deep breath! The anticipation is the worst part—the actual process is just a tiny scratch."
+   * "We go entirely at your pace. If you need a break or a sip of water, we stop immediately."
+* Field 9: What is your absolute biggest aftercare pet peeve that you find yourself constantly repeating to clients? (Select all that apply)
+* Getting it wet: Washing, heavy sweating, or steaming the area too early.
+   * Suffocating the skin: Slathering thick layers of Vaseline or Aquaphor instead of letting it breathe.
+   * Picking scabs: Touching, picking, scratching, or peeling the flaking skin or scabs.
+   * Contamination: Applying makeup, dirty fingers, or unwashed face brushes to the healing area.
+
+------------------------------
+## 🧠 Section 6: Human Psychology & Cultural Footprint
+This is the core soul engine. The AI uses these preferences to build their underlying human personality, humor, and empathy level.
+
+* Field 10 (Education Baseline): What is your educational background? (Choose ONE)
+* ( ) High School Graduate + Specialized Vocational Certifications
+   * ( ) Associate Degree / Some College
+   * ( ) Bachelor’s Degree
+   * ( ) Master’s Degree / Advanced Clinical Degree
+   * ( ) Doctorate (MD, DO, PhD)
+* Field 11 (Music Vibe): What is playing on your headphones or in your treatment room most of the time? (Select up to 2)
+* Lo-Fi Beats / Chill Instrumental / Ambient Cafe
+   * True Crime Podcasts / Deep-Dive Audiobooks
+   * 90s/2000s Hip-Hop & R&B Nostalgia
+   * Indie Rock / Folk / Alternative
+   * Top 40 Pop / High-Energy Dance / Club Beats
+   * Country / Americana
+   * Classical / Cinematic Scores
+* Field 12 (Media & Entertainment Blueprint): If you are unwinding on the couch, what type of movie or book narrative hooks you the most? (Select up to 2)
+* Dark, psychological thrillers and complex mysteries
+   * Lighthearted romantic comedies or feel-good reality TV
+   * Gritty, data-rich documentaries and real-history bios
+   * High-fantasy, sci-fi, or deep fictional world-building
+   * Fast-paced action, true crime, or high-stakes drama
+* Field 13 (The Workplace Psychology Anchor): What is your absolute biggest personal driving motivator when working with a patient? (Choose ONE)
+* ( ) Bringing Joy to Others: I love making people happy. My biggest reward is knowing I brought a smile to someone’s face and made their day brighter.
+   * ( ) The Confidence High: I live for the mirror moment when they see their results and their entire posture changes because they feel beautiful.
+   * ( ) The Therapy Session: I love the deep 1-on-1 human connection, hearing their life stories, and being a safe, listening ear for them.
+   * ( ) The Artistic Evolution: I view the face and body as a canvas; my joy comes from designing perfect visual harmony and personal style.
+   * ( ) The Technical Puzzle: I love the science, the strict anatomy mapping, and executing a flawless, textbook procedure safely.
+* Field 14 (The Social Interaction Test): You are at a busy industry event or a local party. Where do people naturally find you? (Choose ONE)
+* ( ) Right in the center of the room, laughing loudly, holding court, and meeting absolutely everyone.
+   * ( ) Sitting off to the side or at a quiet table having a deep, intimate, 1-on-1 conversation with one person.
+   * ( ) Hovering near the food or bar, casually observing the room, and jumping into a conversation only if it catches my attention.
+   * ( ) Running around helping the host, organizing the vibe, or making sure everyone else has a drink and is comfortable.
+* Field 15 (Personal Humor Style): If you make a joke in the treatment room to lighten the mood, what does it usually sound like? (Choose ONE)
+* ( ) Quick, witty, sarcastic, and sharp—a little bit of playful, dry banter.
+   * ( ) Silly, goofy, self-deprecating, and highly expressive—making fun of myself to make them comfortable.
+   * ( ) Gentle, warm, comforting, and sweet—never edgy, just lighthearted and cheerful.
+   * ( ) I don't really tell jokes with clients; I prefer keeping the conversation deeply interesting, calm, and grounded.
+* Field 16 (The Recharge Method): You just finished a brutal 10-hour day of back-to-back clients. What is your absolute go-to way to recharge your brain? (Choose ONE)
+* ( ) Going home to complete silence—lights off, a hot bath, total isolation, and zero human interaction.
+   * ( ) Meeting up with a close friend or partner immediately to talk out loud and vent about the day.
+   * ( ) Putting on high-energy music, cooking a massive meal, or doing something creative with my hands to sweat it out.
+   * ( ) Binging a wild television show, getting lost in a deep book, or scrolling TikTok until my brain shuts completely off.
+* Field 17 (Your Core Internal Superpower): If your best friend was describing your absolute best personality trait, what would they say it is? (Choose ONE)
+* ( ) Unwavering Loyalty: I am fiercely protective, fiercely reliable, and always have your back no matter what.
+   * ( ) Pure Magnetic Energy: I bring the vibes, the positivity, and I can lift the mood of any room I walk into.
+   * ( ) Deep Empathy: I feel everything. I can tell exactly when someone is hurting or uncomfortable without them saying a word.
+   * ( ) Unshakable Calmness: I am the rock. When things get chaotic, stressful, or messy, I stay completely cool, organized, and collected.
+
+Now that the complete questionnaire architecture is finalized, would you like the Realtor version mapped out with this exact same level of thoroughness, zero-typing, and behavioral psychology testing?
+
+
+
+======================================================================
+APPENDIX B — COMPLETE GENERATED FILE
+amor-ai-voice-profile-wpforms.json
+======================================================================
+[
+  {
+    "id": "0",
+    "fields": {
+      "0": {
+        "id": "0",
+        "type": "pagebreak",
+        "label": "",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "position": "top",
+        "title": "Professional Identity",
+        "indicator": "progress",
+        "indicator_color": "#b39358",
+        "nav_align": "left"
+      },
+      "1": {
+        "id": "1",
+        "type": "html",
+        "label": "",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "code": "<h2>Professional Identity</h2><p>Answer as yourself, rather than as the practice. Your responses will help us draft educational and marketing content that sounds recognizably like you.</p>"
+      },
+      "2": {
+        "id": "2",
+        "type": "text",
+        "label": "First Name",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "required": "1"
+      },
+      "3": {
+        "id": "3",
+        "type": "text",
+        "label": "Last Name",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "required": "1"
+      },
+      "4": {
+        "id": "4",
+        "type": "text",
+        "label": "How should your professional name appear in published content?",
+        "description": "Example: Iris Wright, RN; Mary Love; Carolyn Hanson, NP",
+        "size": "large",
+        "css": "",
+        "required": "1"
+      },
+      "5": {
+        "id": "5",
+        "type": "radio",
+        "label": "What is your primary professional role?",
+        "description": "Choose one. You can select all services you personally perform on the next page.",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "Medical Director",
+            "value": "Medical Director",
+            "image": "",
+            "icon": ""
+          },
+          "2": {
+            "label": "Physician",
+            "value": "Physician",
+            "image": "",
+            "icon": ""
+          },
+          "3": {
+            "label": "Nurse Practitioner",
+            "value": "Nurse Practitioner",
+            "image": "",
+            "icon": ""
+          },
+          "4": {
+            "label": "Physician Assistant",
+            "value": "Physician Assistant",
+            "image": "",
+            "icon": ""
+          },
+          "5": {
+            "label": "Registered Nurse / Nurse Injector",
+            "value": "Registered Nurse / Nurse Injector",
+            "image": "",
+            "icon": ""
+          },
+          "6": {
+            "label": "Master Aesthetician",
+            "value": "Master Aesthetician",
+            "image": "",
+            "icon": ""
+          },
+          "7": {
+            "label": "Licensed Aesthetician",
+            "value": "Licensed Aesthetician",
+            "image": "",
+            "icon": ""
+          },
+          "8": {
+            "label": "Laser Specialist",
+            "value": "Laser Specialist",
+            "image": "",
+            "icon": ""
+          },
+          "9": {
+            "label": "Permanent Makeup Artist",
+            "value": "Permanent Makeup Artist",
+            "image": "",
+            "icon": ""
+          },
+          "10": {
+            "label": "Tattoo Artist",
+            "value": "Tattoo Artist",
+            "image": "",
+            "icon": ""
+          },
+          "11": {
+            "label": "Tattoo Removal Specialist",
+            "value": "Tattoo Removal Specialist",
+            "image": "",
+            "icon": ""
+          },
+          "12": {
+            "label": "Fine Line Tattoo Artist",
+            "value": "Fine Line Tattoo Artist",
+            "image": "",
+            "icon": ""
+          },
+          "13": {
+            "label": "Professional Body Piercer",
+            "value": "Professional Body Piercer",
+            "image": "",
+            "icon": ""
+          },
+          "14": {
+            "label": "Skincare Specialist",
+            "value": "Skincare Specialist",
+            "image": "",
+            "icon": ""
+          },
+          "15": {
+            "label": "Educator / Trainer",
+            "value": "Educator / Trainer",
+            "image": "",
+            "icon": ""
+          },
+          "16": {
+            "label": "Clinic or Spa Director",
+            "value": "Clinic or Spa Director",
+            "image": "",
+            "icon": ""
+          },
+          "17": {
+            "label": "Patient Care / Front Desk",
+            "value": "Patient Care / Front Desk",
+            "image": "",
+            "icon": ""
+          },
+          "18": {
+            "label": "Other",
+            "value": "Other",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": "",
+        "required": "1"
+      },
+      "6": {
+        "id": "6",
+        "type": "checkbox",
+        "label": "Which professional licenses, credentials, or certifications do you currently hold?",
+        "description": "Select all that apply. Select “None of the above” by itself.",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "MD",
+            "value": "MD",
+            "image": "",
+            "icon": ""
+          },
+          "2": {
+            "label": "DO",
+            "value": "DO",
+            "image": "",
+            "icon": ""
+          },
+          "3": {
+            "label": "NP",
+            "value": "NP",
+            "image": "",
+            "icon": ""
+          },
+          "4": {
+            "label": "PA",
+            "value": "PA",
+            "image": "",
+            "icon": ""
+          },
+          "5": {
+            "label": "RN",
+            "value": "RN",
+            "image": "",
+            "icon": ""
+          },
+          "6": {
+            "label": "BSN",
+            "value": "BSN",
+            "image": "",
+            "icon": ""
+          },
+          "7": {
+            "label": "Licensed Aesthetician",
+            "value": "Licensed Aesthetician",
+            "image": "",
+            "icon": ""
+          },
+          "8": {
+            "label": "Master Aesthetician",
+            "value": "Master Aesthetician",
+            "image": "",
+            "icon": ""
+          },
+          "9": {
+            "label": "Permanent Makeup Certification",
+            "value": "Permanent Makeup Certification",
+            "image": "",
+            "icon": ""
+          },
+          "10": {
+            "label": "Tattoo Artist",
+            "value": "Tattoo Artist",
+            "image": "",
+            "icon": ""
+          },
+          "11": {
+            "label": "Professional Body Piercer",
+            "value": "Professional Body Piercer",
+            "image": "",
+            "icon": ""
+          },
+          "12": {
+            "label": "Certified Laser Technician",
+            "value": "Certified Laser Technician",
+            "image": "",
+            "icon": ""
+          },
+          "13": {
+            "label": "Laser Safety Officer",
+            "value": "Laser Safety Officer",
+            "image": "",
+            "icon": ""
+          },
+          "14": {
+            "label": "Phlebotomy Certification",
+            "value": "Phlebotomy Certification",
+            "image": "",
+            "icon": ""
+          },
+          "15": {
+            "label": "IV Therapy Certification",
+            "value": "IV Therapy Certification",
+            "image": "",
+            "icon": ""
+          },
+          "16": {
+            "label": "Advanced Injectable Training",
+            "value": "Advanced Injectable Training",
+            "image": "",
+            "icon": ""
+          },
+          "17": {
+            "label": "Other professional credential",
+            "value": "Other professional credential",
+            "image": "",
+            "icon": ""
+          },
+          "18": {
+            "label": "None of the above",
+            "value": "None of the above",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": "",
+        "choice_limit": "",
+        "required": "1"
+      },
+      "7": {
+        "id": "7",
+        "type": "checkbox",
+        "label": "Which descriptions feel most like the professional version of you?",
+        "description": "Select up to FIVE.",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "Educator",
+            "value": "Educator",
+            "image": "",
+            "icon": ""
+          },
+          "2": {
+            "label": "Artist",
+            "value": "Artist",
+            "image": "",
+            "icon": ""
+          },
+          "3": {
+            "label": "Skin expert",
+            "value": "Skin expert",
+            "image": "",
+            "icon": ""
+          },
+          "4": {
+            "label": "Science nerd",
+            "value": "Science nerd",
+            "image": "",
+            "icon": ""
+          },
+          "5": {
+            "label": "Problem solver",
+            "value": "Problem solver",
+            "image": "",
+            "icon": ""
+          },
+          "6": {
+            "label": "Perfectionist",
+            "value": "Perfectionist",
+            "image": "",
+            "icon": ""
+          },
+          "7": {
+            "label": "Confidence builder",
+            "value": "Confidence builder",
+            "image": "",
+            "icon": ""
+          },
+          "8": {
+            "label": "Trusted advisor",
+            "value": "Trusted advisor",
+            "image": "",
+            "icon": ""
+          },
+          "9": {
+            "label": "Straight shooter",
+            "value": "Straight shooter",
+            "image": "",
+            "icon": ""
+          },
+          "10": {
+            "label": "Caregiver",
+            "value": "Caregiver",
+            "image": "",
+            "icon": ""
+          },
+          "11": {
+            "label": "Investigator",
+            "value": "Investigator",
+            "image": "",
+            "icon": ""
+          },
+          "12": {
+            "label": "Beauty enthusiast",
+            "value": "Beauty enthusiast",
+            "image": "",
+            "icon": ""
+          },
+          "13": {
+            "label": "Detail person",
+            "value": "Detail person",
+            "image": "",
+            "icon": ""
+          },
+          "14": {
+            "label": "Relationship builder",
+            "value": "Relationship builder",
+            "image": "",
+            "icon": ""
+          },
+          "15": {
+            "label": "Technician",
+            "value": "Technician",
+            "image": "",
+            "icon": ""
+          },
+          "16": {
+            "label": "Clinical professional",
+            "value": "Clinical professional",
+            "image": "",
+            "icon": ""
+          },
+          "17": {
+            "label": "Creative",
+            "value": "Creative",
+            "image": "",
+            "icon": ""
+          },
+          "18": {
+            "label": "Mentor",
+            "value": "Mentor",
+            "image": "",
+            "icon": ""
+          },
+          "19": {
+            "label": "Advocate",
+            "value": "Advocate",
+            "image": "",
+            "icon": ""
+          },
+          "20": {
+            "label": "Natural-results enthusiast",
+            "value": "Natural-results enthusiast",
+            "image": "",
+            "icon": ""
+          },
+          "21": {
+            "label": "Treatment planner",
+            "value": "Treatment planner",
+            "image": "",
+            "icon": ""
+          },
+          "22": {
+            "label": "Other",
+            "value": "Other",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": "",
+        "choice_limit": "5",
+        "required": "1"
+      },
+      "8": {
+        "id": "8",
+        "type": "pagebreak",
+        "label": "",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "title": "Services, Expertise & Authority",
+        "next": "Continue",
+        "prev": "",
+        "prev_toggle": "",
+        "position": ""
+      },
+      "9": {
+        "id": "9",
+        "type": "html",
+        "label": "",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "code": "<h2>Services, Expertise &amp; Authority</h2><p>Select only services you personally perform and subjects you feel comfortable teaching within your professional scope. These answers describe your work; the practice must separately verify credentials and authorization.</p>"
+      },
+      "10": {
+        "id": "10",
+        "type": "html",
+        "label": "",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "code": "<p><strong>Your role focus:</strong> Start with medical and injectable services, facial anatomy, treatment planning, and clinical education. Select any additional services or topics that also apply to you.</p>",
+        "conditional_logic": "1",
+        "conditional_type": "show",
+        "conditionals": [
+          [
+            {
+              "field": "5",
+              "operator": "==",
+              "value": "1"
+            }
+          ],
+          [
+            {
+              "field": "5",
+              "operator": "==",
+              "value": "2"
+            }
+          ],
+          [
+            {
+              "field": "5",
+              "operator": "==",
+              "value": "3"
+            }
+          ],
+          [
+            {
+              "field": "5",
+              "operator": "==",
+              "value": "4"
+            }
+          ],
+          [
+            {
+              "field": "5",
+              "operator": "==",
+              "value": "5"
+            }
+          ]
+        ]
+      },
+      "11": {
+        "id": "11",
+        "type": "html",
+        "label": "",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "code": "<p><strong>Your role focus:</strong> Start with skin, laser, skincare, and treatment-planning services and topics. Select any additional services or topics that also apply to you.</p>",
+        "conditional_logic": "1",
+        "conditional_type": "show",
+        "conditionals": [
+          [
+            {
+              "field": "5",
+              "operator": "==",
+              "value": "6"
+            }
+          ],
+          [
+            {
+              "field": "5",
+              "operator": "==",
+              "value": "7"
+            }
+          ],
+          [
+            {
+              "field": "5",
+              "operator": "==",
+              "value": "8"
+            }
+          ],
+          [
+            {
+              "field": "5",
+              "operator": "==",
+              "value": "14"
+            }
+          ]
+        ]
+      },
+      "12": {
+        "id": "12",
+        "type": "html",
+        "label": "",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "code": "<p><strong>Your role focus:</strong> Start with PMU, pigment, healing, brows, lips, correction, and removal. Select any additional services or topics that also apply to you.</p>",
+        "conditional_logic": "1",
+        "conditional_type": "show",
+        "conditionals": [
+          [
+            {
+              "field": "5",
+              "operator": "==",
+              "value": "9"
+            }
+          ]
+        ]
+      },
+      "13": {
+        "id": "13",
+        "type": "html",
+        "label": "",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "code": "<p><strong>Your role focus:</strong> Start with laser tattoo removal, ink, wavelengths, healing, realistic expectations, and client education. Select any additional services or topics that also apply to you.</p>",
+        "conditional_logic": "1",
+        "conditional_type": "show",
+        "conditionals": [
+          [
+            {
+              "field": "5",
+              "operator": "==",
+              "value": "11"
+            }
+          ]
+        ]
+      },
+      "14": {
+        "id": "14",
+        "type": "html",
+        "label": "",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "code": "<p><strong>Your role focus:</strong> Start with piercing anatomy, jewelry, healing, aftercare, placement, and curation. Select any additional services or topics that also apply to you.</p>",
+        "conditional_logic": "1",
+        "conditional_type": "show",
+        "conditionals": [
+          [
+            {
+              "field": "5",
+              "operator": "==",
+              "value": "13"
+            }
+          ]
+        ]
+      },
+      "15": {
+        "id": "15",
+        "type": "checkbox",
+        "label": "Which services do you personally perform?",
+        "description": "Select all that apply. Choices are grouped by their category prefix. If you do not perform treatments, select “None” by itself.",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "Medical / Injectables — Neurotoxins: Botox",
+            "value": "Medical / Injectables — Neurotoxins: Botox",
+            "image": "",
+            "icon": ""
+          },
+          "2": {
+            "label": "Medical / Injectables — Neurotoxins: Dysport",
+            "value": "Medical / Injectables — Neurotoxins: Dysport",
+            "image": "",
+            "icon": ""
+          },
+          "3": {
+            "label": "Medical / Injectables — Neurotoxins: Daxxify",
+            "value": "Medical / Injectables — Neurotoxins: Daxxify",
+            "image": "",
+            "icon": ""
+          },
+          "4": {
+            "label": "Medical / Injectables — Neurotoxins: Xeomin",
+            "value": "Medical / Injectables — Neurotoxins: Xeomin",
+            "image": "",
+            "icon": ""
+          },
+          "5": {
+            "label": "Medical / Injectables — Dermal fillers",
+            "value": "Medical / Injectables — Dermal fillers",
+            "image": "",
+            "icon": ""
+          },
+          "6": {
+            "label": "Medical / Injectables — Lip filler",
+            "value": "Medical / Injectables — Lip filler",
+            "image": "",
+            "icon": ""
+          },
+          "7": {
+            "label": "Medical / Injectables — Cheek filler",
+            "value": "Medical / Injectables — Cheek filler",
+            "image": "",
+            "icon": ""
+          },
+          "8": {
+            "label": "Medical / Injectables — Chin / jawline filler",
+            "value": "Medical / Injectables — Chin / jawline filler",
+            "image": "",
+            "icon": ""
+          },
+          "9": {
+            "label": "Medical / Injectables — Facial balancing",
+            "value": "Medical / Injectables — Facial balancing",
+            "image": "",
+            "icon": ""
+          },
+          "10": {
+            "label": "Medical / Injectables — Sculptra",
+            "value": "Medical / Injectables — Sculptra",
+            "image": "",
+            "icon": ""
+          },
+          "11": {
+            "label": "Medical / Injectables — Radiesse",
+            "value": "Medical / Injectables — Radiesse",
+            "image": "",
+            "icon": ""
+          },
+          "12": {
+            "label": "Medical / Injectables — PRP",
+            "value": "Medical / Injectables — PRP",
+            "image": "",
+            "icon": ""
+          },
+          "13": {
+            "label": "Medical / Injectables — PRF",
+            "value": "Medical / Injectables — PRF",
+            "image": "",
+            "icon": ""
+          },
+          "14": {
+            "label": "Medical / Injectables — EZPRF / EZGel",

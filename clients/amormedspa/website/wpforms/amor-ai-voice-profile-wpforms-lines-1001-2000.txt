@@ -1,0 +1,1000 @@
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": "",
+        "choice_limit": "",
+        "required": "1"
+      },
+      "16": {
+        "id": "16",
+        "type": "checkbox",
+        "label": "Which subjects would you feel comfortable personally teaching a client about?",
+        "description": "Select all that apply within your scope. Select “None” by itself.",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "Treatment planning",
+            "value": "Treatment planning",
+            "image": "",
+            "icon": ""
+          },
+          "2": {
+            "label": "Combination therapies",
+            "value": "Combination therapies",
+            "image": "",
+            "icon": ""
+          },
+          "3": {
+            "label": "Healing and aftercare",
+            "value": "Healing and aftercare",
+            "image": "",
+            "icon": ""
+          },
+          "4": {
+            "label": "Skin preparation",
+            "value": "Skin preparation",
+            "image": "",
+            "icon": ""
+          },
+          "5": {
+            "label": "Medical-grade skincare",
+            "value": "Medical-grade skincare",
+            "image": "",
+            "icon": ""
+          },
+          "6": {
+            "label": "Product ingredients",
+            "value": "Product ingredients",
+            "image": "",
+            "icon": ""
+          },
+          "7": {
+            "label": "Aging skin",
+            "value": "Aging skin",
+            "image": "",
+            "icon": ""
+          },
+          "8": {
+            "label": "Acne",
+            "value": "Acne",
+            "image": "",
+            "icon": ""
+          },
+          "9": {
+            "label": "Pigmentation",
+            "value": "Pigmentation",
+            "image": "",
+            "icon": ""
+          },
+          "10": {
+            "label": "Melasma",
+            "value": "Melasma",
+            "image": "",
+            "icon": ""
+          },
+          "11": {
+            "label": "Redness / rosacea",
+            "value": "Redness / rosacea",
+            "image": "",
+            "icon": ""
+          },
+          "12": {
+            "label": "Collagen",
+            "value": "Collagen",
+            "image": "",
+            "icon": ""
+          },
+          "13": {
+            "label": "Skin barrier",
+            "value": "Skin barrier",
+            "image": "",
+            "icon": ""
+          },
+          "14": {
+            "label": "Facial anatomy",
+            "value": "Facial anatomy",
+            "image": "",
+            "icon": ""
+          },
+          "15": {
+            "label": "Natural-looking aesthetics",
+            "value": "Natural-looking aesthetics",
+            "image": "",
+            "icon": ""
+          },
+          "16": {
+            "label": "Regenerative aesthetics",
+            "value": "Regenerative aesthetics",
+            "image": "",
+            "icon": ""
+          },
+          "17": {
+            "label": "Laser technology",
+            "value": "Laser technology",
+            "image": "",
+            "icon": ""
+          },
+          "18": {
+            "label": "Neurotoxins",
+            "value": "Neurotoxins",
+            "image": "",
+            "icon": ""
+          },
+          "19": {
+            "label": "Dermal fillers",
+            "value": "Dermal fillers",
+            "image": "",
+            "icon": ""
+          },
+          "20": {
+            "label": "Biostimulators",
+            "value": "Biostimulators",
+            "image": "",
+            "icon": ""
+          },
+          "21": {
+            "label": "PRP / PRF",
+            "value": "PRP / PRF",
+            "image": "",
+            "icon": ""
+          },
+          "22": {
+            "label": "IV therapy",
+            "value": "IV therapy",
+            "image": "",
+            "icon": ""
+          },
+          "23": {
+            "label": "Vitamin injections",
+            "value": "Vitamin injections",
+            "image": "",
+            "icon": ""
+          },
+          "24": {
+            "label": "Hormone replacement / optimization",
+            "value": "Hormone replacement / optimization",
+            "image": "",
+            "icon": ""
+          },
+          "25": {
+            "label": "Prescription skincare management",
+            "value": "Prescription skincare management",
+            "image": "",
+            "icon": ""
+          },
+          "26": {
+            "label": "Microneedling",
+            "value": "Microneedling",
+            "image": "",
+            "icon": ""
+          },
+          "27": {
+            "label": "BBL",
+            "value": "BBL",
+            "image": "",
+            "icon": ""
+          },
+          "28": {
+            "label": "Moxi",
+            "value": "Moxi",
+            "image": "",
+            "icon": ""
+          },
+          "29": {
+            "label": "Laser hair removal",
+            "value": "Laser hair removal",
+            "image": "",
+            "icon": ""
+          },
+          "30": {
+            "label": "Hydrafacial",
+            "value": "Hydrafacial",
+            "image": "",
+            "icon": ""
+          },
+          "31": {
+            "label": "Dermaplaning",
+            "value": "Dermaplaning",
+            "image": "",
+            "icon": ""
+          },
+          "32": {
+            "label": "Customized facials",
+            "value": "Customized facials",
+            "image": "",
+            "icon": ""
+          },
+          "33": {
+            "label": "Chemical peels",
+            "value": "Chemical peels",
+            "image": "",
+            "icon": ""
+          },
+          "34": {
+            "label": "Intimate skin lightening",
+            "value": "Intimate skin lightening",
+            "image": "",
+            "icon": ""
+          },
+          "35": {
+            "label": "Cosmetic tattooing",
+            "value": "Cosmetic tattooing",
+            "image": "",
+            "icon": ""
+          },
+          "36": {
+            "label": "Cosmetic tattoo healing",
+            "value": "Cosmetic tattoo healing",
+            "image": "",
+            "icon": ""
+          },
+          "37": {
+            "label": "PMU correction",
+            "value": "PMU correction",
+            "image": "",
+            "icon": ""
+          },
+          "38": {
+            "label": "PMU removal",
+            "value": "PMU removal",
+            "image": "",
+            "icon": ""
+          },
+          "39": {
+            "label": "Scar camouflage",
+            "value": "Scar camouflage",
+            "image": "",
+            "icon": ""
+          },
+          "40": {
+            "label": "Areola restoration",
+            "value": "Areola restoration",
+            "image": "",
+            "icon": ""
+          },
+          "41": {
+            "label": "Fine line tattoos",
+            "value": "Fine line tattoos",
+            "image": "",
+            "icon": ""
+          },
+          "42": {
+            "label": "Tiny tattoos",
+            "value": "Tiny tattoos",
+            "image": "",
+            "icon": ""
+          },
+          "43": {
+            "label": "Tattoo removal",
+            "value": "Tattoo removal",
+            "image": "",
+            "icon": ""
+          },
+          "44": {
+            "label": "Ink and pigment",
+            "value": "Ink and pigment",
+            "image": "",
+            "icon": ""
+          },
+          "45": {
+            "label": "Laser wavelengths",
+            "value": "Laser wavelengths",
+            "image": "",
+            "icon": ""
+          },
+          "46": {
+            "label": "Body piercing",
+            "value": "Body piercing",
+            "image": "",
+            "icon": ""
+          },
+          "47": {
+            "label": "Piercing anatomy",
+            "value": "Piercing anatomy",
+            "image": "",
+            "icon": ""
+          },
+          "48": {
+            "label": "Jewelry selection",
+            "value": "Jewelry selection",
+            "image": "",
+            "icon": ""
+          },
+          "49": {
+            "label": "Piercing placement",
+            "value": "Piercing placement",
+            "image": "",
+            "icon": ""
+          },
+          "50": {
+            "label": "Ear curation",
+            "value": "Ear curation",
+            "image": "",
+            "icon": ""
+          },
+          "51": {
+            "label": "Other",
+            "value": "Other",
+            "image": "",
+            "icon": ""
+          },
+          "52": {
+            "label": "None — I do not teach clients about treatment topics",
+            "value": "None — I do not teach clients about treatment topics",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": "",
+        "choice_limit": "",
+        "required": "1"
+      },
+      "17": {
+        "id": "17",
+        "type": "checkbox",
+        "label": "Which THREE subjects could you happily talk about all day?",
+        "description": "Choose up to THREE.",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "Treatment planning",
+            "value": "Treatment planning",
+            "image": "",
+            "icon": ""
+          },
+          "2": {
+            "label": "Combination therapies",
+            "value": "Combination therapies",
+            "image": "",
+            "icon": ""
+          },
+          "3": {
+            "label": "Healing and aftercare",
+            "value": "Healing and aftercare",
+            "image": "",
+            "icon": ""
+          },
+          "4": {
+            "label": "Skin preparation",
+            "value": "Skin preparation",
+            "image": "",
+            "icon": ""
+          },
+          "5": {
+            "label": "Medical-grade skincare",
+            "value": "Medical-grade skincare",
+            "image": "",
+            "icon": ""
+          },
+          "6": {
+            "label": "Product ingredients",
+            "value": "Product ingredients",
+            "image": "",
+            "icon": ""
+          },
+          "7": {
+            "label": "Aging skin",
+            "value": "Aging skin",
+            "image": "",
+            "icon": ""
+          },
+          "8": {
+            "label": "Acne",
+            "value": "Acne",
+            "image": "",
+            "icon": ""
+          },
+          "9": {
+            "label": "Pigmentation",
+            "value": "Pigmentation",
+            "image": "",
+            "icon": ""
+          },
+          "10": {
+            "label": "Melasma",
+            "value": "Melasma",
+            "image": "",
+            "icon": ""
+          },
+          "11": {
+            "label": "Redness / rosacea",
+            "value": "Redness / rosacea",
+            "image": "",
+            "icon": ""
+          },
+          "12": {
+            "label": "Collagen",
+            "value": "Collagen",
+            "image": "",
+            "icon": ""
+          },
+          "13": {
+            "label": "Skin barrier",
+            "value": "Skin barrier",
+            "image": "",
+            "icon": ""
+          },
+          "14": {
+            "label": "Facial anatomy",
+            "value": "Facial anatomy",
+            "image": "",
+            "icon": ""
+          },
+          "15": {
+            "label": "Natural-looking aesthetics",
+            "value": "Natural-looking aesthetics",
+            "image": "",
+            "icon": ""
+          },
+          "16": {
+            "label": "Regenerative aesthetics",
+            "value": "Regenerative aesthetics",
+            "image": "",
+            "icon": ""
+          },
+          "17": {
+            "label": "Laser technology",
+            "value": "Laser technology",
+            "image": "",
+            "icon": ""
+          },
+          "18": {
+            "label": "Neurotoxins",
+            "value": "Neurotoxins",
+            "image": "",
+            "icon": ""
+          },
+          "19": {
+            "label": "Dermal fillers",
+            "value": "Dermal fillers",
+            "image": "",
+            "icon": ""
+          },
+          "20": {
+            "label": "Biostimulators",
+            "value": "Biostimulators",
+            "image": "",
+            "icon": ""
+          },
+          "21": {
+            "label": "PRP / PRF",
+            "value": "PRP / PRF",
+            "image": "",
+            "icon": ""
+          },
+          "22": {
+            "label": "IV therapy",
+            "value": "IV therapy",
+            "image": "",
+            "icon": ""
+          },
+          "23": {
+            "label": "Vitamin injections",
+            "value": "Vitamin injections",
+            "image": "",
+            "icon": ""
+          },
+          "24": {
+            "label": "Hormone replacement / optimization",
+            "value": "Hormone replacement / optimization",
+            "image": "",
+            "icon": ""
+          },
+          "25": {
+            "label": "Prescription skincare management",
+            "value": "Prescription skincare management",
+            "image": "",
+            "icon": ""
+          },
+          "26": {
+            "label": "Microneedling",
+            "value": "Microneedling",
+            "image": "",
+            "icon": ""
+          },
+          "27": {
+            "label": "BBL",
+            "value": "BBL",
+            "image": "",
+            "icon": ""
+          },
+          "28": {
+            "label": "Moxi",
+            "value": "Moxi",
+            "image": "",
+            "icon": ""
+          },
+          "29": {
+            "label": "Laser hair removal",
+            "value": "Laser hair removal",
+            "image": "",
+            "icon": ""
+          },
+          "30": {
+            "label": "Hydrafacial",
+            "value": "Hydrafacial",
+            "image": "",
+            "icon": ""
+          },
+          "31": {
+            "label": "Dermaplaning",
+            "value": "Dermaplaning",
+            "image": "",
+            "icon": ""
+          },
+          "32": {
+            "label": "Customized facials",
+            "value": "Customized facials",
+            "image": "",
+            "icon": ""
+          },
+          "33": {
+            "label": "Chemical peels",
+            "value": "Chemical peels",
+            "image": "",
+            "icon": ""
+          },
+          "34": {
+            "label": "Intimate skin lightening",
+            "value": "Intimate skin lightening",
+            "image": "",
+            "icon": ""
+          },
+          "35": {
+            "label": "Cosmetic tattooing",
+            "value": "Cosmetic tattooing",
+            "image": "",
+            "icon": ""
+          },
+          "36": {
+            "label": "Cosmetic tattoo healing",
+            "value": "Cosmetic tattoo healing",
+            "image": "",
+            "icon": ""
+          },
+          "37": {
+            "label": "PMU correction",
+            "value": "PMU correction",
+            "image": "",
+            "icon": ""
+          },
+          "38": {
+            "label": "PMU removal",
+            "value": "PMU removal",
+            "image": "",
+            "icon": ""
+          },
+          "39": {
+            "label": "Scar camouflage",
+            "value": "Scar camouflage",
+            "image": "",
+            "icon": ""
+          },
+          "40": {
+            "label": "Areola restoration",
+            "value": "Areola restoration",
+            "image": "",
+            "icon": ""
+          },
+          "41": {
+            "label": "Fine line tattoos",
+            "value": "Fine line tattoos",
+            "image": "",
+            "icon": ""
+          },
+          "42": {
+            "label": "Tiny tattoos",
+            "value": "Tiny tattoos",
+            "image": "",
+            "icon": ""
+          },
+          "43": {
+            "label": "Tattoo removal",
+            "value": "Tattoo removal",
+            "image": "",
+            "icon": ""
+          },
+          "44": {
+            "label": "Ink and pigment",
+            "value": "Ink and pigment",
+            "image": "",
+            "icon": ""
+          },
+          "45": {
+            "label": "Laser wavelengths",
+            "value": "Laser wavelengths",
+            "image": "",
+            "icon": ""
+          },
+          "46": {
+            "label": "Body piercing",
+            "value": "Body piercing",
+            "image": "",
+            "icon": ""
+          },
+          "47": {
+            "label": "Piercing anatomy",
+            "value": "Piercing anatomy",
+            "image": "",
+            "icon": ""
+          },
+          "48": {
+            "label": "Jewelry selection",
+            "value": "Jewelry selection",
+            "image": "",
+            "icon": ""
+          },
+          "49": {
+            "label": "Piercing placement",
+            "value": "Piercing placement",
+            "image": "",
+            "icon": ""
+          },
+          "50": {
+            "label": "Ear curation",
+            "value": "Ear curation",
+            "image": "",
+            "icon": ""
+          },
+          "51": {
+            "label": "Other",
+            "value": "Other",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": "",
+        "choice_limit": "3",
+        "required": "1"
+      },
+      "18": {
+        "id": "18",
+        "type": "checkbox",
+        "label": "Are there any subjects you do NOT want articles or content published under your name about?",
+        "description": "Select all that apply. Select “No restrictions beyond my professional scope” by itself.",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "Medical advice outside my scope",
+            "value": "Medical advice outside my scope",
+            "image": "",
+            "icon": ""
+          },
+          "2": {
+            "label": "Weight loss",
+            "value": "Weight loss",
+            "image": "",
+            "icon": ""
+          },
+          "3": {
+            "label": "Hormones",
+            "value": "Hormones",
+            "image": "",
+            "icon": ""
+          },
+          "4": {
+            "label": "Injectables",
+            "value": "Injectables",
+            "image": "",
+            "icon": ""
+          },
+          "5": {
+            "label": "Skincare",
+            "value": "Skincare",
+            "image": "",
+            "icon": ""
+          },
+          "6": {
+            "label": "Lasers",
+            "value": "Lasers",
+            "image": "",
+            "icon": ""
+          },
+          "7": {
+            "label": "PMU",
+            "value": "PMU",
+            "image": "",
+            "icon": ""
+          },
+          "8": {
+            "label": "Tattoo removal",
+            "value": "Tattoo removal",
+            "image": "",
+            "icon": ""
+          },
+          "9": {
+            "label": "Piercing",
+            "value": "Piercing",
+            "image": "",
+            "icon": ""
+          },
+          "10": {
+            "label": "Personal lifestyle topics",
+            "value": "Personal lifestyle topics",
+            "image": "",
+            "icon": ""
+          },
+          "11": {
+            "label": "Business topics",
+            "value": "Business topics",
+            "image": "",
+            "icon": ""
+          },
+          "12": {
+            "label": "No restrictions beyond my professional scope",
+            "value": "No restrictions beyond my professional scope",
+            "image": "",
+            "icon": ""
+          },
+          "13": {
+            "label": "Other",
+            "value": "Other",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": "",
+        "choice_limit": "",
+        "required": "1"
+      },
+      "19": {
+        "id": "19",
+        "type": "pagebreak",
+        "label": "",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "title": "Professional Philosophy",
+        "next": "Continue",
+        "prev": "Back",
+        "prev_toggle": "1",
+        "position": ""
+      },
+      "20": {
+        "id": "20",
+        "type": "html",
+        "label": "",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "code": "<h2>Professional Philosophy</h2>"
+      },
+      "21": {
+        "id": "21",
+        "type": "radio",
+        "label": "Which statement sounds MOST like your philosophy about aesthetics?",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "The best result is often the one nobody can quite figure out.",
+            "value": "The best result is often the one nobody can quite figure out.",
+            "image": "",
+            "icon": ""
+          },
+          "2": {
+            "label": "I love visible transformation as long as it still fits the person.",
+            "value": "I love visible transformation as long as it still fits the person.",
+            "image": "",
+            "icon": ""
+          },
+          "3": {
+            "label": "Healthy skin is the foundation of everything.",
+            "value": "Healthy skin is the foundation of everything.",
+            "image": "",
+            "icon": ""
+          },
+          "4": {
+            "label": "Treatments should enhance what someone already has rather than change who they are.",
+            "value": "Treatments should enhance what someone already has rather than change who they are.",
+            "image": "",
+            "icon": ""
+          },
+          "5": {
+            "label": "Treatments should solve a real concern, not simply chase trends.",
+            "value": "Treatments should solve a real concern, not simply chase trends.",
+            "image": "",
+            "icon": ""
+          },
+          "6": {
+            "label": "Confidence matters more to me than perfection.",
+            "value": "Confidence matters more to me than perfection.",
+            "image": "",
+            "icon": ""
+          },
+          "7": {
+            "label": "Science and evidence should drive the treatment plan.",
+            "value": "Science and evidence should drive the treatment plan.",
+            "image": "",
+            "icon": ""
+          },
+          "8": {
+            "label": "Every client is different, so there should never be one formula for everyone.",
+            "value": "Every client is different, so there should never be one formula for everyone.",
+            "image": "",
+            "icon": ""
+          },
+          "9": {
+            "label": "Aging is normal; treatments should help people feel good without making aging something to fear.",
+            "value": "Aging is normal; treatments should help people feel good without making aging something to fear.",
+            "image": "",
+            "icon": ""
+          },
+          "10": {
+            "label": "I believe in combining treatments strategically for better long-term results.",
+            "value": "I believe in combining treatments strategically for better long-term results.",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": "",
+        "required": "1"
+      },
+      "22": {
+        "id": "22",
+        "type": "radio",
+        "label": "Which statement sounds LEAST like you?",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "The best result is often the one nobody can quite figure out.",
+            "value": "The best result is often the one nobody can quite figure out.",
+            "image": "",
+            "icon": ""
+          },
+          "2": {
+            "label": "I love visible transformation as long as it still fits the person.",
+            "value": "I love visible transformation as long as it still fits the person.",
+            "image": "",
+            "icon": ""
+          },
+          "3": {
+            "label": "Healthy skin is the foundation of everything.",
+            "value": "Healthy skin is the foundation of everything.",
+            "image": "",
+            "icon": ""
+          },
+          "4": {
+            "label": "Treatments should enhance what someone already has rather than change who they are.",
+            "value": "Treatments should enhance what someone already has rather than change who they are.",
+            "image": "",
+            "icon": ""
+          },
+          "5": {
+            "label": "Treatments should solve a real concern, not simply chase trends.",
+            "value": "Treatments should solve a real concern, not simply chase trends.",
+            "image": "",
+            "icon": ""
+          },
+          "6": {
+            "label": "Confidence matters more to me than perfection.",
+            "value": "Confidence matters more to me than perfection.",
+            "image": "",
+            "icon": ""
+          },
+          "7": {
+            "label": "Science and evidence should drive the treatment plan.",
+            "value": "Science and evidence should drive the treatment plan.",
+            "image": "",
+            "icon": ""
+          },
+          "8": {
+            "label": "Every client is different, so there should never be one formula for everyone.",
+            "value": "Every client is different, so there should never be one formula for everyone.",
+            "image": "",
+            "icon": ""
+          },
+          "9": {
+            "label": "Aging is normal; treatments should help people feel good without making aging something to fear.",
+            "value": "Aging is normal; treatments should help people feel good without making aging something to fear.",
+            "image": "",
+            "icon": ""
+          },
+          "10": {
+            "label": "I believe in combining treatments strategically for better long-term results.",
+            "value": "I believe in combining treatments strategically for better long-term results.",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": "",
+        "required": "1"
+      },
+      "23": {
+        "id": "23",
+        "type": "radio",
+        "label": "A client asks for something you genuinely do not think they need. What sounds most like you?",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "I will tell them directly that I don't recommend it.",
+            "value": "I will tell them directly that I don't recommend it.",
+            "image": "",
+            "icon": ""
+          },
+          "2": {
+            "label": "I will explain why I don't recommend it and suggest something that makes more sense.",
+            "value": "I will explain why I don't recommend it and suggest something that makes more sense.",
+            "image": "",
+            "icon": ""
+          },
+          "3": {
+            "label": "I will ask more questions first to understand what they are actually trying to change.",
+            "value": "I will ask more questions first to understand what they are actually trying to change.",
+            "image": "",
+            "icon": ""
+          },
+          "4": {
+            "label": "I will educate them about the pros and cons and let them make the decision if it is safe and appropriate.",
+            "value": "I will educate them about the pros and cons and let them make the decision if it is safe and appropriate.",
+            "image": "",
+            "icon": ""
+          },
+          "5": {
+            "label": "I am very conservative and would rather undertreat than overtreat.",
+            "value": "I am very conservative and would rather undertreat than overtreat.",
+            "image": "",
+            "icon": ""
+          },
+          "6": {
+            "label": "My response depends completely on the client and situation.",
+            "value": "My response depends completely on the client and situation.",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": "",
+        "required": "1"
+      },
+      "24": {
+        "id": "24",
+        "type": "checkbox",
+        "label": "What matters MOST when you recommend a treatment?",
+        "description": "Choose your top THREE.",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "Safety",
+            "value": "Safety",
+            "image": "",
+            "icon": ""
+          },
+          "2": {
+            "label": "Natural-looking results",
+            "value": "Natural-looking results",
+            "image": "",
+            "icon": ""
+          },
+          "3": {
+            "label": "Client confidence",
+            "value": "Client confidence",
+            "image": "",
+            "icon": ""
+          },
+          "4": {
+            "label": "Long-term skin health",
+            "value": "Long-term skin health",
+            "image": "",

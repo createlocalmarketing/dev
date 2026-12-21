@@ -1,0 +1,1000 @@
+        "randomize": "",
+        "show_values": "",
+        "required": "1"
+      },
+      "92": {
+        "id": "92",
+        "type": "pagebreak",
+        "label": "",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "title": "Content Preferences",
+        "next": "Continue",
+        "prev": "Back",
+        "prev_toggle": "1",
+        "position": ""
+      },
+      "93": {
+        "id": "93",
+        "type": "html",
+        "label": "",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "code": "<h2>Content Preferences</h2>"
+      },
+      "94": {
+        "id": "94",
+        "type": "checkbox",
+        "label": "Which types of content would you actually enjoy having published under your name?",
+        "description": "Select all that apply.",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "Educational explainers",
+            "value": "Educational explainers",
+            "image": "",
+            "icon": ""
+          },
+          "2": {
+            "label": "Frequently asked questions",
+            "value": "Frequently asked questions",
+            "image": "",
+            "icon": ""
+          },
+          "3": {
+            "label": "Myth-busting",
+            "value": "Myth-busting",
+            "image": "",
+            "icon": ""
+          },
+          "4": {
+            "label": "Personal stories",
+            "value": "Personal stories",
+            "image": "",
+            "icon": ""
+          },
+          "5": {
+            "label": "Client questions",
+            "value": "Client questions",
+            "image": "",
+            "icon": ""
+          },
+          "6": {
+            "label": "Treatment comparisons",
+            "value": "Treatment comparisons",
+            "image": "",
+            "icon": ""
+          },
+          "7": {
+            "label": "Skincare education",
+            "value": "Skincare education",
+            "image": "",
+            "icon": ""
+          },
+          "8": {
+            "label": "Before-and-after education",
+            "value": "Before-and-after education",
+            "image": "",
+            "icon": ""
+          },
+          "9": {
+            "label": "Professional opinions",
+            "value": "Professional opinions",
+            "image": "",
+            "icon": ""
+          },
+          "10": {
+            "label": "Trend reactions",
+            "value": "Trend reactions",
+            "image": "",
+            "icon": ""
+          },
+          "11": {
+            "label": "Seasonal skin advice",
+            "value": "Seasonal skin advice",
+            "image": "",
+            "icon": ""
+          },
+          "12": {
+            "label": "Long-form deep dives",
+            "value": "Long-form deep dives",
+            "image": "",
+            "icon": ""
+          },
+          "13": {
+            "label": "Quick tips",
+            "value": "Quick tips",
+            "image": "",
+            "icon": ""
+          },
+          "14": {
+            "label": "“What I would do” articles",
+            "value": "“What I would do” articles",
+            "image": "",
+            "icon": ""
+          },
+          "15": {
+            "label": "Behind-the-scenes content",
+            "value": "Behind-the-scenes content",
+            "image": "",
+            "icon": ""
+          },
+          "16": {
+            "label": "Case-style stories",
+            "value": "Case-style stories",
+            "image": "",
+            "icon": ""
+          },
+          "17": {
+            "label": "Product education",
+            "value": "Product education",
+            "image": "",
+            "icon": ""
+          },
+          "18": {
+            "label": "Ingredient education",
+            "value": "Ingredient education",
+            "image": "",
+            "icon": ""
+          },
+          "19": {
+            "label": "Treatment planning",
+            "value": "Treatment planning",
+            "image": "",
+            "icon": ""
+          },
+          "20": {
+            "label": "Beginner guides",
+            "value": "Beginner guides",
+            "image": "",
+            "icon": ""
+          },
+          "21": {
+            "label": "Other",
+            "value": "Other",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": "",
+        "choice_limit": "",
+        "required": "1"
+      },
+      "95": {
+        "id": "95",
+        "type": "checkbox",
+        "label": "What type of opening catches your attention?",
+        "description": "Select up to THREE.",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "A question",
+            "value": "A question",
+            "image": "",
+            "icon": ""
+          },
+          "2": {
+            "label": "A bold statement",
+            "value": "A bold statement",
+            "image": "",
+            "icon": ""
+          },
+          "3": {
+            "label": "A surprising fact",
+            "value": "A surprising fact",
+            "image": "",
+            "icon": ""
+          },
+          "4": {
+            "label": "A client story",
+            "value": "A client story",
+            "image": "",
+            "icon": ""
+          },
+          "5": {
+            "label": "A personal story",
+            "value": "A personal story",
+            "image": "",
+            "icon": ""
+          },
+          "6": {
+            "label": "A common misconception",
+            "value": "A common misconception",
+            "image": "",
+            "icon": ""
+          },
+          "7": {
+            "label": "Get straight to the answer",
+            "value": "Get straight to the answer",
+            "image": "",
+            "icon": ""
+          },
+          "8": {
+            "label": "A funny observation",
+            "value": "A funny observation",
+            "image": "",
+            "icon": ""
+          },
+          "9": {
+            "label": "A contrarian opinion",
+            "value": "A contrarian opinion",
+            "image": "",
+            "icon": ""
+          },
+          "10": {
+            "label": "A relatable problem",
+            "value": "A relatable problem",
+            "image": "",
+            "icon": ""
+          },
+          "11": {
+            "label": "“Here's what nobody tells you...”",
+            "value": "“Here's what nobody tells you...”",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": "",
+        "choice_limit": "3",
+        "required": "1"
+      },
+      "96": {
+        "id": "96",
+        "type": "checkbox",
+        "label": "What style should most blogs written under your name have?",
+        "description": "Select up to THREE.",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "Short and punchy",
+            "value": "Short and punchy",
+            "image": "",
+            "icon": ""
+          },
+          "2": {
+            "label": "Conversational",
+            "value": "Conversational",
+            "image": "",
+            "icon": ""
+          },
+          "3": {
+            "label": "Story-driven",
+            "value": "Story-driven",
+            "image": "",
+            "icon": ""
+          },
+          "4": {
+            "label": "Educational",
+            "value": "Educational",
+            "image": "",
+            "icon": ""
+          },
+          "5": {
+            "label": "Science-forward",
+            "value": "Science-forward",
+            "image": "",
+            "icon": ""
+          },
+          "6": {
+            "label": "Deep-dive expert",
+            "value": "Deep-dive expert",
+            "image": "",
+            "icon": ""
+          },
+          "7": {
+            "label": "Opinion/editorial",
+            "value": "Opinion/editorial",
+            "image": "",
+            "icon": ""
+          },
+          "8": {
+            "label": "Warm and reassuring",
+            "value": "Warm and reassuring",
+            "image": "",
+            "icon": ""
+          },
+          "9": {
+            "label": "Funny",
+            "value": "Funny",
+            "image": "",
+            "icon": ""
+          },
+          "10": {
+            "label": "Straightforward",
+            "value": "Straightforward",
+            "image": "",
+            "icon": ""
+          },
+          "11": {
+            "label": "Luxury / elevated",
+            "value": "Luxury / elevated",
+            "image": "",
+            "icon": ""
+          },
+          "12": {
+            "label": "A mix depending on the subject",
+            "value": "A mix depending on the subject",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": "",
+        "choice_limit": "3",
+        "required": "1"
+      },
+      "97": {
+        "id": "97",
+        "type": "checkbox",
+        "label": "When someone finishes one of your articles, what would you most like them to think?",
+        "description": "Select up to THREE.",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "She really knows her stuff.",
+            "value": "She really knows her stuff.",
+            "image": "",
+            "icon": ""
+          },
+          "2": {
+            "label": "I finally understand this.",
+            "value": "I finally understand this.",
+            "image": "",
+            "icon": ""
+          },
+          "3": {
+            "label": "I trust her.",
+            "value": "I trust her.",
+            "image": "",
+            "icon": ""
+          },
+          "4": {
+            "label": "She gets people like me.",
+            "value": "She gets people like me.",
+            "image": "",
+            "icon": ""
+          },
+          "5": {
+            "label": "I want her treating me.",
+            "value": "I want her treating me.",
+            "image": "",
+            "icon": ""
+          },
+          "6": {
+            "label": "I really like her personality.",
+            "value": "I really like her personality.",
+            "image": "",
+            "icon": ""
+          },
+          "7": {
+            "label": "I learned something I didn't know.",
+            "value": "I learned something I didn't know.",
+            "image": "",
+            "icon": ""
+          },
+          "8": {
+            "label": "She tells it like it is.",
+            "value": "She tells it like it is.",
+            "image": "",
+            "icon": ""
+          },
+          "9": {
+            "label": "She isn't just trying to sell me something.",
+            "value": "She isn't just trying to sell me something.",
+            "image": "",
+            "icon": ""
+          },
+          "10": {
+            "label": "I need to schedule a consultation.",
+            "value": "I need to schedule a consultation.",
+            "image": "",
+            "icon": ""
+          },
+          "11": {
+            "label": "I feel much less intimidated now.",
+            "value": "I feel much less intimidated now.",
+            "image": "",
+            "icon": ""
+          },
+          "12": {
+            "label": "I want to read more from her.",
+            "value": "I want to read more from her.",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": "",
+        "choice_limit": "3",
+        "required": "1"
+      },
+      "98": {
+        "id": "98",
+        "type": "pagebreak",
+        "label": "",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "title": "Cringe Words, Hard NOs & AI Guardrails",
+        "next": "Continue",
+        "prev": "Back",
+        "prev_toggle": "1",
+        "position": ""
+      },
+      "99": {
+        "id": "99",
+        "type": "html",
+        "label": "",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "code": "<h2>Cringe Words, Hard NOs &amp; AI Guardrails</h2>"
+      },
+      "100": {
+        "id": "100",
+        "type": "checkbox",
+        "label": "Which words or phrases would make you cringe if you saw them in something supposedly written by you?",
+        "description": "Select all that apply. Select “None of these bother me” by itself.",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "Delve",
+            "value": "Delve",
+            "image": "",
+            "icon": ""
+          },
+          "2": {
+            "label": "Unlock the secrets",
+            "value": "Unlock the secrets",
+            "image": "",
+            "icon": ""
+          },
+          "3": {
+            "label": "Elevate your...",
+            "value": "Elevate your...",
+            "image": "",
+            "icon": ""
+          },
+          "4": {
+            "label": "Transformative journey",
+            "value": "Transformative journey",
+            "image": "",
+            "icon": ""
+          },
+          "5": {
+            "label": "In today's fast-paced world",
+            "value": "In today's fast-paced world",
+            "image": "",
+            "icon": ""
+          },
+          "6": {
+            "label": "Game changer",
+            "value": "Game changer",
+            "image": "",
+            "icon": ""
+          },
+          "7": {
+            "label": "Revolutionary",
+            "value": "Revolutionary",
+            "image": "",
+            "icon": ""
+          },
+          "8": {
+            "label": "Cutting-edge",
+            "value": "Cutting-edge",
+            "image": "",
+            "icon": ""
+          },
+          "9": {
+            "label": "Say goodbye to...",
+            "value": "Say goodbye to...",
+            "image": "",
+            "icon": ""
+          },
+          "10": {
+            "label": "Say hello to...",
+            "value": "Say hello to...",
+            "image": "",
+            "icon": ""
+          },
+          "11": {
+            "label": "Whether you're looking to...",
+            "value": "Whether you're looking to...",
+            "image": "",
+            "icon": ""
+          },
+          "12": {
+            "label": "It's important to note",
+            "value": "It's important to note",
+            "image": "",
+            "icon": ""
+          },
+          "13": {
+            "label": "First and foremost",
+            "value": "First and foremost",
+            "image": "",
+            "icon": ""
+          },
+          "14": {
+            "label": "When it comes to...",
+            "value": "When it comes to...",
+            "image": "",
+            "icon": ""
+          },
+          "15": {
+            "label": "Look no further",
+            "value": "Look no further",
+            "image": "",
+            "icon": ""
+          },
+          "16": {
+            "label": "Ultimate",
+            "value": "Ultimate",
+            "image": "",
+            "icon": ""
+          },
+          "17": {
+            "label": "Unleash",
+            "value": "Unleash",
+            "image": "",
+            "icon": ""
+          },
+          "18": {
+            "label": "Discover the power of...",
+            "value": "Discover the power of...",
+            "image": "",
+            "icon": ""
+          },
+          "19": {
+            "label": "Your journey to...",
+            "value": "Your journey to...",
+            "image": "",
+            "icon": ""
+          },
+          "20": {
+            "label": "Snatched",
+            "value": "Snatched",
+            "image": "",
+            "icon": ""
+          },
+          "21": {
+            "label": "Glow-up",
+            "value": "Glow-up",
+            "image": "",
+            "icon": ""
+          },
+          "22": {
+            "label": "Anti-aging",
+            "value": "Anti-aging",
+            "image": "",
+            "icon": ""
+          },
+          "23": {
+            "label": "Flawless",
+            "value": "Flawless",
+            "image": "",
+            "icon": ""
+          },
+          "24": {
+            "label": "Perfect",
+            "value": "Perfect",
+            "image": "",
+            "icon": ""
+          },
+          "25": {
+            "label": "Fix your flaws",
+            "value": "Fix your flaws",
+            "image": "",
+            "icon": ""
+          },
+          "26": {
+            "label": "Beauty journey",
+            "value": "Beauty journey",
+            "image": "",
+            "icon": ""
+          },
+          "27": {
+            "label": "Best version of yourself",
+            "value": "Best version of yourself",
+            "image": "",
+            "icon": ""
+          },
+          "28": {
+            "label": "Self-care journey",
+            "value": "Self-care journey",
+            "image": "",
+            "icon": ""
+          },
+          "29": {
+            "label": "Pamper yourself",
+            "value": "Pamper yourself",
+            "image": "",
+            "icon": ""
+          },
+          "30": {
+            "label": "Treat yourself",
+            "value": "Treat yourself",
+            "image": "",
+            "icon": ""
+          },
+          "31": {
+            "label": "None of these bother me",
+            "value": "None of these bother me",
+            "image": "",
+            "icon": ""
+          },
+          "32": {
+            "label": "Other",
+            "value": "Other",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": "",
+        "choice_limit": "",
+        "required": "1"
+      },
+      "101": {
+        "id": "101",
+        "type": "checkbox",
+        "label": "What should NEVER be written under your name?",
+        "description": "Select all that apply.",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "Medical claims outside my professional scope",
+            "value": "Medical claims outside my professional scope",
+            "image": "",
+            "icon": ""
+          },
+          "2": {
+            "label": "Guarantees",
+            "value": "Guarantees",
+            "image": "",
+            "icon": ""
+          },
+          "3": {
+            "label": "Diagnosing someone online",
+            "value": "Diagnosing someone online",
+            "image": "",
+            "icon": ""
+          },
+          "4": {
+            "label": "Criticizing another provider by name",
+            "value": "Criticizing another provider by name",
+            "image": "",
+            "icon": ""
+          },
+          "5": {
+            "label": "Criticizing another practice",
+            "value": "Criticizing another practice",
+            "image": "",
+            "icon": ""
+          },
+          "6": {
+            "label": "Shaming someone's appearance",
+            "value": "Shaming someone's appearance",
+            "image": "",
+            "icon": ""
+          },
+          "7": {
+            "label": "Fear-based selling",
+            "value": "Fear-based selling",
+            "image": "",
+            "icon": ""
+          },
+          "8": {
+            "label": "Unrealistic promises",
+            "value": "Unrealistic promises",
+            "image": "",
+            "icon": ""
+          },
+          "9": {
+            "label": "Calling a treatment completely painless",
+            "value": "Calling a treatment completely painless",
+            "image": "",
+            "icon": ""
+          },
+          "10": {
+            "label": "Trend-chasing language",
+            "value": "Trend-chasing language",
+            "image": "",
+            "icon": ""
+          },
+          "11": {
+            "label": "Overly sexual language",
+            "value": "Overly sexual language",
+            "image": "",
+            "icon": ""
+          },
+          "12": {
+            "label": "Profanity",
+            "value": "Profanity",
+            "image": "",
+            "icon": ""
+          },
+          "13": {
+            "label": "Political commentary",
+            "value": "Political commentary",
+            "image": "",
+            "icon": ""
+          },
+          "14": {
+            "label": "Religious commentary",
+            "value": "Religious commentary",
+            "image": "",
+            "icon": ""
+          },
+          "15": {
+            "label": "Personal information I have not approved",
+            "value": "Personal information I have not approved",
+            "image": "",
+            "icon": ""
+          },
+          "16": {
+            "label": "Negative language about aging",
+            "value": "Negative language about aging",
+            "image": "",
+            "icon": ""
+          },
+          "17": {
+            "label": "Implying everyone needs aesthetic treatment",
+            "value": "Implying everyone needs aesthetic treatment",
+            "image": "",
+            "icon": ""
+          },
+          "18": {
+            "label": "Content that makes someone feel defective",
+            "value": "Content that makes someone feel defective",
+            "image": "",
+            "icon": ""
+          },
+          "19": {
+            "label": "Other",
+            "value": "Other",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": "",
+        "choice_limit": "",
+        "required": "1"
+      },
+      "102": {
+        "id": "102",
+        "type": "pagebreak",
+        "label": "",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "title": "This Is Me / This Is Not Me 1 of 4",
+        "next": "Continue",
+        "prev": "Back",
+        "prev_toggle": "1",
+        "position": ""
+      },
+      "103": {
+        "id": "103",
+        "type": "html",
+        "label": "",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "code": "<h2>This Is Me / This Is Not Me 1 of 4</h2><p>How accurately does each statement describe you? Choose one response per statement.</p>"
+      },
+      "104": {
+        "id": "104",
+        "type": "radio",
+        "label": "I'd rather educate someone than sell them.",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "VERY ME",
+            "value": "VERY ME",
+            "image": "",
+            "icon": ""
+          },
+          "2": {
+            "label": "SOMEWHAT ME",
+            "value": "SOMEWHAT ME",
+            "image": "",
+            "icon": ""
+          },
+          "3": {
+            "label": "NEUTRAL",
+            "value": "NEUTRAL",
+            "image": "",
+            "icon": ""
+          },
+          "4": {
+            "label": "NOT REALLY ME",
+            "value": "NOT REALLY ME",
+            "image": "",
+            "icon": ""
+          },
+          "5": {
+            "label": "ABSOLUTELY NOT ME",
+            "value": "ABSOLUTELY NOT ME",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": "",
+        "required": "1"
+      },
+      "105": {
+        "id": "105",
+        "type": "radio",
+        "label": "I tend to explain the WHY behind my recommendations.",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "VERY ME",
+            "value": "VERY ME",
+            "image": "",
+            "icon": ""
+          },
+          "2": {
+            "label": "SOMEWHAT ME",
+            "value": "SOMEWHAT ME",
+            "image": "",
+            "icon": ""
+          },
+          "3": {
+            "label": "NEUTRAL",
+            "value": "NEUTRAL",
+            "image": "",
+            "icon": ""
+          },
+          "4": {
+            "label": "NOT REALLY ME",
+            "value": "NOT REALLY ME",
+            "image": "",
+            "icon": ""
+          },
+          "5": {
+            "label": "ABSOLUTELY NOT ME",
+            "value": "ABSOLUTELY NOT ME",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": "",
+        "required": "1"
+      },
+      "106": {
+        "id": "106",
+        "type": "radio",
+        "label": "I sometimes over-explain because I want people to really understand.",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "VERY ME",
+            "value": "VERY ME",
+            "image": "",
+            "icon": ""
+          },
+          "2": {
+            "label": "SOMEWHAT ME",
+            "value": "SOMEWHAT ME",
+            "image": "",
+            "icon": ""
+          },
+          "3": {
+            "label": "NEUTRAL",
+            "value": "NEUTRAL",
+            "image": "",
+            "icon": ""
+          },
+          "4": {
+            "label": "NOT REALLY ME",
+            "value": "NOT REALLY ME",
+            "image": "",
+            "icon": ""
+          },
+          "5": {
+            "label": "ABSOLUTELY NOT ME",
+            "value": "ABSOLUTELY NOT ME",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": "",
+        "required": "1"
+      },
+      "107": {
+        "id": "107",
+        "type": "radio",
+        "label": "I use humor when someone is nervous.",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "VERY ME",
+            "value": "VERY ME",
+            "image": "",
+            "icon": ""
+          },
+          "2": {
+            "label": "SOMEWHAT ME",
+            "value": "SOMEWHAT ME",
+            "image": "",
+            "icon": ""
+          },
+          "3": {
+            "label": "NEUTRAL",
+            "value": "NEUTRAL",
+            "image": "",
+            "icon": ""
+          },
+          "4": {
+            "label": "NOT REALLY ME",
+            "value": "NOT REALLY ME",
+            "image": "",
+            "icon": ""
+          },
+          "5": {
+            "label": "ABSOLUTELY NOT ME",
+            "value": "ABSOLUTELY NOT ME",
+            "image": "",
+            "icon": ""
+          }
+        },
+        "input_columns": "",
+        "randomize": "",
+        "show_values": "",
+        "required": "1"
+      },
+      "108": {
+        "id": "108",
+        "type": "radio",
+        "label": "I will tell someone no even if it costs me the sale.",
+        "description": "",
+        "size": "large",
+        "css": "",
+        "choices": {
+          "1": {
+            "label": "VERY ME",
+            "value": "VERY ME",
+            "image": "",
+            "icon": ""
+          },
+          "2": {
+            "label": "SOMEWHAT ME",
+            "value": "SOMEWHAT ME",
+            "image": "",
+            "icon": ""
+          },
+          "3": {
+            "label": "NEUTRAL",
