@@ -35,6 +35,7 @@ let device=['desktop','phone','tablet'].includes(params.get('view'))?params.get(
 const hints={comment:'Click anything to leave feedback.',circle:'Drag around an area, then add a note.',photo:'Select a photo or an empty photo slot.',seo:'Hover over a section to see its heading. Click to inspect.',browse:'Use the website normally. Choose Comment to add a note.'};
 let mode=Object.prototype.hasOwnProperty.call(hints,params.get('mode'))?params.get('mode'):'comment';
 let doc,current='/',seo,scale=1,back=[],pending=null,drag=null,timer,session=null,editing=null,editEl=null,filter='All',notes=[],db,busy=false,painting=false,lastHover;
+const pendingShots=new WeakMap();
 const savedImages=new Map(),subjects=new Map();
 $('client').textContent=project.name;document.title=project.name+' · Create Local Review';
 let spot='',activeSpot=null;
@@ -62,7 +63,7 @@ function say(t){$('toast').textContent=t;$('toast').hidden=false;clearTimeout(ti
 function popup(title,html,big=false){$('boxTitle').textContent=title;$('boxBody').innerHTML=html;$('box').classList.toggle('large',big);$('box').showModal()}
 $('closeBox').onclick=()=>$('box').close();
 $('box').onclose=()=>{$('boxBody').innerHTML=''};
-$('box').onclick=e=>{if(e.target===$('box')){const b=$('box').getBoundingClientRect();if(e.clientX<b.left||e.clientX>b.right||e.clientY<b.top||e.clientY>b.bottom)$('box').close()}};
+$('box').onclick=e=>{if(!sending&&e.target===$('box')){const b=$('box').getBoundingClientRect();if(e.clientX<b.left||e.clientX>b.right||e.clientY<b.top||e.clientY>b.bottom)$('box').close()}};
 const page=()=>routes[current]||{route:current,name:doc?.title?.split('|')[0].trim()||'Preview',primary:'',related:[]};
 function srcFor(r){const u=new URL('.'+r,root);if(!u.href.startsWith(root.href))throw Error('Invalid preview');return u.href}
 const clamp=(n,a,b)=>Math.max(a,Math.min(n,b));
@@ -97,12 +98,13 @@ window.addEventListener('focus',async()=>{
 });
 function persist(n,remove=false){
  n.modified=Date.now();
- const fail=()=>$('saveStatus').textContent='Session only. Export before leaving.';
+ const fail=()=>$('saveStatus').textContent='Session only. Send before leaving.';
  try{if(!db)return fail();let tx=db.transaction('items','readwrite');tx.onerror=tx.onabort=fail;
  const s=tx.objectStore('items');if(remove)s.delete(n.number);else s.put(n);
  }catch(e){fail()}
 }
 function save(n){
+ delete n.receipt;
  if(!n.number)n.number=Math.max(0,...notes.map(x=>x.number))+1;
  notes=notes.filter(x=>x.number!==n.number).concat([n]).sort((a,b)=>a.number-b.number);
  persist(n);pins();
@@ -158,8 +160,12 @@ $('where').onclick=()=>{
  };
  $('search').oninput=filterPages;filterPages();$('search').focus()
 };
-$('help').onclick=()=>popup('Review a site together','<ol class="boxHelp"><li><b>Browse</b> follows links. Use the page picker to jump anywhere. Pick a screen size to preview a layout.</li><li><b>Comment</b> on any item, or use <b>Circle</b> to drag around a group. Click <b>Start voice review</b> and point as you speak to mark several items in one recording.</li><li><b>Photos</b> lets you drop up to three options onto a selected image or placeholder. Choose one to preview it. Use only approved public content.</li><li><b>SEO</b> compares the search plan with actual headings and metadata. These checks do not verify Google rankings.</li><li><b>Finish review</b> to download and return the report. This browser keeps your notes until cleared. A copied link only opens the page.</li></ol><p class="small">Do not enter patient details or share identifying information. The recorder uses your microphone only while you choose to record. No client uploads or edits go live automatically.</p>');
+$('help').onclick=()=>{
+ popup('Review the website','<ol class="boxHelp"><li><b>Record walkthrough</b> captures this review tab and your voice for up to 3 minutes. Choose this tab in Chrome and allow your microphone. Hover over a menu or click a link. Circle an area to emphasize it.</li><li><b>Comment</b> pins one note to an item. <b>Photos</b> lets you compare up to three approved images. <b>SEO</b> shows the page structure.</li><li>Choose <b>Done</b> to review your draft and <b>Yes, send</b> to deliver the attachments to Create Local. Wait for the receipt. No installs or downloads are required.</li></ol><p class="small">Keep patient information and private content out of recordings. Removing a note here only removes its local copy.</p>'+(notes.length?btn('backup','Save a backup','download','plain'):''));
+ if($('backup'))$('backup').onclick=backup
+};
 function change(tool){
+ if(session?.points)return walkMode(tool);
  if(blocked())return;
  mode=tool;hide();drag=null;$('drag').style.display='none';render();
  fold(media.matches&&tool!=='seo');setURL()
@@ -207,6 +213,7 @@ function highlight(el){
  Object.assign($('highlight').style,{display:'block',left:scale*r.left+'px',top:scale*r.top+'px',width:r.width*scale+'px',height:r.height*scale+'px'})
 }
 function hover(e){
+ if(session?.points)walkHover(e);
  if(!doc||mode==='browse'||drag||editing||mode==='circle')return;
  const el=pick(e.target);if(!el||el===doc.body||el===doc.documentElement){hide();return}
  if(el!==lastHover){
@@ -247,13 +254,8 @@ function mark(el,x,y,w=0,h=0){
  const n={created:new Date().toISOString(),route:current,revision:project.revision,mode:mode,page:page().name,url:srcFor(current),label:copy,selector:t,style:st.fontSize+' '+st.fontFamily+' · '+st.color+' · background '+st.backgroundColor,scope:'This element',status:'Open',text:'',width:W,height:H,mark:{x:x/W,y:y/H,w:w/W,h:h/H},rel:{x:(x-rect.left)/(rect.width||1),y:(y-rect.top)/(rect.height||1),w:w/(rect.width||1),h:h/(rect.height||1)},slotId:slotOf(el),slot:el.getAttribute('data-shot')||savedImages.get(el)?.src||el.getAttribute('src')||'',isPhoto:el.matches(imgSel),photos:[],choice:-1};
  if(n.slotId&&n.isPhoto)n.reviewLink=spotLink(n.slotId);
  hide();
- if(session?.points){
-  if(!session.handle||session.finished)return say('Allow microphone access before marking items.');
-  n.offset=(Date.now()-session.start)/1000;n.mode='Voice';n.number=Math.max(0,...notes.map(o=>o.number))+1+session.points.length;
-  session.points.push(n);$('pointCount').textContent=session.points.length+' marked';pins();
-  session.captures.push(capture(n,el));return
- }
- editing=n;editEl=el;render();fold(false);pins();capture(n,el);if(n.isPhoto)loadOptions(n);
+ if(session?.points)return walkMark(n,el);
+ editing=n;editEl=el;render();fold(false);pins();pendingShots.set(n,capture(n,el));if(n.isPhoto)loadOptions(n);
  if(!n.isPhoto&&!media.matches)$('noteText').focus({preventScroll:true})
 }
 async function capture(n,el){
@@ -287,6 +289,7 @@ function attach(){
  win.addEventListener('click',e=>{
   if(!e.isTrusted)return;
   const a=e.target.closest('a[href]');
+  if(session?.points&&mode!=='circle')return walkClick(e,a);
   if(mode==='browse'){
    if(a?.href?.startsWith(root.href+'review.html')){e.preventDefault();e.stopImmediatePropagation()}
    return
@@ -299,12 +302,13 @@ function attach(){
   if(editing){fold(false);say('Save or cancel this note before selecting another.');return}
   mark(el,e.clientX,e.clientY);
  },true);
- doc.addEventListener('scroll',()=>{hide();pins()},true);
+ doc.addEventListener('scroll',()=>{hide();pins();if(session?.points)walkScroll()},true);
  doc.documentElement.addEventListener('mouseleave',hide);
  doc.addEventListener('keydown',e=>{if(e.key==='Escape')cancelOrStop()});
  win.addEventListener('resize',pins);
  new win.MutationObserver(pins).observe(doc.body,{attributes:true,subtree:true,attributeFilter:['hidden','open']});
  doc.addEventListener('load',pins,true);
+ if(session?.points)walkPage();
 }
 function readySEO(){return mode==='seo'&&seo}
 function pauseSlides(){
@@ -346,12 +350,12 @@ function render(){
  const title={comment:'What would you change?',circle:'Circle an area',photo:'Choose a photo',browse:'Explore the site'};
  const copy={comment:'Click any image, button, or text on the page. Your feedback will stay pinned to that spot.',circle:'Drag around the area you mean, then describe what should change.',photo:'Click an image or a photo placeholder. Drop in up to three choices and compare them on the page.',browse:'Follow the links as a visitor would. Switch to Comment to mark a change.'};
  const welcome='<div class="welcome">'+art+'<h2>'+title[mode]+'</h2><p>'+copy[mode]+'</p></div><div class="divider"></div>';
- const start='<div class="voice">'+btn('talk','Start voice review','mic','soft wide')+(!notes.length?'<p>Talk while you click. Each point gets a timestamp in your recording.</p>':'')+'</div>';
+ const start='<div class="voice">'+btn('talk','Record walkthrough','desktop','primary wide')+'<p>Share this tab and allow your microphone. Point and talk for up to 3 minutes.</p>'+btn('audioOnly','Voice only','mic','plain wide')+'</div>';
  const shortcuts='<div class="shortcuts">'+[['circle','Circle an area'],['photo','Suggest a new photo'],['seo','Inspect page SEO']].filter(r=>r[0]!==mode).map(([k,t])=>'<button data-short="'+k+'"><i>'+icon(k)+'</i>'+t+'<i>'+icon('next')+'</i></button>').join('')+'</div>';
  const items=notes.slice().reverse().filter(n=>filter==='All'||n.status===filter);
  const tabs='<div class="tabs">'+['All','Open','Resolved'].map(k=>'<button data-filter="'+k+'" aria-pressed="'+(filter===k)+'">'+k+'</button>').join('')+'</div>';
  panel.innerHTML=notes.length?start+tabs+'<div id="notes">'+(items.map(tile).join('')||'<p class="pad">No notes in this view.</p>')+'</div>':welcome+start+shortcuts;
- $('talk').onclick=()=>begin(true);
+ $('talk').onclick=()=>begin(true,true);$('audioOnly').onclick=()=>begin(true);
  $$('[data-short]').forEach(b=>b.onclick=()=>change(b.dataset.short));$$('[data-filter]').forEach(b=>b.onclick=()=>{filter=b.dataset.filter;render()});
  for(const n of items){
   $('focus'+n.number).onclick=()=>goto(n.route,n);
@@ -364,7 +368,7 @@ function render(){
 }
 function tile(n){
  const ph=n.photos[n.choice];
- return '<div class="entry '+(n.status==='Resolved'?'done':'')+'"><header><span class="tag">#'+n.number+'</span><span class="title">'+esc(n.label.slice(0,59))+'</span></header><button class="primaryText" title="Show on page" id="focus'+n.number+'">'+esc(n.text|| (n.audio?'Play voice note'+(n.offset!=null?' at '+stamp(n.offset):''):ph?'Use photo '+(n.choice+1):'Review photo choices'))+'</button><div class="small">'+esc(n.page)+' · '+esc(n.scope)+'</div>'+(n.audio?player(n):'')+(ph?'<div class="row"><img alt="" style="width:56px;height:45px;object-fit:cover;border-radius:6px" src="'+ph.data+'"><span class="small">Photo '+(n.choice+1)+' selected</span></div>':'')+
+ return '<div class="entry '+(n.status==='Resolved'?'done':'')+'"><header><span class="tag">#'+n.number+'</span><span class="title">'+esc(n.label.slice(0,59))+'</span></header><button class="primaryText" title="Show on page" id="focus'+n.number+'">'+esc(n.text|| (n.video?'Play walkthrough':n.audio?'Play voice note'+(n.offset!=null?' at '+stamp(n.offset):''):ph?'Use photo '+(n.choice+1):'Review photo choices'))+'</button><div class="small">'+esc(n.page)+' · '+esc(n.scope)+(n.receipt?' · Sent '+esc(n.receipt.slice(0,8)):' · Draft')+'</div>'+((n.audio||n.video)?player(n):'')+(ph?'<div class="row"><img alt="" style="width:56px;height:45px;object-fit:cover;border-radius:6px" src="'+ph.data+'"><span class="small">Photo '+(n.choice+1)+' selected</span></div>':'')+
  '<div class="row"><button class="plain" id="resolve'+n.number+'">'+icon('check')+(n.status==='Open'?'Resolve':'Reopen')+'</button><div class="grow"></div>'+(n.image?'<button class="plain" title="View capture" aria-label="View capture" id="shot'+n.number+'">'+icon('eye')+'</button>':'')+'<button class="plain" aria-label="Edit note" title="Edit" id="edit'+n.number+'">'+icon('edit')+'</button><button class="plain" title="Remove note" aria-label="Remove note" id="del'+n.number+'">'+icon('trash')+'</button></div></div>'
 }
 function openEdit(n){
@@ -396,7 +400,7 @@ function editor(n){
  $('saveNote').onclick=async()=>{
   if(session||busy)return say('Finish recording or processing photos first.');
   busy=true;await refreshNotes();busy=false;if(editing!==n)return;
-  if(!n.photos.length&&!n.text.trim()&&!n.audio)return say('Add a comment, a voice note or a photo first.');
+  if(!n.photos.length&&!n.text.trim()&&!n.audio&&!n.video)return say('Add a comment, a voice note or a photo first.');
   if(n.choice>=0)n.photos[n.choice].filename=photoName(n,n.photos[n.choice]);
   if(n.choice>=0&&duplicate(n.photos[n.choice]))return say('This photo is already used. Choose another or save the options without selecting one.');
   n.text=n.text.trim();
@@ -510,69 +514,201 @@ async function addPhotos(files){
  finally{busy=false;photoEditor()}
 }
 
-function player(n){return '<audio controls preload="metadata" src="'+n.audio+(n.offset?'#t='+Math.max(0,n.offset-1).toFixed(1):'')+'"></audio>'}
+function player(n){if(n.video)return '<video class="walkPlayer" playsinline controls preload="metadata" src="'+n.video+'"></video>';return '<audio controls preload="metadata" src="'+n.audio+(n.offset?'#t='+Math.max(0,n.offset-1).toFixed(1):'')+'"></audio>'}
 function audioEditor(){
- const n=editing;$('audioEditor').innerHTML=n.audio?'<div class="stack">'+player(n)+btn('removeVoice','Remove recording','trash','plain')+'</div>':btn('voice','Record a voice note','mic','soft wide');
- if(n.audio)$('removeVoice').onclick=()=>{delete n.audio;delete n.offset;audioEditor()};
+ const n=editing;$('audioEditor').innerHTML=n.audio||n.video?'<div class="stack">'+player(n)+btn('removeVoice','Remove recording','trash','plain')+'</div>':btn('voice','Record a voice note','mic','soft wide');
+ if(n.audio||n.video)$('removeVoice').onclick=()=>{delete n.video;delete n.trail;delete n.audio;delete n.offset;audioEditor()};
  else $('voice').onclick=()=>begin(false)
 }
 function audioData(b){return new Promise((yes,no)=>{const r=new FileReader();r.onload=()=>yes(r.result);r.onerror=no;r.readAsDataURL(b)})}
-async function begin(walk){
+// Each walkthrough has one media file, a bounded timeline, and a marked still.
+// Prefer an explicit circle or click, then a menu hover, then a general view.
+function walking(s=session){return s&&s===session&&s.points&&s.handle&&!s.finished}
+function clearDwell(s){
+ clearTimeout(s.dwell);s.over=null;
+}
+function walkTarget(e){
+ if(!e.target.closest||e.target.closest('[data-review-private],input,textarea,select,[contenteditable]'))return null;
+ return e.target.closest('[data-panel],.mega a,nav a,button,summary')||pick(e.target)
+}
+function walkPoint(s,kind,el,x,y){
+ if(!walking(s)||!el?.isConnected||el.ownerDocument!==doc||!doc.defaultView)return;
+ s.kind=kind;try{mark(el,x,y)}finally{s.kind=null}
+}
+function walkHover(e){
+ const s=session;if(!walking(s)||drag||mode==='circle')return;
+ const el=walkTarget(e);
+ s.x=e.clientX;s.y=e.clientY;
+ if(el===s.over)return;
+ clearDwell(s);
+ if(!el||el===doc.body||el===doc.documentElement||el.matches('header,main,section,nav,footer'))return;
+ s.over=el;
+ s.dwell=setTimeout(()=>{
+  if(walking(s)&&s.over===el&&el.matches(':hover'))walkPoint(s,'hover',el,s.x,s.y)
+ },el.closest('nav,.mega')?360:650)
+}
+function walkScroll(){
+ const s=session;if(!walking(s))return;
+ clearDwell(s);
+ s.dwell=setTimeout(()=>{
+  if(!walking(s)||!doc.defaultView)return;
+  const x=doc.defaultView.innerWidth/2,y=doc.defaultView.innerHeight/2;
+  const el=doc.elementFromPoint(x,y);
+  if(el)walkPoint(s,'scroll',walkTarget({target:el}),x,y)
+ },700)
+}
+function walkClick(e,a){
+ const s=session;clearDwell(s);
+ // Keep normal menu actions and same-site navigation. Never submit a form,
+ // launch a phone call, or open another site from a recorded click.
+ const outside=a&&(!a.href?.startsWith(root.href)||a.href.startsWith(root.href+'review.html')||a.target==='_blank'||a.hasAttribute('download'));
+ if(!walking(s)||outside||e.target.closest('form [type="submit"],form button:not([type])')){
+  e.preventDefault();e.stopImmediatePropagation()
+ }
+ const el=walkTarget(e);
+ if(!walking(s)||!el)return;
+ let x=e.clientX,y=e.clientY;
+ if(!x&&!y){const r=el.getBoundingClientRect();x=r.left+r.width/2;y=r.top+r.height/2}
+ walkPoint(s,'click',el,x,y)
+}
+function walkPage(){
+ const s=session;if(!walking(s)||!doc?.body)return;
+ clearDwell(s);walkPoint(s,'page',doc.body,0,0)
+}
+function walkMark(n,el){
+ const s=session;if(!walking(s))return;
+ const kind=s.kind||'circle',offset=Math.max(0,Math.round((Date.now()-s.start)/10)/100);
+ const inMenu=!!el.closest('nav,.mega,[data-panel]');
+ const priority=kind==='circle'?6:kind==='click'?5:kind==='hover'?inMenu?4:3:kind==='scroll'?2:1;
+ if(kind==='page'||kind==='scroll'){delete n.mark;delete n.rel;n.scope='This page'}
+ if(kind==='page')n.label=n.page;
+ if(kind==='circle')clearDwell(s);
+ n.mode=s.video?'Walkthrough':'Voice';
+ const cue={kind,label:n.label,selector:n.selector,offset,route:n.route};
+ const prev=s.trail[s.trail.length-1];
+ if(prev&&prev.kind===kind&&prev.route===n.route&&prev.selector===n.selector&&offset-prev.offset<1&&priority<5)return;
+ if(s.trail.length===100)s.trail.splice(1,1);
+ s.trail.push(cue);
+ if($('pointCount'))$('pointCount').textContent=stamp(offset)+' · '+n.label;
+ if(priority>=5){s.points=[n];pins()}
+ if(priority>=s.priority)s.target=n;
+ if(priority<s.priority&&s.best||priority<5&&priority===s.priority&&offset-s.last<1.2)return;
+ s.priority=Math.max(priority,s.priority);s.last=offset;
+ const seq=++s.seq;
+ // Retain only the most useful still even if callbacks arrive out of order.
+ s.captures.push(capture(n,el).then(()=>{
+  if(n.image&&(priority>s.bestRank||priority===s.bestRank&&seq>s.bestSeq)){
+   s.best=n;s.bestRank=priority;s.bestSeq=seq
+  }
+ }).catch(()=>{}))
+}
+function walkMode(tool){
+ const s=session;
+ if(!walking(s))return;
+ if(!['browse','circle','comment'].includes(tool))return say('Finish recording before switching to photos or SEO.');
+ clearDwell(s);drag=null;$('drag').style.display='none';mode=tool;
+ render();setURL();
+ if($('walkCircle'))$('walkCircle').textContent=mode==='circle'?'Return to browsing':'Circle an area';
+ if(media.matches)fold(true)
+}
+async function begin(walk,video=false){
  if(session||busy)return;
+ if(walk&&!doc?.body)return say('Wait for the website to open before recording.');
  if(walk){mode='comment';render();setURL();fold(false)}
- const item=session={start:Date.now(),points:walk?[]:null,captures:[]};
+ const item=session={start:Date.now(),points:walk?[]:null,video,captures:[],trail:[],priority:0,bestRank:0,bestSeq:0,seq:0,abort:new AbortController()};
  const place=walk?panel:$('audioEditor');
- place.innerHTML='<div class="'+(walk?'pad stack':'stack')+'"><div class="recording"><div class="live" id="time">Waiting for microphone…</div><div class="meter"><b id="level"></b></div><p class="fine">'+(walk?'Click each item as you describe it. The recording links your voice to those points.':'Describe the change you want for this item.')+'</p><div class="small"><span id="pointCount"></span> • 3 minute limit</div>'+btn('stop','Finish recording','stop','primary')+btn('cancelRecord','Discard recording','','plain')+'</div><p class="small">Audio stays on this device. Do not record personal or patient information.</p></div>';
- if(walk){$('railTitle').textContent='Voice review';$('count').hidden=true}
+ place.innerHTML='<div class="'+(walk?'pad stack':'stack')+'"><div class="recording"><div class="live" id="time">'+(video?'Choose this tab and allow the microphone…':'Waiting for microphone…')+'</div><div class="meter"><b id="level"></b></div><p class="fine">'+(walk?'Talk while you hover, scroll or click. Use Circle to mark an area.':'Describe the change you want for this item.')+'</p><div class="small">Up to 3 minutes</div><div class="small" style="overflow-wrap:anywhere" id="pointCount"></div>'+btn('stop','Done','stop','primary')+(walk?btn('walkCircle','Circle an area','circle'):'')+btn('cancelRecord','Discard recording','','plain')+'</div><p class="small">Keep patient information and private content out of the recording.</p></div>';
+ if(walk){$('railTitle').textContent=video?'Walkthrough':'Voice review';$('count').hidden=true;$('walkCircle').onclick=()=>walkMode(mode==='circle'?'comment':'circle')}
  $('stop').disabled=true;
- $('cancelRecord').onclick=()=>{item.handle?.cancel();clearInterval(item.timer);session=null;if(walk)render();else audioEditor()};
+ function reset(){
+  clearInterval(item.timer);clearDwell(item);session=null;drag=null;$('drag').style.display='none';
+  if(walk){mode='comment';render();setURL();fold(false)}else if(editing)audioEditor()
+ }
+ $('cancelRecord').onclick=()=>{item.abort.abort();item.handle?.cancel();reset()};
  try{
-  const handle=await ReviewCapture.getMic(async(blob,err)=>{
-   clearInterval(item.timer);item.finished=true;if(session!==item)return;
-   if(err||!blob.size){session=null;say(err||'No audio captured.');walk?render():audioEditor();return}
+  const record=video?ReviewCapture.getWalk:ReviewCapture.getMic;
+  const handle=await record(async(blob,err)=>{
+   clearInterval(item.timer);clearDwell(item);item.finished=true;if(session!==item)return;
+   if(err||!blob.size){reset();say(err||'No recording captured.');return}
+   $('stop').disabled=true;$('time').textContent='Saving recording…';
    try{
     const data=await audioData(blob);
     if(session!==item)return;
-    if(!walk){editing.audio=data;session=null;audioEditor();return}
-    if(!item.points.length)item.points.push({route:current,url:srcFor(current),page:page().name,label:'Page overview',selector:'body',mode:'Voice',scope:'This page',status:'Open',text:'',created:new Date().toISOString(),width:frame.clientWidth,height:frame.clientHeight,revision:project.revision,choice:-1,photos:[]});
-    await Promise.all(item.captures);await refreshNotes();if(session!==item)return;for(const n of item.points){n.number=0;n.audio=data;save(n)}
-    session=null;filter='All';render();fold(false);say('Recording saved. Review the marked items below.')
-   }catch(e){session=null;walk?render():audioEditor();say('Could not read the recording. Please try a shorter note.')}
-  },level=>{if(session===item&&$('level'))$('level').style.width=100*level+'%'});
+    if(!walk){editing.audio=data;reset();return}
+    await Promise.all(item.captures);await refreshNotes();if(session!==item)return;
+    const n=item.best||item.target||{route:current,page:page().name,revision:project.revision,mode:video?'Walkthrough':'Voice',label:page().name,selector:'body',scope:'This page',text:'',status:'Open',photos:[],choice:-1,width:frame.clientWidth,height:frame.clientHeight};
+    n.trail=item.trail;n[video?'video':'audio']=data;n.number=0;
+    save(n);filter='All';reset();$('finish').click()
+   }catch(e){if(session===item){reset();say('The recording could not be saved. Please try a shorter clip.')}}
+  },level=>{if(session===item&&$('level'))$('level').style.width=100*level+'%'},item.abort.signal);
   if(session!==item){handle.cancel();return}
   item.handle=handle;item.start=Date.now();$('stop').disabled=false;
   $('stop').onclick=()=>{$('stop').disabled=true;handle.stop()};
   const tick=()=>{if(session===item&&$('time'))$('time').textContent='Recording · '+stamp((Date.now()-item.start)/1000)};
   tick();item.timer=setInterval(tick,500);
- }catch(e){if(session===item){session=null;walk?render():audioEditor();say(e.message)}}
+  if(walk)walkPage()
+ }catch(e){if(session===item){item.handle?.cancel();reset();say(e.message)}}
 }
-$('finish').onclick=()=>{
- if(blocked())return;
- if(!notes.length){popup('Start a review','<div class="stack"><p>Click a page element to leave a comment. You can also send a clean link for someone else to review.</p>'+btn('invite','Copy this review link','link','primary')+'</div>');$('invite').onclick=()=>{$('box').close();$('copyLink').click()};return}
- const name=ReviewPhotos.slug(project.name)+'-review-'+new Date().toISOString().slice(0,10);
- const total=notes.length,photos=notes.reduce((a,n)=>a+n.photos.length,0);
- popup('Finish review','<div class="stack"><h3>'+total+' note'+(total===1?'':'s')+' · '+photos+' photo option'+(photos===1?'':'s')+'</h3><p>Nothing has been sent yet. Download the review and send the file to your project contact. Your notes stay in this browser.</p>'+
- btn('export','Download full review (.zip)','download','primary wide')+
- '<p class="small">Includes the marked-up report, voice clips, WebP files and change list. Send only through an approved channel.</p>'+
- '<div id="native"></div>'+btn('onlyReport','Download visual report (.html)','photo','wide')+
- btn('onlyText','Copy changes for ChatGPT','copy','wide')+
- '<div class="divider"></div><p class="small">The review link opens a clean copy for another reviewer. Your files and comments are excluded.</p>'+btn('invite','Copy clean review link','link','soft')+'</div>');
- $('export').onclick=()=>{try{download(reviewBundle(project,notes),name+'.zip');$('export').textContent='Download again'}catch(e){$('export').textContent='Try a smaller review or download HTML'}};
- $('onlyReport').onclick=()=>download(ReviewReport.html(project,notes),name+'.html');
- $('onlyText').onclick=()=>{$('box').close();copy(ReviewReport.text(project,notes),'Changes copied. Paste them in your project chat.')};
- $('invite').onclick=()=>{$('box').close();$('copyLink').click()};
- if(navigator.canShare&&navigator.share){
+
+const inbox='https://create-local-review-studio.amor-7467.chatgpt.site';
+let sending=false;
+$('box').oncancel=e=>{if(sending)e.preventDefault()};
+window.addEventListener('beforeunload',e=>{
+ if(!sending&&!session)return;
+ e.preventDefault();e.returnValue=''
+});
+function backup(){
+ try{download(reviewBundle(project,notes),ReviewPhotos.slug(project.name)+'-review-'+new Date().toISOString().slice(0,10)+'.zip')}
+ catch{say('Backup unavailable. Your notes are still here.')}
+}
+function receipt(id){
+ $('boxTitle').textContent='Review received';
+ $('boxBody').innerHTML='<div class="stack"><div class="receipt">'+icon('check')+'Saved in the private review inbox</div><p>Your feedback and attachments are together. You can close this tab.</p><small>Receipt '+esc(id)+'</small>'+btn('finished','Close','','primary wide')+'</div>';
+ $('finished').onclick=()=>$('box').close();$('finished').focus()
+}
+function confirmReview(group,error=''){
+ $('boxTitle').textContent='Send this review?';
+ const voiceOnly=group.some(n=>n.audio&&!n.video&&!n.image);
+ const count=(n,t)=>n?n+' '+t+(n===1?'':'s'):'';
+ const summary=[count(group.length,'note'),count(group.filter(n=>n.video||n.audio).length,'recording'),count(group.filter(n=>n.image).length,'capture'),count(group.reduce((a,n)=>a+n.photos.length,0),'photo')].filter(Boolean).join(' · ');
+ const preview=group.length===1?group[0]:null;
+ $('boxBody').innerHTML='<div class="stack">'+(error?'<p role="alert" class="sendError">'+esc(error)+'</p>':'')+
+ '<h3>'+summary+'</h3>'+
+ (preview?'<div class="confirmView"><b>'+esc(preview.label)+'</b>'+(preview.text?'<p>'+esc(compact(preview.text))+'</p>':'')+(preview.video||preview.audio?player(preview):'')+(!preview.video&&preview.image?shot(preview):'')+'</div>':'')+
+ (voiceOnly?'<p class="small">A voice note has no screen capture. Its original audio will still be sent.</p>':'')+
+ '<p>Send to Create Local’s private inbox for review in ChatGPT. Include only website feedback. Leave out patient details and private images.</p>'+
+ '<div class="confirmActions">'+btn('keepDraft','No')+btn('editDraft','Edit','edit')+btn('sendReview',error?'Retry':'Yes, send','check','primary')+'</div></div>';
+ $('keepDraft').onclick=()=>{$('box').close();say('Draft kept. Nothing else sent.')};
+ $('editDraft').onclick=()=>{
+  $('box').close();filter='All';
+  if(group.length===1)openEdit(group[0]);else{if(mode==='seo')mode='comment';render();fold(false);$('edit'+group[group.length-1].number)?.focus();say('Use the pencil to edit a note.')}
+ };
+ $('sendReview').onclick=async()=>{
+  if(sending)return;
+  sending=busy=true;$('closeBox').disabled=true;
+  $('boxTitle').textContent='Sending your review';
+  $('boxBody').innerHTML='<div class="stack"><div role="status" id="sendProgress">Preparing files…</div><progress></progress><p class="small">Keep this tab open until you see your receipt.</p></div>';
   try{
-   const file=new File([ReviewReport.html(project,notes)],name+'.html',{type:'text/html'});
-   if(navigator.canShare({files:[file]})){
-    $('native').innerHTML=btn('send','Share report from this device','share','wide');
-    $('send').onclick=async()=>{try{await navigator.share({files:[file],title:project.name+' review'})}catch(e){if(e.name!=='AbortError')$('send').textContent='Use Download instead'}}
-   }
-  }catch{}
+   const result=await ReviewDelivery.send(inbox,group,msg=>{$('sendProgress').textContent=msg});
+   if(!result.received||!result.id)throw Error('Delivery could not be confirmed. Your draft is still here.');
+   for(const n of group){n.receipt=result.id;persist(n)}
+   receipt(result.id);render()
+  }catch(e){confirmReview(group,e.message||'No receipt yet. Your draft is still here.')}
+  finally{sending=busy=false;$('closeBox').disabled=false}
  }
+}
+$('finish').onclick=async()=>{
+ if(session?.points){$('stop')?.click();return}
+ if(blocked()||$('box').open)return;
+ if(!notes.length){say('Record a walkthrough or save a comment first.');fold(false);return}
+ const group=notes.filter(n=>!n.receipt);
+ popup('Preparing review','<p>Saving your captures…</p>');
+ if(!group.length)return receipt(notes.at(-1).receipt);
+ await Promise.all(group.map(n=>pendingShots.get(n)));
+ if($('box').open)confirmReview(group)
 };
 openDB().then(async ok=>{
- if(!ok)$('saveStatus').textContent='This session only. Export before leaving.';
+ if(!ok)$('saveStatus').textContent='Session only. Send before leaving.';
  fold(media.matches&&mode!=='seo');render();
  const requested=params.get('page')||'/';
  const route=Object.prototype.hasOwnProperty.call(routes,requested)||Object.prototype.hasOwnProperty.call(routes,requested.replace(/consultation-confirmation\.html$/,''))?requested:'/';

@@ -1,4 +1,5 @@
-/* Portable exports. No network requests, templates, or executable code in the report. */
+/* Portable exports. The only script in the report is the fixed, CSP-hashed
+   media player below. User content is never interpolated into that script. */
 (function (root) {
   'use strict';
 
@@ -59,6 +60,36 @@
     return String(Math.floor(seconds / 60)).padStart(2, '0') + ':' + String(seconds % 60).padStart(2, '0');
   }
 
+  function seconds(value) {
+    return (typeof value === 'string' && value.trim() !== '' || typeof value === 'number') &&
+      Number.isFinite(+value) && +value >= 0 && +value <= 86400 ? +value : null;
+  }
+
+  // A combined microphone + screen recording may list both video and audio
+  // codecs separated by a comma. A comma inside codecs isn't the byte boundary.
+  function videoSource(value) {
+    if (typeof value !== 'string') return null;
+    const mime = /^data:video\/(webm|mp4)(?:;[ \t]*codecs=(?:"[a-z0-9., _-]+"|[a-z0-9., _-]+))?;base64,/i.exec(value.slice(0,256));
+    if (!mime) return null;
+    const payload = value.slice(mime[0].length);
+    if (!/^[a-z0-9+/]+={0,2}$/i.test(payload) || payload.length % 4) return null;
+    const type = mime[1].toLowerCase();
+    return {type, data:'data:video/' + type + ';base64,' + payload};
+  }
+
+  function timeline(events) {
+    if (!Array.isArray(events)) return [];
+    const out = [];
+    for (const item of events) {
+      if (!item || seconds(item.offset) === null) continue;
+      const label = line(item.label).slice(0,240), selector = line(item.selector).slice(0,1024);
+      if (!label && !selector) continue;
+      const kind = line(item.kind).slice(0,32) || 'Point';
+      out.push({label,selector,kind,offset:+item.offset});
+    }
+    return out.sort((a,b)=>a.offset-b.offset);
+  }
+
   function candidates(n) {
     return (Array.isArray(n.photos) ? n.photos.slice(0, 3) : []).map((p, i) => {
       if (!p || typeof p.data !== 'string' || !/^data:image\/webp;base64,[a-z0-9+/]+={0,2}$/i.test(p.data)) return null;
@@ -76,8 +107,10 @@
 
   function normalize(project, notes, embed) {
     project = project || {};
+    const videos = new Map();
     const items = (notes || []).map((raw, index) => {
       const n = raw || {};
+      if (n.video && !videos.has(n.video)) videos.set(n.video,videoSource(n.video));
       const w = Math.round(+n.width), h = Math.round(+n.height);
       const when = typeof n.created === 'string' ? Date.parse(n.created) : NaN;
       return {
@@ -95,7 +128,10 @@
         style: line(n.style),
         mode: line(n.mode),
         revision: line(n.revision),
-        offset: timestamp(n.offset),
+        offset: timestamp(seconds(n.offset)),
+        seconds: seconds(n.offset),
+        trail: timeline(n.trail),
+        video: videos.get(n.video)?.data || '',
         photos: candidates(n),
         date: Number.isFinite(when) ? new Date(when).toISOString().slice(0, 16).replace('T', ' ') + ' UTC' : '',
         mark: marker(n.mark),
@@ -136,6 +172,9 @@
       if (n.text) rows.push('Feedback: ' + n.text.replace(/\r?\n/g, '\n  '));
       if (n.offset) rows.push('Walkthrough time: ' + n.offset);
       if (n.audio) rows.push('Audio for note #' + n.number + ' is in the HTML report.');
+      if (n.video) rows.push('Watch the screen recording for note #' + n.number + ' in the HTML report.');
+      for (const cue of n.trail) rows.push('  ' + timestamp(cue.offset) + ' · ' + cue.kind +
+        ' · ' + cue.label + (cue.selector ? ' · ' + cue.selector : ''));
       if (n.photos.length) {
         rows.push(n.photos.some(p => p.selected) ? 'Use the selected photo from the HTML report.' :
           'Photo options in the HTML report. No selection yet.');
@@ -181,6 +220,15 @@ a{color:#5131bd;text-decoration-thickness:1px;text-underline-offset:3px}
 code{font:14px/1.6 ui-monospace,Menlo,Consolas,monospace;white-space:pre-wrap;tab-size:2}
 time{display:block;margin-top:18px}
 audio{display:block;width:100%;max-width:420px;height:44px;margin-top:6px}
+video{display:block;width:100%;background:#171620;border-radius:10px;max-height:78vh;margin-top:12px}
+.walk{border-top:1px solid #eae9ef;padding:20px 24px}
+.jump{display:inline-block;background:#f2effe;border-radius:7px;text-decoration:none;line-height:1.4;padding:7px 10px}
+.jump:hover,.jump:focus-visible{color:white;background:#5131bd}
+.trail{margin-top:16px;font-size:14px}
+.trail summary{font-weight:600;cursor:pointer}
+.trail ol{padding-left:0;list-style:none;max-height:340px;overflow:auto}
+.trail li{margin-top:10px}
+.trail small{display:block;color:#606074;margin-top:3px}
 .recording{font-size:14px;font-weight:600;margin-top:18px}
 .frame{display:block;position:relative;overflow:hidden;border-radius:9px;background:#eeedf4;outline:1px solid #dfdfe8}
 .frame img{display:block;width:100%;height:auto}
@@ -205,7 +253,7 @@ footer{padding-top:22px}
   body{background:white;print-color-adjust:exact;-webkit-print-color-adjust:exact}
   main{padding:0}article{break-inside:avoid;overflow:visible}
   .body{padding:16px}.with-image{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px}
-  audio{display:none}.recording:after{content:" · Play in the HTML file"}a{color:inherit}
+  audio,video{display:none}.recording:after{content:" · Play in the HTML file"}a{color:inherit}
   .frame{outline:none}.frame img{width:100%;height:auto}figure{break-inside:avoid}
 }`;
 
@@ -236,17 +284,58 @@ footer{padding-top:22px}
         esc(p.filename) + '</a></figcaption></figure>').join('') + '</div></section>';
   }
 
+  // Shared media is embedded once even when a walkthrough has many notes.
+  // Native links still navigate to the player in readers that disable scripts.
+  const player = `document.addEventListener('click', function (event) {
+  const link = event.target.closest('a[data-seek]');
+  if (!link) return;
+  const target = document.getElementById(link.hash.slice(1));
+  const start = Number(link.dataset.seek);
+  if (!target || !/^(AUDIO|VIDEO)$/.test(target.tagName) || !Number.isFinite(start)) return;
+  event.preventDefault();
+  document.querySelectorAll('audio,video').forEach(function (other) {
+    if (other !== target && !other.paused) other.pause();
+  });
+  target.scrollIntoView({block:'center'});
+  target.focus({preventScroll:true});
+  target.currentTime = start;
+  target.play().catch(function () { target.focus(); });
+});`;
+  const playerHash = 'X7xFfBLgzba+7fMlkRxmpOhmPeUocXZjx3I/UN+oZQ4=';
+
+  function jump(id, time, text) {
+    return '<a class="jump" href="#' + id + '" data-seek="' + (time || 0) + '">' + esc(text) + '</a>';
+  }
+
   function recording(n, tracks, index) {
-    const cue = n.offset ? 'Walkthrough · ' + n.offset : 'Voice note ' + n.number;
-    if (!n.audio) return n.offset ? '<div class="meta">' + cue + '</div>' : '';
-    // Embed a shared walkthrough only once, even if it has dozens of pins.
-    if (n.offset && tracks.has(n.audio)) {
-      return '<div class="recording"><a href="#audio-' + tracks.get(n.audio) + '">' + cue + '</a></div>';
+    let content = '', primary = '';
+    for (const kind of ['video','audio']) {
+      const data = n[kind];
+      if (!data) continue;
+      const existing = tracks.get(data);
+      const id = existing || kind + '-' + index;
+      if (!primary) primary = id;
+      const label = kind === 'video' ? 'Play screen recording' : 'Play voice note';
+      content += '<div class="recording">' + jump(id, n.seconds, label + ' · ' + (n.offset || '00:00'));
+      if (!existing) {
+        tracks.set(data,id);
+        content += '<' + kind + ' controls playsinline preload="metadata" id="' + id +
+          '" aria-label="' + label + ' for note ' + n.number + '" src="' + data + '">' +
+          'Playback requires a compatible browser.</' + kind + '>';
+      }
+      content += '</div>';
     }
-    if (n.offset) tracks.set(n.audio, index);
-    return '<div class="recording" id="audio-' + index + '">' + cue +
-      '<audio controls preload="none" aria-label="Play audio for note ' + n.number + '" src="' + n.audio +
-      '">Audio playback requires a compatible browser.</audio></div>';
+    if (!primary && n.offset) content += '<div class="meta">Walkthrough · ' + n.offset + '</div>';
+    if (n.trail.length) {
+      content += '<details class="trail"><summary>Recorded interactions · ' + n.trail.length + '</summary><ol>';
+      for (const cue of n.trail) {
+        const label = timestamp(cue.offset) + ' · ' + cue.kind + (cue.label ? ' · ' + cue.label : '');
+        content += '<li>' + (primary ? jump(primary,cue.offset,label) : esc(label)) +
+          (cue.selector ? '<small>' + esc(cue.selector) + '</small>' : '') + '</li>';
+      }
+      content += '</ol></details>';
+    }
+    return content;
   }
 
   function card(n, tracks, index) {
@@ -259,14 +348,14 @@ footer{padding-top:22px}
       item('Media ID',n.placement?'<a href="'+esc(n.placement)+'" target="_blank" rel="noopener noreferrer nofollow">'+esc(n.slot)+'</a>':esc(n.slot))+
       item('Target', n.selector ? '<code>' + esc(n.selector) + '</code>' : '') +
       item('Current style', esc(n.style)) + item('Position', !n.image && n.mark ? esc(n.mark.description) : '');
-    const voice = recording(n, tracks, index);
+    const media = recording(n, tracks, index);
     return '<article><div class="row"><span class="number">#' + n.number + '</span><strong>' +
       esc(n.page) + '</strong><span class="state ' + n.status.toLowerCase() + '">' + n.status + '</span></div>' +
       '<div class="body' + (n.image ? ' with-image' : '') + '">' + preview(n) + '<div><div class="meta">' +
       esc(n.scope) + '</div><h2>' + esc(n.label) + '</h2>' +
-      (n.text ? '<p class="feedback">' + esc(n.text) + '</p>' : '') + voice +
+      (n.text ? '<p class="feedback">' + esc(n.text) + '</p>' : '') + (n.video ? '' : media) +
       (details ? '<dl>' + details + '</dl>' : '') + (n.date ? '<time>' + esc(n.date) + '</time>' : '') +
-      '</div></div>' + photoGrid(n) + '</article>';
+      '</div></div>' + (n.video ? '<section class="walk">' + media + '</section>' : '') + photoGrid(n) + '</article>';
   }
 
   function html(project, notes) {
@@ -277,15 +366,16 @@ footer{padding-top:22px}
     return '<!doctype html><html lang="en"><head><meta charset="utf-8">' +
       '<meta name="viewport" content="width=device-width,initial-scale=1">' +
       '<meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer">' +
-      '<meta http-equiv="Content-Security-Policy" content="default-src \'none\'; style-src \'unsafe-inline\'; img-src data:; media-src data:; base-uri \'none\'; form-action \'none\'">' +
+      '<meta http-equiv="Content-Security-Policy" content="default-src \'none\'; script-src \'sha256-' + playerHash + '\'; style-src \'unsafe-inline\'; img-src data:; media-src data:; base-uri \'none\'; form-action \'none\'">' +
       '<title>' + name + ' · Website review</title><style>' + css + '</style></head><body><main>' +
       '<header><div class="brand"><i aria-hidden="true"></i>Website review</div><h1>' + name + '</h1>' +
       '<div class="stats">' + count(review.open, 'open') + count(review.resolved, 'resolved') +
       count(review.pages, review.pages === 1 ? 'page' : 'pages') +
       (review.revision ? '<span>Revision ' + esc(review.revision) + '</span>' : '') + '</div></header>' +
       (review.items.length ? review.items.map((n, i) => card(n, tracks, i)).join('') : '<p class="empty">No feedback was included in this export.</p>') +
-      '<footer>Review snapshot · Changes made after export are separate.</footer></main></body></html>';
+      '<footer>Review snapshot · Changes made after export are separate.</footer></main>' +
+      (tracks.size ? '<script>' + player + '</script>' : '') + '</body></html>';
   }
 
-  root.ReviewReport = {html, text};
+  root.ReviewReport = {html, text, videoSource, timeline};
 })(window);

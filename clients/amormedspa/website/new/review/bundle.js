@@ -95,7 +95,7 @@
   }
 
   win.reviewBundle = function (project, notes) {
-    const archive = zip(), audio = new Map(), seen = new Map();
+    const archive = zip(), audio = new Map(), video = new Map(), seen = new Map();
     const manifest = {
       version:1,
       project:{name:plain(project.name), revision:plain(project.revision)},
@@ -125,6 +125,20 @@
         const ext = ({'x-wav':'wav','x-m4a':'m4a',mpeg:'mp3',mp4:'m4a'})[type] || type;
         if (!audio.has(n.audio)) audio.set(n.audio, archive.add('voice/' + number + '.' + ext, decode(n.audio)));
         entry.audio = audio.get(n.audio);
+      }
+      if (n.video) {
+        if (!video.has(n.video)) {
+          const source = win.ReviewReport.videoSource(n.video);
+          if (source) {
+            const path = 'video/' + number + '.' + source.type;
+            video.set(n.video,archive.add(path,decode(source.data)));
+          }
+        }
+        if (video.has(n.video)) entry.video = video.get(n.video);
+      }
+      if (n.trail) {
+        const trail = win.ReviewReport.timeline(n.trail);
+        if (trail.length) entry.trail = trail;
       }
       entry.choice = -1;
       entry.photos = [];

@@ -1,4 +1,4 @@
-/* Optional local microphone recording, started only on request. */
+/* Optional local microphone or narrated review-tab recording. No network I/O. */
 (function (win) {
   'use strict';
 
@@ -167,5 +167,151 @@
     return {stop, cancel};
   }
 
-  win.ReviewCapture = Object.freeze({getMic});
+  const MAX_VIDEO_BYTES = 36000000;
+  let walking = false;
+
+  function videoRecorder(stream) {
+    const Recorder = win.MediaRecorder;
+    // Leave headroom for audio, container overhead and a final delayed chunk.
+    for (const mimeType of ['video/webm;codecs=vp8,opus', 'video/webm', 'video/mp4']) {
+      try {
+        if (Recorder.isTypeSupported && !Recorder.isTypeSupported(mimeType)) continue;
+        return new Recorder(stream, {mimeType, videoBitsPerSecond:1200000, audioBitsPerSecond:64000});
+      } catch (_) { /* Try the next format. */ }
+    }
+    throw new Error('This browser cannot record a walkthrough. Use a voice note instead.');
+  }
+
+  // Call directly from a user gesture. The optional signal lets Cancel release
+  // the tab even if the browser is still waiting for a microphone decision.
+  async function getWalk(onEnd, onLevel, signal) {
+    const media = win.navigator.mediaDevices;
+    if (walking) throw new Error('Finish the current walkthrough first.');
+    if (signal?.aborted) throw new Error('Walkthrough canceled.');
+    if (!win.isSecureContext || win.self !== win.top || !media?.getDisplayMedia ||
+        !media.getUserMedia || !media.setCaptureHandleConfig || !win.MediaRecorder ||
+        !win.MediaStream || !win.crypto?.randomUUID) {
+      throw new Error('Open this review in its own Chrome tab to record a walkthrough, or use a voice note.');
+    }
+    const id = win.crypto.randomUUID();
+    const wrongTab = 'For privacy, choose the current Create Local review tab. You can also use a voice note.';
+    const interrupted = 'Video recording was interrupted. Please try a shorter walkthrough.';
+    let display, mic, video, audio, recorder, limit, watchdog, resolveDone;
+    let stopMeter = function () {};
+    let canceled = false, stopping = false, closed = false, failed = '', bytes = 0;
+    const chunks = [];
+    const done = new Promise(resolve => { resolveDone = resolve; });
+    function sameTab() {
+      try {
+        const surface = video.getSettings().displaySurface;
+        return (!surface || surface === 'browser') && video.getCaptureHandle()?.handle === id;
+      } catch (_) { return false; }
+    }
+    function identityChanged() {
+      // Discard the entire clip on a surface switch, including any in-flight frames.
+      if (stopping || closed || video.readyState === 'ended' || sameTab()) return;
+      failed = wrongTab;
+      stop();
+    }
+    function disconnect() {
+      win.clearTimeout(limit);
+      win.removeEventListener('pagehide', cancel);
+      signal?.removeEventListener('abort', cancel);
+      video?.removeEventListener('capturehandlechange', identityChanged);
+      video?.removeEventListener('ended', stop);
+      audio?.removeEventListener('ended', stop);
+      stopMeter();
+      release(display);
+      release(mic);
+      try { media.setCaptureHandleConfig({handle:'', permittedOrigins:[]}); } catch (_) {}
+      walking = false;
+    }
+    function finish() {
+      if (closed) return;
+      closed = true;
+      win.clearTimeout(watchdog);
+      recorder.onstop = recorder.onerror = recorder.ondataavailable = null;
+      if (!stopping) disconnect();
+      const type = (recorder.mimeType || chunks[0]?.type || '').split(';')[0].toLowerCase();
+      if (!['video/webm','video/mp4'].includes(type) || !bytes) failed ||= interrupted;
+      const blob = new Blob(canceled || failed ? [] : chunks, {type});
+      chunks.length = 0;
+      resolveDone(blob);
+      if (!canceled && typeof onEnd === 'function') onEnd(blob, failed);
+    }
+    function stop() {
+      if (stopping || closed) return done;
+      stopping = true;
+      if (!recorder) {
+        disconnect();
+        resolveDone(new Blob());
+        return done;
+      }
+      // MediaRecorder delivers its final data asynchronously before 'stop'.
+      watchdog = win.setTimeout(() => { failed ||= interrupted; finish(); }, 5000);
+      try { if (recorder.state !== 'inactive') recorder.stop(); }
+      catch (_) { failed ||= interrupted; }
+      disconnect();
+      if (failed || canceled) finish();
+      return done;
+    }
+    function cancel() {
+      canceled = true;
+      stop();
+      if (recorder) finish();
+    }
+    walking = true;
+    signal?.addEventListener('abort', cancel, {once:true});
+    win.addEventListener('pagehide', cancel);
+    try {
+      try {
+        media.setCaptureHandleConfig({handle:id, exposeOrigin:false, permittedOrigins:[win.location.origin]});
+        display = await media.getDisplayMedia({
+          video:{displaySurface:'browser', cursor:'always', frameRate:{ideal:15,max:20},
+            width:{ideal:1600,max:1920}, height:{ideal:1000,max:1200}},
+          audio:false, preferCurrentTab:true, selfBrowserSurface:'include',
+          surfaceSwitching:'exclude', monitorTypeSurfaces:'exclude', systemAudio:'exclude'
+        });
+      } catch (_) {
+        throw new Error('Tab sharing was canceled or unavailable. Choose this review tab or use a voice note.');
+      }
+      if (stopping) { release(display); throw new Error('Walkthrough canceled.'); }
+      video = display.getVideoTracks()[0];
+      if (!video || video.readyState === 'ended' || !sameTab()) throw new Error(wrongTab);
+      video.addEventListener('capturehandlechange', identityChanged);
+      video.addEventListener('ended', stop);
+      try { mic = await media.getUserMedia({audio:true, video:false}); }
+      catch (error) { throw captureError(error); }
+      if (stopping) { release(mic); throw new Error(failed || 'Tab sharing stopped.'); }
+      if (video.readyState === 'ended' || !sameTab()) throw new Error(wrongTab);
+      audio = mic.getAudioTracks()[0];
+      if (!audio || audio.readyState === 'ended') throw new Error('The microphone disconnected. Please reconnect it.');
+      audio.addEventListener('ended', stop);
+      // Explicitly take only the tab's video and the microphone's audio.
+      recorder = videoRecorder(new win.MediaStream([video, audio]));
+      recorder.onstop = finish;
+      recorder.onerror = () => { failed = interrupted; stop(); finish(); };
+      const began = Date.now();
+      recorder.ondataavailable = event => {
+        if (closed || canceled || !event.data?.size) return;
+        if (bytes + event.data.size > MAX_VIDEO_BYTES) {
+          failed = 'This clip exceeded 36 MB. Record a shorter walkthrough.';
+          stop();
+          return;
+        }
+        bytes += event.data.size;
+        chunks.push(event.data);
+        if (bytes >= MAX_VIDEO_BYTES - 2000000 || Date.now() - began >= MAX_RECORDING_MS) stop();
+      };
+      recorder.start(1000);
+      stopMeter = meter(mic, onLevel);
+      limit = win.setTimeout(stop, MAX_RECORDING_MS);
+      return {stop, cancel};
+    } catch (error) {
+      cancel();
+      throw error;
+    }
+  }
+
+  win.ReviewCapture = Object.freeze({getMic, getWalk});
 })(window);

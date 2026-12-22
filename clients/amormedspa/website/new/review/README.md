@@ -8,11 +8,11 @@ Clients open the link in a browser. The review page loads the same site's HTML, 
 
 1. Pick a page by name or keyword, or choose Browse and use the site's own navigation. Switch between desktop, tablet and phone widths.
 2. Click a target in Comment mode, or drag across a group in Circle mode. A saved note includes the page, selection, screen dimensions, design details and a visual capture when available. Choose how broadly the request should apply.
-3. Use Start voice review to speak while clicking targets on a page. Each click gets a timestamp in a shared recording. Finish before navigating. Microphone permission is optional, and each recording lasts up to three minutes. No live agent sees the cursor or hears the audio.
+3. Choose Record walkthrough in Chrome and share this tab. Allow the microphone, then hover, scroll, click or circle an area. The recorder saves up to three minutes with a timeline and a representative capture when available. Voice only saves microphone audio with the same navigation cues. Browser permissions are required. No one watches or listens live.
 4. In Photos, select an existing image or numbered request. Drop up to three approved images and compare options against the original. Leave the description empty if the agency should write it. Use Original to keep options without picking one. Save feedback to keep the selection on this device.
-5. Finish review downloads a ZIP with Review.html, Changes.txt, media-manifest.json and any available marked captures, audio and WebP files. Return the ZIP privately to the project contact. Copy changes for ChatGPT produces a text-only summary.
+5. Choose Done and then Yes, send to submit unsent drafts together. No keeps the draft. Edit lets you change it. Wait for the receipt. Sending again after a network interruption resumes the upload. Use Help for an optional local backup.
 
-Notes use this browser profile's IndexedDB. An export is the backup. Clearing browser data or closing a private session can erase local work. A copied link never includes local photos or feedback. The browser and review link must use the same client site origin. Keep different clients on separate trusted origins for private work. This public demo is for public marketing content only. Never enter identifying patient details, private photos, credentials or appointment data. Use synthetic form values. No automatic submission, analytics on feedback, Drive synchronization, AI listening or site publishing is enabled.
+The same browser profile keeps a local copy of each draft and receipt in IndexedDB. Clearing its data or closing a private window can erase unsent feedback. Earlier voice-only notes retain their original audio. A missing visual cannot be recovered after recording. A shared link opens the preview and carries no review data. Never include identifying patient details, private photos, credentials or appointment data. Use synthetic form values.
 
 ## Search review
 
@@ -42,6 +42,8 @@ window.ReviewChoices = {
 
 This example is unconfigured. Do not commit unlicensed stock, raw uploads, pending approvals or clinical images. Run the preparation command again before deployment. A reviewer can also add local options directly. Files are processed locally into WebP on supported browsers, with a descriptive filename and an image identifier. The checker compares source file hashes, color and edge signatures including horizontal reflections. Inspect crops, rotations, similar frames, resolution and reuse manually. The review tool never replaces an original on the server.
 
-### Optional private delivery later
+### Delivery and access
 
-Keep the website on GitHub Pages. A separate agency-controlled receiver can issue expiring links scoped to one project and placement, validate uploads, save them to a restricted project folder and return a receipt. Use approved images and confirmed alt text for a reviewed preview change. Keep any write credentials off the public website. Use a separate approval step before production.
+The public page sends approved notes and attachments to the dedicated Amor receiver over HTTPS. Only that service issues receipts. It checks attachment sizes and hashes before completing a review. The receiver keeps note metadata in the project database and files in private object storage. The project owner can review submissions in the private inbox. The owner’s ChatGPT connection can retrieve submitted feedback and media on request. New feedback does not start a chat or publish a site change. Google Drive is not the storage provider for this build.
+
+Keep credentials and originals off GitHub. Use separate trusted origins, storage and authorized users for different clients. Do not point another project at the Amor receiver. Keep public page and production changes separate from this review tool.
