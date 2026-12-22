@@ -47,3 +47,9 @@ This example is unconfigured. Do not commit unlicensed stock, raw uploads, pendi
 The public page sends approved notes and attachments to the dedicated Amor receiver over HTTPS. Only that service issues receipts. It checks attachment sizes and hashes before completing a review. The receiver keeps note metadata in the project database and files in private object storage. The project owner can review submissions in the private inbox. The owner’s ChatGPT connection can retrieve submitted feedback and media on request. New feedback does not start a chat or publish a site change. Google Drive is not the storage provider for this build.
 
 Keep credentials and originals off GitHub. Use separate trusted origins, storage and authorized users for different clients. Do not point another project at the Amor receiver. Keep public page and production changes separate from this review tool.
+
+### Owner approval and status
+
+Open the private [review inbox](https://create-local-review-studio.amor-7467.chatgpt.site/inbox) using the owner account. Listen to the whole recording and check all notes on a receipt before approving the batch. The selected element can be just one stop in a larger walkthrough. A new edit to a previously sent note is a separate request. Approval applies to that receipt in this development preview only.
+
+Reviewers can return to Sent or use their private tracking link. The link carries a random receipt key in its fragment. It shows a brief progress summary, expected timing if available and a verified preview link. Keep keys, recordings, personal data and raw reviewer instructions out of the repository. The owner can put work on hold. An interrupted run needs review before it can be queued again. Confirm the current approval and check for partial changes before retrying. The preview being ready is separate from production publication.

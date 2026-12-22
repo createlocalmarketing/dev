@@ -38,7 +38,7 @@ let doc,current='/',seo,scale=1,back=[],pending=null,drag=null,timer,session=nul
 const pendingShots=new WeakMap();
 const savedImages=new Map(),subjects=new Map();
 $('client').textContent=project.name;document.title=project.name+' · Create Local Review';
-let spot='',activeSpot=null;
+let spot='',activeSpot=null,storageFailed=false;
 const inventory=fetch(new URL('src/media-index.json',root)).then(r=>r.ok?r.json():[]).then(rows=>Array.isArray(rows)?rows:[]).catch(()=>[]);
 let indexBySource=new Map();
 inventory.then(rows=>{
@@ -98,7 +98,7 @@ window.addEventListener('focus',async()=>{
 });
 function persist(n,remove=false){
  n.modified=Date.now();
- const fail=()=>$('saveStatus').textContent='Session only. Send before leaving.';
+ const fail=()=>{storageFailed=true;showDelivery()};
  try{if(!db)return fail();let tx=db.transaction('items','readwrite');tx.onerror=tx.onabort=fail;
  const s=tx.objectStore('items');if(remove)s.delete(n.number);else s.put(n);
  }catch(e){fail()}
@@ -161,7 +161,7 @@ $('where').onclick=()=>{
  $('search').oninput=filterPages;filterPages();$('search').focus()
 };
 $('help').onclick=()=>{
- popup('Review the website','<ol class="boxHelp"><li><b>Record walkthrough</b> captures this review tab and your voice for up to 3 minutes. Choose this tab in Chrome and allow your microphone. Hover over a menu or click a link. Circle an area to emphasize it.</li><li><b>Comment</b> pins one note to an item. <b>Photos</b> lets you compare up to three approved images. <b>SEO</b> shows the page structure.</li><li>Choose <b>Done</b> to review your draft and <b>Yes, send</b> to deliver the attachments to Create Local. Wait for the receipt. No installs or downloads are required.</li></ol><p class="small">Keep patient information and private content out of recordings. Removing a note here only removes its local copy.</p>'+(notes.length?btn('backup','Save a backup','download','plain'):''));
+ popup('Review the website','<ol class="boxHelp"><li><b>Record walkthrough</b> captures this review tab and your voice for up to 3 minutes. Choose this tab in Chrome and allow your microphone. Hover over a menu or click a link. Circle an area to emphasize it.</li><li><b>Comment</b> pins one note to an item. <b>Photos</b> lets you compare up to three approved images. <b>SEO</b> shows the page structure.</li><li>Choose <b>Done</b> to review your draft and <b>Yes, send</b> to deliver the attachments to Create Local. Wait for the receipt. Watch the request status here. After owner approval, ChatGPT checks the queue automatically. Choose View updated preview when it’s ready.</li></ol><p class="small">Keep patient information and private content out of recordings. Removing a note here only removes its local copy.</p>'+(notes.length?btn('backup','Save a backup','download','plain'):''));
  if($('backup'))$('backup').onclick=backup
 };
 function change(tool){
@@ -343,7 +343,7 @@ function render(){
  $('hint').innerHTML=icon(mode)+'<span>'+hints[mode]+'</span>';
  $('railTitle').textContent=editing?(editing.isPhoto?'Photo feedback':'Your note'):mode==='seo'?'SEO inspector':session?'Voice review':mode==='photo'?'Photo review':'Feedback';
  $('count').hidden=!!editing||!!session||mode==='seo';$('count').textContent=notes.length;
- panel.scrollTop=0;pins();
+ panel.scrollTop=0;pins();showDelivery();
  if(editing)return editor(editing);
  if(session)return;
  if(mode==='seo'&&doc){panel.innerHTML='<div id="seoPanel"></div>';seo=ReviewSEO.mount(doc,$('seoPanel'),page(),jump);return}
@@ -352,29 +352,39 @@ function render(){
  const welcome='<div class="welcome">'+art+'<h2>'+title[mode]+'</h2><p>'+copy[mode]+'</p></div><div class="divider"></div>';
  const start='<div class="voice">'+btn('talk','Record walkthrough','desktop','primary wide')+'<p>Share this tab and allow your microphone. Point and talk for up to 3 minutes.</p>'+btn('audioOnly','Voice only','mic','plain wide')+'</div>';
  const shortcuts='<div class="shortcuts">'+[['circle','Circle an area'],['photo','Suggest a new photo'],['seo','Inspect page SEO']].filter(r=>r[0]!==mode).map(([k,t])=>'<button data-short="'+k+'"><i>'+icon(k)+'</i>'+t+'<i>'+icon('next')+'</i></button>').join('')+'</div>';
- const items=notes.slice().reverse().filter(n=>filter==='All'||n.status===filter);
- const tabs='<div class="tabs">'+['All','Open','Resolved'].map(k=>'<button data-filter="'+k+'" aria-pressed="'+(filter===k)+'">'+k+'</button>').join('')+'</div>';
- panel.innerHTML=notes.length?start+tabs+'<div id="notes">'+(items.map(tile).join('')||'<p class="pad">No notes in this view.</p>')+'</div>':welcome+start+shortcuts;
+ const items=notes.slice().reverse().filter(n=>filter==='All'||(filter==='Sent'?n.receipt:!n.receipt));
+ const tabs='<div class="tabs">'+['All','Drafts','Sent'].map(k=>'<button data-filter="'+k+'" aria-pressed="'+(filter===k)+'">'+k+'</button>').join('')+'</div>';
+ const latest=latestReceipt();
+ panel.innerHTML=(latest?'<section id="latestReview" aria-label="Latest request"></section>':'')+(notes.length?start+tabs+'<div id="notes">'+(items.map(tile).join('')||'<p class="pad">No notes in this view.</p>')+'</div>':(latest?'':welcome)+start+shortcuts);
+ tracker.clean();
+ if(latest)tracker.mount($('latestReview'),latest);
  $('talk').onclick=()=>begin(true,true);$('audioOnly').onclick=()=>begin(true);
  $$('[data-short]').forEach(b=>b.onclick=()=>change(b.dataset.short));$$('[data-filter]').forEach(b=>b.onclick=()=>{filter=b.dataset.filter;render()});
  for(const n of items){
   $('focus'+n.number).onclick=()=>goto(n.route,n);
   $('edit'+n.number).onclick=()=>openEdit(n);
-  $('resolve'+n.number).onclick=()=>{n.status=n.status==='Open'?'Resolved':'Open';persist(n);render()};
-  $('del'+n.number).onclick=()=>{popup('Remove note '+n.number+'?','<div class="stack"><p>The note and its attached files will be removed from this browser.</p>'+btn('remove','Remove this note','trash','red')+'</div>');
+  if(n.receipt){
+   tracker.trackLabel($('track'+n.number).querySelector('[data-track-label]'),n.receipt);
+   $('track'+n.number).onclick=()=>receipt(n.receipt)
+  }else if($('resolve'+n.number))$('resolve'+n.number).onclick=()=>{n.status='Open';persist(n);render()};
+  $('del'+n.number).onclick=()=>{popup('Remove note '+n.number+'?','<div class="stack"><p>The note and its attached files will be removed from this browser.'+(n.receipt?' The sent request will remain in the private inbox. You may lose this status shortcut.':'')+'</p>'+btn('remove','Remove this note','trash','red')+'</div>');
   $('remove').onclick=()=>{persist(n,true);notes=notes.filter(o=>o!==n);$('box').close();reapply();render()}};
   if($('shot'+n.number))$('shot'+n.number).onclick=()=>showShot(n)
  }
 }
 function tile(n){
  const ph=n.photos[n.choice];
- return '<div class="entry '+(n.status==='Resolved'?'done':'')+'"><header><span class="tag">#'+n.number+'</span><span class="title">'+esc(n.label.slice(0,59))+'</span></header><button class="primaryText" title="Show on page" id="focus'+n.number+'">'+esc(n.text|| (n.video?'Play walkthrough':n.audio?'Play voice note'+(n.offset!=null?' at '+stamp(n.offset):''):ph?'Use photo '+(n.choice+1):'Review photo choices'))+'</button><div class="small">'+esc(n.page)+' · '+esc(n.scope)+(n.receipt?' · Sent '+esc(n.receipt.slice(0,8)):' · Draft')+'</div>'+((n.audio||n.video)?player(n):'')+(ph?'<div class="row"><img alt="" style="width:56px;height:45px;object-fit:cover;border-radius:6px" src="'+ph.data+'"><span class="small">Photo '+(n.choice+1)+' selected</span></div>':'')+
- '<div class="row"><button class="plain" id="resolve'+n.number+'">'+icon('check')+(n.status==='Open'?'Resolve':'Reopen')+'</button><div class="grow"></div>'+(n.image?'<button class="plain" title="View capture" aria-label="View capture" id="shot'+n.number+'">'+icon('eye')+'</button>':'')+'<button class="plain" aria-label="Edit note" title="Edit" id="edit'+n.number+'">'+icon('edit')+'</button><button class="plain" title="Remove note" aria-label="Remove note" id="del'+n.number+'">'+icon('trash')+'</button></div></div>'
+ const status=n.receipt?'<button class="plain trackLabel" id="track'+n.number+'" title="View request status"><span data-track-label></span>'+icon('next')+'</button>':n.status==='Resolved'?btn('resolve'+n.number,'Reopen','check','plain'):'';
+ const title=n.video?'Walkthrough · '+n.page:n.label.slice(0,59);
+ const change=n.receipt?'Create a revised draft':'Edit note';
+ return '<div class="entry '+(!n.receipt&&n.status==='Resolved'?'done':'')+'"><header><span class="tag">#'+n.number+'</span><span class="title">'+esc(title)+'</span></header><button class="primaryText" title="Show on page" id="focus'+n.number+'">'+esc(n.text|| (n.video?'Show recorded target':n.audio?'Show note on page'+(n.offset!=null?' at '+stamp(n.offset):''):ph?'Use photo '+(n.choice+1):'Review photo choices'))+'</button><div class="small">'+esc(n.page)+' · '+esc(n.scope)+(n.receipt?' · Sent '+esc(n.receipt.slice(0,8)):' · Draft')+'</div>'+((n.audio||n.video)?player(n):'')+(ph?'<div class="row"><img alt="" style="width:56px;height:45px;object-fit:cover;border-radius:6px" src="'+ph.data+'"><span class="small">Photo '+(n.choice+1)+' selected</span></div>':'')+
+ '<div class="row">'+status+'<div class="grow"></div>'+(n.image?'<button class="plain" title="View capture" aria-label="View capture" id="shot'+n.number+'">'+icon('eye')+'</button>':'')+'<button class="plain" aria-label="'+change+'" title="'+change+'" id="edit'+n.number+'">'+icon('edit')+'</button><button class="plain" title="Remove note" aria-label="Remove note" id="del'+n.number+'">'+icon('trash')+'</button></div></div>'
 }
 function openEdit(n){
  if(blocked())return;
  if(n.route!==current){pending={...n,edit:true};$('loading').hidden=false;frame.src=srcFor(n.route);return}
  editing={...n,photos:n.photos.map(f=>({...f}))};editEl=locate(n);
+ if(n.receipt){editing.amends=n.number;editing.number=0;editing.status='Open';delete editing.receipt}
  jump(editEl);render();fold(false)
 }
 function shot(n){
@@ -388,7 +398,8 @@ function showAttachment(n){
  a.hidden=!n.image;if(n.image){a.innerHTML=shot(n);a.firstElementChild.style.maxWidth=(146*n.width/n.height)+'px';a.onclick=()=>showShot(n)}
 }
 function editor(n){
- panel.innerHTML='<div class="pad stack"><div class="selected"><div class="tag">'+(n.number?'#'+n.number:'New')+'</div><div class="title">'+esc(n.label)+'</div></div>'+
+ panel.innerHTML='<div class="pad stack"><div class="selected"><div class="tag">'+(n.number?'#'+n.number:n.amends?'Revision':'New')+'</div><div class="title">'+esc(n.label)+'</div></div>'+
+ (n.amends?'<p class="small">This creates a new draft. Your earlier submission stays in the inbox.</p>':'')+
  '<button id="attachment" title="Expand captured preview" hidden></button>'+
  (n.isPhoto?'<div id="photoEditor" class="stack"></div>':'')+
  '<label class="field">What should change?<textarea id="noteText" placeholder="Describe the change or record a voice note…" maxlength="5000">'+esc(n.text)+'</textarea></label><div id="audioEditor"></div>'+
@@ -441,7 +452,7 @@ function duplicate(p){
  const matches=x=>x.hash===p.hash||ReviewPhotos.similar(x.phash,p.phash);
  const found=Object.entries(window.photoSignatures||{}).find(([k,[phash,hash]])=>matches({phash,hash}));
  if(found)return 'Possible duplicate of '+found[0].split('/').pop();
- const other=notes.find(n=>n.number!==editing.number&&n.choice>=0&&matches(n.photos[n.choice]));
+ const other=notes.find(n=>n.number!==editing.number&&n.number!==editing.amends&&n.choice>=0&&matches(n.photos[n.choice]));
  if(other)return 'Already selected in note '+other.number;
  return ''
 }
@@ -457,7 +468,7 @@ function photoEditor(){
  (chosen?.duplicate?'<div class="warn">'+esc(chosen.duplicate)+'. Check the existing placement or choose another image.</div>':'')+
  (chosen&&editEl&&chosen.width<editEl.getBoundingClientRect().width?'<div class="warn">Smaller than this photo frame. A larger original would look sharper.</div>':'')+
  (n.photos.length<3?'<label class="drop" id="drop">'+icon('photo')+'<b>'+(n.photos.length?'Add another option':'Drop photos here or choose files')+'</b><span class="small">Up to 3 approved JPG, PNG or WebP files</span><input aria-label="Add replacement photos" type="file" multiple accept="image/jpeg,image/webp,image/png" id="files"></label>':'')+
- '<span class="small" id="working">Proposals stay local until you export. Only use photos approved for the website.</span>';
+ '<span class="small" id="working">Proposals stay here until you send. Only use photos approved for the website.</span>';
  if($('copySpot'))$('copySpot').onclick=()=>copy(spotLink(n.slotId),'Link copied. It opens this photo slot without your local edits.');
  $$('[data-pick]').forEach(b=>b.onclick=()=>{if(busy)return;n.choice=+b.dataset.pick;photoEditor()});
  if(chosen){
@@ -616,6 +627,7 @@ async function begin(walk,video=false){
  if(walk&&!doc?.body)return say('Wait for the website to open before recording.');
  if(walk){mode='comment';render();setURL();fold(false)}
  const item=session={start:Date.now(),points:walk?[]:null,video,captures:[],trail:[],priority:0,bestRank:0,bestSeq:0,seq:0,abort:new AbortController()};
+ showDelivery();
  const place=walk?panel:$('audioEditor');
  place.innerHTML='<div class="'+(walk?'pad stack':'stack')+'"><div class="recording"><div class="live" id="time">'+(video?'Choose this tab and allow the microphone…':'Waiting for microphone…')+'</div><div class="meter"><b id="level"></b></div><p class="fine">'+(walk?'Talk while you hover, scroll or click. Use Circle to mark an area.':'Describe the change you want for this item.')+'</p><div class="small">Up to 3 minutes</div><div class="small" style="overflow-wrap:anywhere" id="pointCount"></div>'+btn('stop','Done','stop','primary')+(walk?btn('walkCircle','Circle an area','circle'):'')+btn('cancelRecord','Discard recording','','plain')+'</div><p class="small">Keep patient information and private content out of the recording.</p></div>';
  if(walk){$('railTitle').textContent=video?'Walkthrough':'Voice review';$('count').hidden=true;$('walkCircle').onclick=()=>walkMode(mode==='circle'?'comment':'circle')}
@@ -661,9 +673,32 @@ function backup(){
  try{download(reviewBundle(project,notes),ReviewPhotos.slug(project.name)+'-review-'+new Date().toISOString().slice(0,10)+'.zip')}
  catch{say('Backup unavailable. Your notes are still here.')}
 }
-function receipt(id){
- $('boxTitle').textContent='Review received';
- $('boxBody').innerHTML='<div class="stack"><div class="receipt">'+icon('check')+'Saved in the private review inbox</div><p>Your feedback and attachments are together. You can close this tab.</p><small>Receipt '+esc(id)+'</small>'+btn('finished','Close','','primary wide')+'</div>';
+const tracker=createReviewTracker({inbox,root,esc,icon,openPreview(url){
+ if(blocked())return;
+ if($('box').open)$('box').close();
+ pending=null;mode='browse';spot='';activeSpot=null;
+ $('loading').hidden=false;frame.src=url;
+ if(media.matches)fold(true)
+}});
+function latestReceipt(){
+ return notes.filter(n=>tracker.valid(n.receipt)).sort((a,b)=>(b.sentAt||b.modified||0)-(a.sentAt||a.modified||0))[0]?.receipt||tracker.initial
+}
+function showDelivery(){
+ const draft=notes.filter(n=>!n.receipt).length,sent=notes.length-draft;
+ const statusOnly=!session&&!editing&&!draft&&(sent||tracker.initial);
+ $('finish').innerHTML=statusOnly?icon('eye')+'Check status':icon('check')+'Done';
+ $('saveStatus').textContent=storageFailed?'This browser can’t save your drafts.':editing?'Save your note, then choose Done.':session?'Recording stays here until you send':draft?draft+' unsent draft'+(draft===1?'':'s')+' · Choose Done to send':sent?'All notes sent · Status updates automatically':tracker.initial?'Private request status':'Drafts stay here until you send';
+}
+function receipt(id,sent=false){
+ const title=sent?'Review received':'Request status';
+ if(!$('box').open)popup(title,'');
+ $('boxTitle').textContent=title;
+ const group=notes.filter(n=>n.receipt===id);
+ $('boxBody').innerHTML='<div class="stack">'+(sent?'<div class="receipt">'+icon('check')+'Your feedback and files are in the private inbox.</div>':'')+
+  '<div id="reviewProgress"></div>'+
+  (group.length?'<p class="small">Return to this review in the same browser and choose Check status. You can safely close this tab.</p>':'')+
+  btn('finished','Close','','wide')+'</div>';
+ tracker.mount($('reviewProgress'),id);
  $('finished').onclick=()=>$('box').close();$('finished').focus()
 }
 function confirmReview(group,error=''){
@@ -691,8 +726,8 @@ function confirmReview(group,error=''){
   try{
    const result=await ReviewDelivery.send(inbox,group,msg=>{$('sendProgress').textContent=msg});
    if(!result.received||!result.id)throw Error('Delivery could not be confirmed. Your draft is still here.');
-   for(const n of group){n.receipt=result.id;persist(n)}
-   receipt(result.id);render()
+   for(const n of group){n.receipt=result.id;n.sentAt=Date.now();persist(n)}
+   receipt(result.id,true);render()
   }catch(e){confirmReview(group,e.message||'No receipt yet. Your draft is still here.')}
   finally{sending=busy=false;$('closeBox').disabled=false}
  }
@@ -700,16 +735,17 @@ function confirmReview(group,error=''){
 $('finish').onclick=async()=>{
  if(session?.points){$('stop')?.click();return}
  if(blocked()||$('box').open)return;
+ if(!notes.some(n=>!n.receipt)&&latestReceipt())return receipt(latestReceipt());
  if(!notes.length){say('Record a walkthrough or save a comment first.');fold(false);return}
  const group=notes.filter(n=>!n.receipt);
  popup('Preparing review','<p>Saving your captures…</p>');
- if(!group.length)return receipt(notes.at(-1).receipt);
  await Promise.all(group.map(n=>pendingShots.get(n)));
  if($('box').open)confirmReview(group)
 };
 openDB().then(async ok=>{
- if(!ok)$('saveStatus').textContent='Session only. Send before leaving.';
+ storageFailed=!ok;
  fold(media.matches&&mode!=='seo');render();
+ if(tracker.initial)receipt(tracker.initial);
  const requested=params.get('page')||'/';
  const route=Object.prototype.hasOwnProperty.call(routes,requested)||Object.prototype.hasOwnProperty.call(routes,requested.replace(/consultation-confirmation\.html$/,''))?requested:'/';
  current=route;

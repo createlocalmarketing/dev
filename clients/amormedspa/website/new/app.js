@@ -41,6 +41,7 @@ function openMenu(b,focus){
   panel.hidden=false;shade.hidden=false;b.setAttribute('aria-expanded','true')
   const box=panel.querySelector('.menu-scroll')
   box.scrollTop=0
+  box.resetTracks()
   box.updateControls()
  }
  if(focus){
@@ -60,9 +61,72 @@ function back(){
  else if(nav.classList.contains('open')){close();toggle.focus()}
  else close()
 }
+// Each category keeps a single row. The previous/next buttons follow the
+// actual scroll position, including trackpad, touch and keyboard navigation.
+function menuTrack(group){
+ const track=group.querySelector('.tiles'),cards=[...track.querySelectorAll('a.tile')]
+ // Follow the visual reading order for Tab and assistive technology.
+ track.before(group.querySelector('.section-actions'))
+ const heading=group.querySelector('h3')
+ heading.id=group.id+'-title'
+ track.id=group.id+'-cards'
+ track.setAttribute('role','group')
+ track.setAttribute('aria-labelledby',heading.id)
+ const pager=document.createElement('div')
+ pager.className='menu-pager'
+ pager.hidden=true
+ const range=document.createElement('output')
+ range.setAttribute('aria-atomic','true')
+ function control(label,direction){
+  const button=document.createElement('button')
+  button.type='button'
+  button.setAttribute('aria-label',label+' cards in '+heading.textContent)
+  button.setAttribute('aria-controls',track.id)
+  button.innerHTML='<svg aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg>'
+  button.onclick=()=>{
+   if(button.getAttribute('aria-disabled')==='true')return
+   const {first,visible,step}=position()
+   const target=Math.max(0,Math.min(first+direction*visible,cards.length-visible))
+   track.scrollTo({left:target*step,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'})
+  }
+  return button
+ }
+ const prev=control('Previous',-1),next=control('Next',1)
+ pager.append(prev,range,next)
+ group.querySelector('.row').append(pager)
+ function position(){
+  const step=cards[0].getBoundingClientRect().width+parseFloat(getComputedStyle(track).columnGap)
+  const visible=Math.max(1,Math.round(track.clientWidth/step))
+  return {first:Math.max(0,Math.min(cards.length-visible,Math.round(track.scrollLeft/step))),visible,step}
+ }
+ function update(){
+  if(!track.clientWidth)return
+  const {first,visible}=position()
+  pager.hidden=visible>=cards.length
+  if(pager.hidden)return
+  prev.setAttribute('aria-disabled',String(first===0))
+  next.setAttribute('aria-disabled',String(first+visible>=cards.length))
+  const label=(visible===1?String(first+1):(first+1)+'–'+(first+visible))+' of '+cards.length
+  if(range.value!==label)range.value=label
+ }
+ track.addEventListener('scroll',update,{passive:true})
+ if('ResizeObserver' in window)new ResizeObserver(update).observe(track)
+ else window.addEventListener('resize',update)
+ track.addEventListener('keydown',event=>{
+  const index=cards.indexOf(event.target)
+  if(index<0||event.altKey||event.ctrlKey||event.metaKey)return
+  const to={ArrowLeft:index-1,ArrowRight:index+1,Home:0,End:cards.length-1}[event.key]
+  if(to===undefined)return
+  event.preventDefault()
+  cards[to]?.focus()
+ })
+ return ()=>{track.scrollLeft=0;update()}
+}
 megaPanels.forEach(panel=>{
  const box=panel.querySelector('.menu-scroll'),up=panel.querySelector('[data-up]'),more=panel.querySelector('[data-more]')
  const groupList=[...box.querySelectorAll('.group')]
+ const resets=groupList.map(menuTrack)
+ box.resetTracks=()=>resets.forEach(reset=>reset())
  const picker=document.createElement('select')
  if(groupList.length>1){
   picker.setAttribute('aria-label','Jump to a section in '+panel.getAttribute('aria-label'))
@@ -79,8 +143,8 @@ megaPanels.forEach(panel=>{
   if(!group)return
   box.scrollTop+=group.getBoundingClientRect().top-box.getBoundingClientRect().top-14
   if(focus){
-   const card=group.querySelector('a.tile')
-   if(card)card.focus({preventScroll:true})
+   group.querySelector('.tiles').scrollLeft=0
+   group.querySelector('a[href]').focus({preventScroll:true})
   }
  }
  box.updateControls=()=>{
@@ -106,7 +170,7 @@ categories.forEach(b=>{
   if(!e.metaKey&&!e.ctrlKey&&!e.shiftKey&&!e.altKey)close()
  })
  pair.onpointerenter=e=>{
-  if(activeButton===b)return
+  if(activeButton===b||clicked)return
   clearTimeout(hoverTimer)
   clearTimeout(leaveTimer)
   if(e.pointerType==='mouse'&&desktopHover.matches&&activeButton!==b)
@@ -596,7 +660,7 @@ if(location.hash.startsWith('#shot-')){
 // Only media review URLs need the placement highlighter.
 if(new URLSearchParams(location.search).has('media')){
   const script=document.createElement('script')
-  script.src='media-targets.js?v=94a39e6f7588'
+  script.src='media-targets.js?v=e6a77adb7613'
   document.head.append(script)
 }
 

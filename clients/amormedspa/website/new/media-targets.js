@@ -65,6 +65,11 @@
       window.scrollTo({top:0,behavior:'instant'})
     } else if (panel) {
       const box = panel.querySelector('.menu-scroll')
+      const track = frame.closest('.tiles')
+      const card = frame.closest('.tile')
+      if (track && card) {
+        track.scrollBy({left:card.getBoundingClientRect().left-track.getBoundingClientRect().left,behavior:'instant'})
+      }
       const r = box.getBoundingClientRect()
       const f = frame.getBoundingClientRect()
       box.scrollBy({top: f.y + f.height/2 - r.y - r.height/2, behavior:'instant'})

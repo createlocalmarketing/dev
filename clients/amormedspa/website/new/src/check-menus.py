@@ -58,7 +58,9 @@ def check_cards(page):
             for(const a of menu.querySelectorAll('a.tile')){
                 const photo=a.querySelector('figure'), copy=a.querySelector('section')
                 const button=a.querySelector('.card-action')
-                sizes.add([a.offsetWidth,a.offsetHeight,photo.offsetWidth,photo.offsetHeight,button.offsetHeight].join(','))
+                sizes.add([a.offsetHeight,photo.offsetWidth,photo.offsetHeight,button.offsetHeight].join(','))
+                const row=a.parentElement, perRow=innerWidth<=740?1:innerWidth>=1320?Math.min(3,row.children.length):2
+                if(Math.abs(rect(a).width*perRow+14*(perRow-1)-rect(row).width)>1)errors.push('width '+a.getAttribute('href'))
                 if(Math.abs(middle(photo)-middle(copy))>1 ||
                    [...copy.children].some(e=>Math.abs(rect(e).left-rect(copy).left)>1) ||
                    [a,button,copy,...copy.children].some(e=>e.scrollWidth>e.clientWidth+1 || e.scrollHeight>e.clientHeight+1))
@@ -66,8 +68,13 @@ def check_cards(page):
             }
             for(const action of menu.querySelectorAll('.section-actions a')){
                 const group=action.closest('.group')
-                if(Math.abs(rect(action).right-rect(group).right)>1 ||
-                   rect(action).top-rect(group.querySelector('.tiles')).bottom<10 ||
+                const intro=group.querySelector('.row'), track=group.querySelector('.tiles')
+                const stacked=innerWidth<=990, gap=rect(action).top-rect(intro).bottom
+                const tileAction=track.querySelector('.card-action')
+                if(!stacked && (Math.abs(rect(action).bottom-rect(tileAction).bottom)>1 || Math.abs(rect(action).height-rect(tileAction).height)>1))errors.push('action alignment '+action.textContent)
+                if(group.querySelector('a[href]')!==action || Math.abs(rect(action).right-rect(intro).right)>1 || gap<10 || gap>15 ||
+                   (stacked ? rect(track).top<rect(action).bottom : rect(track).left<rect(intro).right) ||
+                   [...track.children].some(a=>Math.abs(rect(a).top-rect(track).top)>1) ||
                    getComputedStyle(action).backgroundColor!=='rgb(17, 17, 17)') errors.push(action.textContent)
             }
             menu.hidden=true
@@ -132,6 +139,10 @@ def check_panel(page, name, touch, width):
         title.hover()
         panel.wait_for(state='visible')
         toggle.click()  # Pin the hover-open panel rather than immediately closing it.
+        if name=='injectables' and width==1120:
+            controls(page,'skin')[0].hover()
+            page.wait_for_timeout(240)
+            assert panel.is_visible(), (context,'a crossed label displaced a pinned menu')
         page.mouse.move(width // 2, panel.bounding_box()['y'] + 36, steps=4)
     assert page.url == before and panel.is_visible(), (context, 'open without navigation')
     assert page.locator('.mega:visible').count() == 1 and toggle.get_attribute('aria-expanded') == 'true'
@@ -140,6 +151,28 @@ def check_panel(page, name, touch, width):
     assert dims[0] <= 2 and dims[1] > 90, (context, 'scroll area', dims)
     assert panel.evaluate('m=>m.getBoundingClientRect().bottom<=innerHeight+2'), (context, 'bottom')
     panel.locator('.tile').first.click(trial=True)
+    for group in panel.locator('.group').all():
+        track=group.locator('.tiles')
+        assert group.locator('.menu-pager').is_visible()==track.evaluate(
+          "e=>e.scrollWidth>e.clientWidth+1"), (context,'unexpected paging controls')
+    if name=='services' and dims[1]>170:
+        group=panel.locator('.group').nth(1)
+        track=group.locator('.tiles')
+        pager=group.locator('.menu-pager')
+        next_button=pager.locator('button').last
+        prev_button=pager.locator('button').first
+        assert prev_button.get_attribute('aria-disabled')=='true'
+        next_button.tap() if touch else next_button.click()
+        page.wait_for_function("()=>document.querySelector('#section-menu-services-2 .tiles').scrollLeft>0")
+        page.wait_for_function("()=>document.querySelector('#section-menu-services-2 .menu-pager button').getAttribute('aria-disabled')==='false'")
+        prev_button.tap() if touch else prev_button.click()
+        page.wait_for_function("()=>document.querySelector('#section-menu-services-2 .tiles').scrollLeft<1")
+        if not touch:
+            track.locator('.tile').first.press('End')
+            assert track.locator('.tile').last.evaluate("a=>document.activeElement===a && a.getBoundingClientRect().right<=a.parentElement.getBoundingClientRect().right+1")
+            track.locator('.tile').last.press('Home')
+        box.evaluate("e=>e.scrollTop=0")
+        page.wait_for_timeout(65)
     more = panel.locator('[data-more]')
     if more.is_enabled():
         more.click()
@@ -183,7 +216,7 @@ def check_outside(page, touch):
 
 with sync_playwright() as w:
     browser = w.chromium.launch(executable_path=os.environ.get('CHROMIUM'))
-    for width, height, touch in [(1520,920,False), (1120,770,False), (390,844,True), (320,650,True), (844,390,True)]:
+    for width, height, touch in [(1331,1471,False), (1520,920,False), (1120,770,False), (390,844,True), (320,650,True), (844,390,True)]:
         p = browser.new_page(viewport=dict(width=width,height=height), has_touch=touch,
                              is_mobile=touch, reduced_motion='reduce')
         p.set_default_timeout(3300)
