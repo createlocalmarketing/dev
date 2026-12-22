@@ -1,6 +1,6 @@
 # Amor Med Spa development preview
 
-The HTML files in this directory are the source for the 120 preview pages and six legacy redirects. Use directory URLs. The static header lives in src/header.html, the mega menus in src/menus.html (bundled into app.js), the page index in catalog.js and the banner styles in style.css and inside.css. The original PSV files and prior route research remain historical inputs. Running the old generator would remove later work. Its source remains in Git history.
+The HTML files in this directory are the source for the 126 preview pages and six legacy redirects. Use directory URLs. The static header lives in src/header.html, the mega menus in src/menus.html (bundled into app.js), the page index in catalog.js and the banner styles in style.css and inside.css. The original PSV files and prior route research remain historical inputs. Running the old generator would remove later work. Its source remains in Git history.
 
 ## Shared header and footer
 
@@ -51,7 +51,7 @@ After either menu or page changes, run `python3 src/build.py` and `python3 src/i
 
 The top-level Injectables menu includes a hub, three treatment families, ten brand pages and twelve treatment areas. Six former paths retain their queries and fragments through a client-side redirect. For the production migration, use server redirects from src/redirects.csv. Use the approved production domain for canonicals and metadata.
 
-Review all 117 interior carousels at banner-review.html. The homepage shares that carousel layout, with its own offers and shortcuts. The two legal documents stay free of promotions. The order in the review is editorial. Scheduled offers move to the front in their campaign month. When a dated offer ends it leaves normal rotation. Page dates follow America/Denver.
+Review all 123 interior carousels at banner-review.html. The homepage shares that carousel layout, with its own offers and shortcuts. The two legal documents stay free of promotions. The order in the review is editorial. Scheduled offers move to the front in their campaign month. When a dated offer ends it leaves normal rotation. Page dates follow America/Denver.
 
 The checked-in HTML is authoritative. The one-time src/interiors.py migration used a separate snapshot of 0a8dab2b. Never run it over newer content. The JSON files record inputs to that migration. Use src/page-intent.csv for the unique primary phrases and supporting searches. The five phrases describe the page as a whole. The banners answer visitor questions, so their order can differ from the query list. The product collection owns the shopping intent linked from Skin Care.
 
@@ -74,3 +74,9 @@ After the page audit, run `python3 src/check-scope.py` to regenerate src/sitemap
 The page HTML holds the actual instructions, visit questions and links. Use data-visit="steps" for a sequence and data-visit="compare" for independent options. Each stage needs a short data-label, a matching data-icon and a stable id. Keep comparison actions inside .compare-actions and use .compare-link for each destination. State a source and any limitations with recovery ranges.
 
 The shared interactions.js and interactions.css enhance visit sections, comparison tables, ordered checklists, FAQ groups and city treatment tabs. No checklist state or FAQ text is saved or submitted. Keep original details elements and table headings intact. Run `python3 src/check-interactions.py` after refreshing asset versions and the media register. Open the Chemical Peels section, its second step and its recovery comparison by their direct links to confirm the sticky header leaves room.
+
+## Local navigation and studio profiles
+
+The nine panels in src/menus.html contain 30 groups and 110 cards. The menu label opens its page. Each disclosure opens a separate panel. To review an individual group use a one-based link such as `?menu=services&group=2`. The preview has separate call and map destinations for Ink Lovers Studio and Amor Med Spa. A profile with an explicit employer keeps that relationship when the content catalog is refreshed.
+
+Run `python3 src/shortcuts.py` to check the static in-page links. The shared header build applies src/shortcuts.py automatically. Keep the five topic choices per banner and the separate cost link for treatment pages. Run `python3 src/check-navigation.py` to test the controls after changing any shared asset.

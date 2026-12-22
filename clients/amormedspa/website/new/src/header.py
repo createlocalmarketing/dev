@@ -1,5 +1,6 @@
 """Render and verify the shared static site header and content-versioned assets."""
 import argparse
+from shortcuts import with_shortcuts
 import json
 from hashlib import sha256
 from pathlib import Path
@@ -51,7 +52,7 @@ def shared_page(page, raw, versions):
     for name in ('interactions.css', 'interactions.js'):
         if result.count('"' + name + '?v=') != 1:
             raise ValueError(f'Expected one reference to {name} in {page}')
-    return versioned(result, versions)
+    return with_shortcuts(versioned(result, versions))
 
 
 def sync(write=False):

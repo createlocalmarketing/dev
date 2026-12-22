@@ -129,3 +129,18 @@ html body main#main :is(.topic-closing,.inside-intro) .actions>.btn:after{border
 html body main#main :is(.topic-closing,.inside-intro) .actions>.btn+.btn:is(:hover,:focus-visible)::after{border-color:var(--cardpink)}
 html body main#main .inside-intro .actions:has(>.btn+.btn) .under{grid-column:1/-1;justify-self:center}
 @media(max-width:850px){html body main#main :is(.topic-closing,.inside-intro) .actions:has(>.btn+.btn){grid-template-columns:1fr}}
+
+/* Pricing is also an in-page action. Match the shortcut outlines below the banner. */
+html body main .topic-title .topic-quick{gap:12px;align-items:stretch}
+html body main .topic-title .topic-quick>a:first-child:not(.btn){display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:10px 14px;border:1px solid #535353;border-radius:6px;color:#111;text-align:center}
+html body main .topic-quick .shortcut-icon{flex:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round;fill:none}
+html body main .topic-title .topic-quick>a:first-child:not(.btn):is(:hover,:focus-visible){background:#f2ceca;border-color:#111;text-decoration:none}
+@media(max-width:740px){
+ html body main .topic-title .topic-quick{justify-content:center;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+ html body main .topic-title .topic-quick>a{white-space:normal;text-align:center;line-height:1.3;justify-content:center;min-width:0;overflow-wrap:anywhere}
+ html body main .topic-title .topic-quick>a:first-child:not(.btn),html body main .topic-title .topic-quick>a.btn{padding:8px;gap:6px}
+}
+/* Reserve the full two-row sticky navigation above section targets. */
+@media(min-width:1001px){
+ html body main#main :is(section[id],article[id]){scroll-margin-top:144px}
+}

@@ -3,10 +3,10 @@ Blueprint,/,Home,29,001,0,,Page,https://createlocalmarketing.github.io/dev/clien
 Blueprint,/about/,about,30,002,0,,Page,https://createlocalmarketing.github.io/dev/clients/amormedspa/website/new/about/,amor med spa and aesthetics,6,,Review content and release evidence.,Pending
 Blueprint,/about/jobs/,about,31,007,0,,Page,https://createlocalmarketing.github.io/dev/clients/amormedspa/website/new/about/jobs/,esthetician med spa jobs near me,6,,Review content and release evidence.,Pending
 Blueprint,/about/team/,about,32,003,0,,Page,https://createlocalmarketing.github.io/dev/clients/amormedspa/website/new/about/team/,esthetician near me,6,,Review content and release evidence.,Pending
-Blueprint,/about/team/addison-robinson/,about,33,,0,,No exact path,,,,,"Verify current roster, identity, consent and credentials.",No separate preview page
-Blueprint,/about/team/amber-foster/,about,34,,0,,No exact path,,,,,"Verify current roster, identity, consent and credentials.",No separate preview page
-Blueprint,/about/team/ashley-curran/,about,35,,0,,No exact path,,,,,"Verify current roster, identity, consent and credentials.",No separate preview page
-Blueprint,/about/team/brooklyn-callahan/,about,36,,0,,No exact path,,,,,"Verify current roster, identity, consent and credentials.",No separate preview page
+Blueprint,/about/team/addison-robinson/,about,33,,0,,Page,https://createlocalmarketing.github.io/dev/clients/amormedspa/website/new/about/team/addison-robinson/,Addison Robinson Ink Lovers,6,,Review content and release evidence.,Pending
+Blueprint,/about/team/amber-foster/,about,34,,0,,Page,https://createlocalmarketing.github.io/dev/clients/amormedspa/website/new/about/team/amber-foster/,Amber Foster Ink Lovers,6,,Review content and release evidence.,Pending
+Blueprint,/about/team/ashley-curran/,about,35,,0,,Page,https://createlocalmarketing.github.io/dev/clients/amormedspa/website/new/about/team/ashley-curran/,Ashley Curran Ink Lovers,6,,Review content and release evidence.,Pending
+Blueprint,/about/team/brooklyn-callahan/,about,36,,0,,Page,https://createlocalmarketing.github.io/dev/clients/amormedspa/website/new/about/team/brooklyn-callahan/,Brooklyn Callahan Ink Lovers,6,,Review content and release evidence.,Pending
 Blueprint,/about/team/carolyn-hanson/,about,37,,0,,No exact path,,,,,"Verify current roster, identity, consent and credentials.",No separate preview page
 Blueprint,/about/team/darcy-nappi/,about,38,,0,,Page,https://createlocalmarketing.github.io/dev/clients/amormedspa/website/new/about/team/darcy-nappi/,darcy nappi amor med spa,6,,Review content and release evidence.,Pending
 Blueprint,/about/team/emma-mortensen/,about,39,,0,,No exact path,,,,,"Verify current roster, identity, consent and credentials.",No separate preview page
@@ -18,7 +18,7 @@ Blueprint,/about/team/krystal-barton/,about,44,,0,,Page,https://createlocalmarke
 Blueprint,/about/team/maggie-plumb/,about,45,,0,,No exact path,,,,,"Verify current roster, identity, consent and credentials.",No separate preview page
 Blueprint,/about/team/mary-love/,about,46,,0,,Page,https://createlocalmarketing.github.io/dev/clients/amormedspa/website/new/about/team/mary-love/,mary love amor med spa,6,,Review content and release evidence.,Pending
 Blueprint,/about/team/med-spa-team/,about,47,,0,,Page,https://createlocalmarketing.github.io/dev/clients/amormedspa/website/new/about/team/med-spa-team/,medical spa providers,6,,Review content and release evidence.,Pending
-Blueprint,/about/team/monica-kirby/,about,48,,0,,No exact path,,,,,"Verify current roster, identity, consent and credentials.",No separate preview page
+Blueprint,/about/team/monica-kirby/,about,48,,0,,Page,https://createlocalmarketing.github.io/dev/clients/amormedspa/website/new/about/team/monica-kirby/,Monica Kirby Ink Lovers,6,,Review content and release evidence.,Pending
 Blueprint,/about/team/pmu-aesthetics-team/,about,49,,0,,Page,https://createlocalmarketing.github.io/dev/clients/amormedspa/website/new/about/team/pmu-aesthetics-team/,ink lovers artists,6,,Review content and release evidence.,Pending
 Blueprint,/about/team/sara-foote/,about,50,,0,,No exact path,,,,,"Verify current roster, identity, consent and credentials.",No separate preview page
 Blueprint,/about/team/taylor-fawcett/,about,51,,0,,No exact path,,,,,"Verify current roster, identity, consent and credentials.",No separate preview page
@@ -1929,6 +1929,7 @@ Blueprint,/training/permanent-makeup-training/scar-camouflage-training/,training
 Preview only,/about/featured-customers/,about,,,0,,Page,https://createlocalmarketing.github.io/dev/clients/amormedspa/website/new/about/featured-customers/,amor patient stories,6,,Review content and release evidence.,Pending
 Preview only,/about/gallery/,about,,,0,,Page,https://createlocalmarketing.github.io/dev/clients/amormedspa/website/new/about/gallery/,amor med spa photos,6,,Review content and release evidence.,Pending
 Preview only,/about/reviews/,about,,,0,,Page,https://createlocalmarketing.github.io/dev/clients/amormedspa/website/new/about/reviews/,amor med spa reviews,6,,Review content and release evidence.,Pending
+Preview only,/about/team/carolyn-hansen/,about,,,0,,Page,https://createlocalmarketing.github.io/dev/clients/amormedspa/website/new/about/team/carolyn-hansen/,Carolyn Hansen FNP Ink Lovers,6,,Review content and release evidence.,Pending
 Preview only,/about/team/jamie-tyler/,about,,,0,,Page,https://createlocalmarketing.github.io/dev/clients/amormedspa/website/new/about/team/jamie-tyler/,jamie tyler amor med spa,6,,Review content and release evidence.,Pending
 Preview only,/events/cashmere-veil-facial/,events,,,0,,Page,https://createlocalmarketing.github.io/dev/clients/amormedspa/website/new/events/cashmere-veil-facial/,cashmere veil facial,6,,Review content and release evidence.,Pending
 Preview only,/health-and-beauty-news/bbl-vs-moxi/,health-and-beauty-news,,,0,,Page,https://createlocalmarketing.github.io/dev/clients/amormedspa/website/new/health-and-beauty-news/bbl-vs-moxi/,bbl vs moxi,6,,Review content and release evidence.,Pending

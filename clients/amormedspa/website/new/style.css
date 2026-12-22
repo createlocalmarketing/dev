@@ -1285,3 +1285,165 @@ body .site-foot a#dopl:is(:hover,:focus-visible),body aside .studio-tools a:is(:
  body aside .studio-bar .studio-tools a[href^="tel:"]{grid-area:2/2}
  body aside .studio-bar svg{width:13px;height:13px}
 }
+
+
+/* Contact uses the same split link and chevron as the category controls. */
+#primary .contact-quick{position:relative;display:flex;align-items:center;flex:none}
+#primary .contactlink{display:inline-flex;align-items:center;gap:.31em;min-height:40px;padding:0;font:inherit;line-height:1.4}
+#primary .contact-quick svg{fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+#contact-toggle:not([hidden]){display:grid;place-items:center;flex:none;width:clamp(24px,1.84vw,32px);min-height:40px;padding:0;background:none;border:0;color:inherit}
+#primary #contact-toggle svg{width:clamp(9px,.625vw,10.5px);height:auto;aspect-ratio:1;border-radius:50%;border:1px solid currentColor;margin:0;box-sizing:border-box}
+#contact-toggle svg path{vector-effect:non-scaling-stroke;stroke-width:1px}
+#contact-toggle[aria-expanded=true] svg{transform:rotate(180deg)}
+#primary .contactlink:is(:hover,:focus-visible) svg{stroke-width:2.15}
+#primary #contact-toggle:is(:hover,:focus-visible,[aria-expanded=true]) svg path{stroke-width:1.25px}
+#contact-options:not([hidden]){position:absolute;top:100%;right:0;z-index:1;display:grid;gap:4px;width:324px;box-sizing:border-box;padding:10px;max-height:calc(100dvh - var(--barBottom,220px) - 8px);overflow:auto;overscroll-behavior:contain;background:#fff;color:#111;border:1px solid #ddd;border-radius:12px;box-shadow:0 14px 30px #0002}
+#primary #contact-options a{display:flex;align-items:center;justify-content:flex-start;gap:12px;white-space:normal;padding:10px;min-height:44px;font:600 15px/1.25 Arial,sans-serif;text-align:left;letter-spacing:normal;text-transform:none;color:inherit;border:1px solid #ddd;border-radius:7px}
+#primary #contact-options small{display:block;margin-top:3px;font:400 13px/1.3 Arial,sans-serif;letter-spacing:normal;text-transform:none;color:inherit}
+#primary #contact-options svg{width:21px;height:21px;flex:none}
+#primary #contact-options .contact-book::after{content:"";width:.4em;height:.4em;border:solid currentColor;border-width:2px 2px 0 0;transform:rotate(45deg);flex:none}
+#primary #contact-options .contact-book{justify-content:center;text-align:center;background:#111;color:#fff;border-color:#111}
+body.compact #contact-options:not([hidden]){background:#111;color:white;border-color:#555}
+body.compact #primary #contact-options a{border-color:#555}
+body.compact #primary #contact-options .contact-book{border-color:#f2ceca}
+#primary #contact-options a:is(:hover,:focus-visible){color:#111;background:#f2ceca;border-color:#f2ceca}
+#primary #contact-options a:is(:hover,:focus-visible) svg{color:#111}
+#primary #contact-options a:focus-visible{outline:2px solid currentColor;outline-offset:-4px}
+@media(min-width:1500px){
+ body.compact #contact-toggle{width:clamp(24px,1.54vw,30px)}
+}
+@media(min-width:1001px) and (max-width:1110px){
+ #contact-toggle:not([hidden]){width:23px}
+}
+@media(max-width:1000px){
+ #primary .contact-quick{flex-wrap:wrap;border-bottom:1px solid #555}
+ #primary .contactlink{min-height:50px;flex:1;gap:9px;font:500 16px/1.4 Arial,sans-serif}
+ #primary #contact-toggle{width:50px;min-height:50px}
+ #primary #contact-toggle svg{width:12px}
+ #primary #contact-options:not([hidden]){position:static;flex-basis:100%;width:100%;max-height:none;overflow:visible;box-shadow:none;padding:0 0 12px;border:0}
+}
+/* Leave room for the extra disclosure alongside Search on narrower desktop bars. */
+@media(min-width:1001px) and (max-width:1240px){
+ body:not(.compact) header .bar nav#primary{column-gap:1px}
+}
+
+/* All rotating banners. Focus follows the indicator, without painting an oval around the hit area. */
+html body main .showcase .controls button[data-dot],
+html body main .showcase .controls button[data-dot]:is(:hover,:active,:focus,:focus-visible){
+ position:relative;border:0;border-radius:0;box-shadow:none;outline:0;background:transparent;-webkit-tap-highlight-color:transparent
+}
+html body main .showcase .controls button[data-dot]:is(:hover,:focus-visible)::before{background:#111}
+html body main .showcase .controls button[data-dot]:focus-visible::after{
+ content:"";position:absolute;inset:auto auto 6px 50%;transform:translateX(-50%);height:3px;width:22px;background:currentColor;border:0;border-radius:0
+}
+@media(forced-colors:active){
+ html body main .showcase .controls button[data-dot]:focus-visible{outline:2px solid ButtonText;outline-offset:-3px}
+}
+/* Group headings introduce the decision, then the choices. */
+html body header .mega .group>.row{display:flex;align-items:center;justify-content:flex-start;gap:13px;flex-wrap:nowrap;text-align:left;margin:0 0 17px}
+html body header .mega .group>.row svg.group-icon{display:block;box-sizing:border-box;flex:none;margin:0;width:44px;height:44px;padding:10px;border-radius:50%;background:var(--cardpink);color:#111;stroke:currentColor;fill:none}
+html body header .mega .group>.row h3{color:#111;line-height:1.16;margin:0}
+html body header .mega .group>.row .group-intro{font-size:15px;line-height:1.42;color:#454042;margin:4px 0 0;max-width:76ch;text-wrap:pretty}
+html body header .mega .rail select{min-width:0;max-width:45%;font:inherit;line-height:1.35;padding:8px;color:#111;background:#fff;border-radius:5px;border:1px solid #777;margin-right:auto}
+html body header .mega .rail select:is(:focus-visible,:hover){border-color:#111;background:#fff8f7}
+@media(max-width:740px){
+ html body header .mega .group>.row{gap:10px;align-items:flex-start;margin-bottom:14px}
+ html body header .mega .group>.row svg.group-icon{width:36px;height:36px;padding:7px}
+ html body header .mega .group>.row .group-intro{font-size:14px}
+ html body header .mega .rail select{display:none}
+}
+/* A short set fits beside its introduction on wide displays. Preserve the four-column card dimensions. */
+@media(min-width:1320px){
+ html body header .mega{--rail-gap:14px}
+ html body header .mega .group:has(>.tiles>:nth-child(2)):not(:has(>.tiles>:nth-child(4))){
+  display:grid;grid-template-columns:repeat(4,minmax(0,1fr));column-gap:var(--rail-gap);align-items:center
+ }
+ html body header .mega .group:has(>.tiles>:nth-child(2)):not(:has(>.tiles>:nth-child(4)))>.row{
+  flex-direction:column;align-items:flex-start;grid-column:span 2;max-width:48ch;padding-right:18px;margin:0
+ }
+ html body header .mega .group:has(>.tiles>:nth-child(3)):not(:has(>.tiles>:nth-child(4)))>.row{grid-column:span 1}
+ html body header .mega .group:has(>.tiles>:nth-child(2)):not(:has(>.tiles>:nth-child(4)))>.tiles{
+  grid-column:span 2;grid-template-columns:repeat(2,minmax(0,1fr))
+ }
+ html body header .mega .group:has(>.tiles>:nth-child(3)):not(:has(>.tiles>:nth-child(4)))>.tiles{
+  grid-column:span 3;grid-template-columns:repeat(3,minmax(0,1fr))
+ }
+ html body header .mega .group>.section-actions{grid-column:1/-1}
+}
+@media(min-width:1320px) and (max-width:1510px){html body header .mega{--rail-gap:12px}}
+@media(max-width:1000px){body.has-call-link .bar>.call-sticky{display:none}}
+
+
+/* The five shortcuts immediately under a banner are a single set of buttons.
+   Keep the outlines and illustrations visible without hover or JavaScript. */
+body main .topic-shortcuts .topic-links {
+  display:grid;
+  grid-template-columns:repeat(5,minmax(0,1fr));
+  gap:clamp(8px,1vw,16px);
+  margin:0;
+  padding:12px 0 24px;
+}
+body main .topic-shortcuts .topic-links > a {
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  gap:10px;
+  min-width:0;
+  min-height:64px;
+  padding:9px 12px;
+  border:1px solid #535353;
+  border-radius:6px;
+  color:#111;
+  background:#fff;
+  font:600 clamp(14px,1.05vw,16px)/1.3 "Helvetica Neue",Arial,sans-serif;
+  text-align:left;
+  text-wrap:balance;
+  overflow-wrap:anywhere;
+  text-decoration:none;
+}
+body main .topic-shortcuts .shortcut-icon {
+  width:23px;
+  height:23px;
+  flex:none;
+  margin:0;
+  fill:none;
+  stroke:currentColor;
+  stroke-width:1.75;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+}
+body main .topic-shortcuts .topic-links > a:is(:hover,:focus-visible) {
+  background:#f2ceca;
+  border-color:#111;
+  color:#111;
+  text-decoration:none;
+}
+body main .topic-shortcuts .topic-links > a:focus-visible {
+  outline:2px solid #111;
+  outline-offset:2px;
+}
+@media (min-width:741px) and (max-width:1110px), (max-width:530px) {
+  body main .topic-shortcuts .topic-links > a {
+    display:grid;
+    grid-template-columns:minmax(0,1fr);
+    grid-template-rows:23px 1fr;
+    justify-items:center;
+    text-align:center;
+    gap:6px;
+    padding:11px 7px;
+    min-height:92px;
+  }
+}
+@media (max-width:740px) {
+  body main .topic-shortcuts .topic-links {grid-template-columns:repeat(2,minmax(0,1fr));padding:12px 0 18px}
+  body main .topic-shortcuts .topic-links > a:last-child:nth-child(odd) {
+    grid-column:1/-1;
+    display:flex;
+    gap:9px;
+    min-height:52px;
+    text-align:left;
+  }
+}
+@media (min-width:741px) and (max-width:910px), (max-width:350px) {
+  body main .topic-shortcuts .topic-links > a {min-height:108px}
+}

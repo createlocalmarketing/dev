@@ -75,6 +75,9 @@ checklinks(nav,'menu')
 require(not nav.select('.mt, [title], [data-close]'),'Menus','Duplicate row, close control or hover tooltip')
 require(not nav.select('.group .row a') and len(nav.select('.group > .section-actions:last-child > a.btn'))==len(nav.select('.group')),'Menus','Group action after cards')
 require(not nav.select('.mega a:not(.tile):not(.section-actions > a)'),'Menus','All directory links must be full cards')
+require(len(nav.select('.mega'))==9 and len(nav.select('.mega .group'))>=30,'Menus','Missing panel or section')
+for section in nav.select('.mega .group'):
+ require(section.select_one(':scope > .row .group-icon path') and txt(section.select_one(':scope > .row h3')) and txt(section.select_one(':scope > .row .group-intro')), 'Menus','Section icon, heading or subtitle missing',txt(section.h3))
 for tile in nav.select('.mega a.tile'):
  require(all(tile.select_one(sel) for sel in ('figure :is(img,.shot-gap)','section small','section strong','section p','.card-action')),tile['href'],'Incomplete menu card')
 for family in nav.select('#menu-injectables .group'):
@@ -94,7 +97,7 @@ for f in sorted(D.rglob('index.html')):
  require(len(pairs)==9 and all(pair.select_one(':scope > a[href] + button[data-panel]') and nav.find(id=pair.button['aria-controls']) for pair in pairs),page,'Category link and dropdown button')
  require(len(s.select('.brand'))==1,page,'Only one logo allowed')
  require(s.select_one('nav a[href="med-spa-services/"] svg.service-check circle') and s.select_one('footer .service-check circle'),page,'Services icon')
- require(len(s.select('footer .ft-logo'))==1 and len(s.select('footer [data-ams-day]'))==7 and len(s.select('footer .link-columns strong svg'))==20,page,'Footer brand, icons, or schedule')
+ require(len(s.select('footer .ft-logo'))==1 and len(s.select('footer [data-ams-day]'))==7 and len(s.select('footer .link-columns strong svg'))==21,page,'Footer brand, icons, or schedule')
  require(s.select_one('aside .studio-bar > .studio-hours:first-child + .studio-address + #weather + .studio-time #local-time'),page,'Utility bar order or clock')
  require(txt(s.select_one('footer #dopl'))=='DOPL #' and s.select_one('footer #dopl svg rect') and not s.select_one('aside a[href*="secure.utah.gov"]'),page,'License lookup')
  require(any(txt(p)=='Free Treatment Consultations' for p in s.select('.mast p')),page,'Consultation label')

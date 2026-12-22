@@ -155,11 +155,11 @@ def sync_page(path, raw, catalog, profiles):
     elif key == 'pmu-aesthetics-team':
         page['@type']='CollectionPage'
         page.pop('mainEntity',None)
-        page['about']={'@type':'Organization','name':'Ink Lovers'}
+        page['about']={'@type':'Organization','@id':'https://www.inklovers.com/#ink-lovers','name':'Ink Lovers'}
     elif kind in ('Person','Service','Product','Article'):
         entity.update({'@id':url+'#'+kind.lower(), 'url':url, 'description':desc})
         if kind == 'Person':
-            entity['worksFor']={'@id':AMOR}
+            entity.setdefault('worksFor',{'@id':AMOR})
         elif kind == 'Article':
             entity['headline']=heading
             entity.pop('articleBody',None)
@@ -192,6 +192,10 @@ def run(write):
     catalog = json.loads(source.read_text().split('=',1)[1].rstrip(';\n'))
     for slug in ['terms-of-service','privacy-policy']:
         catalog.setdefault(slug, [slug+'/', '', ''])
+    for provider in sorted(ROOT.glob('about/team/*/index.html')):
+        route = str(provider.parent.relative_to(ROOT))+'/'
+        if not any(entry[0] == route for entry in catalog.values()):
+            catalog[provider.parent.name] = [route, '', '']
     entries = {v[0]:v for v in catalog.values()}
     paths = [row['page'] for row in csv.DictReader((ROOT/'src/pages.csv').open())]
     profiles = {}
