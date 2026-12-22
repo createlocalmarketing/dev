@@ -8,9 +8,13 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'self'; form-action 'none'; base-uri 'none'; object-src 'none'">
 <meta name="theme-color" content="#141414">
 <title>Policy Library | Amor Med Spa</title>
-<link rel="stylesheet" href="./manual.css">
+<link rel="stylesheet" href="./manual.css?v=binders2">
+<link rel="stylesheet" href="./navigation.css?v=3">
+<link rel="stylesheet" href="./forms.css?v=3">
+<script src="./forms.js?v=3" defer></script>
 <script src="./preview.js" defer></script>
-<script src="./manual.js" defer></script>
+<script src="./binders.js?v=binders2" defer></script>
+<script src="./manual.js?v=binders2" defer></script>
 </head>
 <body>
 <a href="#workspace" class="skip">Skip to content</a>
@@ -23,9 +27,18 @@
 <nav aria-label="Primary">
 <a data-route="directory" href="./"><i data-icon="library"></i>Policy Library</a>
 <a data-route="latest" href="./latest/"><i data-icon="book"></i>Latest Manual</a>
+<a data-route="compliance-logs" href="./compliance-logs/"><i data-icon="check"></i>Compliance Logs</a>
+<a data-route="staff-training" href="./staff-training/"><i data-icon="staff"></i>Staff Sign-Offs</a>
 </nav>
 <button type="button" class="btn blush access"><i data-icon="lock"></i>Staff Access</button>
 </div></header>
+<div class="shelf"><nav class="wrap" aria-label="More binders and handbooks">
+<a data-route="licensing" href="./licensing/"><i data-icon="shield"></i>Licensing</a>
+<a data-route="clinical-sops" href="./clinical-sops/"><i data-icon="list"></i>Clinical SOPs</a>
+<a data-route="iv-therapy" href="./iv-therapy/"><i data-icon="iv"></i>IV Therapy</a>
+<a data-route="hrt" href="./hrt/"><i data-icon="add"></i>HRT</a>
+<a data-route="employee-handbook" href="./employee-handbook/"><i data-icon="book"></i>Employee Handbook</a>
+</nav></div>
 <main id="main" class="wrap">
 <div class="crumb"><span>Staff Resources</span><i data-icon="next"></i><span id="here">Policy Library</span><small id="accessState">Preview</small></div>
 <section class="banner" aria-labelledby="title">

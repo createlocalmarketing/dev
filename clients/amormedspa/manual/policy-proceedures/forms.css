@@ -1,0 +1,91 @@
+[data-view]:not([data-view=latest]):not([data-view=directory]) .banner{margin-bottom:26px}
+[data-view]:not([data-view=latest]):not([data-view=directory]) .back span{display:none}
+[data-view=compliance-logs] .banner{grid-template-columns:31% 1fr}
+[data-view=compliance-logs] .visual{min-height:280px}
+[data-view=compliance-logs] .intro{padding:clamp(24px,2.6vw,42px)}
+[data-view=compliance-logs] .intro h1{font-size:clamp(34px,3.2vw,48px)}
+[data-view=compliance-logs] .actions{max-width:540px}
+[data-view=compliance-logs] .books{max-width:60%}
+[data-view=compliance-logs] #workspace{padding-top:18px}
+#logdesk,#originals{scroll-margin-top:14px}
+#logdesk h2{margin-top:6px}
+.document-list,.staffgrid,.fields,.freqs,.log-select{display:grid;gap:14px;grid-template-columns:repeat(2,minmax(0,1fr));margin:22px 0}
+.document-list .row:only-child{grid-column:1/-1}
+.document-list .row .dialoglinks{margin-top:auto;padding-top:8px}
+.staffgrid{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-bottom:40px}
+.staffgrid>div{display:flex;gap:12px;align-items:center;border-radius:6px;padding:12px;border:1px solid var(--hair);font-size:15px}
+.staffgrid b{min-width:36px;font:italic 22px var(--serif);text-align:center;padding:5px;border-radius:4px;background:var(--paper)}
+.freqs{grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;margin-bottom:14px}
+.freqs button{padding:12px 6px;font-weight:600;border-color:#777}
+.freqs [aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:white}
+.freqs [aria-pressed=true] svg{color:var(--pink)}
+.log-select{grid-template-columns:minmax(0,1fr) auto;align-items:end;margin:16px 0}
+.log-select .mini{min-height:46px}
+.entry-notice,.store-note{font-size:14px;line-height:1.55;color:#544a48;margin:14px 0}
+.store-note{border-left:3px solid var(--pink);padding:11px 15px;background:var(--paper)}
+.log-card,.review,.printbar{border:1px solid #d6cecb;border-radius:9px;margin:17px 0;overflow:hidden}
+.log-title{background:var(--pink);padding:18px 25px}
+.log-title h3,.sign h3{font-size:clamp(25px,2vw,35px);margin-top:6px}
+.fields{margin:0;padding:24px;gap:18px 24px}
+.fields .wide{grid-column:1/-1}
+.fields label,.log-select label,.logquery{font-size:14px;min-width:0;line-height:1.45}
+.fields label small{font-weight:400;color:#595959;font-size:13px}
+.fields input,.fields textarea,.fields select,.logquery input{margin-top:6px;border:1px solid #aaa7a5;border-radius:5px;background:white;display:block;min-width:0;max-width:100%;padding:11px 12px;min-height:46px;font:400 16px/1.4 "Helvetica Neue",Arial,sans-serif;width:100%}
+.fields textarea{resize:vertical}
+.fields :focus,.log-select select:focus{border-color:#151515;outline:2px solid var(--pink);outline-offset:1px}
+.sign,.review{padding:22px 24px;background:#faf8f7;border-top:1px solid var(--hair)}
+.sign .fields,.review .fields{padding:15px 0}
+.assert{display:flex;align-items:flex-start;gap:10px;font-size:14px;font-weight:500;cursor:pointer}
+.assert input{flex:none;margin:1px 0;width:20px;height:20px;min-height:20px;accent-color:var(--ink)}
+.problem{color:#952f2f;margin:12px 0}
+.problem:empty{display:none}
+.printbar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;padding:24px;margin:34px 0;background:#faf8f7}
+.printbar h2{font-size:29px;margin:7px 0}
+.printbar p{font-size:15px;color:var(--muted)}
+.printbar .dialoglinks{margin:0}
+.review summary{cursor:pointer;font-weight:600}
+.logquery{margin:22px 0}
+.savedline{display:flex;align-items:center;justify-content:space-between;gap:12px;text-align:left;width:100%;border-top:1px solid var(--hair);padding:16px 12px}
+.savedline span:first-child{flex:1;overflow-wrap:anywhere}
+.savedline small{display:block;margin-top:4px}
+.savedline:hover{background:var(--paper)}
+.summary-card dl{margin:0}
+.summary-card dl>div{display:grid;grid-template-columns:38% 1fr;border-top:1px solid #dedbd9;padding:10px 20px;gap:15px;overflow-wrap:anywhere;break-inside:avoid}
+.summary-card dt{font-weight:600}
+.summary-card dd{margin:0;white-space:pre-wrap}
+#logprint{display:none}
+@media(max-width:990px){
+.staffgrid,.document-list{grid-template-columns:repeat(2,minmax(0,1fr))}
+.freqs{grid-template-columns:repeat(3,minmax(0,1fr))}
+[data-view=compliance-logs] .books{height:57%;max-width:72%;max-height:32vw}
+}
+@media(max-width:740px){
+[data-view=compliance-logs] .banner{display:block;margin-bottom:14px}
+[data-view=compliance-logs] .visual{display:none}
+[data-view=compliance-logs] .intro{padding:18px}
+[data-view=compliance-logs] .intro h1{font-size:32px}
+[data-view=compliance-logs] .intro .italic{font-size:18px}
+[data-view=compliance-logs] #summary{font-size:14px}
+[data-view=compliance-logs] .actions{margin-top:14px}
+.document-list,.fields,.log-select,.staffgrid{grid-template-columns:minmax(0,1fr)}
+.fields,.sign,.review,.log-title,.printbar{padding:16px}
+.freqs{gap:6px;margin:14px 0}
+.freqs button{min-height:42px;gap:4px;font-size:13px;padding:7px 2px}
+.freqs svg{display:none}
+.log-select{gap:8px}
+.log-select .mini{min-height:36px;font-size:13px;padding:6px 10px}
+.summary-card dl>div{padding:10px 13px;font-size:14px}
+#logdesk .topline .mini{padding:7px 9px;font-size:13px}
+#logdesk .topline{align-items:center}
+#logdesk .topline .eyebrow{font-size:9px}
+#logdesk h2{font-size:27px}
+#logdesk .btn{font-size:14px;padding:11px}
+#logdesk .dialoglinks{gap:8px}
+}
+@media print{
+body:has(#logprint)>:not(#logprint){display:none!important}
+#logprint{display:block!important;color:black}
+#logprint .summary-card{border:0;font-size:11pt;overflow:visible}
+#logprint .log-title{padding:10px 0 18px}
+#logprint .summary-card dl>div{padding:6px 0}
+}
