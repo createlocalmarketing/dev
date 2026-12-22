@@ -156,6 +156,11 @@ h1{font-size:23pt;margin:5pt 0}h2,h3,.crumb{break-after:avoid}
 .subject{font:600 10pt Arial,sans-serif;margin-top:2pt;letter-spacing:0}
 .flag,.flag.needed,.ref,.filename{background:white;color:black;font-size:8pt;padding:0}.flag.needed:before{content:'☐ '}.filename{margin-top:1pt}
 }
+.placement-actions{display:grid;flex:0 0 auto;gap:6px}
+.line .act.review{border-color:var(--ink);background:#fff}
+.line .act.review:hover{color:#fff;background:var(--ink)}
+@media(max-width:760px){.line .placement-actions{grid-column:1/-1;grid-template-columns:repeat(auto-fit,minmax(147px,1fr))}.line .placement-actions .act{grid-column:auto;font-size:13px;gap:5px}}
+@media print{.placement-actions .review{display:none}}
 </style>
 </head>
 <body>
@@ -168,7 +173,7 @@ h1{font-size:23pt;margin:5pt 0}h2,h3,.crumb{break-after:avoid}
 <div>
 <strong class="printonly">Amor Med Spa &amp; Aesthetics</strong>
 <h1>Photo &amp; Video Library</h1>
-<p>Select a thumbnail to preview it. Open a placement to see exactly where it appears on the site.</p>
+<p>Select a thumbnail to preview it. Open a placement to see it on the site. Choose Review Photo to comment or suggest a replacement.</p>
 </div>
 <div class="actions">
 <button class="act" id="export" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M3 15v6h18v-6"/></svg>Export CSV</button>
@@ -243,6 +248,13 @@ const by=(items,key)=>{
  }
  return groups;
 };
+function reviewLink(item){
+ const a=node('a','act review','Review Photo');
+ a.href='./review.html?mode=photo&spot='+encodeURIComponent(item.id);
+ a.target='_blank';a.rel='noopener noreferrer';
+ a.setAttribute('aria-label','Review '+item.subject+' on '+item.page);
+ a.prepend(icon('M4 3h16v14H9l-5 4V3z M8 8h8M8 12h5'));return a;
+}
 function locationLink(item){
  const a=node('a','act','Open Placement');
  a.href=item.href;a.target='_blank';a.rel='nofollow noopener noreferrer';
@@ -292,7 +304,10 @@ function row(item,forPrint){
  if(exists)meta.append(node('span','ref',item.id));
  meta.append(node('h4','subject',title(item.subject)));
  if(exists)meta.append(node('p','filename',item.src.split('/').pop()));
- line.append(thumbnail(item,forPrint),meta,locationLink(item));
+ const buttons=node('div','placement-actions');
+ buttons.append(locationLink(item));
+ if(!forPrint&&item.type==='Photo')buttons.append(reviewLink(item));
+ line.append(thumbnail(item,forPrint),meta,buttons);
  return line;
 }
 function groupResults(items,forPrint=false){
