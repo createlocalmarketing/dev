@@ -154,3 +154,5 @@ dialog::backdrop{background:rgba(24,20,44,.42)}.dialog-head{padding:14px 17px 14
 #finish{white-space:nowrap}
 @media(max-width:1050px) and (min-width:951px){#top{gap:6px}.identity{min-width:0}#tools button{padding-inline:6px}}
 @media(max-width:415px){#reviewProgress{padding:14px 12px 6px;font-size:14px}#reviewProgress .trackSteps li{font-size:11px}#reviewProgress dl,#reviewProgress .trackTop{font-size:12px}#actions #finish .icon{display:none}}
+
+@media(max-width:350px){.trackCard .trackSteps li{font-size:10px;white-space:nowrap}}
