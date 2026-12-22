@@ -1,0 +1,1151 @@
+{
+  "cases": {
+    "0": {
+      "name": "BOTOX®",
+      "caption": "Compare the forehead and brow from the front in this Amor Med Spa case on Afters.",
+      "route": "injectables/neurotoxins/botox",
+      "src": "media/expression-line-comparison.webp",
+      "source": "https://realafters.com/practices/st-george/amor-med-spa-aesthetics/post/25c6597d-24ac-4f61-bbbb-b634df290b57",
+      "type": "Comparison"
+    },
+    "1": {
+      "name": "Jawline Filler",
+      "caption": "Follow the jawline from the chin toward the ear in both profile photos from Amor Med Spa on Afters.",
+      "route": "injectables/dermal-fillers/jawline-filler",
+      "src": "media/skin-profile-assessment.webp",
+      "source": "https://realafters.com/practices/st-george/amor-med-spa-aesthetics/post/7ffafaf1-74df-4173-814e-045a499e4c74",
+      "type": "Comparison"
+    },
+    "2": {
+      "name": "Lip Filler · Case 2",
+      "caption": "Compare the balance of the upper and lower lips in two front views from Amor Med Spa on Afters.",
+      "route": "injectables/dermal-fillers/lip-filler",
+      "src": "media/amor-results-pair.webp",
+      "source": "https://realafters.com/practices/st-george/amor-med-spa-aesthetics/post/fdd64a2c-5654-4fb4-894f-4c456ddfc2fd",
+      "type": "Comparison"
+    },
+    "3": {
+      "name": "Lip Filler · Case 3",
+      "caption": "Look at the curve of the upper lip in the top and bottom photos from Amor Med Spa on Afters.",
+      "route": "injectables/dermal-fillers/lip-filler",
+      "src": "media/amor-multiview.webp",
+      "source": "https://realafters.com/practices/st-george/amor-med-spa-aesthetics/post/c5a6f141-dfb2-41e8-9c20-9eb40d48b39f",
+      "type": "Comparison"
+    },
+    "4": {
+      "name": "Lip Filler · Case 4",
+      "caption": "Compare the center and corners of the lips in this stacked photo pair from Amor Med Spa on Afters.",
+      "route": "injectables/dermal-fillers/lip-filler",
+      "src": "media/amor-results-progress.webp",
+      "source": "https://realafters.com/practices/st-george/amor-med-spa-aesthetics/post/4c9c5518-490f-418e-9549-2b13497c8a36",
+      "type": "Comparison"
+    },
+    "5": {
+      "name": "Photofacial",
+      "caption": "Compare skin tone across both cheeks in these front views from Amor Med Spa on Afters. The device is unspecified.",
+      "route": "med-spa-services/laser-light-treatments",
+      "src": "media/amor-result-gallery.webp",
+      "source": "https://realafters.com/practices/st-george/amor-med-spa-aesthetics/post/08b454b5-2695-476b-93bf-4ffbb1b069be",
+      "type": "Comparison"
+    },
+    "8": {
+      "name": "Skin Health Revival",
+      "caption": "Compare the profile views from Amor’s Skin Health Revival program. The number of visits is unspecified.",
+      "route": "skin-care/skin-care-programs/custom-skin-care-programs",
+      "src": "media/skin-health-revival-amor.webp",
+      "source": "https://amormedspa.com/wp-content/uploads/2023/02/skinhealthrevival.jpg",
+      "type": "Comparison"
+    },
+    "9": {
+      "name": "BBL® Photofacial",
+      "caption": "Compare the two facial views on Amor’s BBL® page. The source does not give the number of visits.",
+      "route": "med-spa-services/laser-light-treatments/bbl",
+      "src": "media/bbl-ipl-st-george-amor.webp",
+      "source": "https://amormedspa.com/wp-content/uploads/2023/02/BBL_IPL.jpeg",
+      "type": "Comparison"
+    },
+    "10": {
+      "name": "Brow Restoration",
+      "caption": "Mary addressed the existing pigment before Brooklyn redesigned the brows. Ink Lovers does not specify the healing interval.",
+      "route": "permanent-makeup",
+      "src": "media/brow-restoration-ink-lovers-st-george.webp",
+      "source": "https://www.inklovers.com/about-3-2",
+      "type": "Comparison"
+    },
+    "11": {
+      "name": "Microblading",
+      "caption": "Compare the direction of the fine strokes through the arch. Ink Lovers does not specify the date or healing stage.",
+      "route": "permanent-makeup/eyebrows/microblading",
+      "src": "media/microblading-ink-lovers-st-george.webp",
+      "source": "https://www.inklovers.com/#:~:text=Portfolio",
+      "type": "Comparison"
+    },
+    "12": {
+      "name": "Brow Tattoo Removal",
+      "caption": "Compare the visible brow pigment at two stages of removal. The gallery does not give a session count.",
+      "route": "med-spa-services/tattoo-removal",
+      "src": "media/laser-brow-tattoo-removal-ink-lovers.webp",
+      "source": "https://www.inklovers.com/about-3-1",
+      "type": "Comparison"
+    },
+    "13": {
+      "name": "Eyebrow Design",
+      "caption": "Look at the arch and the tail in both views. The technique and timing are unspecified.",
+      "route": "permanent-makeup/eyebrows",
+      "src": "media/eyebrow-arch-design-ink-lovers.webp",
+      "source": "https://www.inklovers.com/#:~:text=Portfolio",
+      "type": "Portfolio"
+    },
+    "14": {
+      "name": "Brow Definition",
+      "caption": "Check the outlines of the two brows. The portfolio does not identify a specific technique or stage of healing.",
+      "route": "permanent-makeup/eyebrows",
+      "src": "media/eyebrow-definition-ink-lovers-st-george.webp",
+      "source": "https://www.inklovers.com/#:~:text=Portfolio",
+      "type": "Portfolio"
+    },
+    "15": {
+      "name": "Permanent Lip Color",
+      "caption": "Compare the two lip tones under different lighting. The portfolio does not document a healing interval.",
+      "route": "permanent-makeup/lips",
+      "src": "media/permanent-lip-color-ink-lovers-utah.webp",
+      "source": "https://www.inklovers.com/#:~:text=Portfolio",
+      "type": "Portfolio"
+    },
+    "16": {
+      "name": "Lip Color Portfolio",
+      "caption": "Compare the outline in four lip views. These are portfolio examples without a documented timeline.",
+      "route": "permanent-makeup/lips",
+      "src": "media/rose-lip-blush-ink-lovers-st-george.webp",
+      "source": "https://www.inklovers.com/#:~:text=Portfolio",
+      "type": "Portfolio"
+    },
+    "17": {
+      "name": "Brow Shading",
+      "caption": "Compare brow shape and density in the two views. The specific technique is unconfirmed.",
+      "route": "permanent-makeup/eyebrows",
+      "src": "media/brow-shading-ink-lovers-portfolio.webp",
+      "source": "https://www.inklovers.com/#:~:text=Portfolio",
+      "type": "Portfolio"
+    }
+  },
+  "pages": {
+    "skin-care": {
+      "name": "Skin Care",
+      "caption": "Choose a routine close to yours and compare the same area of bare skin. Check which in-studio treatments accompanied home care.",
+      "before": "Photograph bare skin facing forward in even light.",
+      "after": "Repeat the front view after the documented routine.",
+      "children": [
+        "skin-care/skin-care-programs",
+        "skin-care/skin-care-treatments",
+        "skin-care/skin-care-products"
+      ],
+      "feedback": [
+        {
+          "href": "about/featured-customers/#home-routine",
+          "label": "Taylor’s HydraFacial® and ZO® Routine",
+          "type": "Story"
+        }
+      ],
+      "cases": [
+        "8",
+        "9"
+      ],
+      "kind": "service"
+    },
+    "skin-care/skin-care-app": {
+      "name": "Amor Rewards Redemption",
+      "caption": "Compare a sample rewards balance before and after checkout to see where a redeemed credit appears in the Amor app.",
+      "before": "Show the demo balance before redemption, full screen.",
+      "after": "Show the same demo balance after redemption.",
+      "children": [],
+      "feedback": [],
+      "cases": [],
+      "kind": "demo"
+    },
+    "skin-care/skin-care-products": {
+      "name": "Skin Care Product Routines",
+      "caption": "Look for the product name and check the order of the other layers before comparing how the finish looks in daylight.",
+      "before": "Show the bare cheek in natural side light.",
+      "after": "Repeat that cheek angle after the full routine.",
+      "children": [
+        "skin-care/skin-care-products/zo-broad-spectrum-spf-50",
+        "skin-care/skin-care-products/zo-vitamin-c",
+        "skin-care/skin-care-products/zo-brightalive",
+        "skin-care/skin-care-products/zo-calming-toner"
+      ],
+      "feedback": [
+        {
+          "href": "about/featured-customers/#home-routine",
+          "label": "Taylor’s HydraFacial® and ZO® Routine",
+          "type": "Story"
+        }
+      ],
+      "cases": [],
+      "kind": "demo"
+    },
+    "skin-care/skin-care-products/zo-brightalive": {
+      "name": "ZO® Brightalive® Routines",
+      "caption": "Compare the same patch of bare skin in even light. Check which other products were used alongside Brightalive®.",
+      "before": "Show the bare temple from a slight angle.",
+      "after": "Repeat the temple angle at a routine review.",
+      "children": [],
+      "feedback": [],
+      "cases": [],
+      "kind": "demo"
+    },
+    "skin-care/skin-care-products/zo-broad-spectrum-spf-50": {
+      "name": "ZO® Broad-Spectrum SPF 50 Finish",
+      "caption": "Check how the sunscreen looks at the jawline in daylight. A photo can show the finish but cannot measure sun protection.",
+      "before": "Frame the jawline from the side in daylight.",
+      "after": "Repeat the side view after applying sunscreen.",
+      "children": [],
+      "feedback": [],
+      "cases": [],
+      "kind": "demo"
+    },
+    "skin-care/skin-care-products/zo-calming-toner": {
+      "name": "ZO® Calming Toner Finish",
+      "caption": "Compare how light reflects across the cheek after cleansing and after the toner dries, before adding serum or moisturizer.",
+      "before": "Show the freshly cleansed cheek in profile.",
+      "after": "Repeat the profile once the toner dries.",
+      "children": [],
+      "feedback": [],
+      "cases": [],
+      "kind": "demo"
+    },
+    "skin-care/skin-care-products/zo-vitamin-c": {
+      "name": "ZO® 10% Vitamin C Finish",
+      "caption": "Compare the texture around the nose before and after the serum goes on. Check whether the photos include primer or foundation.",
+      "before": "Frame the nose and cheek together, facing forward.",
+      "after": "Repeat the front view with the serum applied.",
+      "children": [],
+      "feedback": [],
+      "cases": [],
+      "kind": "demo"
+    },
+    "skin-care/skin-care-programs": {
+      "name": "Skin Care Programs",
+      "caption": "Compare the first visit with a documented check-in. Look for any changes to the daily routine between those appointments.",
+      "before": "Photograph both cheeks straight on before the program.",
+      "after": "Repeat the front view at a program check-in.",
+      "children": [
+        "skin-care/skin-care-programs/custom-skin-care-programs",
+        "skin-care/skin-care-programs/skin-care-consultation",
+        "skin-care/skin-care-programs/skin-care-packages"
+      ],
+      "feedback": [],
+      "cases": [
+        "8"
+      ],
+      "kind": "service"
+    },
+    "skin-care/skin-care-programs/custom-skin-care-programs": {
+      "name": "Skin Health Revival",
+      "caption": "Follow one area across the Skin Health Revival phases. Look for the phase name and any changes to the plan.",
+      "before": "Frame one bare cheek at the starting visit.",
+      "after": "Match the cheek angle at a documented phase review.",
+      "children": [],
+      "feedback": [],
+      "cases": [
+        "8"
+      ],
+      "kind": "service"
+    },
+    "skin-care/skin-care-programs/skin-care-consultation": {
+      "name": "Skin Care Routine Review",
+      "caption": "Compare a sample shelf before and after a consultation to see which products stay, move to evenings or come out.",
+      "before": "Show the original product lineup from above.",
+      "after": "Show the revised morning and evening lineup from above.",
+      "children": [],
+      "feedback": [],
+      "cases": [],
+      "kind": "demo"
+    },
+    "skin-care/skin-care-programs/skin-care-packages": {
+      "name": "Skin Care Treatment Series",
+      "caption": "Compare the same area at the first and final documented visits. Check how many appointments and which treatments the series included.",
+      "before": "Show one cheek at an angle before visit one.",
+      "after": "Match the cheek angle after the documented series.",
+      "children": [],
+      "feedback": [],
+      "cases": [],
+      "kind": "service"
+    },
+    "skin-care/skin-care-treatments": {
+      "name": "Skin Care Treatments",
+      "caption": "Start with the treatment name, then compare the same area in similar light. Look for any add-ons listed with the visit.",
+      "before": "Frame the treated area of the cheek straight on.",
+      "after": "Repeat the cheek framing after the named treatment.",
+      "children": [
+        "med-spa-services/skincare-aesthetic-treatments/microneedling",
+        "med-spa-services/skincare-aesthetic-treatments/amor-facial",
+        "med-spa-services/skincare-aesthetic-treatments/hydrafacial",
+        "med-spa-services/skincare-aesthetic-treatments/chemical-peels",
+        "med-spa-services/skincare-aesthetic-treatments/dermaplaning",
+        "med-spa-services/laser-light-treatments/bbl",
+        "med-spa-services/laser-light-treatments/moxi"
+      ],
+      "feedback": [
+        {
+          "href": "about/featured-customers/#home-routine",
+          "label": "Taylor’s HydraFacial® and ZO® Routine",
+          "type": "Story"
+        }
+      ],
+      "cases": [
+        "9"
+      ],
+      "kind": "service"
+    },
+    "shop": {
+      "name": "Skin Care Shopping",
+      "caption": "Compare a sample product selection with the finished routine to see which items belong in the morning and evening.",
+      "before": "Photograph a sample product selection from above.",
+      "after": "Show the same products grouped by routine from above.",
+      "children": [
+        "skin-care/skin-care-products"
+      ],
+      "feedback": [],
+      "cases": [],
+      "kind": "demo"
+    },
+    "med-spa-services": {
+      "name": "Med Spa Treatments",
+      "caption": "Choose a treatment, then compare the same feature from the same angle. Check whether one visit or several are shown.",
+      "before": "Frame the selected treatment area straight on.",
+      "after": "Repeat the straight view after the named service.",
+      "children": [
+        "med-spa-services/laser-hair-removal",
+        "med-spa-services/tattoo-removal",
+        "med-spa-services/skincare-aesthetic-treatments",
+        "med-spa-services/laser-light-treatments",
+        "injectables"
+      ],
+      "feedback": [
+        {
+          "href": "about/reviews/#first-appointment",
+          "label": "Kelsi’s First Visit to Amor",
+          "type": "Review"
+        },
+        {
+          "href": "about/reviews/#front-desk",
+          "label": "A Returning Guest’s Front Desk Review",
+          "type": "Review"
+        }
+      ],
+      "cases": [
+        "9",
+        "5",
+        "12"
+      ],
+      "kind": "service"
+    },
+    "med-spa-services/laser-hair-removal": {
+      "name": "Laser Hair Removal",
+      "caption": "Compare hair density along the same boundary, such as the edge of a neckline. Check the time since shaving in both photos.",
+      "before": "Frame the hairline at the back of the neck.",
+      "after": "Repeat the rear neckline view with matching shave timing.",
+      "children": [],
+      "feedback": [],
+      "cases": [],
+      "kind": "service"
+    },
+    "med-spa-services/laser-light-treatments": {
+      "name": "Laser & Photofacial",
+      "caption": "Check whether the appointment included BBL®, MOXI™ or both. Compare the same area of skin under identical lighting.",
+      "before": "Show a three-quarter cheek view before the documented visit.",
+      "after": "Repeat the three-quarter cheek view with identical lighting.",
+      "children": [
+        "med-spa-services/laser-light-treatments/bbl",
+        "med-spa-services/laser-light-treatments/moxi"
+      ],
+      "feedback": [
+        {
+          "href": "about/featured-customers/#laser-visit",
+          "label": "Michelle’s BBL® and MOXI™ Story",
+          "type": "Story"
+        },
+        {
+          "href": "about/reviews/#mary-laser",
+          "label": "Shelby’s Laser Consultation With Mary",
+          "type": "Review"
+        },
+        {
+          "href": "about/featured-customers/#laser-choices",
+          "label": "Comparing Laser Options With Mary",
+          "type": "Story"
+        }
+      ],
+      "cases": [
+        "9",
+        "5"
+      ],
+      "kind": "service"
+    },
+    "med-spa-services/laser-light-treatments/bbl": {
+      "name": "BBL® Photofacial",
+      "caption": "Use a freckle or the edge of the nose as a landmark when comparing cheek color and the placement of individual spots.",
+      "before": "Frame the cheek and nose together in even light.",
+      "after": "Match the cheek and nose framing after BBL®.",
+      "children": [],
+      "feedback": [
+        {
+          "href": "about/featured-customers/#laser-visit",
+          "label": "Michelle’s BBL® and MOXI™ Story",
+          "type": "Story"
+        },
+        {
+          "href": "about/reviews/#spa-tour",
+          "label": "Michelle’s Review of Her BBL® and MOXI™ Visit",
+          "type": "Review"
+        }
+      ],
+      "cases": [
+        "9"
+      ],
+      "kind": "service"
+    },
+    "med-spa-services/laser-light-treatments/moxi": {
+      "name": "MOXI™ Laser",
+      "caption": "Look at the texture just below the cheekbone. Check that the light comes from the same side in both photos.",
+      "before": "Show the cheekbone in profile with light from above.",
+      "after": "Repeat the profile under the same light after MOXI™.",
+      "children": [],
+      "feedback": [
+        {
+          "href": "about/featured-customers/#laser-visit",
+          "label": "Michelle’s BBL® and MOXI™ Story",
+          "type": "Story"
+        },
+        {
+          "href": "about/reviews/#spa-tour",
+          "label": "Michelle’s Review of Her BBL® and MOXI™ Visit",
+          "type": "Review"
+        }
+      ],
+      "cases": [],
+      "kind": "service"
+    },
+    "med-spa-services/skincare-aesthetic-treatments": {
+      "name": "Microneedling, Facials & Peels",
+      "caption": "Choose the visit you’re considering and check when the second picture was taken. A same-day photo shows a different stage than a follow-up.",
+      "before": "Frame the full face in soft light before treatment.",
+      "after": "Repeat the full-face view at the documented stage.",
+      "children": [
+        "med-spa-services/skincare-aesthetic-treatments/microneedling",
+        "med-spa-services/skincare-aesthetic-treatments/amor-facial",
+        "med-spa-services/skincare-aesthetic-treatments/hydrafacial",
+        "med-spa-services/skincare-aesthetic-treatments/chemical-peels",
+        "med-spa-services/skincare-aesthetic-treatments/dermaplaning",
+        "events/cashmere-veil-facial"
+      ],
+      "feedback": [
+        {
+          "href": "about/featured-customers/#home-routine",
+          "label": "Taylor’s HydraFacial® and ZO® Routine",
+          "type": "Story"
+        }
+      ],
+      "cases": [],
+      "kind": "service"
+    },
+    "med-spa-services/skincare-aesthetic-treatments/amor-facial": {
+      "name": "Amor Facial",
+      "caption": "Compare the finish on the cheeks and forehead. Check which mask and finishing products the aesthetician used during the facial.",
+      "before": "Show forehead and cheeks together before the facial.",
+      "after": "Repeat the same front view after the Amor Facial.",
+      "children": [],
+      "feedback": [],
+      "cases": [],
+      "kind": "service"
+    },
+    "med-spa-services/skincare-aesthetic-treatments/chemical-peels": {
+      "name": "Chemical Peel",
+      "caption": "Check the peel name, number of visits and photo timing before comparing tone and texture across the same cheek.",
+      "before": "Show bare cheek and jaw at a slight angle.",
+      "after": "Match the cheek and jaw angle after the peel.",
+      "children": [],
+      "feedback": [],
+      "cases": [],
+      "kind": "service"
+    },
+    "med-spa-services/skincare-aesthetic-treatments/dermaplaning": {
+      "name": "Dermaplaning",
+      "caption": "Look along the edge of the jaw where fine hairs catch the light. Compare close-ups taken from the same distance.",
+      "before": "Frame the jawline in profile with light from behind.",
+      "after": "Match the jawline profile and backlight after dermaplaning.",
+      "children": [],
+      "feedback": [],
+      "cases": [],
+      "kind": "service"
+    },
+    "med-spa-services/skincare-aesthetic-treatments/hydrafacial": {
+      "name": "HydraFacial®",
+      "caption": "Compare the sides of the nose in even light. Check whether the visit was Signature, Deluxe or Platinum and which boosters were included.",
+      "before": "Show both sides of the nose straight on.",
+      "after": "Match the front view after the named HydraFacial®.",
+      "children": [],
+      "feedback": [
+        {
+          "href": "about/featured-customers/#home-routine",
+          "label": "Taylor’s HydraFacial® and ZO® Routine",
+          "type": "Story"
+        }
+      ],
+      "cases": [],
+      "kind": "service"
+    },
+    "med-spa-services/skincare-aesthetic-treatments/microneedling": {
+      "name": "SkinPen® Microneedling",
+      "caption": "Follow the edges of one acne scar in matching side light. Check the number of SkinPen® visits and time since treatment.",
+      "before": "Frame one cheek scar with light from the side.",
+      "after": "Repeat the scar close-up with matching side light.",
+      "children": [],
+      "feedback": [],
+      "cases": [],
+      "kind": "service"
+    },
+    "med-spa-services/tattoo-removal": {
+      "name": "Laser Tattoo Removal",
+      "caption": "Follow one ink color through the same part of the design. Check the number of sessions and whether a cover-up followed.",
+      "before": "Photograph the entire tattoo square to the camera.",
+      "after": "Repeat the square view before any new ink.",
+      "children": [],
+      "feedback": [
+        {
+          "href": "about/featured-customers/#brow-restoration",
+          "label": "Brow Tattoo Removal and Redesign at Ink Lovers",
+          "type": "Studio Case"
+        }
+      ],
+      "cases": [
+        "12"
+      ],
+      "kind": "service"
+    },
+    "permanent-makeup": {
+      "name": "Permanent Makeup",
+      "caption": "Choose brows, lips or eyeliner and compare the original shape with the finished design. Check whether the artist photographed fresh or healed pigment.",
+      "before": "Show the selected feature straight on without makeup.",
+      "after": "Repeat the front view with healed pigment, makeup-free.",
+      "children": [
+        "permanent-makeup/eyebrows",
+        "permanent-makeup/lips",
+        "permanent-makeup/eyeliner",
+        "permanent-makeup/paramedical-tattooing"
+      ],
+      "feedback": [
+        {
+          "href": "about/featured-customers/#brow-restoration",
+          "label": "Brow Tattoo Removal and Redesign at Ink Lovers",
+          "type": "Studio Case"
+        },
+        {
+          "href": "about/featured-customers/#lip-color",
+          "label": "Lip Blushing and Microblading at Ink Lovers",
+          "type": "Story"
+        }
+      ],
+      "cases": [
+        "10",
+        "11",
+        "13",
+        "15"
+      ],
+      "kind": "service"
+    },
+    "permanent-makeup/eyebrows": {
+      "name": "Eyebrow Tattoo",
+      "caption": "Compare both brows at rest. Look at the space between the fronts, the height of each arch and the length of the tails.",
+      "before": "Show both relaxed brows straight on without pencil.",
+      "after": "Match the relaxed front view of both healed brows.",
+      "children": [
+        "permanent-makeup/eyebrows/microblading",
+        "permanent-makeup/eyebrows/nano-brows",
+        "permanent-makeup/eyebrows/powder-brows"
+      ],
+      "feedback": [
+        {
+          "href": "about/featured-customers/#brow-restoration",
+          "label": "Brow Tattoo Removal and Redesign at Ink Lovers",
+          "type": "Studio Case"
+        },
+        {
+          "href": "about/featured-customers/#lip-color",
+          "label": "Lip Blushing and Microblading at Ink Lovers",
+          "type": "Story"
+        }
+      ],
+      "cases": [
+        "11",
+        "13",
+        "14",
+        "17",
+        "10"
+      ],
+      "kind": "service"
+    },
+    "permanent-makeup/eyebrows/microblading": {
+      "name": "Microblading",
+      "caption": "Look closely at the arch to see where individual strokes sit among natural hairs and how much space remains between them.",
+      "before": "Show the bare brow arch in a straight close-up.",
+      "after": "Repeat the arch close-up after the strokes heal.",
+      "children": [],
+      "feedback": [
+        {
+          "href": "about/featured-customers/#lip-color",
+          "label": "Lip Blushing and Microblading at Ink Lovers",
+          "type": "Story"
+        }
+      ],
+      "cases": [
+        "11"
+      ],
+      "kind": "service"
+    },
+    "permanent-makeup/eyebrows/nano-brows": {
+      "name": "Nano Brow",
+      "caption": "Trace the direction of the natural hairs at the inner brow, then compare how the healed machine strokes follow that pattern.",
+      "before": "Frame the inner brow and bridge straight on.",
+      "after": "Match that inner brow view after nano strokes heal.",
+      "children": [],
+      "feedback": [],
+      "cases": [],
+      "kind": "service"
+    },
+    "permanent-makeup/eyebrows/powder-brows": {
+      "name": "Powder Brow",
+      "caption": "Compare the shading at the front, arch and tail of the same brow. Look at how sharply the upper edge is defined.",
+      "before": "Frame one bare brow from front to tail.",
+      "after": "Repeat the full brow close-up after shading heals.",
+      "children": [],
+      "feedback": [],
+      "cases": [],
+      "kind": "service"
+    },
+    "permanent-makeup/eyeliner": {
+      "name": "Permanent Eyeliner",
+      "caption": "Compare the visible line above the lashes with both eyes open. Look at where the design ends near each outer corner.",
+      "before": "Show both eyes open and relaxed without mascara.",
+      "after": "Match the open-eye angle after eyeliner heals, mascara-free.",
+      "children": [],
+      "feedback": [],
+      "cases": [],
+      "kind": "service"
+    },
+    "permanent-makeup/lips": {
+      "name": "Permanent Lip Color",
+      "caption": "Compare the natural lip border and both corners with the healed design. Look for photos taken without gloss or tinted balm.",
+      "before": "Frame bare lips straight on with a relaxed expression.",
+      "after": "Repeat the relaxed bare-lip view after healing.",
+      "children": [
+        "permanent-makeup/lips/lip-blushing"
+      ],
+      "feedback": [
+        {
+          "href": "about/featured-customers/#lip-color",
+          "label": "Lip Blushing and Microblading at Ink Lovers",
+          "type": "Story"
+        }
+      ],
+      "cases": [
+        "15",
+        "16"
+      ],
+      "kind": "service"
+    },
+    "permanent-makeup/lips/lip-blushing": {
+      "name": "Lip Blushing",
+      "caption": "Look for the same lips before treatment and once healed. Ask how the artist adjusted the tone and whether a touch-up is included.",
+      "before": "Show the bare lower lip straight on in daylight.",
+      "after": "Match the lower-lip angle and daylight after healing.",
+      "children": [],
+      "feedback": [
+        {
+          "href": "about/featured-customers/#lip-color",
+          "label": "Lip Blushing and Microblading at Ink Lovers",
+          "type": "Story"
+        }
+      ],
+      "cases": [],
+      "kind": "service"
+    },
+    "permanent-makeup/paramedical-tattooing": {
+      "name": "Paramedical Tattoo Design",
+      "caption": "Compare sample color and shading on a practice surface. Ask the studio about private examples relevant to your design.",
+      "before": "Show a synthetic practice surface straight on.",
+      "after": "Repeat the straight view with the sample design.",
+      "children": [
+        "permanent-makeup/paramedical-tattooing/scar-camouflage",
+        "permanent-makeup/paramedical-tattooing/3d-areola-restoration"
+      ],
+      "feedback": [],
+      "cases": [],
+      "kind": "service"
+    },
+    "permanent-makeup/paramedical-tattooing/3d-areola-restoration": {
+      "name": "3D Areola Design Practice",
+      "caption": "Compare a flat practice swatch with the shaded version. Look at how the artist varies the edges, highlights and shadows.",
+      "before": "Frame a flat color swatch on a practice pad.",
+      "after": "Repeat the overhead swatch view with shading added.",
+      "children": [],
+      "feedback": [],
+      "cases": [],
+      "kind": "practice"
+    },
+    "permanent-makeup/paramedical-tattooing/scar-camouflage": {
+      "name": "Scar Camouflage",
+      "caption": "Compare the color at the center and edges of the scar with the nearby skin. Check that the light matches in both photos.",
+      "before": "Frame an approved forearm scar square to the camera.",
+      "after": "Match the forearm view after the pigment heals.",
+      "children": [],
+      "feedback": [],
+      "cases": [],
+      "kind": "service"
+    },
+    "piercings": {
+      "name": "Piercing Placement",
+      "caption": "Compare the starting mark with the placement of the jewelry. Check whether the photo shows the starter piece or a later change.",
+      "before": "Frame the placement mark square to the camera.",
+      "after": "Match the marked area with starter jewelry in place.",
+      "children": [
+        "piercings/ear-piercings",
+        "piercings/facial-piercings",
+        "piercings/body-piercings"
+      ],
+      "feedback": [],
+      "cases": [],
+      "kind": "service"
+    },
+    "piercings/ear-piercings": {
+      "name": "Ear Piercing",
+      "caption": "Look at the entire ear to compare spacing between earrings and see how the new piece sits alongside existing jewelry.",
+      "before": "Show the full ear in profile before placement.",
+      "after": "Match the full ear profile with the new jewelry.",
+      "children": [],
+      "feedback": [],
+      "cases": [],
+      "kind": "service"
+    },
+    "piercings/facial-piercings": {
+      "name": "Nose Piercing",
+      "caption": "Compare the position of the mark on the nostril with the way the stud sits when viewed from the side.",
+      "before": "Show the marked nostril in profile.",
+      "after": "Repeat the nostril profile with the stud in place.",
+      "children": [],
+      "feedback": [],
+      "cases": [],
+      "kind": "service"
+    },
+    "piercings/body-piercings": {
+      "name": "Body Piercing Placement Study",
+      "caption": "Compare jewelry size and placement on a display model. Confirm availability for the exact location you have in mind with Ink Lovers.",
+      "before": "Show a marked jewelry display model straight on.",
+      "after": "Repeat the front view with sample jewelry fitted.",
+      "children": [],
+      "feedback": [],
+      "cases": [],
+      "kind": "practice"
+    },
+    "training": {
+      "name": "Aesthetics Training Practice",
+      "caption": "Look at a student’s first example and the revision after coaching. Check which skill the instructor asked the student to practice.",
+      "before": "Show a sample training exercise from above.",
+      "after": "Match the overhead view after student revisions.",
+      "children": [
+        "training/permanent-makeup-training",
+        "training/laser-and-skin-training"
+      ],
+      "feedback": [],
+      "cases": [],
+      "kind": "practice"
+    },
+    "training/laser-and-skin-training": {
+      "name": "Laser Training Documentation",
+      "caption": "Compare two attempts at photographing the same practice model. Look at how the student handles consistent framing, distance and lighting.",
+      "before": "Show the first profile photo of a training mannequin.",
+      "after": "Repeat the mannequin profile after photography coaching.",
+      "children": [],
+      "feedback": [],
+      "cases": [],
+      "kind": "practice"
+    },
+    "training/permanent-makeup-training": {
+      "name": "Permanent Makeup Student Practice",
+      "caption": "Compare two sets of brow strokes on a practice pad. Check the spacing and changes in direction as the strokes approach the arch.",
+      "before": "Photograph the first practice brow from directly above.",
+      "after": "Match the overhead view of the revised practice brow.",
+      "children": [],
+      "feedback": [],
+      "cases": [],
+      "kind": "practice"
+    },
+    "events/cashmere-veil-facial": {
+      "name": "Cashmere Veil Facial",
+      "caption": "Compare the way light falls across the cheekbones before and after the seasonal facial. Check which finishing products are shown.",
+      "before": "Frame both cheekbones in a relaxed front view.",
+      "after": "Repeat the front view after the Cashmere Veil Facial.",
+      "children": [],
+      "feedback": [],
+      "cases": [],
+      "kind": "service"
+    },
+    "memberships/laser-hair-removal": {
+      "name": "Laser Hair Removal Membership",
+      "caption": "Compare the same treatment area across a documented membership series. Check the completed visit count and time since shaving in each photo.",
+      "before": "Photograph the lower leg from the side before enrollment.",
+      "after": "Match the lower-leg profile during the documented membership series.",
+      "children": [],
+      "feedback": [],
+      "cases": [],
+      "kind": "service"
+    },
+    "injectables": {
+      "name": "Cosmetic Injectables",
+      "caption": "Start with the area you want to change. Check which injections the person received elsewhere in the face before comparing the two views.",
+      "before": "Straight-on portrait showing the whole face at rest",
+      "after": "Repeat the relaxed front view after the documented treatments",
+      "children": [
+        "injectables/neurotoxins",
+        "injectables/dermal-fillers",
+        "injectables/biostimulators"
+      ],
+      "feedback": [
+        {
+          "href": "about/reviews/#injectables",
+          "label": "Karamie’s BOTOX® and Filler Visit",
+          "type": "Review"
+        },
+        {
+          "href": "about/reviews/#iris-consult",
+          "label": "DeeDee’s First Appointment With Iris",
+          "type": "Review"
+        },
+        {
+          "href": "about/featured-customers/#new-to-st-george",
+          "label": "Finding an Injector in St. George",
+          "type": "Story"
+        }
+      ],
+      "cases": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "kind": "service"
+    },
+    "injectables/neurotoxins": {
+      "name": "Neurotoxin",
+      "caption": "Choose a pair showing the expression that matters to you. Compare the lines and the position of both brows during that expression.",
+      "before": "Front view of both brows during a full frown",
+      "after": "Repeat the full frown from the same front angle",
+      "children": [
+        "injectables/neurotoxins/botox",
+        "injectables/neurotoxins/dysport",
+        "injectables/neurotoxins/daxxify",
+        "injectables/neurotoxins/xeomin",
+        "injectables/neurotoxins/forehead-lines",
+        "injectables/neurotoxins/frown-lines",
+        "injectables/neurotoxins/crows-feet",
+        "injectables/neurotoxins/lip-flip",
+        "injectables/neurotoxins/neck-bands",
+        "injectables/neurotoxins/masseter-botox"
+      ],
+      "feedback": [
+        {
+          "href": "about/reviews/#injectables",
+          "label": "Karamie’s BOTOX® and Filler Visit",
+          "type": "Review"
+        }
+      ],
+      "cases": [
+        "0"
+      ],
+      "kind": "service"
+    },
+    "injectables/neurotoxins/botox": {
+      "name": "BOTOX® Cosmetic",
+      "caption": "In matching raised-brow photos, follow the lines across the forehead and check how high each eyebrow sits above the eye.",
+      "before": "Front view with eyebrows raised and hairline visible",
+      "after": "Match the front view with both brows raised again",
+      "children": [],
+      "feedback": [
+        {
+          "href": "about/reviews/#injectables",
+          "label": "Karamie’s BOTOX® and Filler Visit",
+          "type": "Review"
+        }
+      ],
+      "cases": [
+        "0"
+      ],
+      "kind": "service"
+    },
+    "injectables/neurotoxins/dysport": {
+      "name": "Dysport®",
+      "caption": "When both photos show a full frown, you can compare the space between the brows and the creases just above the nose.",
+      "before": "Straight-on frown showing both brows and the nose bridge",
+      "after": "Repeat the straight-on frown with the same framing",
+      "children": [],
+      "feedback": [],
+      "cases": [],
+      "kind": "service"
+    },
+    "injectables/neurotoxins/daxxify": {
+      "name": "DAXXIFY®",
+      "caption": "Check when the second frown photo was taken. A single pair shows the lines between the brows at just two points in time.",
+      "before": "Photograph a full frown head-on, including both eyes",
+      "after": "Repeat the head-on frown and record the follow-up interval",
+      "children": [],
+      "feedback": [],
+      "cases": [],
+      "kind": "service"
+    },
+    "injectables/neurotoxins/xeomin": {
+      "name": "XEOMIN®",
+      "caption": "With the same smile in both views, compare the fine lines extending from each eye toward the temple.",
+      "before": "Straight-on full smile with both outer eye corners visible",
+      "after": "Match the front angle, smile and lighting around both eyes",
+      "children": [],
+      "feedback": [],
+      "cases": [],
+      "kind": "service"
+    },
+    "injectables/neurotoxins/forehead-lines": {
+      "name": "Forehead Line Treatment",
+      "caption": "Compare the horizontal lines from the center of the forehead out to the temples with both brows raised in each photo.",
+      "before": "Frame the full forehead head-on with eyebrows raised",
+      "after": "Repeat the raised-brow front view from hairline to eyelids",
+      "children": [],
+      "feedback": [],
+      "cases": [
+        "0"
+      ],
+      "kind": "service"
+    },
+    "injectables/neurotoxins/frown-lines": {
+      "name": "Frown Line Treatment",
+      "caption": "Follow each vertical crease between the brows from top to bottom and check how closely the brows draw together.",
+      "before": "Front view of the inner brows during a frown",
+      "after": "Repeat the front view with the same frowning effort",
+      "children": [],
+      "feedback": [],
+      "cases": [],
+      "kind": "service"
+    },
+    "injectables/neurotoxins/crows-feet": {
+      "name": "Crow’s Feet Treatment",
+      "caption": "Look at the lines above and below the outer eye corner. A change in smile width can affect what you see.",
+      "before": "Three-quarter view of one eye during a full smile",
+      "after": "Match the three-quarter angle, eye and smile width",
+      "children": [],
+      "feedback": [],
+      "cases": [],
+      "kind": "service"
+    },
+    "injectables/neurotoxins/lip-flip": {
+      "name": "Lip Flip",
+      "caption": "During the same broad smile, compare how much of the upper lip shows at the center and near each corner.",
+      "before": "Front view of the upper lip while smiling broadly",
+      "after": "Repeat the broad smile straight on with lips unlined",
+      "children": [],
+      "feedback": [],
+      "cases": [],
+      "kind": "service"
+    },
+    "injectables/neurotoxins/neck-bands": {
+      "name": "Neck Band",
+      "caption": "Compare the vertical bands from the jaw to the collarbone. Check that the chin sits at the same height in both views.",
+      "before": "Front neck view with chin level and bands engaged",
+      "after": "Match the front view, chin height and neck tension",
+      "children": [],
+      "feedback": [],
+      "cases": [],
+      "kind": "service"
+    },
+    "injectables/neurotoxins/masseter-botox": {
+      "name": "Masseter BOTOX®",
+      "caption": "Compare the width of the lower face at rest. Photos alone cannot show what happened to jaw pain or teeth grinding.",
+      "before": "Straight-on lower face with jaw relaxed and head level",
+      "after": "Match the relaxed jaw and straight-on head position",
+      "children": [],
+      "feedback": [],
+      "cases": [],
+      "kind": "service"
+    },
+    "injectables/dermal-fillers": {
+      "name": "Dermal Filler",
+      "caption": "Choose the same treatment area and compare its contour with the surrounding features. Check which fillers appear in the case notes.",
+      "before": "Three-quarter view showing cheeks, lips, chin and jaw",
+      "after": "Match the three-quarter view with the same relaxed expression",
+      "children": [
+        "injectables/dermal-fillers/juvederm",
+        "injectables/dermal-fillers/restylane",
+        "injectables/dermal-fillers/rha",
+        "injectables/dermal-fillers/revanesse",
+        "injectables/dermal-fillers/lip-filler",
+        "injectables/dermal-fillers/cheek-filler",
+        "injectables/dermal-fillers/chin-filler",
+        "injectables/dermal-fillers/jawline-filler",
+        "injectables/dermal-fillers/under-eye-filler",
+        "injectables/dermal-fillers/facial-balancing"
+      ],
+      "feedback": [
+        {
+          "href": "about/reviews/#injectables",
+          "label": "Karamie’s BOTOX® and Filler Visit",
+          "type": "Review"
+        }
+      ],
+      "cases": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "kind": "service"
+    },
+    "injectables/dermal-fillers/juvederm": {
+      "name": "JUVÉDERM®",
+      "caption": "Look for the exact JUVÉDERM® formula in the caption. In a cheek comparison, follow the curve from the cheekbone toward the nose.",
+      "before": "Three-quarter cheek view in even light before treatment",
+      "after": "Repeat the three-quarter cheek view and identify the formula",
+      "children": [],
+      "feedback": [],
+      "cases": [],
+      "kind": "service"
+    },
+    "injectables/dermal-fillers/restylane": {
+      "name": "Restylane®",
+      "caption": "With the lips gently closed, check the shape of the upper lip and the lines in the skin just above it separately.",
+      "before": "Straight-on mouth view with lips gently closed",
+      "after": "Match the front view and lip position without makeup",
+      "children": [],
+      "feedback": [],
+      "cases": [],
+      "kind": "service"
+    },
+    "injectables/dermal-fillers/rha": {
+      "name": "RHA® Collection",
+      "caption": "For a smile fold comparison, follow the crease from the nose toward the mouth with the same smile in both photos.",
+      "before": "Three-quarter smile showing the fold beside the nose",
+      "after": "Repeat the three-quarter view with the same smile width",
+      "children": [],
+      "feedback": [],
+      "cases": [],
+      "kind": "service"
+    },
+    "injectables/dermal-fillers/revanesse": {
+      "name": "Revanesse®",
+      "caption": "Check which Revanesse® formula was used. For lip photos, compare the curve of the upper lip and the fullness of the lower lip.",
+      "before": "Front view of both lips at rest without liner",
+      "after": "Match the relaxed front view and identify the lip formula",
+      "children": [],
+      "feedback": [],
+      "cases": [],
+      "kind": "service"
+    },
+    "injectables/dermal-fillers/lip-filler": {
+      "name": "Lip Filler",
+      "caption": "A side view lets you compare how far the upper and lower lips project and how each curves toward the corners.",
+      "before": "Level side profile with bare lips gently closed",
+      "after": "Repeat the same side profile with lips at rest",
+      "children": [],
+      "feedback": [],
+      "cases": [
+        "2",
+        "3",
+        "4"
+      ],
+      "kind": "service"
+    },
+    "injectables/dermal-fillers/cheek-filler": {
+      "name": "Cheek Filler",
+      "caption": "Trace the curve below the outer eye toward the ear. Matching light makes it easier to distinguish contour from a highlight.",
+      "before": "Three-quarter view from the lower eyelid to the ear",
+      "after": "Match the cheek angle and light in three-quarter view",
+      "children": [],
+      "feedback": [],
+      "cases": [],
+      "kind": "service"
+    },
+    "injectables/dermal-fillers/chin-filler": {
+      "name": "Chin Filler",
+      "caption": "Compare the tip of the chin with the lower lip in profile. Check that the jaw sits naturally in both images.",
+      "before": "Side profile including the nose, lips and chin",
+      "after": "Repeat the same profile with chin level and jaw relaxed",
+      "children": [],
+      "feedback": [],
+      "cases": [],
+      "kind": "service"
+    },
+    "injectables/dermal-fillers/jawline-filler": {
+      "name": "Jawline Filler",
+      "caption": "Follow the lower edge of the jaw from the ear toward the chin and compare the angle where it meets the neck.",
+      "before": "Side view from ear to chin with neck neutral",
+      "after": "Repeat the side view without turning or stretching the neck",
+      "children": [],
+      "feedback": [],
+      "cases": [
+        "1"
+      ],
+      "kind": "service"
+    },
+    "injectables/dermal-fillers/under-eye-filler": {
+      "name": "Under-Eye Filler",
+      "caption": "Look where the lower eyelid meets the cheek. Compare shadows only when the light falls from the same direction.",
+      "before": "Front view of both lower eyelids without concealer",
+      "after": "Repeat the front view with identical lighting and gaze",
+      "children": [],
+      "feedback": [],
+      "cases": [],
+      "kind": "service"
+    },
+    "injectables/dermal-fillers/facial-balancing": {
+      "name": "Facial Balancing",
+      "caption": "Check which areas were treated together, then compare the proportions of the cheeks, lips and chin across the full face.",
+      "before": "Full-face three-quarter view before the first documented step",
+      "after": "Match the three-quarter view and note which steps are complete",
+      "children": [],
+      "feedback": [],
+      "cases": [],
+      "kind": "service"
+    },
+    "injectables/biostimulators": {
+      "name": "Biostimulator",
+      "caption": "Check the product, visit count and interval between photos before comparing the shape of the cheek or the folds around the mouth.",
+      "before": "Straight-on cheek and smile fold view before the series",
+      "after": "Repeat the front view and record visits and elapsed time",
+      "children": [
+        "injectables/biostimulators/sculptra",
+        "injectables/biostimulators/radiesse"
+      ],
+      "feedback": [],
+      "cases": [],
+      "kind": "service"
+    },
+    "injectables/biostimulators/sculptra": {
+      "name": "Sculptra®",
+      "caption": "Find the first photo in the series. Compare the lines across the cheek at rest and check which visit the second image represents.",
+      "before": "Three-quarter cheek view at rest before the first visit",
+      "after": "Repeat the relaxed three-quarter view and note the visit number",
+      "children": [],
+      "feedback": [],
+      "cases": [],
+      "kind": "service"
+    },
+    "injectables/biostimulators/radiesse": {
+      "name": "RADIESSE®",
+      "caption": "In a jawline comparison, look at the corner below the ear and check whether the case also included chin treatment.",
+      "before": "Side profile showing the jaw angle below the ear",
+      "after": "Repeat the level profile and document the RADIESSE® formulation",
+      "children": [],
+      "feedback": [],
+      "cases": [],
+      "kind": "service"
+    }
+  }
+}

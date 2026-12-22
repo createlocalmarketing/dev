@@ -77,6 +77,12 @@ The shared interactions.js and interactions.css enhance visit sections, comparis
 
 ## Local navigation and studio profiles
 
-The nine panels in src/menus.html contain 30 groups and 110 cards. The menu label opens its page. Each disclosure opens a separate panel. To review an individual group use a one-based link such as `?menu=services&group=2`. The preview has separate call and map destinations for Ink Lovers Studio and Amor Med Spa. A profile with an explicit employer keeps that relationship when the content catalog is refreshed.
+The ten panels in src/menus.html contain 35 groups and 121 cards. The menu label opens its page. Each disclosure opens a separate panel. To review an individual group use a one-based link such as `?menu=services&group=2`. The preview has separate call and map destinations for Ink Lovers Studio and Amor Med Spa. A profile with an explicit employer keeps that relationship when the content catalog is refreshed.
 
 Run `python3 src/shortcuts.py` to check the static in-page links. The shared header build applies src/shortcuts.py automatically. Keep the five topic choices per banner and the separate cost link for treatment pages. Run `python3 src/check-navigation.py` to test the controls after changing any shared asset.
+
+## Before & after review
+
+Open comparison-review.html for the current register of categories, subcategories and service pages. It reads src/comparisons.json and links to each comparison section and its two briefs. The treatment, portfolio and practice distinctions are deliberate. Each case has one named source and one existing image location. Page actions open the full-size file, with direct file links for visitors using the site without JavaScript.
+
+Keep src/comparisons.json and the associated static HTML in sync. Add each new service to the register, its own result section, the matching parent page and the usual media audit. Verify eligibility, evidence of treatment identity and publication rights before changing any photo assignments. Run `python3 src/check-comparisons.py` after the usual build and inventory checks. No patient submissions, identifiable medical files or appointment data belong in the public preview.

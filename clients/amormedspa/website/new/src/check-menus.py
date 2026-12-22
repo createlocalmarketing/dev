@@ -6,9 +6,13 @@ from playwright.sync_api import sync_playwright
 ROOT = Path(__file__).resolve().parents[1]
 PARENTS = {
     'services': 'med-spa-services/', 'injectables': 'injectables/', 'skin': 'skin-care/',
-    'pmu': 'permanent-makeup/', 'pierce': 'piercings/', 'training': 'training/',
-    'news': 'health-and-beauty-news/', 'shop': 'shop/', 'about': 'about/'
+    'pierce': 'piercings/', 'pmu': 'permanent-makeup/', 'reviews': 'about/reviews/',
+    'shop': 'shop/', 'news': 'health-and-beauty-news/', 'training': 'training/', 'about': 'about/'
 }
+LABELS = dict(zip(PARENTS, [
+    'Med Spa', 'Injectables', 'Skin Care', 'Piercings', 'Permanent Makeup',
+    'Reviews & Results', 'Shop', 'News & Events', 'Training', 'About'
+]))
 errors = []
 
 
@@ -18,15 +22,22 @@ def hrefs(links):
 
 def check_markup(page):
     assert page.locator('nav [data-panel]').count() == len(PARENTS)
+    assert page.locator('nav .pair').count() == len(PARENTS)
+    assert page.locator('nav [data-panel]').evaluate_all('buttons=>buttons.map(b=>b.dataset.panel)') == list(PARENTS)
+    assert not page.locator('nav a[href="events/"],nav a[href="contact/"]').count()
+    assert page.locator('aside .contactlink[href="contact/"]').inner_text().strip() == 'Contact Us'
+    assert page.locator('aside #contact-toggle').get_attribute('aria-controls') == 'contact-options'
+    assert page.locator('#menu-news a[href="events/"]').count()
+    assert page.locator('#menu-reviews .tile').count()
     assert page.locator('header .mega').count() == len(PARENTS)
     assert not page.locator('header .mega :is(.mt,[data-close],[title])').count()
     for name, path in PARENTS.items():
         title, toggle, panel = controls(page, name)
         assert title.count() == toggle.count() == panel.count() == 1, name
-        assert title.get_attribute('href') == path and title.text_content().strip(), name
+        assert title.get_attribute('href') == path and title.text_content().strip() == LABELS[name], name
         assert title.locator('svg').count() >= 1, (name, 'category icon')
         assert toggle.get_attribute('aria-controls') == 'menu-' + name, name
-        assert toggle.get_attribute('aria-label') or toggle.get_attribute('aria-labelledby'), name
+        assert toggle.get_attribute('aria-label') == LABELS[name] + ' submenu', name
         assert toggle.locator('svg').count() == 1, (name, 'chevron')
     assert not page.locator('#menu-services a[href^="injectables/"]').count()
     assert page.locator('#menu-injectables .inj-grid .tile img').count() == 3
@@ -81,7 +92,13 @@ def check_geometry(page, width, touch):
         'els=>els.map(b=>[b.offsetWidth,b.offsetHeight])')
     assert all(w >= (50 if touch else 23) and h >= (50 if touch else 40)
                for w,h in targets), (width, 'dropdown hit areas', targets)
-    assert page.locator('nav').evaluate('n=>n.scrollWidth<=n.clientWidth+1')
+    assert page.locator('nav').evaluate('n=>n.scrollWidth<=n.clientWidth+1'), (width, 'menu overflow')
+    if not touch:
+        assert page.locator('nav .pair').evaluate_all('''pairs=>{
+            const rects=pairs.map(el=>el.getBoundingClientRect())
+            return rects.every((r,i)=>r.left>=0 && r.right<=innerWidth &&
+                Math.abs(r.y-rects[0].y)<1 && (!i || r.left>=rects[i-1].right-0.5))
+        }'''), (width, 'horizontal links overlap or wrap')
     assert page.evaluate('()=>document.body.scrollWidth<=innerWidth+1'), (width,'page overflow')
 
 
@@ -188,7 +205,7 @@ with sync_playwright() as w:
                 controls(p, 'services')[1].tap()
                 p.locator('#toggle').tap()
                 assert not p.locator('.mega:visible,nav.open').count(), (width, 'close mobile navigation')
-            print(width, offset, 'all nine disclosures passed', flush=True)
+            print(width, offset, 'all ten disclosures passed', flush=True)
 
         # Follow every category label to its own actual page, then use that page's header.
         for name, path in PARENTS.items():
@@ -210,6 +227,6 @@ with sync_playwright() as w:
         p.locator('dialog[open] [data-close]').click()
         assert not p.locator('dialog[open]').count()
         p.close()
-        print(width, 'all nine direct links passed', flush=True)
+        print(width, 'all ten direct links passed', flush=True)
     print('Runtime errors', errors)
     assert not errors

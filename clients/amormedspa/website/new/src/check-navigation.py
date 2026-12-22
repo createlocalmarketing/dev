@@ -60,22 +60,39 @@ def controls(p, width):
     links.nth(1).hover()
     assert links.nth(1).evaluate("a=>getComputedStyle(a).backgroundColor==='rgb(242, 206, 202)'")
     p.mouse.move(1,1)
-    p.goto(HOME+'?menu=about&group=3')
-    p.wait_for_timeout(160)
-    assert p.locator('#menu-about .menu-scroll').evaluate("""b=>{
-        const a=b.querySelectorAll('.group h3')[2].getBoundingClientRect()
-        return a.y>=b.getBoundingClientRect().y && a.bottom<=b.getBoundingClientRect().bottom}""")
+    for menu,group in [('about',3),('reviews',1),('news',1)]:
+        p.goto(HOME+f'?menu={menu}&group={group}')
+        p.wait_for_timeout(160)
+        assert p.locator(f'#menu-{menu} .menu-scroll').evaluate("""(b,n)=>{
+            const a=b.querySelectorAll('.group h3')[n-1].getBoundingClientRect()
+            return a.y>=b.getBoundingClientRect().y && a.bottom<=b.getBoundingClientRect().bottom}""",group), (width,menu,group)
     p.goto(HOME+'?contact-check=1')
-    if width<=1000:
-        p.locator('[aria-controls=primary]').first.click()
-    trigger=p.locator('#contact-toggle')
+    assert p.locator('nav .contactlink, nav #contact-toggle').count()==0
+    assert p.locator('aside .contactlink').get_attribute('href')=='contact/'
+    trigger=p.locator('aside #contact-toggle')
+    assert trigger.is_visible()
     trigger.focus()
     trigger.press('Enter')
     panel=p.locator('#contact-options')
     assert panel.is_visible() and panel.locator('a[href^="tel:"]').count()==2
     assert panel.locator('a[href="contact/"]').count()==1
+    assert panel.locator('a[href*="/maps/place/"][target="_blank"][rel~="nofollow"]').count()==2
+    assert panel.locator('a[href="book/"]').count()==1
+    assert panel.locator('[data-contact-hours]').count()==0
+    assert panel.evaluate("p=>p.getBoundingClientRect().left>=0 && p.getBoundingClientRect().bottom<=innerHeight")
     trigger.press('Escape')
     assert not panel.is_visible() and trigger.evaluate('el=>el===document.activeElement')
+    trigger.press('ArrowDown')
+    assert panel.locator('a').first.evaluate('a=>a===document.activeElement')
+    p.keyboard.press('Escape')
+    assert trigger.evaluate('a=>a===document.activeElement') and not panel.is_visible()
+    p.locator('aside .contactlink').hover()
+    panel.wait_for(state='visible',timeout=1500)
+    p.mouse.move(2,2)
+    panel.wait_for(state='hidden',timeout=1500)
+    p.evaluate('window.scrollBy(0,640)')
+    p.wait_for_timeout(300)
+    assert p.locator('.call-sticky[href="tel:+14352186340"]').is_visible()
     print('Desktop or mobile checks passed',width)
 
 if __name__ == '__main__':

@@ -442,3 +442,149 @@
     build(list, guide ? 'guide' : 'visit', guide)
   })
 })()
+
+
+// The finder links to the original reviews and stories on both pages.
+;(()=>{
+ const root=document.getElementById('find-reviews')
+ if(!root)return
+ const pick=key=>root.querySelector('[data-rf="'+key+'"]')
+ const category=pick('service'), treatment=pick('treatment'), format=pick('format')
+ const more=root.querySelector('.rf-more'), count=root.querySelector('.rf-count')
+ const choices=[...root.querySelectorAll('#rf-list a')].map(link=>({
+  link, category:link.dataset.service, format:link.dataset.format,
+  treatments:link.dataset.treatments.split('|').filter(Boolean)
+ }))
+ const limit=4
+ let expanded=false
+ const slug=value=>value.toLowerCase().replace(/[®™]/g,'').replace(/[^a-z0-9]+/g,'-')
+ function options(select,values){
+  const previous=select.value
+  select.length=1
+  for(const label of new Set(values))select.add(new Option(label,slug(label)))
+  select.value=previous
+  if(select.selectedIndex<0)select.selectedIndex=0
+ }
+ function update(){
+  const section=choices.filter(c=>!category.value||slug(c.category)===category.value)
+  options(treatment,section.flatMap(c=>c.treatments))
+  treatment.disabled=treatment.options.length===1
+  treatment.options[0].text=treatment.disabled?'General visits':'All treatments'
+  const byTopic=section.filter(c=>!treatment.value||c.treatments.some(t=>slug(t)===treatment.value))
+  options(format,byTopic.map(c=>c.format))
+  const subset=byTopic.filter(c=>!format.value||slug(c.format)===format.value)
+  const visible=expanded?subset:subset.slice(0,limit)
+  for(const c of choices)c.link.hidden=!visible.includes(c)
+  more.hidden=subset.length<=limit
+  more.setAttribute('aria-expanded',String(expanded))
+  more.querySelector('span').textContent=expanded?'Show Fewer Matches':'Show All '+subset.length+' Matches'
+  count.textContent=visible.length<subset.length?'Showing '+visible.length+' of '+subset.length+' matches':subset.length+(subset.length===1?' match':' matches')
+  return visible
+ }
+ function reset(){
+  expanded=false
+  category.value=treatment.value=format.value=''
+  update()
+ }
+ category.addEventListener('change',()=>{treatment.value=format.value='';expanded=false;update()})
+ treatment.addEventListener('change',()=>{format.value='';expanded=false;update()})
+ format.addEventListener('change',()=>{expanded=false;update()})
+ root.querySelector('.rf-clear').addEventListener('click',()=>{reset();category.focus({preventScroll:true})})
+ more.addEventListener('click',()=>{
+  expanded=!expanded
+  const visible=update()
+  if(expanded)visible[limit].link.focus()
+  else category.focus()
+ })
+ for(const {link} of choices){
+  link.addEventListener('click',e=>{
+   if(e.metaKey||e.shiftKey||e.ctrlKey||e.altKey||e.button!==0)return
+   const target=document.getElementById(link.hash.slice(1))
+   if(!target||!target.matches('#patient-library .voice-tile'))return
+   if(target.hidden)document.querySelector('#patient-library [data-voice-filter="All"]')?.click()
+   target.tabIndex=-1
+   target.focus({preventScroll:true})
+  })
+ }
+ options(category,choices.map(c=>c.category))
+ reset()
+ const params=new URLSearchParams(location.search)
+ for(const [key,control] of [['service',category],['treatment',treatment],['format',format]]){
+  const selected=params.get(key)
+  if(selected&&[...control.options].some(o=>o.value===selected)){control.value=selected;update()}
+ }
+ root.querySelector('.rf-controls').hidden=false
+})()
+
+
+/* The source image lives in exactly one editorial placement. Open its full-size
+   file on request. No copied thumbnails, automatic crops, or guessed treatments. */
+;(()=>{
+ const links=[...document.querySelectorAll('main .cp-photo[data-case]')]
+ const reveal=()=>{
+  const target=document.getElementById(location.hash.slice(1))
+  const panel=target?.closest('.cp-needed')
+  if(panel){panel.open=true;target.scrollIntoView({block:'center'})}
+ }
+ addEventListener('hashchange',reveal)
+ if(location.hash)requestAnimationFrame(reveal)
+ if(!links.length||!window.HTMLDialogElement?.prototype.showModal)return
+ const viewer=document.createElement('dialog')
+ viewer.id='cp-viewer'
+ viewer.setAttribute('aria-labelledby','cp-name')
+ viewer.setAttribute('aria-describedby','cp-caption')
+ viewer.innerHTML='<div><strong id="cp-name" aria-live="polite"></strong><button type="button" id="cp-close" autofocus>Close</button></div><img alt=""><p id="cp-caption"></p><div><button type="button" id="cp-prev">Previous</button><a target="_blank" rel="nofollow noopener noreferrer">View Source</a><button type="button" id="cp-next">Next</button></div>'
+ document.body.append(viewer)
+ const get=selector=>viewer.querySelector(selector)
+ let active=[],i=0,trigger
+ const show=index=>{
+  i=(index+active.length)%active.length
+  const anchor=active[i],d=anchor.dataset
+  get('#cp-name').textContent=d.name
+  get('#cp-caption').textContent=d.note
+  get('a').href=d.evidence
+  get('img').alt=d.name+'. '+d.note
+  get('img').src=anchor.href
+  get('#cp-prev').hidden=get('#cp-next').hidden=active.length<2
+  viewer.scrollTop=0
+ }
+ for(const link of links){
+  link.setAttribute('aria-haspopup','dialog')
+  link.addEventListener('click',e=>{
+   if(e.button!==0||e.metaKey||e.shiftKey||e.altKey||e.ctrlKey)return
+   e.preventDefault()
+   trigger=link
+   active=[...link.closest('.cp-list').querySelectorAll('.cp-photo')]
+   show(active.indexOf(link))
+   viewer.showModal()
+  })
+ }
+ // A treatment shortcut leads directly to its first matching pair. Category
+ // shortcuts land on the chooser so visitors can pick the relevant treatment.
+ const result=document.querySelector('#results-reviews')
+ const registered=result?.querySelectorAll('.cp-photo')
+ if(registered?.length&&!result.querySelector('.cp-related a[href$="#results-reviews"]')){
+  for(const jump of document.querySelectorAll('.topic-shortcuts a[href$="#results-reviews"],.slide a.outline[href$="#results-reviews"]')){
+   jump.addEventListener('click',e=>{
+    if(e.button!==0||e.metaKey||e.ctrlKey||e.altKey||e.shiftKey)return
+    requestAnimationFrame(()=>{if(!viewer.open)registered[0].click()})
+   })
+  }
+ }
+ get('#cp-close').onclick=()=>viewer.close()
+ get('#cp-prev').onclick=()=>show(i-1)
+ get('#cp-next').onclick=()=>show(i+1)
+ viewer.addEventListener('close',()=>{get('img').removeAttribute('src');trigger?.focus({preventScroll:true})})
+ viewer.addEventListener('keydown',e=>{
+  if(e.key==='ArrowLeft'||e.key==='ArrowRight'){
+   e.preventDefault()
+   show(i+(e.key==='ArrowLeft'?-1:1))
+  }
+ })
+ viewer.addEventListener('click',e=>{
+  if(e.target===viewer){
+   const b=viewer.getBoundingClientRect()
+   if(e.clientX<b.left||e.clientX>b.right||e.clientY<b.top||e.clientY>b.bottom)viewer.close()
+  }
+ })
+})()

@@ -1,0 +1,117 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>Before &amp; After Photo Review | Amor Med Spa</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:16px/1.48 Arial,sans-serif;color:#141414;background:#fffafa}
+header{border-bottom:1px solid #111;background:white}header>div,main{width:min(94%,1330px);margin:auto}
+header>div{display:flex;align-items:center;gap:12px;padding:18px 0;flex-wrap:wrap}
+header img{width:112px;filter:brightness(0);margin-right:12px}header span{margin-right:auto;font-size:14px}
+a,select,input{font:inherit;color:#111}
+a{display:inline-flex;gap:10px;align-items:center;justify-content:space-between;text-decoration:none;padding:10px 13px;font-size:14px;font-weight:600;border:1px solid #aaa;border-radius:6px;background:white}
+a:after{content:"";width:7px;height:7px;flex:none;border:solid currentColor;border-width:2px 2px 0 0;transform:rotate(45deg);margin-right:2px}
+a:is(:focus-visible,:hover),a.action:hover{background:#f2ceca;color:#111}a.action{color:white;background:#111;border-color:#111}
+main{padding:36px 0 80px}h1,h2{font-family:Georgia,serif;font-weight:400;margin:0;line-height:1.12;letter-spacing:-.035em}
+h1{font-size:clamp(36px,5vw,64px)}h2{font-size:clamp(23px,2vw,32px)}p{max-width:84ch}
+fieldset{border:none;padding:0;margin:28px 0 14px;display:grid;grid-template-columns:2fr 1fr 1fr;gap:14px}
+label,small{display:block;font-size:13px;font-weight:600}
+input,select{display:block;width:100%;background:white;font:16px Arial,sans-serif;padding:12px;border:1px solid #888;border-radius:5px;margin-top:6px;min-width:0}
+#total{font-size:15px;font-weight:600;margin:12px 0 18px}
+#list{display:grid;gap:14px}article{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.8fr);gap:25px;align-items:center;padding:22px;background:#fff;border-radius:12px;border:1px solid #dfdada}
+small{color:#f2ceca;background:#111;border-radius:4px;text-transform:uppercase;letter-spacing:.07em;padding:6px 8px;display:inline-block;font-size:11px;margin-bottom:12px}
+article p{font-size:15px;margin:10px 0}
+.shots{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.shots a{flex-direction:column;align-items:flex-start;justify-content:flex-start;gap:5px;padding:14px;position:relative;min-height:130px;font-weight:400;overflow-wrap:anywhere}
+.shots a:after{position:absolute;top:20px;right:14px}.photos{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 14px}
+code{font:12px monospace;letter-spacing:.04em;color:#555}.photos a{display:flex;font-size:13px;padding:8px}
+#library{border-top:1px solid #ddd;margin-top:32px;padding-top:32px}#library>div{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:12px;margin-top:20px}
+#library a{flex-direction:column;align-items:stretch}#library a:after{display:none}#library img{width:100%;height:220px;object-fit:contain;background:#fafafa}
+@media(max-width:780px){article,fieldset{grid-template-columns:1fr;gap:12px}article{padding:16px}header>div{gap:8px}header span{flex:1 1 42%}header a{font-size:13px}main{padding-top:24px}}
+@media(max-width:450px){.shots{grid-template-columns:1fr}.shots a{min-height:0}}
+</style></head><body>
+<header><div><img src="media/amor-med-spa-aesthetics-logo.webp" alt="Amor"><span>St. George, UT · Preview Review</span><a href="#library">Photo Index</a><a href="photo-list.html">Photo &amp; Video Inventory</a><a class="action" href="about/gallery/#before-after">Open Patient Gallery</a></div></header>
+<main>
+<h1>Before &amp; After Photo Review</h1>
+<p id="stats">Loading the treatment and media registers…</p>
+<p>Each link opens the exact section or photo request. Portfolio views have no confirmed timeline. Keep examples for training and products separate from treatment results.</p>
+<fieldset><label>Search by treatment, product or photo ID<input id="q" type="search" placeholder="Try lip filler or tattoo removal"></label>
+<label>Section<select id="group"><option value="">All sections</option></select></label>
+<label>Coverage<select id="state"><option value="">All pages</option><option value="comparison">Has a comparison</option><option value="portfolio">Portfolio only</option><option value="needed">Treatment pair needed</option><option value="example">Demo or practice needed</option></select></label></fieldset>
+<div id="total" role="status"></div><div id="list"></div>
+<section id="library"><h2>Original Photo Index</h2><p>Each original appears once below. Select a thumbnail to open its full photo.</p><div></div></section></main>
+<script>
+const $=id=>document.getElementById(id)
+function el(tag,parent,txt,cls){
+ const n=document.createElement(tag)
+ if(txt)n.textContent=txt
+ if(cls)n.className=cls
+ parent.append(n)
+ return n
+}
+function url(parent,label,href,cls){
+ const node=el('a',parent,label,cls)
+ node.href=href
+ return node
+}
+async function read(name){
+ const r=await fetch('src/'+name+'.json',{cache:'no-store'})
+ if(!r.ok)throw Error(name)
+ return r.json()
+}
+Promise.all([read('comparisons'),read('media-index')]).then(([{pages,cases},media])=>{
+ const groupNames={'med-spa-services':'Med Spa','injectables':'Injectables','skin-care':'Skin Care','permanent-makeup':'Permanent Makeup',piercings:'Piercings',training:'Training',memberships:'Memberships',events:'Events',shop:'Shop'}
+ for(const [key,label] of Object.entries(groupNames))$('group').add(new Option(label,key))
+ const status={comparison:'Comparison available',portfolio:'Portfolio only',needed:'Treatment pair needed',example:'Demo or practice needed'}
+ const rows=Object.entries(pages).map(([path,p])=>{
+  const shots=['Before','After'].map(stage=>media.find(x=>x.path===path+'/'&&x.subject.startsWith(p.name+' · '+stage+' · ')))
+  if(shots.some(s=>!s))throw Error('Photo request missing for '+path)
+  const state=p.cases.some(k=>cases[k].type==='Comparison')?'comparison':p.cases.length?'portfolio':p.kind==='service'?'needed':'example'
+  return {p,path,shots,state,group:path.split('/')[0]}
+ }).sort((a,b)=>a.path.localeCompare(b.path))
+ const tally=k=>rows.filter(r=>r.state===k).length
+ $('stats').textContent=rows.length+' pages reviewed. '+tally('comparison')+' link to relevant comparisons and '+tally('portfolio')+' to portfolio views only. '+tally('needed')+' still need a treatment pair. '+tally('example')+' need product, training or practice examples.'
+ for(const c of Object.values(cases)){
+  const a=url(document.querySelector('#library>div'),'',c.src)
+  const img=el('img',a)
+  img.src=c.src;img.alt=c.caption;img.loading='lazy'
+  el('span',a,c.name+' · '+c.type)
+ }
+ const draw=()=>{
+  const params=new URLSearchParams()
+  for(const id of ['q','group','state'])if($(id).value)params.set(id,$(id).value)
+  history.replaceState({},'',location.pathname+(params.size?'?'+params:'')+location.hash)
+  const query=$('q').value.toLowerCase().trim().split(/\s+/)
+  $('list').replaceChildren()
+  let n=0
+  for(const {p,path,shots,state,group} of rows){
+   if($('group').value&&$('group').value!==group||$('state').value&&$('state').value!==state)continue
+   const match=[p.name,path,p.before,p.after,...shots.map(s=>s.id),...p.cases.map(k=>cases[k].name)].join(' ').toLowerCase()
+   if(!query.every(t=>match.includes(t)))continue
+   n++
+   const row=el('article',$('list')),left=el('div',row),right=el('div',row)
+   el('small',left,status[state])
+   el('h2',left,p.name)
+   el('p',left,groupNames[group]+' · '+(p.children.length?'Category':'Individual page'))
+   url(left,'Open Comparison Section',path+'/#results-reviews','action')
+   if(p.cases.length){
+    const list=el('div',right,null,'photos')
+    for(const k of p.cases)url(list,cases[k].name,cases[k].src)
+   }
+   el('b',right,p.cases.length?'Additional Pair Requested':'Photos Needed')
+   const pairs=el('div',right,null,'shots')
+   shots.forEach((s,i)=>{
+    const a=url(pairs,'',s.href)
+    el('b',a,i?'After':'Before')
+    el('code',a,s.id)
+    el('span',a,i?p.after:p.before)
+   })
+  }
+  $('total').textContent=n+' of '+rows.length+' pages'
+ }
+ const initial=new URLSearchParams(location.search)
+ for(const id of ['q','group','state']){
+  $(id).value=initial.get(id)||''
+  $(id).addEventListener('input',draw)
+ }
+ draw()
+}).catch(e=>{$('stats').textContent='Unable to display the registers. '+e.message})
+</script></body></html>

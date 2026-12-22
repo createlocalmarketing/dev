@@ -30,7 +30,7 @@ with sync_playwright() as f:
   assert p.locator('aside .account-link').inner_text().strip()==('My Account' if attached else 'Sign In')
   for w in [320,355,375,390,420,480,533,610,645,646,741,768,844,900,901,970,1000,1030,1050,1051,1101,1180,1181,1250,1320,1440,1560,1920]:
    p.set_viewport_size({'width':w,'height':890});p.wait_for_timeout(35)
-   q=p.evaluate("""()=>{const rows=['.studio-hours','.studio-address','#weather','.studio-time','.studio-tools .account-link','.studio-tools a[href^="tel:"]'].map(sel=>[sel,document.querySelector(sel).getBoundingClientRect()])
+   q=p.evaluate("""()=>{const rows=['.studio-hours','.studio-address','#weather','.studio-time','.studio-tools .account-link','.studio-tools .contactlink','#contact-toggle'].map(sel=>[sel,document.querySelector(sel).getBoundingClientRect()])
    const errors=[]
    for(const [s,r] of rows){
     if(!r.width||r.left<0||r.right>innerWidth)errors.push([s,Math.round(r.left),Math.round(r.right)])
@@ -40,6 +40,11 @@ with sync_playwright() as f:
    if(rows[2][1].width<65)errors.push(['narrow weather',rows[2][1].width])
    return errors}""")
    assert not q,(w,attached,q)
+   assert p.locator('aside .contactlink').get_attribute('href')=='contact/'
+   assert p.locator('aside .contactlink').inner_text().strip()=='Contact Us'
+   assert p.locator('aside #contact-toggle').is_visible()
+   assert p.locator('aside #contact-options a[href="tel:+14352186340"]').count()==1
+   assert p.locator('aside #contact-options a[href="tel:+14352503151"]').count()==1
  p.locator('aside .account-link').click()
  assert p.url=='https://preview.test/account/',p.url
  assert not errors,errors

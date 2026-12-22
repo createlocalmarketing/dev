@@ -68,7 +68,7 @@ TOPICS = {
     '': 'tag book team photo card',
     'about': 'team studio profile palette book',
     'featured-customers': 'book profile brow home reviews',
-    'gallery': 'pin studio sun lips brow',
+    'gallery': 'photo studio sun lips brow',
     'jobs': 'notes health book team work',
     'reviews': 'chat reviews profile spa team',
     'team': 'plans injection laser palette reviews',

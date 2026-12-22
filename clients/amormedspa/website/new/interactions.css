@@ -322,3 +322,129 @@ main .visit-checklist>div>p>a:not(.btn):is(:hover,:focus-visible)::after {color:
   main .amor-check .ac-details[hidden] {display:block!important}
   main .amor-check li {break-inside:avoid}
 }
+
+
+/* Navigation to patient feedback. Links remain available without scripting. */
+#find-reviews{padding-block:clamp(22px,3.2vw,54px);scroll-margin-top:146px;color:#111}
+#find-reviews [hidden]{display:none!important}
+#find-reviews .rf-board{padding:clamp(16px,2.6vw,42px);background:#fff8f7;border:1px solid #ded7d6;border-radius:10px}
+#find-reviews svg{flex:none;padding:0;margin:0;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round}
+#find-reviews .rf-head{display:flex;align-items:center;gap:13px}
+#find-reviews .rf-head svg{padding:10px;width:44px;height:44px;background:#f2ceca;border-radius:50%}
+#find-reviews .rf-head strong{font:normal clamp(26px,2.45vw,40px)/1.08 var(--serif);letter-spacing:-.036em;text-wrap:balance}
+#find-reviews .rf-note{max-width:85ch;margin:12px 0 18px;font:400 16px/1.5 Arial,sans-serif}
+#find-reviews .rf-controls{display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) auto;gap:14px;align-items:end}
+#find-reviews label{display:grid;gap:7px;min-width:0}
+#find-reviews label span,#find-reviews button{display:flex;align-items:center;gap:8px;font:600 14px/1.3 Arial,sans-serif}
+#find-reviews select,#find-reviews button{border:1px solid #535353;color:#111;background:white;border-radius:6px;min-height:46px;padding:10px 14px;cursor:pointer;justify-content:center}
+#find-reviews select{width:100%;min-width:0;font:400 16px/1.3 Arial,sans-serif}
+#find-reviews select:disabled{cursor:default;color:#555;background:#f6f4f4}
+#find-reviews .rf-count{font:600 14px/1.4 Arial,sans-serif;margin:18px 0 10px}
+#find-reviews #rf-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+#find-reviews #rf-list a{display:flex;align-items:center;gap:14px;padding:14px 16px;min-width:0;border-radius:7px;border:1px solid #ccc4c3;background:white;color:#111;text-decoration:none}
+#find-reviews .rf-format{display:inline-flex;align-items:center;justify-content:center;width:115px;flex:none;gap:6px;background:#111;color:#f2ceca;padding:8px 9px;border-radius:5px;font:600 13px/1.3 Arial,sans-serif}
+#find-reviews .rf-format svg{width:16px;height:16px}
+#find-reviews .rf-text{display:grid;gap:4px;font:400 14px/1.4 Arial,sans-serif;min-width:0;overflow-wrap:anywhere}
+#find-reviews .rf-text b{font:600 16px/1.25 Arial,sans-serif}
+#find-reviews #rf-list a>svg{margin-left:auto;stroke-width:2.3}
+#find-reviews .rf-more{margin:16px 0 0 auto;background:#111;color:white;border-color:#111}
+#find-reviews .rf-more svg{color:#f2ceca}
+#find-reviews .rf-more[aria-expanded=true] svg{transform:rotate(180deg)}
+#find-reviews #rf-list a:is(:hover,:focus-visible),#find-reviews button:is(:hover,:focus-visible){background:#f2ceca;color:#111;border-color:#111}
+#find-reviews .rf-more:is(:hover,:focus-visible) svg{color:#111}
+#find-reviews :is(a,select,button):focus-visible{outline:2px solid #111;outline-offset:3px}
+@media(max-width:1000px){
+ #find-reviews .rf-controls{grid-template-columns:1fr 1fr}
+ #find-reviews #rf-list{grid-template-columns:1fr}
+ #find-reviews{scroll-margin-top:90px}
+}
+@media(max-width:580px){
+ #find-reviews .rf-controls{grid-template-columns:1fr}
+ #find-reviews #rf-list a{display:grid;grid-template-columns:minmax(0,1fr) 20px;gap:8px;padding:12px 13px}
+ #find-reviews #rf-list a>svg{grid-column:2;grid-row:1/3}
+ #find-reviews .rf-format{width:fit-content;justify-content:flex-start;padding:5px 8px}
+ #find-reviews .rf-head{align-items:flex-start;gap:10px}
+ #find-reviews .rf-head svg{width:35px;height:35px;padding:8px}
+ #find-reviews .rf-note{font-size:15px}
+}
+
+
+/* Each case opens the original file. The viewer never crops a pair. */
+#main :is(.cp-wrap,.cp-board){scroll-margin-top:148px;color:#111}
+#main .cp-wrap{border-top:1px solid #dcd6d6;padding-block:clamp(32px,4.5vw,76px)}
+#main .cp-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:clamp(26px,4vw,72px)}
+#main :is(.cp-display,.cp-copy,.cp-live,.cp-board,.cp-head,.cp-items,.cp-shelf){min-width:0;overflow-wrap:anywhere}
+#main :is(.cp-live,.cp-board){border:1px solid #e0d9d8;border-radius:12px;padding:clamp(16px,2.4vw,36px);background:#fff8f7}
+#main .cp-board{margin:22px 0 30px}
+#main .cp-shelf{padding-block:18px;border-top:1px solid #e0d9d8}
+#main .cp-shelf:last-child{padding-bottom:0}
+#main .cp-head{display:flex;align-items:center;text-align:left;gap:12px;font:600 clamp(18px,1.55vw,24px)/1.18 Arial,sans-serif;margin:0 0 14px}
+#main .cp-copy>small{display:inline-flex;align-items:center;gap:9px;background:#141414;color:#f2ceca;padding:7px 11px;border-radius:4px;font:700 12px/1.3 Arial,sans-serif;letter-spacing:.07em;text-transform:uppercase}
+#main .cp-copy h2{font-size:clamp(30px,3.3vw,55px);line-height:1.08;text-wrap:balance;margin:16px 0}
+#main :is(.cp-copy,.cp-board,.cp-live) p{max-width:70ch;font:400 clamp(16px,1.23vw,20px)/1.45 Arial,sans-serif;margin:0 0 17px}
+#main .cp-live>p{margin:14px 0 0;font-size:14px}
+#main .cp-board>p{font-size:16px}
+#main .cp-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,236px),1fr));gap:10px}
+#main .cp-items{display:flex;flex-wrap:wrap;gap:8px}
+#main .cp-related{margin-bottom:20px}
+#main .cp-related>b{display:block;margin-bottom:10px;font:700 15px/1.45 Arial,sans-serif}
+#main .cp-call{display:flex;justify-content:flex-end;margin-block:18px}
+html body #main :is(.cp-link,.cp-photo),#cp-viewer :is(button,a){display:flex;align-items:center;justify-content:flex-start;gap:10px;min-height:46px;min-width:0;max-width:100%;box-sizing:border-box;border-radius:6px;background:#fff;color:#121212;border:1px solid #777;font:600 15px/1.24 Arial,sans-serif;letter-spacing:normal;padding:12px 14px;white-space:normal;text-decoration:none;text-align:left;cursor:pointer;transition:background .18s,color .18s}
+#main :is(.cp-link,.cp-photo,.cp-copy small,.cp-head) svg{display:block;flex:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.8;fill:none;vertical-align:middle;padding:0;position:static;margin:0}
+#main .cp-head svg{box-sizing:content-box;background:#f2ceca;border-radius:50%;padding:9px}
+html body #main .cp-photo{padding:14px;gap:12px;border:1px solid #d6cdcd}
+html body #main .cp-photo>span{display:grid;gap:5px;flex:1}
+html body #main .cp-photo b{font-size:17px}
+html body #main .cp-photo span span{font-weight:400;font-size:14px}
+html body #main .cp-photo>svg:last-child{background:#f2ceca;color:#111;border-radius:4px;padding:6px;width:30px;height:30px;box-sizing:border-box}
+html body #main .cp-link:is(:hover,:focus-visible),#cp-viewer :is(button,a):is(:hover,:focus-visible){background:#f2ceca;color:#111}
+html body #main .cp-photo:is(:hover,:focus-visible){background:#111;color:white;border-color:#111}
+#main .cp-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-items:stretch}
+#main .cp-pair figure{margin:0;display:flex;flex-direction:column;border:1px solid #d8d1d1;background:white;border-radius:10px;overflow:hidden;position:static;padding:0;height:auto}
+#main .cp-pair figcaption{color:#f2ceca;background:#111;display:block;text-align:center;font:600 16px/1.3 Arial,sans-serif;padding:12px}
+html body #main .cp-pair .shot-gap{height:auto;flex:auto;min-height:clamp(210px,20vw,330px);padding:15px 12px;line-height:1.4;font-size:15px;aspect-ratio:auto;background:#fff9f8;border:0;outline:1px dashed #baafae;outline-offset:-8px;text-wrap:balance}
+#main .cp-copy details{margin:0;border:none;border-top:1px solid #d8d1d1;background:transparent;padding:0}
+#main .cp-copy details summary{display:flex;justify-content:space-between;align-items:center;gap:14px;font:600 16px/1.4 Arial,sans-serif;padding:16px 5px;cursor:pointer}
+#main .cp-copy details summary::after{content:"";display:block;flex:none;position:static;width:8px;height:8px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg);background:none}
+#main .cp-copy details[open] summary::after{transform:rotate(225deg)}
+#main .cp-copy .topic-links{margin-bottom:12px}
+#cp-viewer{position:fixed;inset:0;margin:auto;background:white;color:#111;width:min(900px,94vw);max-width:94vw;max-height:94dvh;padding:0;overflow:auto;border:1px solid #ddd;border-radius:12px;box-sizing:border-box}
+#cp-viewer::backdrop{background:rgba(0,0,0,.78)}
+#cp-viewer[open]{display:block}
+#cp-viewer:not([open]){display:none}
+#cp-viewer>div{display:flex;align-items:center;gap:12px;justify-content:space-between;padding:12px 18px;background:#fff}
+#cp-viewer>div:first-child{background:#111;color:#fff;position:sticky;top:0;z-index:2}
+#cp-viewer #cp-close{min-height:40px;background:#f2ceca;color:#111}
+#cp-viewer #cp-close:hover{background:white}
+#cp-viewer img{display:block;max-width:100%;height:auto;max-height:60dvh;object-fit:contain;margin:0 auto;position:static;border:0}
+#cp-viewer #cp-name{font-size:clamp(18px,2vw,26px);line-height:1.15}
+#cp-viewer #cp-caption{margin:13px 18px 0;font:400 16px/1.4 Arial,sans-serif}
+#cp-viewer [hidden]{display:none!important}
+#cp-viewer :is(a,button){padding:9px 12px;text-align:center;justify-content:center}
+html:has(#cp-viewer[open]){overflow:hidden}
+@media(max-width:870px){
+ #main .cp-layout{grid-template-columns:minmax(0,1fr);gap:20px}
+ #main .cp-display{display:contents}
+ #main .cp-copy{display:contents}
+ #main .cp-copy>small{order:-3;justify-self:start}
+ #main .cp-copy>h2{order:-2;margin:0}
+ #main .cp-copy>p{order:-1;margin:0}
+ #main .cp-related{margin:0}
+}
+@media(max-width:530px){
+ #main .cp-pair{gap:7px}
+ html body #main .cp-pair .shot-gap{font-size:13px;padding:16px 11px;outline-offset:-5px;min-height:200px}
+ #main .cp-items a{flex-basis:100%}
+ #main .cp-board{padding:13px}
+ #cp-viewer>div{gap:7px;padding:10px}
+ #cp-viewer :is(a,button){font-size:14px;padding:8px}
+}
+
+html body #main .cp-head>svg{box-sizing:border-box;width:39px;height:39px;padding:9px;border-radius:50%}
+#main #before-after.cp-board{margin:0 auto 36px;box-sizing:border-box}
+#main #before-after .cp-badge{display:inline-block;font:700 12px/1.3 Arial,sans-serif;background:#111;color:#f2ceca;letter-spacing:.065em;border-radius:4px;padding:8px 10px}
+#main #before-after h2{font-size:clamp(30px,3.4vw,52px);margin-block:18px}
+#main #before-after .cp-shelf .cp-list{grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr))}
+#main #before-after .cp-photo{padding:12px;gap:8px}
+#main #before-after .cp-photo b{font-size:16px}
+#main #before-after .cp-photo span span{font-size:13px}
