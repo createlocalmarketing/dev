@@ -82,7 +82,7 @@ body main:has(.inside-banners) :is(section[id],article[id]){scroll-margin-top:96
   html body .showcase .banner-stage .slide>.shot-gap,html body .showcase .banner-stage .slide>.filler-preview{width:100%;height:min(52vw,250px);padding:20px}
   html body .showcase .banner-stage .slide>.filler-preview{padding:0}
   /* Allow room for the longest slide at each width. Text can still grow when zoomed. */
-  html body .showcase .banner-stage .slide{grid-template-rows:min(52vw,250px) minmax(var(--banner-copy),1fr);--banner-copy:328px}
+  html body .showcase .banner-stage .slide{grid-template-rows:min(52vw,250px) minmax(var(--banner-copy),1fr);--banner-copy:363px}
   html body .showcase .banner-stage .slide>img{height:min(52vw,250px)}
   html body main#main .showcase .slide h2{font-size:clamp(27px,7vw,36px)}
   html body main#main .showcase .slide>div{padding:18px}
@@ -94,11 +94,11 @@ body main:has(.inside-banners) :is(section[id],article[id]){scroll-margin-top:96
   body main .topic-index{padding:30px 0}
   body main .topic-closing .actions a{width:100%;justify-content:center}
 }
-@media(max-width:530px){html body .showcase .banner-stage .slide{--banner-copy:394px}}
-@media(max-width:385px){html body .showcase .banner-stage .slide{--banner-copy:420px}}
-@media(max-width:350px){html body .showcase .banner-stage .slide{--banner-copy:434px}}
+@media(max-width:530px){html body .showcase .banner-stage .slide{--banner-copy:422px}}
+@media(max-width:385px){html body .showcase .banner-stage .slide{--banner-copy:446px}}
+@media(max-width:350px){html body .showcase .banner-stage .slide{--banner-copy:468px}}
 @media(min-width:741px) and (max-width:1100px){
-  html body .showcase .banner-stage .slide{min-height:480px}
+  html body .showcase .banner-stage .slide{min-height:508px}
 }
 /* The five shortcuts share equal columns on narrow screens, even with long labels. */
 @media(max-width:1200px){

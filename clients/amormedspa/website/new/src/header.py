@@ -60,7 +60,7 @@ def sync(write=False):
     changed = []
     pages = 0
     # Update dependencies before calculating their parents' asset versions.
-    for path in [ROOT / file for file in SCRIPTS] + sorted(ROOT.rglob('index.html')):
+    for path in [ROOT / file for file in SCRIPTS] + sorted(ROOT.rglob('index.html')) + sorted(ROOT.rglob('consultation-confirmation.html')):
         raw = path.read_text()
         if path.suffix == '.js':
             result = versioned(with_menus(raw) if path.name == "app.js" else raw, versions)
