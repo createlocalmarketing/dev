@@ -89,7 +89,7 @@
       const ellipse = '<ellipse cx="' + m.x*w + '" cy="' + m.y*h + '" rx="' + (area ? m.w*w/2 : 11) +
         '" ry="' + (area ? m.h*h/2 : 11) + '"';
       svg += ellipse + ' fill="none" stroke="white" stroke-width="7"/>' +
-        ellipse + ' fill="' + (area ? 'none' : '#6245dc') + '" stroke="#6245dc" stroke-width="3"/>';
+        ellipse + ' fill="' + (area ? 'none' : '#39734a') + '" stroke="#39734a" stroke-width="3"/>';
     }
     return svg + '</svg>';
   }

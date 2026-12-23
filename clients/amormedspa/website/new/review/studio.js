@@ -1,4 +1,4 @@
-/* Create Local Review · an opt-in companion for same-origin client previews. */
+/* Create Local Marketing · Site Review · an opt-in companion for same-origin client previews. */
 (()=>{
 'use strict';
 const $=id=>document.getElementById(id), $$=s=>Array.from(document.querySelectorAll(s));
@@ -37,7 +37,7 @@ let mode=Object.prototype.hasOwnProperty.call(hints,params.get('mode'))?params.g
 let doc,current='/',seo,scale=1,back=[],pending=null,drag=null,timer,session=null,editing=null,editEl=null,filter='All',notes=[],db,busy=false,painting=false,lastHover;
 const pendingShots=new WeakMap();
 const savedImages=new Map(),subjects=new Map();
-$('client').textContent=project.name;document.title=project.name+' · Create Local Review';
+$('client').textContent=project.name;document.title=project.name+' · Site Review | Create Local Marketing';
 let spot='',activeSpot=null,storageFailed=false;
 const inventory=fetch(new URL('src/media-index.json',root)).then(r=>r.ok?r.json():[]).then(rows=>Array.isArray(rows)?rows:[]).catch(()=>[]);
 let indexBySource=new Map();
@@ -161,7 +161,7 @@ $('where').onclick=()=>{
  $('search').oninput=filterPages;filterPages();$('search').focus()
 };
 $('help').onclick=()=>{
- popup('Review the website','<ol class="boxHelp"><li><b>Record walkthrough</b> captures this review tab and your voice for up to 3 minutes. Choose this tab in Chrome and allow your microphone. Hover over a menu or click a link. Circle an area to emphasize it.</li><li><b>Comment</b> pins one note to an item. <b>Photos</b> lets you compare up to three approved images. <b>SEO</b> shows the page structure.</li><li>Choose <b>Done</b> to review your draft and <b>Yes, send</b> to deliver the attachments to Create Local. Wait for the receipt. Watch the request status here. After owner approval, ChatGPT checks the queue automatically. Choose View updated preview when it’s ready.</li></ol><p class="small">Keep patient information and private content out of recordings. Removing a note here only removes its local copy.</p>'+(notes.length?btn('backup','Save a backup','download','plain'):''));
+ popup('Review the website','<ol class="boxHelp"><li><b>Record walkthrough</b> captures this review tab and your voice for up to 3 minutes. Choose this tab in Chrome and allow your microphone. Hover over a menu or click a link. Circle an area to emphasize it.</li><li><b>Comment</b> pins one note to an item. <b>Photos</b> lets you compare up to three approved images. <b>SEO</b> shows the page structure.</li><li>Choose <b>Done</b> to review your draft and <b>Yes, send</b> to deliver the attachments to Create Local Marketing. Wait for the receipt. Watch the request status here. After owner approval, ChatGPT checks the queue automatically. Choose View updated preview when it’s ready.</li></ol><p class="small">Keep patient information and private content out of recordings. Removing a note here only removes its local copy.</p>'+(notes.length?btn('backup','Save a backup','download','plain'):''));
  if($('backup'))$('backup').onclick=backup
 };
 function change(tool){
@@ -335,7 +335,7 @@ frame.addEventListener('load',()=>{
  attach();layout();pauseSlides();render();setURL();reapply();if(pending){const requested=pending;pending=null;if(requested.edit)openEdit(requested);else focusMark(requested)}
 });
 
-const art='<svg class="demo" viewBox="0 0 270 135" aria-hidden="true"><rect width="270" height="135" rx="14" fill="#f3f1ff"/><defs><pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r="1" fill="#dbd6f7"/></pattern></defs><rect width="270" height="135" rx="14" fill="url(#dots)"/><rect x="48" y="28" rx="9" width="164" height="92" fill="#e5e0f7"/><rect x="50" y="23" width="164" height="92" rx="9" fill="#fff" stroke="#d5cfee"/><path d="M50 41h164" stroke="#e9e6f8"/><path d="M61 32h1m6 0h1m6 0h1" stroke="#beb4de" stroke-width="4" stroke-linecap="round"/><rect x="62" y="54" width="57" height="47" rx="5" fill="#d6cdfd"/><path d="M68 93l15-15 8 7 9-12 14 20" fill="#aa98ef"/><circle cx="80" cy="66" r="6" fill="#fff"/><path d="M133 59h54m-54 10h66" stroke="#d8d2e9" stroke-width="5" stroke-linecap="round"/><rect x="131" y="81" width="53" height="17" rx="4" fill="#5b3de2"/><rect x="125" y="76" width="65" height="27" rx="6" fill="none" stroke="#6f53df" stroke-dasharray="4 2"/><path d="M168 90l26 10-11 3-4 11Z" fill="#231c39" stroke="#fff" stroke-width="2" stroke-linejoin="round"/><path d="M186 70V48a20 20 0 1 1 20 21Z" fill="#5531da" stroke="white" stroke-width="3"/><path d="M203 43l4-3v14" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/></svg>';
+const art='<svg class="demo" viewBox="0 0 270 135" aria-hidden="true"><rect width="270" height="135" rx="14" fill="#e5efe6"/><defs><pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r="1" fill="#b5cbb9"/></pattern></defs><rect width="270" height="135" rx="14" fill="url(#dots)"/><rect x="48" y="28" rx="9" width="164" height="92" fill="#d3e4d6"/><rect x="50" y="23" width="164" height="92" rx="9" fill="#fff" stroke="#b5cbb9"/><path d="M50 41h164" stroke="#d3e4d6"/><path d="M61 32h1m6 0h1m6 0h1" stroke="#b5cbb9" stroke-width="4" stroke-linecap="round"/><rect x="62" y="54" width="57" height="47" rx="5" fill="#b5cbb9"/><path d="M68 93l15-15 8 7 9-12 14 20" fill="#7db784"/><circle cx="80" cy="66" r="6" fill="#fff"/><path d="M133 59h54m-54 10h66" stroke="#b5cbb9" stroke-width="5" stroke-linecap="round"/><rect x="131" y="81" width="53" height="17" rx="4" fill="#39734a"/><rect x="125" y="76" width="65" height="27" rx="6" fill="none" stroke="#39734a" stroke-dasharray="4 2"/><path d="M168 90l26 10-11 3-4 11Z" fill="#333333" stroke="#fff" stroke-width="2" stroke-linejoin="round"/><path d="M186 70V48a20 20 0 1 1 20 21Z" fill="#39734a" stroke="white" stroke-width="3"/><path d="M203 43l4-3v14" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/></svg>';
 function render(){
  seo?.destroy();seo=null;hide();
  $$('[data-tool]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.tool===mode)));
@@ -389,7 +389,7 @@ function openEdit(n){
 }
 function shot(n){
  const m=n.mark;
- const dot=m?'<b style="left:'+(m.x*100)+'%;top:'+(m.y*100)+'%;width:'+(m.w?m.w*100+'%':'17px')+';height:'+(m.h?m.h*100+'%':'17px')+';background:'+(m.w?'transparent':'#5c3dea')+'"></b>':'';
+ const dot=m?'<b style="left:'+(m.x*100)+'%;top:'+(m.y*100)+'%;width:'+(m.w?m.w*100+'%':'17px')+';height:'+(m.h?m.h*100+'%':'17px')+';background:'+(m.w?'transparent':'#39734a')+'"></b>':'';
  return '<div class="shot"><img src="'+n.image+'" alt="Captured view of the selected element">'+dot+'</div>'
 }
 function showShot(n){popup('Review capture',shot(n),true)}
@@ -711,7 +711,7 @@ function confirmReview(group,error=''){
  '<h3>'+summary+'</h3>'+
  (preview?'<div class="confirmView"><b>'+esc(preview.label)+'</b>'+(preview.text?'<p>'+esc(compact(preview.text))+'</p>':'')+(preview.video||preview.audio?player(preview):'')+(!preview.video&&preview.image?shot(preview):'')+'</div>':'')+
  (voiceOnly?'<p class="small">A voice note has no screen capture. Its original audio will still be sent.</p>':'')+
- '<p>Send to Create Local’s private inbox for review in ChatGPT. Include only website feedback. Leave out patient details and private images.</p>'+
+ '<p>Send to Create Local Marketing’s private inbox for review in ChatGPT. Include only website feedback. Leave out patient details and private images.</p>'+
  '<div class="confirmActions">'+btn('keepDraft','No')+btn('editDraft','Edit','edit')+btn('sendReview',error?'Retry':'Yes, send','check','primary')+'</div></div>';
  $('keepDraft').onclick=()=>{$('box').close();say('Draft kept. Nothing else sent.')};
  $('editDraft').onclick=()=>{

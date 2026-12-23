@@ -194,7 +194,7 @@
       throw new Error('Open this review in its own Chrome tab to record a walkthrough, or use a voice note.');
     }
     const id = win.crypto.randomUUID();
-    const wrongTab = 'For privacy, choose the current Create Local review tab. You can also use a voice note.';
+    const wrongTab = 'For privacy, choose the current Create Local Marketing review tab. You can also use a voice note.';
     const interrupted = 'Video recording was interrupted. Please try a shorter walkthrough.';
     let display, mic, video, audio, recorder, limit, watchdog, resolveDone;
     let stopMeter = function () {};
