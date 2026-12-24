@@ -1,0 +1,1582 @@
+{
+  "version": "1.1",
+  "stageCount": 30,
+  "stepCount": 169,
+  "start": "start",
+  "stages": [
+    {
+      "id": "start",
+      "title": "Project brief",
+      "owner": "Project lead",
+      "summary": "Agree on the audience, goal and scope.",
+      "result": "A brief everyone can use.",
+      "icon": "brief",
+      "phase": "Discovery",
+      "index": 1,
+      "steps": [
+        {
+          "id": "start/1",
+          "title": "Name the project",
+          "body": "Identify the business and the people the site serves."
+        },
+        {
+          "id": "start/2",
+          "title": "Check past decisions",
+          "body": "Review earlier decisions and flag anything that has changed."
+        },
+        {
+          "id": "start/3",
+          "title": "Define success",
+          "body": "Choose one visitor action that will show whether the site helps."
+        },
+        {
+          "id": "start/4",
+          "title": "Set the boundary",
+          "body": "Agree on what the team will deliver and what stays outside the project."
+        },
+        {
+          "id": "start/5",
+          "title": "Verify access",
+          "body": "Confirm each person can reach the work they need."
+        },
+        {
+          "id": "start/6",
+          "title": "Choose the build path",
+          "body": "Choose a new site, a redesign or a combination of both."
+        }
+      ],
+      "next": [
+        {
+          "id": "new",
+          "label": "New site",
+          "kind": "normal"
+        },
+        {
+          "id": "audit",
+          "label": "Redesign",
+          "kind": "normal"
+        }
+      ],
+      "files": [],
+      "basis": "workflow"
+    },
+    {
+      "id": "new",
+      "title": "New website",
+      "owner": "Strategist",
+      "summary": "Gather the essentials for a first website.",
+      "result": "A starting point for design and research.",
+      "icon": "plus",
+      "phase": "Discovery",
+      "index": 2,
+      "steps": [
+        {
+          "id": "new/1",
+          "title": "Confirm the offering",
+          "body": "List the products or services visitors can actually find here."
+        },
+        {
+          "id": "new/2",
+          "title": "Model customer journeys",
+          "body": "Outline how a first-time visitor can reach a decision."
+        },
+        {
+          "id": "new/3",
+          "title": "Collect the starting assets",
+          "body": "Gather approved brand materials, photos and service descriptions."
+        },
+        {
+          "id": "new/4",
+          "title": "Plan the preview",
+          "body": "Agree where reviewers will see drafts before launch."
+        },
+        {
+          "id": "new/5",
+          "title": "Set a starting baseline",
+          "body": "Record current inquiries so the team can measure change later."
+        }
+      ],
+      "next": [
+        {
+          "id": "marketing",
+          "label": "Marketing audit",
+          "kind": "normal"
+        }
+      ],
+      "files": [],
+      "basis": "workflow"
+    },
+    {
+      "id": "audit",
+      "title": "Existing website",
+      "owner": "Audit lead",
+      "summary": "Understand how the current website serves people.",
+      "result": "A prioritized list of improvements.",
+      "icon": "scan",
+      "phase": "Discovery",
+      "index": 3,
+      "steps": [
+        {
+          "id": "audit/1",
+          "title": "Survey the site",
+          "body": "Identify the main sections and who maintains each one."
+        },
+        {
+          "id": "audit/2",
+          "title": "Check recovery",
+          "body": "Confirm the team can restore the current site if needed."
+        },
+        {
+          "id": "audit/3",
+          "title": "Collect every known URL",
+          "body": "List the pages people reach from search, bookmarks or links."
+        },
+        {
+          "id": "audit/4",
+          "title": "Measure the starting experience",
+          "body": "Try common tasks and record where visitors get stuck."
+        },
+        {
+          "id": "audit/5",
+          "title": "Prepare the audit scope",
+          "body": "Choose which pages and journeys need the closest review."
+        },
+        {
+          "id": "audit/6",
+          "title": "Audit individual pages",
+          "body": "Check whether each page answers its visitors’ questions."
+        },
+        {
+          "id": "audit/7",
+          "title": "Prioritize fixes",
+          "body": "Prioritize issues by the effect they have on visitors."
+        }
+      ],
+      "next": [
+        {
+          "id": "marketing",
+          "label": "Marketing audit",
+          "kind": "normal"
+        }
+      ],
+      "files": [],
+      "basis": "workflow"
+    },
+    {
+      "id": "marketing",
+      "title": "Marketing audit",
+      "owner": "Audit lead & project owner",
+      "summary": "Find where interested customers lose their way.",
+      "result": "Agreed priorities for the new site.",
+      "icon": "list",
+      "phase": "Discovery",
+      "index": 4,
+      "steps": [
+        {
+          "id": "marketing/1",
+          "title": "Confirm the audit brief",
+          "body": "Agree on the audience, markets and business questions to investigate."
+        },
+        {
+          "id": "marketing/2",
+          "title": "Record findings privately",
+          "body": "Keep findings and supporting evidence together in a private record."
+        },
+        {
+          "id": "marketing/3",
+          "title": "Define applicability",
+          "body": "Choose relevant checks and explain any exclusions."
+        },
+        {
+          "id": "marketing/4",
+          "title": "Collect site evidence",
+          "body": "Document what a visitor can see and do today."
+        },
+        {
+          "id": "marketing/5",
+          "title": "Check page quality",
+          "body": "Look for unclear answers, missing details and confusing next steps."
+        },
+        {
+          "id": "marketing/6",
+          "title": "Measure market and channel evidence",
+          "body": "Compare how people discover the business across different channels."
+        },
+        {
+          "id": "marketing/7",
+          "title": "Review competitors and opportunity",
+          "body": "Identify questions that competing sites answer more clearly."
+        },
+        {
+          "id": "marketing/8",
+          "title": "Confirm priorities",
+          "body": "Confirm each finding against current evidence before assigning priority."
+        },
+        {
+          "id": "marketing/9",
+          "title": "Present the three views",
+          "body": "Present the overall findings, recommended actions and supporting details."
+        },
+        {
+          "id": "marketing/10",
+          "title": "Transfer accepted findings",
+          "body": "Carry the agreed improvements into the website plan."
+        }
+      ],
+      "next": [
+        {
+          "id": "search",
+          "label": "Research demand",
+          "kind": "normal"
+        }
+      ],
+      "files": [],
+      "basis": "workflow"
+    },
+    {
+      "id": "search",
+      "title": "Search & intent",
+      "owner": "Search strategist",
+      "summary": "Learn how people describe what they need.",
+      "result": "A list of questions each page should answer.",
+      "icon": "search",
+      "phase": "Discovery",
+      "index": 5,
+      "steps": [
+        {
+          "id": "search/1",
+          "title": "Choose the market",
+          "body": "Narrow the research to the right market and audience."
+        },
+        {
+          "id": "search/2",
+          "title": "Confirm business details",
+          "body": "Confirm the names and locations people use to find the business."
+        },
+        {
+          "id": "search/3",
+          "title": "Review search results",
+          "body": "Review what appears when prospective visitors search for help."
+        },
+        {
+          "id": "search/4",
+          "title": "Check feature eligibility",
+          "body": "Identify which search features fit the business and its content."
+        },
+        {
+          "id": "search/5",
+          "title": "Group queries by task",
+          "body": "Group related questions around a single visitor goal."
+        },
+        {
+          "id": "search/6",
+          "title": "Find the content gap",
+          "body": "Highlight useful questions the current site leaves unanswered."
+        },
+        {
+          "id": "search/7",
+          "title": "Plan answer quality",
+          "body": "Agree on the evidence each answer needs."
+        }
+      ],
+      "next": [
+        {
+          "id": "plan",
+          "label": "Plan the pages",
+          "kind": "normal"
+        }
+      ],
+      "files": [],
+      "basis": "workflow"
+    },
+    {
+      "id": "plan",
+      "title": "Sitemap & page briefs",
+      "owner": "Information architect",
+      "summary": "Give each page a clear purpose and place.",
+      "result": "An approved site map and writing plan.",
+      "icon": "tree",
+      "phase": "Blueprint",
+      "index": 6,
+      "steps": [
+        {
+          "id": "plan/1",
+          "title": "Group the pages",
+          "body": "Group related pages in ways visitors will recognize."
+        },
+        {
+          "id": "plan/2",
+          "title": "Design the navigation",
+          "body": "Choose menu labels that make destinations easy to predict."
+        },
+        {
+          "id": "plan/3",
+          "title": "Preserve old links",
+          "body": "Decide where existing links should lead after the redesign."
+        },
+        {
+          "id": "plan/4",
+          "title": "Write a page brief",
+          "body": "Define the main question and desired action for each page."
+        },
+        {
+          "id": "plan/5",
+          "title": "Outline each section",
+          "body": "Set a purpose for every section and remove repetition."
+        },
+        {
+          "id": "plan/6",
+          "title": "Plan the conversion",
+          "body": "Show what happens when a visitor takes the next step."
+        },
+        {
+          "id": "plan/7",
+          "title": "Sign off the blueprint",
+          "body": "Ask the project owner to confirm the proposed structure."
+        }
+      ],
+      "next": [
+        {
+          "id": "design",
+          "label": "Design the system",
+          "kind": "normal"
+        }
+      ],
+      "files": [],
+      "basis": "workflow"
+    },
+    {
+      "id": "design",
+      "title": "Design system",
+      "owner": "Design lead",
+      "summary": "Make the site feel consistent across devices.",
+      "result": "Approved layouts for the main types of page.",
+      "icon": "layers",
+      "phase": "Blueprint",
+      "index": 7,
+      "steps": [
+        {
+          "id": "design/1",
+          "title": "Set the visual rules",
+          "body": "Choose legible type, colors, spacing and imagery."
+        },
+        {
+          "id": "design/2",
+          "title": "Design shared elements",
+          "body": "Design a consistent header, navigation and footer."
+        },
+        {
+          "id": "design/3",
+          "title": "Compose the homepage",
+          "body": "Make the offer and the next action clear on the homepage."
+        },
+        {
+          "id": "design/4",
+          "title": "Define repeatable blocks",
+          "body": "Create reusable layouts for information that appears in many places."
+        },
+        {
+          "id": "design/5",
+          "title": "Test sample layouts",
+          "body": "Review one representative page of each type on desktop and mobile."
+        },
+        {
+          "id": "design/6",
+          "title": "Plan for editing",
+          "body": "Decide which parts the team will need to edit regularly."
+        }
+      ],
+      "next": [
+        {
+          "id": "pages",
+          "label": "Build pages",
+          "kind": "parallel"
+        },
+        {
+          "id": "media",
+          "label": "Prepare media",
+          "kind": "parallel"
+        }
+      ],
+      "files": [],
+      "basis": "workflow"
+    },
+    {
+      "id": "pages",
+      "title": "Page production",
+      "owner": "Builder & editor",
+      "summary": "Turn the approved plan into useful pages.",
+      "result": "Pages ready to review alongside their images.",
+      "icon": "page",
+      "phase": "Build",
+      "index": 8,
+      "steps": [
+        {
+          "id": "pages/1",
+          "title": "Start from the right source",
+          "body": "Begin with the latest approved design and business information."
+        },
+        {
+          "id": "pages/2",
+          "title": "Populate the page",
+          "body": "Write a clear answer before adding supporting details."
+        },
+        {
+          "id": "pages/3",
+          "title": "Adapt related pages",
+          "body": "Tailor related pages to the specific audience or location."
+        },
+        {
+          "id": "pages/4",
+          "title": "Connect interactions",
+          "body": "Connect each button and link to its intended destination."
+        },
+        {
+          "id": "pages/5",
+          "title": "Synchronize search signals",
+          "body": "Make page titles and search descriptions match visible content."
+        },
+        {
+          "id": "pages/6",
+          "title": "Test the main action",
+          "body": "Rehearse the main visitor action without sending a real request."
+        },
+        {
+          "id": "pages/7",
+          "title": "Scale deliberately",
+          "body": "Check a small group of pages before expanding the rest."
+        }
+      ],
+      "next": [
+        {
+          "id": "qa",
+          "label": "With media ready",
+          "kind": "join"
+        }
+      ],
+      "files": [],
+      "basis": "workflow"
+    },
+    {
+      "id": "media",
+      "title": "Media & rights",
+      "owner": "Media editor",
+      "summary": "Choose visuals that support the story.",
+      "result": "A reviewed collection of usable images and video.",
+      "icon": "image",
+      "phase": "Build",
+      "index": 9,
+      "steps": [
+        {
+          "id": "media/1",
+          "title": "Inventory placements",
+          "body": "List the image or video needed in each section."
+        },
+        {
+          "id": "media/2",
+          "title": "Verify the source",
+          "body": "Confirm permission to use each item for its intended purpose."
+        },
+        {
+          "id": "media/3",
+          "title": "Find repeated shots",
+          "body": "Spot repeated or near-identical images across the site."
+        },
+        {
+          "id": "media/4",
+          "title": "Prepare the visuals",
+          "body": "Prepare clear crops and helpful descriptions for different screens."
+        },
+        {
+          "id": "media/5",
+          "title": "Expose the gaps",
+          "body": "Identify missing visuals and assign each request."
+        },
+        {
+          "id": "media/6",
+          "title": "Review replacements",
+          "body": "Review new images in context before accepting them."
+        }
+      ],
+      "next": [
+        {
+          "id": "qa",
+          "label": "With pages ready",
+          "kind": "join"
+        }
+      ],
+      "files": [],
+      "basis": "workflow"
+    },
+    {
+      "id": "qa",
+      "title": "Build checks",
+      "owner": "QA lead",
+      "summary": "Check that visitors can complete important tasks.",
+      "result": "A tested preview with open issues identified.",
+      "icon": "check",
+      "phase": "Build",
+      "index": 10,
+      "steps": [
+        {
+          "id": "qa/1",
+          "title": "Check the inventory",
+          "body": "Match the current pages and media to the approved plan."
+        },
+        {
+          "id": "qa/2",
+          "title": "Test each page",
+          "body": "Check each page against its agreed acceptance criteria."
+        },
+        {
+          "id": "qa/3",
+          "title": "Follow the links",
+          "body": "Follow links to find missing pages and unexpected destinations."
+        },
+        {
+          "id": "qa/4",
+          "title": "Check the interface",
+          "body": "Try key controls with a keyboard, mouse and touch."
+        },
+        {
+          "id": "qa/5",
+          "title": "Inspect widths and states",
+          "body": "Inspect small and large screens with menus open and closed."
+        },
+        {
+          "id": "qa/6",
+          "title": "Check conversion and risk",
+          "body": "Check important actions for confusing steps or unintended disclosures."
+        },
+        {
+          "id": "qa/7",
+          "title": "Resolve the findings",
+          "body": "Correct defects and repeat the checks that revealed them."
+        }
+      ],
+      "next": [
+        {
+          "id": "preview",
+          "label": "Checks passed",
+          "kind": "normal"
+        },
+        {
+          "id": "pages",
+          "label": "Fix and retest",
+          "kind": "retry"
+        }
+      ],
+      "files": [],
+      "basis": "workflow"
+    },
+    {
+      "id": "preview",
+      "title": "GitHub preview",
+      "owner": "Preview maintainer",
+      "summary": "Let reviewers explore the working website.",
+      "result": "One verified preview link.",
+      "icon": "globe",
+      "phase": "Build",
+      "index": 11,
+      "steps": [
+        {
+          "id": "preview/1",
+          "title": "Confirm the destination",
+          "body": "Confirm the preview belongs to the right project."
+        },
+        {
+          "id": "preview/2",
+          "title": "Prepare for feedback",
+          "body": "Make sure reviewers can point to a specific page or section."
+        },
+        {
+          "id": "preview/3",
+          "title": "Review and save",
+          "body": "Review the changes and save a version the team can identify."
+        },
+        {
+          "id": "preview/4",
+          "title": "Check the update",
+          "body": "Open the updated preview on a phone and a desktop."
+        },
+        {
+          "id": "preview/5",
+          "title": "Share the verified preview link",
+          "body": "Share the working preview link directly so reviewers can open it in their browser."
+        }
+      ],
+      "next": [
+        {
+          "id": "client",
+          "label": "Review design",
+          "kind": "normal"
+        },
+        {
+          "id": "capture",
+          "label": "Leave feedback",
+          "kind": "normal"
+        }
+      ],
+      "files": [],
+      "basis": "workflow"
+    },
+    {
+      "id": "capture",
+      "title": "Client feedback",
+      "owner": "Client reviewer",
+      "summary": "Show the team what needs attention.",
+      "result": "A set of comments ready for review.",
+      "icon": "target",
+      "phase": "Live review",
+      "index": 12,
+      "steps": [
+        {
+          "id": "capture/1",
+          "title": "Open the right version",
+          "body": "Check that the page reflects the design you intend to review."
+        },
+        {
+          "id": "capture/2",
+          "title": "Mark the problem",
+          "body": "Point to the issue and describe what you expected instead."
+        },
+        {
+          "id": "capture/3",
+          "title": "Record a walkthrough",
+          "body": "If helpful, record a short demonstration without including private information."
+        },
+        {
+          "id": "capture/4",
+          "title": "Review the evidence",
+          "body": "Check that each note and recording clearly shows the issue."
+        },
+        {
+          "id": "capture/5",
+          "title": "Inspect search or photos",
+          "body": "Flag inaccurate descriptions or images in their page context."
+        },
+        {
+          "id": "capture/6",
+          "title": "Save the batch",
+          "body": "Gather the comments together before sending them."
+        }
+      ],
+      "next": [
+        {
+          "id": "send",
+          "label": "Prepare submission",
+          "kind": "normal"
+        },
+        {
+          "id": "portal",
+          "label": "Future portal",
+          "kind": "planned"
+        }
+      ],
+      "files": [],
+      "basis": "workflow"
+    },
+    {
+      "id": "send",
+      "title": "Confirm & send",
+      "owner": "Reviewer",
+      "summary": "Confirm that feedback reached the right team.",
+      "result": "A receipt the reviewer can follow.",
+      "icon": "send",
+      "phase": "Live review",
+      "index": 13,
+      "steps": [
+        {
+          "id": "send/1",
+          "title": "Confirm intent",
+          "body": "Review the comments and choose whether to send or revise them."
+        },
+        {
+          "id": "send/2",
+          "title": "Match notes to media",
+          "body": "Check that every note has the intended supporting material."
+        },
+        {
+          "id": "send/3",
+          "title": "Check the destination",
+          "body": "Confirm the correct project is ready to receive the feedback."
+        },
+        {
+          "id": "send/4",
+          "title": "Complete the submission",
+          "body": "Retry interrupted items without duplicating completed ones."
+        },
+        {
+          "id": "send/5",
+          "title": "Finish and track",
+          "body": "Look for confirmation that the complete submission arrived."
+        },
+        {
+          "id": "send/6",
+          "title": "Begin review and backup",
+          "body": "Allow review and private preservation to proceed independently."
+        }
+      ],
+      "next": [
+        {
+          "id": "triage",
+          "label": "Analyze feedback",
+          "kind": "normal"
+        },
+        {
+          "id": "backup",
+          "label": "Back up originals",
+          "kind": "parallel"
+        }
+      ],
+      "files": [],
+      "basis": "workflow"
+    },
+    {
+      "id": "backup",
+      "title": "Private backup",
+      "owner": "Project coordinator",
+      "summary": "Keep submitted feedback available for follow-up.",
+      "result": "A verified private copy.",
+      "icon": "box",
+      "phase": "Live review",
+      "index": 14,
+      "steps": [
+        {
+          "id": "backup/1",
+          "title": "List confirmed receipts",
+          "body": "Include only submissions the reviewer confirmed for this project."
+        },
+        {
+          "id": "backup/2",
+          "title": "Check the archive destination",
+          "body": "Confirm only the intended people can reach the backup."
+        },
+        {
+          "id": "backup/3",
+          "title": "Read the originals",
+          "body": "Gather every original item associated with each submission."
+        },
+        {
+          "id": "backup/4",
+          "title": "Compare each copy",
+          "body": "Check that each copy matches the original."
+        },
+        {
+          "id": "backup/5",
+          "title": "Verify each upload",
+          "body": "Verify that every item can be recovered privately."
+        },
+        {
+          "id": "backup/6",
+          "title": "Write completion last",
+          "body": "Mark the backup complete only after accounting for every item."
+        }
+      ],
+      "next": [
+        {
+          "id": "triage",
+          "label": "Return to review",
+          "kind": "reference"
+        }
+      ],
+      "files": [],
+      "basis": "workflow"
+    },
+    {
+      "id": "triage",
+      "title": "Review every note",
+      "owner": "Review analyst",
+      "summary": "Understand the problem before choosing a fix.",
+      "result": "A clear description of the issue and its reach.",
+      "icon": "search",
+      "phase": "Live review",
+      "index": 15,
+      "steps": [
+        {
+          "id": "triage/1",
+          "title": "Find open feedback",
+          "body": "Find the outstanding requests for this project."
+        },
+        {
+          "id": "triage/2",
+          "title": "Read the submission",
+          "body": "Read every note in the context of the reviewed page."
+        },
+        {
+          "id": "triage/3",
+          "title": "Inspect all media",
+          "body": "Watch or listen to the supporting material from start to finish."
+        },
+        {
+          "id": "triage/4",
+          "title": "Reproduce the problem",
+          "body": "Repeat the reported action at the same screen size."
+        },
+        {
+          "id": "triage/5",
+          "title": "Trace the pattern",
+          "body": "Look for the same issue in related sections and other pages."
+        },
+        {
+          "id": "triage/6",
+          "title": "Separate problem and remedy",
+          "body": "Describe the underlying problem separately from the suggested fix."
+        }
+      ],
+      "next": [
+        {
+          "id": "policy",
+          "label": "Review authority",
+          "kind": "normal"
+        }
+      ],
+      "files": [],
+      "basis": "workflow"
+    },
+    {
+      "id": "policy",
+      "title": "Automatic approval?",
+      "owner": "Project owner",
+      "summary": "Identify who can approve each change.",
+      "result": "A clear decision path for the owner.",
+      "icon": "fork",
+      "phase": "Decisions",
+      "index": 16,
+      "steps": [
+        {
+          "id": "policy/1",
+          "title": "Apply the current rule",
+          "body": "Send current requests to the designated human reviewer."
+        },
+        {
+          "id": "policy/2",
+          "title": "Define a future exception",
+          "body": "Treat any future exception as a proposal requiring separate approval."
+        },
+        {
+          "id": "policy/3",
+          "title": "Split independent items",
+          "body": "Separate unrelated changes so the owner can decide each one."
+        },
+        {
+          "id": "policy/4",
+          "title": "Exclude risky work",
+          "body": "Set aside sensitive or wider changes for individual review."
+        }
+      ],
+      "next": [
+        {
+          "id": "human",
+          "label": "Human review",
+          "kind": "normal"
+        },
+        {
+          "id": "queue",
+          "label": "Policy exception",
+          "kind": "planned"
+        }
+      ],
+      "files": [],
+      "basis": "decision rule"
+    },
+    {
+      "id": "human",
+      "title": "Owner decision",
+      "owner": "Website approver",
+      "summary": "Give the owner a clear choice about the proposed work.",
+      "result": "An approval, a narrower request or a hold.",
+      "icon": "user",
+      "phase": "Decisions",
+      "index": 17,
+      "steps": [
+        {
+          "id": "human/1",
+          "title": "Prepare a private proposal",
+          "body": "Explain the issue, affected pages and recommended change in plain language."
+        },
+        {
+          "id": "human/2",
+          "title": "Give the owner the link",
+          "body": "Give the owner a private link to review the proposal."
+        },
+        {
+          "id": "human/3",
+          "title": "Review before deciding",
+          "body": "Compare the proposal with the original feedback before deciding."
+        },
+        {
+          "id": "human/4",
+          "title": "Record the scope",
+          "body": "Record exactly which changes the owner has accepted."
+        }
+      ],
+      "next": [
+        {
+          "id": "queue",
+          "label": "Approve or narrow",
+          "kind": "normal"
+        },
+        {
+          "id": "hold",
+          "label": "Hold",
+          "kind": "normal"
+        }
+      ],
+      "files": [],
+      "basis": "workflow"
+    },
+    {
+      "id": "hold",
+      "title": "Hold or clarify",
+      "owner": "Owner & analyst",
+      "summary": "Resolve uncertainties before work continues.",
+      "result": "A clarified request or a documented pause.",
+      "icon": "pause",
+      "phase": "Decisions",
+      "index": 18,
+      "steps": [
+        {
+          "id": "hold/1",
+          "title": "Clarify before starting",
+          "body": "Ask about missing details before assigning the request."
+        },
+        {
+          "id": "hold/2",
+          "title": "Pause work in progress",
+          "body": "Pause if new information changes what the team understood."
+        },
+        {
+          "id": "hold/3",
+          "title": "Handle expiry or conflict",
+          "body": "Return unclear, outdated or conflicting decisions to the owner."
+        },
+        {
+          "id": "hold/4",
+          "title": "Resume safely",
+          "body": "Continue once the owner confirms the current scope."
+        }
+      ],
+      "next": [
+        {
+          "id": "human",
+          "label": "Clarified",
+          "kind": "retry"
+        }
+      ],
+      "files": [],
+      "basis": "workflow"
+    },
+    {
+      "id": "queue",
+      "title": "Approved queue",
+      "owner": "Assigned team member",
+      "summary": "Give each approved request one responsible person.",
+      "result": "An assigned task with an estimated finish.",
+      "icon": "stack",
+      "phase": "Preview changes",
+      "index": 19,
+      "steps": [
+        {
+          "id": "queue/1",
+          "title": "Check project access",
+          "body": "Confirm the assigned person can reach the right project."
+        },
+        {
+          "id": "queue/2",
+          "title": "Select approved work",
+          "body": "Choose a request with current approval."
+        },
+        {
+          "id": "queue/3",
+          "title": "Confirm one assignee",
+          "body": "Make sure only one person takes responsibility for this change."
+        },
+        {
+          "id": "queue/4",
+          "title": "Confirm the interpretation",
+          "body": "Compare the agreed work with the original feedback."
+        },
+        {
+          "id": "queue/5",
+          "title": "Share the estimate",
+          "body": "Share a realistic estimate when work begins."
+        }
+      ],
+      "next": [
+        {
+          "id": "edit",
+          "label": "Claim confirmed",
+          "kind": "normal"
+        },
+        {
+          "id": "hold",
+          "label": "Expired or unclear",
+          "kind": "retry"
+        },
+        {
+          "id": "events",
+          "label": "Event delivery",
+          "kind": "planned"
+        }
+      ],
+      "files": [],
+      "basis": "workflow"
+    },
+    {
+      "id": "edit",
+      "title": "Update preview",
+      "owner": "Preview builder",
+      "summary": "Make the agreed improvement on the preview.",
+      "result": "A new version ready for testing.",
+      "icon": "code",
+      "phase": "Preview changes",
+      "index": 20,
+      "steps": [
+        {
+          "id": "edit/1",
+          "title": "Isolate the change",
+          "body": "Limit changes to the parts the owner approved."
+        },
+        {
+          "id": "edit/2",
+          "title": "Fix the cause",
+          "body": "Address the cause across the agreed pages."
+        },
+        {
+          "id": "edit/3",
+          "title": "Run the project checks",
+          "body": "Test the updated behavior and nearby features."
+        },
+        {
+          "id": "edit/4",
+          "title": "Check for conflicts",
+          "body": "Check for newer work or decisions before saving."
+        },
+        {
+          "id": "edit/5",
+          "title": "Preserve prior work",
+          "body": "Keep earlier work intact and preserve a way back."
+        }
+      ],
+      "next": [
+        {
+          "id": "verify",
+          "label": "Check deployment",
+          "kind": "normal"
+        },
+        {
+          "id": "hold",
+          "label": "Conflict",
+          "kind": "retry"
+        }
+      ],
+      "files": [],
+      "basis": "workflow"
+    },
+    {
+      "id": "verify",
+      "title": "Verify deployment",
+      "owner": "QA lead",
+      "summary": "Check the change where the reviewer will see it.",
+      "result": "A tested link or a clear explanation of the issue.",
+      "icon": "check",
+      "phase": "Preview changes",
+      "index": 21,
+      "steps": [
+        {
+          "id": "verify/1",
+          "title": "Report progress",
+          "body": "Let the reviewer know the update is being tested."
+        },
+        {
+          "id": "verify/2",
+          "title": "Confirm the latest version",
+          "body": "Open the shared preview and confirm the latest change appears."
+        },
+        {
+          "id": "verify/3",
+          "title": "Repeat the task",
+          "body": "Repeat the reported task at its original size and on mobile."
+        },
+        {
+          "id": "verify/4",
+          "title": "Handle failures",
+          "body": "Keep the request open if any expected result is missing."
+        },
+        {
+          "id": "verify/5",
+          "title": "Return a verified result",
+          "body": "Share the verified link with a short description of what changed."
+        }
+      ],
+      "next": [
+        {
+          "id": "client",
+          "label": "Verified",
+          "kind": "normal"
+        },
+        {
+          "id": "edit",
+          "label": "Retest fix",
+          "kind": "retry"
+        },
+        {
+          "id": "hold",
+          "label": "Blocked",
+          "kind": "retry"
+        }
+      ],
+      "files": [],
+      "basis": "workflow"
+    },
+    {
+      "id": "client",
+      "title": "Client sign-off",
+      "owner": "Client decision maker",
+      "summary": "Check whether the design meets the original goals.",
+      "result": "A decision on the reviewed version.",
+      "icon": "user",
+      "phase": "Preview changes",
+      "index": 22,
+      "steps": [
+        {
+          "id": "client/1",
+          "title": "Compare to the brief",
+          "body": "Walk through the main visitor tasks against the agreed brief."
+        },
+        {
+          "id": "client/2",
+          "title": "Request changes",
+          "body": "Point out any remaining concerns for another review."
+        },
+        {
+          "id": "client/3",
+          "title": "Accept the design",
+          "body": "Confirm the exact design that should move forward."
+        }
+      ],
+      "next": [
+        {
+          "id": "capture",
+          "label": "Request changes",
+          "kind": "retry"
+        },
+        {
+          "id": "freeze",
+          "label": "Accept design",
+          "kind": "normal"
+        }
+      ],
+      "files": [],
+      "basis": "workflow"
+    },
+    {
+      "id": "freeze",
+      "title": "Freeze the design",
+      "owner": "Project lead",
+      "summary": "Preserve the accepted design for the next build.",
+      "result": "A reference version and a clear editing plan.",
+      "icon": "lock",
+      "phase": "WordPress",
+      "index": 23,
+      "steps": [
+        {
+          "id": "freeze/1",
+          "title": "Lock the reference",
+          "body": "Keep a record of the version the client accepted."
+        },
+        {
+          "id": "freeze/2",
+          "title": "Plan content ownership",
+          "body": "Agree on who maintains shared information and individual pages."
+        },
+        {
+          "id": "freeze/3",
+          "title": "Confirm staging authority",
+          "body": "Obtain separate permission to prepare the working site for testing."
+        }
+      ],
+      "next": [
+        {
+          "id": "wp",
+          "label": "Staging authorized",
+          "kind": "normal"
+        }
+      ],
+      "files": [],
+      "basis": "workflow"
+    },
+    {
+      "id": "wp",
+      "title": "WordPress staging",
+      "owner": "Website team",
+      "summary": "Create an editable site away from the live website.",
+      "result": "A working version ready for client testing.",
+      "icon": "layers",
+      "phase": "WordPress",
+      "index": 24,
+      "steps": [
+        {
+          "id": "wp/1",
+          "title": "Isolate staging",
+          "body": "Keep work in progress separate from the public site."
+        },
+        {
+          "id": "wp/2",
+          "title": "Review editing tools",
+          "body": "Check that the chosen tools support the agreed features."
+        },
+        {
+          "id": "wp/3",
+          "title": "Apply the design",
+          "body": "Apply the approved design consistently throughout the site."
+        },
+        {
+          "id": "wp/4",
+          "title": "Create structured content",
+          "body": "Organize repeated information so editors can update it once."
+        },
+        {
+          "id": "wp/5",
+          "title": "Build global templates",
+          "body": "Create shared layouts for navigation and common page elements."
+        },
+        {
+          "id": "wp/6",
+          "title": "Translate each section",
+          "body": "Recreate each section with controls the editing team can use."
+        },
+        {
+          "id": "wp/7",
+          "title": "Prove one editable page",
+          "body": "Have an editor change one example page and review the result."
+        },
+        {
+          "id": "wp/8",
+          "title": "Populate and reconcile",
+          "body": "Compare all completed pages with the approved content list."
+        },
+        {
+          "id": "wp/9",
+          "title": "Test approved services",
+          "body": "Connect only the services the project owner authorized for testing."
+        }
+      ],
+      "next": [
+        {
+          "id": "stage",
+          "label": "Test staging",
+          "kind": "normal"
+        }
+      ],
+      "files": [],
+      "basis": "separate authorization"
+    },
+    {
+      "id": "stage",
+      "title": "Staging acceptance",
+      "owner": "QA & client",
+      "summary": "Confirm the working site is ready for a release decision.",
+      "result": "A launch decision or a list of remaining changes.",
+      "icon": "check",
+      "phase": "WordPress",
+      "index": 25,
+      "steps": [
+        {
+          "id": "stage/1",
+          "title": "Compare section by section",
+          "body": "Compare each section with its approved design."
+        },
+        {
+          "id": "stage/2",
+          "title": "Run the release checks",
+          "body": "Check accessibility, navigation, loading and search visibility settings."
+        },
+        {
+          "id": "stage/3",
+          "title": "Rehearse real journeys safely",
+          "body": "Try common tasks with sample information and no real transactions."
+        },
+        {
+          "id": "stage/4",
+          "title": "Obtain client acceptance",
+          "body": "Ask the client to review the site and confirm any outstanding concerns."
+        },
+        {
+          "id": "stage/5",
+          "title": "Make the go or hold decision",
+          "body": "Wait for an explicit release decision from the authorized owner."
+        }
+      ],
+      "next": [
+        {
+          "id": "launch",
+          "label": "Release authorized",
+          "kind": "normal"
+        },
+        {
+          "id": "wp",
+          "label": "Resolve defects",
+          "kind": "retry"
+        },
+        {
+          "id": "capture",
+          "label": "Design changes",
+          "kind": "retry"
+        }
+      ],
+      "files": [],
+      "basis": "separate authorization"
+    },
+    {
+      "id": "launch",
+      "title": "Launch & verify",
+      "owner": "Release owner",
+      "summary": "Bring the approved site online and check the result.",
+      "result": "A verified public website or a restored previous version.",
+      "icon": "globe",
+      "phase": "Release",
+      "index": 26,
+      "steps": [
+        {
+          "id": "launch/1",
+          "title": "Prepare the window",
+          "body": "Confirm the launch time, responsible people and recovery plan."
+        },
+        {
+          "id": "launch/2",
+          "title": "Deploy the accepted build",
+          "body": "Publish only the version approved for release."
+        },
+        {
+          "id": "launch/3",
+          "title": "Check production settings",
+          "body": "Check that visitors and search engines can reach the intended pages."
+        },
+        {
+          "id": "launch/4",
+          "title": "Try the live site",
+          "body": "Try key journeys on the public site from desktop and mobile."
+        },
+        {
+          "id": "launch/5",
+          "title": "Roll back if needed",
+          "body": "Restore the previous version if an agreed stop condition occurs."
+        },
+        {
+          "id": "launch/6",
+          "title": "Record success",
+          "body": "Record the working address and the checks completed after launch."
+        }
+      ],
+      "next": [
+        {
+          "id": "care",
+          "label": "Verified live",
+          "kind": "normal"
+        },
+        {
+          "id": "wp",
+          "label": "After rollback",
+          "kind": "retry"
+        }
+      ],
+      "files": [],
+      "basis": "separate authorization"
+    },
+    {
+      "id": "care",
+      "title": "Measure & maintain",
+      "owner": "Account lead",
+      "summary": "Keep the website useful as the business changes.",
+      "result": "Ongoing support and measurable improvements.",
+      "icon": "chart",
+      "phase": "Release",
+      "index": 27,
+      "steps": [
+        {
+          "id": "care/1",
+          "title": "Hand over the system",
+          "body": "Show editors where to make changes and how to request help."
+        },
+        {
+          "id": "care/2",
+          "title": "Monitor the rollout",
+          "body": "Watch for broken links, unexpected traffic changes and failed tasks."
+        },
+        {
+          "id": "care/3",
+          "title": "Maintain quality",
+          "body": "Review page accuracy, accessibility and performance regularly."
+        },
+        {
+          "id": "care/4",
+          "title": "Improve with evidence",
+          "body": "Choose improvements based on visitor behavior and feedback."
+        },
+        {
+          "id": "care/5",
+          "title": "Preserve continuity",
+          "body": "Keep the latest decisions and next steps available to the team."
+        }
+      ],
+      "next": [
+        {
+          "id": "editorial",
+          "label": "Review content",
+          "kind": "normal"
+        },
+        {
+          "id": "start",
+          "label": "Next project",
+          "kind": "retry"
+        },
+        {
+          "id": "capture",
+          "label": "Preview change",
+          "kind": "retry"
+        }
+      ],
+      "files": [],
+      "basis": "separate authorization"
+    },
+    {
+      "id": "editorial",
+      "title": "Content approval",
+      "owner": "Content reviewer",
+      "summary": "Review new material before it goes live.",
+      "result": "Content approved for an agreed audience and use.",
+      "icon": "page",
+      "phase": "Extensions",
+      "index": 28,
+      "steps": [
+        {
+          "id": "editorial/1",
+          "title": "Choose a reviewer",
+          "body": "Choose someone qualified to check accuracy and permissions."
+        },
+        {
+          "id": "editorial/2",
+          "title": "Create a version",
+          "body": "Prepare a specific draft for review."
+        },
+        {
+          "id": "editorial/3",
+          "title": "Decide and revise",
+          "body": "Record requested changes and return the revised draft for approval."
+        },
+        {
+          "id": "editorial/4",
+          "title": "Limit standing permission",
+          "body": "Define when an ongoing permission expires or needs another review."
+        },
+        {
+          "id": "editorial/5",
+          "title": "Separate distribution",
+          "body": "Confirm each additional publishing destination separately."
+        }
+      ],
+      "next": [
+        {
+          "id": "care",
+          "label": "Return to upkeep",
+          "kind": "reference"
+        }
+      ],
+      "files": [],
+      "basis": "workflow"
+    },
+    {
+      "id": "events",
+      "title": "Event delivery",
+      "owner": "Planning lead",
+      "summary": "Explore faster notifications for approved work.",
+      "result": "A proposed notification process for future review.",
+      "icon": "fork",
+      "phase": "Extensions",
+      "index": 29,
+      "steps": [
+        {
+          "id": "events/1",
+          "title": "Check eligibility",
+          "body": "Identify which approved requests could benefit from an alert."
+        },
+        {
+          "id": "events/2",
+          "title": "Request approval",
+          "body": "Seek separate approval before introducing automated notifications."
+        },
+        {
+          "id": "events/3",
+          "title": "Send the minimum",
+          "body": "Include only the information needed to find the request."
+        },
+        {
+          "id": "events/4",
+          "title": "Test delivery and fallback",
+          "body": "Plan for missed or repeated alerts so work remains visible."
+        }
+      ],
+      "next": [
+        {
+          "id": "queue",
+          "label": "Authorized queue",
+          "kind": "reference"
+        }
+      ],
+      "files": [],
+      "basis": "proposed"
+    },
+    {
+      "id": "portal",
+      "title": "Review portal",
+      "owner": "Planning lead",
+      "summary": "Explore one place to review pages and track changes.",
+      "result": "A proposed review space for future consideration.",
+      "icon": "globe",
+      "phase": "Extensions",
+      "index": 30,
+      "steps": [
+        {
+          "id": "portal/1",
+          "title": "Define the target",
+          "body": "Identify what reviewers should be able to do in one place."
+        },
+        {
+          "id": "portal/2",
+          "title": "Design access by project",
+          "body": "Plan how each reviewer will see only the appropriate projects."
+        },
+        {
+          "id": "portal/3",
+          "title": "Preserve browser capture",
+          "body": "Keep comments and demonstrations tied to the page being reviewed."
+        },
+        {
+          "id": "portal/4",
+          "title": "Migrate without loss",
+          "body": "Plan how to preserve existing feedback and decisions."
+        },
+        {
+          "id": "portal/5",
+          "title": "Test the transition",
+          "body": "Confirm the proposed experience works before replacing the current one."
+        }
+      ],
+      "next": [
+        {
+          "id": "capture",
+          "label": "Current review",
+          "kind": "reference"
+        }
+      ],
+      "files": [],
+      "basis": "proposed"
+    }
+  ],
+  "title": "Website project flow",
+  "prompt": "Open https://github.com/createlocalmarketing/dev/blob/main/0-websites/README.md with the GitHub connection. Read the latest workflow on main. Make the requested public chart edits only in 0-websites/, test them, commit without force, and verify the updated public link. Keep client records and internal code private.",
+  "overview": "Follow the path from a project brief to a working website, including feedback, approval and follow-up.",
+  "example": "A reviewer can request another change or accept the design after checking the updated preview."
+}

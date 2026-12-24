@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Create Local Marketing website workflow and source for updating the map in GitHub at createlocalmarketing/dev, main, 0-websites/."><title>Create Local Marketing · Website build map</title><meta name="robots" content="noindex,nofollow">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<button data-to="start" aria-label="Return to the beginning"><img alt="Create Local Marketing" src="brand.png"></button>
+<nav aria-label="Main views"><button id="home" data-to="start">Build map</button><button id="aud" data-to="steps">All steps</button><button id="loop" data-to="capture">Review</button><button id="pass" data-to="handoff">Chat handoff</button></nav>
+<div class="tools"><button class="sq" id="search" aria-label="Search the workflow" title="Search stages and steps"></button><button class="btn" id="shareLink">Copy link</button></div>
+</header>
+<main>
+<section id="intro" class="doc">
+<h1>Website build map</h1>
+<p>Explore 30 stages and 169 steps. The chart includes the feedback, approval and verification process.</p>
+<p><a href="https://github.com/createlocalmarketing/dev/blob/main/0-websites/README.md">Start here in another ChatGPT chat</a> · <a href="https://github.com/createlocalmarketing/dev/tree/main/0-websites">Edit in GitHub</a> · <a href="workflow.json">Read the workflow data</a></p>
+<p id="progress" role="status">Loading the current workflow…</p>
+<noscript>Enable JavaScript for the interactive map, or use the GitHub links above.</noscript></section><div id="map" hidden>
+<section id="space"><div class="row" id="toolbar"><div><h1 id="maptitle"></h1><p class="mini" id="metrics"></p></div><div class="zoom"><button id="less" aria-label="Zoom out"></button><button id="zoomLvl" title="Reset zoom"></button><button id="more" aria-label="Zoom in"></button><button id="whole" aria-label="Fit entire map" title="Fit entire map"></button></div></div>
+<div id="scroller" tabindex="0" aria-label="Scrollable workflow chart"><div id="paper"><div id="graph"></div></div></div></section>
+<aside id="panel" aria-label="Selected stage"><div id="sheet"></div><div id="next"></div></aside>
+</div>
+<div id="other" hidden></div>
+</main>
+<dialog id="pop"><div class="row"><h3 id="dlgTitle"></h3><button class="sq" id="x" aria-label="Close dialog"></button></div><div id="inside"></div></dialog>
+<div id="toast" role="status"></div>
+<script src="app.js"></script>
+</body></html>
