@@ -1,5 +1,5 @@
 {
-  "version": "1.1",
+  "version": "1.2",
   "stageCount": 30,
   "stepCount": 169,
   "start": "start",
@@ -17,32 +17,44 @@
         {
           "id": "start/1",
           "title": "Name the project",
-          "body": "Identify the business and the people the site serves."
+          "body": "Identify the business and the people the site serves.",
+          "how": "Write a one-line description of the business, where it operates and who typically needs it. List the visitor groups in order of importance and name the person who will resolve disagreements.",
+          "proof": "A reader can identify the primary audience and the project owner."
         },
         {
           "id": "start/2",
           "title": "Check past decisions",
-          "body": "Review earlier decisions and flag anything that has changed."
+          "body": "Review earlier decisions and flag anything that has changed.",
+          "how": "Arrange previous decisions by date and compare them with the latest brief. Mark each one as current, replaced or unresolved and ask the decision maker to settle conflicts.",
+          "proof": "Every conflicting instruction has a recorded resolution or an open question."
         },
         {
           "id": "start/3",
           "title": "Define success",
-          "body": "Choose one visitor action that will show whether the site helps."
+          "body": "Choose one visitor action that will show whether the site helps.",
+          "how": "Choose a task a visitor can finish, such as finding an available service. Define the observable finish point, the period to measure and the improvement the team hopes to see.",
+          "proof": "Two reviewers using the definition would count the same completions."
         },
         {
           "id": "start/4",
           "title": "Set the boundary",
-          "body": "Agree on what the team will deliver and what stays outside the project."
+          "body": "Agree on what the team will deliver and what stays outside the project.",
+          "how": "Make two lists covering the requested pages, features and channels included in this phase and those deferred. Give each included item a person responsible and an outcome to demonstrate.",
+          "proof": "Every requested item has an agreed place in the plan or a reason for deferral."
         },
         {
           "id": "start/5",
           "title": "Verify access",
-          "body": "Confirm each person can reach the work they need."
+          "body": "Confirm each person can reach the work they need.",
+          "how": "Have each participant open the approved workspace using their own account. Ask reviewers to find a sample page and editors to check their assigned permissions without changing content.",
+          "proof": "Each role can reach its assigned material and any missing permission is documented."
         },
         {
           "id": "start/6",
           "title": "Choose the build path",
-          "body": "Choose a new site, a redesign or a combination of both."
+          "body": "Choose a new site, a redesign or a combination of both.",
+          "how": "Ask which existing pages, visitor journeys and addresses must keep working. Choose the redesign path for those areas and the new-site path for services that need original research.",
+          "proof": "Each area has a chosen path and a named first decision."
         }
       ],
       "next": [
@@ -73,27 +85,37 @@
         {
           "id": "new/1",
           "title": "Confirm the offering",
-          "body": "List the products or services visitors can actually find here."
+          "body": "List the products or services visitors can actually find here.",
+          "how": "Review current offerings with the person responsible for delivering them. For each one, note who qualifies, where it is offered and how a customer starts.",
+          "proof": "Every planned offer has confirmed availability and a next action."
         },
         {
           "id": "new/2",
           "title": "Model customer journeys",
-          "body": "Outline how a first-time visitor can reach a decision."
+          "body": "Outline how a first-time visitor can reach a decision.",
+          "how": "Pick one common visitor question and trace the route from first arrival to a confident decision. Mark where the visitor needs a comparison, proof or reassurance before continuing.",
+          "proof": "The journey has a clear entry point, decision and finish."
         },
         {
           "id": "new/3",
           "title": "Collect the starting assets",
-          "body": "Gather approved brand materials, photos and service descriptions."
+          "body": "Gather approved brand materials, photos and service descriptions.",
+          "how": "Gather current identity guidelines, approved product descriptions and licensed images. Record who supplied each item and where it may appear, then set unverified items aside.",
+          "proof": "Every item selected for the first draft has a source and a permitted use."
         },
         {
           "id": "new/4",
           "title": "Plan the preview",
-          "body": "Agree where reviewers will see drafts before launch."
+          "body": "Agree where reviewers will see drafts before launch.",
+          "how": "Select a development address and confirm who should be able to open it. Test the reviewer's view and agree how updates will appear at the same address.",
+          "proof": "Reviewers can reach the draft without changing the public website."
         },
         {
           "id": "new/5",
           "title": "Set a starting baseline",
-          "body": "Record current inquiries so the team can measure change later."
+          "body": "Record current inquiries so the team can measure change later.",
+          "how": "Choose a representative period and count inquiries from each existing channel using aggregate totals. Note closures, promotions and any missing counts that might affect a later comparison.",
+          "proof": "The starting record includes a date range, metric definition and known gaps."
         }
       ],
       "next": [
@@ -119,37 +141,51 @@
         {
           "id": "audit/1",
           "title": "Survey the site",
-          "body": "Identify the main sections and who maintains each one."
+          "body": "Identify the main sections and who maintains each one.",
+          "how": "Walk the main menus and footer, then group the pages by visitor task. Confirm who maintains the copy, design and shared information in each group.",
+          "proof": "Every major section has an identified maintainer or a flagged ownership gap."
         },
         {
           "id": "audit/2",
           "title": "Check recovery",
-          "body": "Confirm the team can restore the current site if needed."
+          "body": "Confirm the team can restore the current site if needed.",
+          "how": "Ask the person responsible for recovery to identify the latest restorable version. With authorization, test a restore in isolation and compare a page, an image and a working interaction with the original.",
+          "proof": "A dated recovery test shows that the selected version works in isolation."
         },
         {
           "id": "audit/3",
           "title": "Collect every known URL",
-          "body": "List the pages people reach from search, bookmarks or links."
+          "body": "List the pages people reach from search, bookmarks or links.",
+          "how": "Combine the site map, linked pages, search landing pages and known campaign destinations. Remove exact duplicates while preserving alternate addresses that visitors still use.",
+          "proof": "Each known address has a recorded source and current destination."
         },
         {
           "id": "audit/4",
           "title": "Measure the starting experience",
-          "body": "Try common tasks and record where visitors get stuck."
+          "body": "Try common tasks and record where visitors get stuck.",
+          "how": "Start a common journey on both a narrow screen and a desktop. Record the starting page, number of actions, completion time and any point where the visitor must guess what to do.",
+          "proof": "The team can repeat a baseline task under the same conditions."
         },
         {
           "id": "audit/5",
           "title": "Prepare the audit scope",
-          "body": "Choose which pages and journeys need the closest review."
+          "body": "Choose which pages and journeys need the closest review.",
+          "how": "Select high-traffic entries, essential business tasks and at least one page from each distinct layout. Include low-traffic pages where an error could have serious consequences.",
+          "proof": "The review list identifies what was selected, why and what remains untested."
         },
         {
           "id": "audit/6",
           "title": "Audit individual pages",
-          "body": "Check whether each page answers its visitors’ questions."
+          "body": "Check whether each page answers its visitors’ questions.",
+          "how": "Write the question a visitor likely brings to the page, then locate its answer without using site search. Inspect the supporting facts, update date and destination of the main action.",
+          "proof": "The page record shows the answer found or the specific information missing."
         },
         {
           "id": "audit/7",
           "title": "Prioritize fixes",
-          "body": "Prioritize issues by the effect they have on visitors."
+          "body": "Prioritize issues by the effect they have on visitors.",
+          "how": "Group findings by whether they prevent completion, slow a task or affect presentation. Use the number of affected journeys and the cost of delay to break ties.",
+          "proof": "The highest-priority issue has an affected task and a clear reason to go first."
         }
       ],
       "next": [
@@ -175,52 +211,72 @@
         {
           "id": "marketing/1",
           "title": "Confirm the audit brief",
-          "body": "Agree on the audience, markets and business questions to investigate."
+          "body": "Agree on the audience, markets and business questions to investigate.",
+          "how": "Write the business decision this review should support and identify the markets it covers. Agree on the customer groups, comparison period and questions the report should answer.",
+          "proof": "The owner can point to one decision the review will inform."
         },
         {
           "id": "marketing/2",
           "title": "Record findings privately",
-          "body": "Keep findings and supporting evidence together in a private record."
+          "body": "Keep findings and supporting evidence together in a private record.",
+          "how": "Create a restricted record with one entry per finding. Assign a short reference and note the observation, source, date and person responsible for checking it.",
+          "proof": "Each finding can be traced to dated evidence without exposing personal information."
         },
         {
           "id": "marketing/3",
           "title": "Define applicability",
-          "body": "Choose relevant checks and explain any exclusions."
+          "body": "Choose relevant checks and explain any exclusions.",
+          "how": "Review the checklist against the actual business model, sales channels and geographic reach. Record why each excluded check does not apply and flag missing evidence separately.",
+          "proof": "No unchecked item is silently counted as a pass."
         },
         {
           "id": "marketing/4",
           "title": "Collect site evidence",
-          "body": "Document what a visitor can see and do today."
+          "body": "Document what a visitor can see and do today.",
+          "how": "Visit the main entry pages as a first-time customer and follow the visible offers. Record exact wording, destinations and any barriers in a private review log.",
+          "proof": "Another reviewer can locate each observed claim or obstacle."
         },
         {
           "id": "marketing/5",
           "title": "Check page quality",
-          "body": "Look for unclear answers, missing details and confusing next steps."
+          "body": "Look for unclear answers, missing details and confusing next steps.",
+          "how": "Read the heading, introduction and primary action together. Identify where the promise changes, the explanation is incomplete or the next action is hard to predict.",
+          "proof": "Each flagged page includes a specific visitor question it fails to answer."
         },
         {
           "id": "marketing/6",
           "title": "Measure market and channel evidence",
-          "body": "Compare how people discover the business across different channels."
+          "body": "Compare how people discover the business across different channels.",
+          "how": "Compare referrals, search visits, direct visits and other active channels for the same dates. Pair reach with a meaningful outcome and label estimates or gaps where the figures are incomplete.",
+          "proof": "The comparison uses matching dates and clearly defined measures for each channel."
         },
         {
           "id": "marketing/7",
           "title": "Review competitors and opportunity",
-          "body": "Identify questions that competing sites answer more clearly."
+          "body": "Identify questions that competing sites answer more clearly.",
+          "how": "Choose businesses that serve a similar audience and test the same customer question on each site. Describe which details help someone decide and where the project can provide a clearer original answer.",
+          "proof": "Each proposed improvement connects a documented gap to a visitor need."
         },
         {
           "id": "marketing/8",
           "title": "Confirm priorities",
-          "body": "Confirm each finding against current evidence before assigning priority."
+          "body": "Confirm each finding against current evidence before assigning priority.",
+          "how": "Revisit each major issue and check the evidence against the current page. Adjust the priority based on how often it occurs, how much it matters and how certain the evidence is.",
+          "proof": "Each top priority has a recent observation and a stated impact."
         },
         {
           "id": "marketing/9",
           "title": "Present the three views",
-          "body": "Present the overall findings, recommended actions and supporting details."
+          "body": "Present the overall findings, recommended actions and supporting details.",
+          "how": "Write a short overview for decision makers, a task list for the team and a detailed evidence view for reviewers. Give the same finding the same reference in all three places.",
+          "proof": "A reader can trace a recommendation from the overview to its task and evidence."
         },
         {
           "id": "marketing/10",
           "title": "Transfer accepted findings",
-          "body": "Carry the agreed improvements into the website plan."
+          "body": "Carry the agreed improvements into the website plan.",
+          "how": "Review proposed improvements with the owner and mark the accepted ones. Assign each to a page or shared feature and specify what a reviewer should see when it is finished.",
+          "proof": "Every accepted finding leads to a planned change and a way to verify it."
         }
       ],
       "next": [
@@ -246,37 +302,51 @@
         {
           "id": "search/1",
           "title": "Choose the market",
-          "body": "Narrow the research to the right market and audience."
+          "body": "Narrow the research to the right market and audience.",
+          "how": "Choose the service area, language and type of visitor for this round of research. Separate different markets when local availability or customer expectations vary.",
+          "proof": "The research scope identifies who is searching, where and for what."
         },
         {
           "id": "search/2",
           "title": "Confirm business details",
-          "body": "Confirm the names and locations people use to find the business."
+          "body": "Confirm the names and locations people use to find the business.",
+          "how": "Compare the approved business name, service area and operating locations with the website and public listings. Ask the owner to resolve inconsistent information before writing local pages.",
+          "proof": "Each location has one confirmed description and any discrepancies are flagged."
         },
         {
           "id": "search/3",
           "title": "Review search results",
-          "body": "Review what appears when prospective visitors search for help."
+          "body": "Review what appears when prospective visitors search for help.",
+          "how": "Try a small set of real customer questions and examine the kinds of results that appear. Note the date, region, device and whether results favor explanations, comparisons or nearby providers.",
+          "proof": "Each sampled question has a dated observation of the result types."
         },
         {
           "id": "search/4",
           "title": "Check feature eligibility",
-          "body": "Identify which search features fit the business and its content."
+          "body": "Identify which search features fit the business and its content.",
+          "how": "Identify the result features that appear for the target questions, such as maps or product listings. Compare their current requirements with the business and the content available to support them.",
+          "proof": "Each recommended feature has a documented eligibility basis or a specific missing requirement."
         },
         {
           "id": "search/5",
           "title": "Group queries by task",
-          "body": "Group related questions around a single visitor goal."
+          "body": "Group related questions around a single visitor goal.",
+          "how": "Sort questions by what the visitor intends to do next, such as learning, comparing or choosing. Combine wording variations when the same page can answer them well.",
+          "proof": "Each question group has one main task and a proposed destination."
         },
         {
           "id": "search/6",
           "title": "Find the content gap",
-          "body": "Highlight useful questions the current site leaves unanswered."
+          "body": "Highlight useful questions the current site leaves unanswered.",
+          "how": "Match each group of questions to existing headings and answers. Flag missing, outdated or scattered details and decide whether to improve a current page or propose a new one.",
+          "proof": "Every uncovered question has a proposed home or an explicit reason to defer it."
         },
         {
           "id": "search/7",
           "title": "Plan answer quality",
-          "body": "Agree on the evidence each answer needs."
+          "body": "Agree on the evidence each answer needs.",
+          "how": "List the claims that the answer will rely on and identify a current source for each. Assign a qualified reviewer for claims that call for specialist knowledge.",
+          "proof": "Each important claim has a source and an appropriate review plan."
         }
       ],
       "next": [
@@ -302,37 +372,51 @@
         {
           "id": "plan/1",
           "title": "Group the pages",
-          "body": "Group related pages in ways visitors will recognize."
+          "body": "Group related pages in ways visitors will recognize.",
+          "how": "Write each page idea on a separate card and group the cards by the visitor's goal. Name the groups in familiar language and identify which page introduces each group.",
+          "proof": "Every proposed page has a clear place in the site structure."
         },
         {
           "id": "plan/2",
           "title": "Design the navigation",
-          "body": "Choose menu labels that make destinations easy to predict."
+          "body": "Choose menu labels that make destinations easy to predict.",
+          "how": "Draft a short menu and give a tester several destinations to find. Ask where they would click first, then revise labels that lead to repeated wrong turns.",
+          "proof": "A tester can predict the main destinations from their labels."
         },
         {
           "id": "plan/3",
           "title": "Preserve old links",
-          "body": "Decide where existing links should lead after the redesign."
+          "body": "Decide where existing links should lead after the redesign.",
+          "how": "Match each existing address to the closest useful page in the new plan. Keep useful addresses stable and document direct replacements or intentional retirements for the rest.",
+          "proof": "Every existing address has one agreed outcome."
         },
         {
           "id": "plan/4",
           "title": "Write a page brief",
-          "body": "Define the main question and desired action for each page."
+          "body": "Define the main question and desired action for each page.",
+          "how": "Write the visitor's main question at the top of the brief. Add the proposed answer, supporting evidence, page title, related destinations and one primary action.",
+          "proof": "An editor can explain why the page exists and what the reader should do next."
         },
         {
           "id": "plan/5",
           "title": "Outline each section",
-          "body": "Set a purpose for every section and remove repetition."
+          "body": "Set a purpose for every section and remove repetition.",
+          "how": "Arrange section headings in the order a visitor will need the information. Give each section one question to answer and combine sections that repeat the same point.",
+          "proof": "Each section adds a distinct answer or decision aid."
         },
         {
           "id": "plan/6",
           "title": "Plan the conversion",
-          "body": "Show what happens when a visitor takes the next step."
+          "body": "Show what happens when a visitor takes the next step.",
+          "how": "Trace the action from its label to the expected result. Define what the visitor sees if the action succeeds, fails or is temporarily unavailable.",
+          "proof": "The plan includes a recognizable finish and a recovery option."
         },
         {
           "id": "plan/7",
           "title": "Sign off the blueprint",
-          "body": "Ask the project owner to confirm the proposed structure."
+          "body": "Ask the project owner to confirm the proposed structure.",
+          "how": "Walk the owner through the site map, key journeys and sample briefs. Record the accepted version, unresolved questions and any sections reserved for later work.",
+          "proof": "The owner has confirmed a clearly identified version of the plan."
         }
       ],
       "next": [
@@ -358,32 +442,44 @@
         {
           "id": "design/1",
           "title": "Set the visual rules",
-          "body": "Choose legible type, colors, spacing and imagery."
+          "body": "Choose legible type, colors, spacing and imagery.",
+          "how": "Set the type scale, color combinations, spacing and image proportions on a sample page. Check readability with long text, enlarged type and typical phone widths.",
+          "proof": "The sample stays legible at small widths and with enlarged text."
         },
         {
           "id": "design/2",
           "title": "Design shared elements",
-          "body": "Design a consistent header, navigation and footer."
+          "body": "Design a consistent header, navigation and footer.",
+          "how": "Arrange the logo, main destinations, contact options and essential footer links. Test how the navigation changes when space is limited and how a visitor closes it.",
+          "proof": "The same essential destinations remain reachable on desktop and mobile."
         },
         {
           "id": "design/3",
           "title": "Compose the homepage",
-          "body": "Make the offer and the next action clear on the homepage."
+          "body": "Make the offer and the next action clear on the homepage.",
+          "how": "Use the first screen to explain who the site helps and what it offers. Place the main action near that explanation and add supporting evidence in the sections below.",
+          "proof": "A first-time reader can describe the offer and find the next action."
         },
         {
           "id": "design/4",
           "title": "Define repeatable blocks",
-          "body": "Create reusable layouts for information that appears in many places."
+          "body": "Create reusable layouts for information that appears in many places.",
+          "how": "Identify repeated patterns such as service cards, questions and calls to action. Try each pattern with a short example, a long example and optional information omitted.",
+          "proof": "Each reusable layout handles realistic variations without empty or clipped controls."
         },
         {
           "id": "design/5",
           "title": "Test sample layouts",
-          "body": "Review one representative page of each type on desktop and mobile."
+          "body": "Review one representative page of each type on desktop and mobile.",
+          "how": "Build one representative example for each layout and insert realistic text and images. Walk through each example on a large and a small screen before repeating the layout.",
+          "proof": "Each layout has a reviewed desktop and mobile example."
         },
         {
           "id": "design/6",
           "title": "Plan for editing",
-          "body": "Decide which parts the team will need to edit regularly."
+          "body": "Decide which parts the team will need to edit regularly.",
+          "how": "Ask editors what they change most often and where that information reappears. Decide which values belong to a shared entry and which should be unique to a page.",
+          "proof": "Editors can identify where to change each recurring piece of information."
         }
       ],
       "next": [
@@ -414,37 +510,51 @@
         {
           "id": "pages/1",
           "title": "Start from the right source",
-          "body": "Begin with the latest approved design and business information."
+          "body": "Begin with the latest approved design and business information.",
+          "how": "Match the page brief to the latest accepted design and verified business details. Resolve conflicting versions before adding copy or images.",
+          "proof": "The page has one identified design version and a current content source."
         },
         {
           "id": "pages/2",
           "title": "Populate the page",
-          "body": "Write a clear answer before adding supporting details."
+          "body": "Write a clear answer before adding supporting details.",
+          "how": "Put the answer to the main question near the top in familiar language. Add evidence, practical details and related choices in the order the reader needs them.",
+          "proof": "A reader can find the main answer without scanning unrelated material."
         },
         {
           "id": "pages/3",
           "title": "Adapt related pages",
-          "body": "Tailor related pages to the specific audience or location."
+          "body": "Tailor related pages to the specific audience or location.",
+          "how": "Compare the needs, availability and supporting facts for each audience or location. Write the details that genuinely differ and combine pages when the visitor would get the same answer.",
+          "proof": "Each separate page offers a distinct, verified benefit."
         },
         {
           "id": "pages/4",
           "title": "Connect interactions",
-          "body": "Connect each button and link to its intended destination."
+          "body": "Connect each button and link to its intended destination.",
+          "how": "List each control, its visible label and the result it promises. Follow every path in the preview and check that visitors can return without losing their place.",
+          "proof": "Each control produces its stated result and offers a clear way back."
         },
         {
           "id": "pages/5",
           "title": "Synchronize search signals",
-          "body": "Make page titles and search descriptions match visible content."
+          "body": "Make page titles and search descriptions match visible content.",
+          "how": "Read the page title, search description, heading and opening paragraph side by side. Remove stale promises and make each accurately describe the page's specific topic.",
+          "proof": "The title and description accurately reflect the visible answer."
         },
         {
           "id": "pages/6",
           "title": "Test the main action",
-          "body": "Rehearse the main visitor action without sending a real request."
+          "body": "Rehearse the main visitor action without sending a real request.",
+          "how": "Use a demonstration environment with external delivery disabled and fictional information. Walk through the normal outcome, missing information and recovery without sending a real request.",
+          "proof": "The test shows clear completion and error states with no external delivery."
         },
         {
           "id": "pages/7",
           "title": "Scale deliberately",
-          "body": "Check a small group of pages before expanding the rest."
+          "body": "Check a small group of pages before expanding the rest.",
+          "how": "Build a small sample covering the simplest and most demanding content in the group. Resolve recurring issues in the shared design before applying it to more pages.",
+          "proof": "The sample includes the hardest known case and passes its agreed checks."
         }
       ],
       "next": [
@@ -470,32 +580,44 @@
         {
           "id": "media/1",
           "title": "Inventory placements",
-          "body": "List the image or video needed in each section."
+          "body": "List the image or video needed in each section.",
+          "how": "Walk through each page and record every visual slot, including hidden slides and expanded sections. Note the subject, intended purpose and space available on different screens.",
+          "proof": "Each visual placement has a location, purpose and size requirement."
         },
         {
           "id": "media/2",
           "title": "Verify the source",
-          "body": "Confirm permission to use each item for its intended purpose."
+          "body": "Confirm permission to use each item for its intended purpose.",
+          "how": "Trace each item to its creator or authorized provider. Confirm the permitted channels, any required releases, attribution and expiry before scheduling publication.",
+          "proof": "Each selected asset has documented permission for the planned use."
         },
         {
           "id": "media/3",
           "title": "Find repeated shots",
-          "body": "Spot repeated or near-identical images across the site."
+          "body": "Spot repeated or near-identical images across the site.",
+          "how": "Review thumbnail groups across the site and compare similar crops, mirrored views and video covers. Distinguish intentional brand repetition from reused editorial imagery.",
+          "proof": "Every repeated image has an agreed reason or a replacement request."
         },
         {
           "id": "media/4",
           "title": "Prepare the visuals",
-          "body": "Prepare clear crops and helpful descriptions for different screens."
+          "body": "Prepare clear crops and helpful descriptions for different screens.",
+          "how": "Choose a focal point and preview the crop at each intended size. Write a description for informative images and keep decorative images from interrupting screen-reader users.",
+          "proof": "The subject stays visible at each target size and the description fits its purpose."
         },
         {
           "id": "media/5",
           "title": "Expose the gaps",
-          "body": "Identify missing visuals and assign each request."
+          "body": "Identify missing visuals and assign each request.",
+          "how": "Create a request for each missing visual with its intended placement, subject and format. Assign a responsible person and keep a clearly identified placeholder on the preview only.",
+          "proof": "Every missing visual has a request and an owner."
         },
         {
           "id": "media/6",
           "title": "Review replacements",
-          "body": "Review new images in context before accepting them."
+          "body": "Review new images in context before accepting them.",
+          "how": "Place the proposed replacement in the intended section and compare it at phone and desktop widths. Confirm permissions, caption accuracy and the effect on surrounding text.",
+          "proof": "The approved visual fits both views and has a correct caption or description."
         }
       ],
       "next": [
@@ -521,37 +643,51 @@
         {
           "id": "qa/1",
           "title": "Check the inventory",
-          "body": "Match the current pages and media to the approved plan."
+          "body": "Match the current pages and media to the approved plan.",
+          "how": "Compare the current list of pages and visual placements with the approved site map and media plan. Investigate missing items, unexpected additions and outdated versions.",
+          "proof": "Every planned item is accounted for or listed as an open gap."
         },
         {
           "id": "qa/2",
           "title": "Test each page",
-          "body": "Check each page against its agreed acceptance criteria."
+          "body": "Check each page against its agreed acceptance criteria.",
+          "how": "Open each page alongside its brief and check the main answer, supporting evidence and next action. Record the outcome for each requirement and identify anything still untested.",
+          "proof": "Each page has an individual result for every agreed requirement."
         },
         {
           "id": "qa/3",
           "title": "Follow the links",
-          "body": "Follow links to find missing pages and unexpected destinations."
+          "body": "Follow links to find missing pages and unexpected destinations.",
+          "how": "Follow navigation, text links, buttons and direct section links from their original pages. Verify the final destination and check how older links behave after redirects.",
+          "proof": "Each tested link reaches its intended page or section without a loop."
         },
         {
           "id": "qa/4",
           "title": "Check the interface",
-          "body": "Try key controls with a keyboard, mouse and touch."
+          "body": "Try key controls with a keyboard, mouse and touch.",
+          "how": "Use the keyboard alone to open, operate and dismiss menus and dialogs. Repeat with touch and a mouse, checking that focus returns to a sensible place.",
+          "proof": "All essential controls work with each supported input method."
         },
         {
           "id": "qa/5",
           "title": "Inspect widths and states",
-          "body": "Inspect small and large screens with menus open and closed."
+          "body": "Inspect small and large screens with menus open and closed.",
+          "how": "Resize the page from phone to desktop and pause wherever the layout changes. Check open menus, long labels, empty results and enlarged text for clipping or overlap.",
+          "proof": "No tested state hides a key action or forces unintended horizontal scrolling."
         },
         {
           "id": "qa/6",
           "title": "Check conversion and risk",
-          "body": "Check important actions for confusing steps or unintended disclosures."
+          "body": "Check important actions for confusing steps or unintended disclosures.",
+          "how": "Rehearse the primary action using fictional information in an isolated test view. Check that only necessary details are requested and that errors, confirmations and shared links reveal no private information.",
+          "proof": "The visitor can recover from errors without exposing private details."
         },
         {
           "id": "qa/7",
           "title": "Resolve the findings",
-          "body": "Correct defects and repeat the checks that revealed them."
+          "body": "Correct defects and repeat the checks that revealed them.",
+          "how": "Record the original steps for each defect and run them again after the fix. Check a related feature and an unaffected page for unintended changes.",
+          "proof": "Each closed issue has a successful retest on the corrected version."
         }
       ],
       "next": [
@@ -582,27 +718,37 @@
         {
           "id": "preview/1",
           "title": "Confirm the destination",
-          "body": "Confirm the preview belongs to the right project."
+          "body": "Confirm the preview belongs to the right project.",
+          "how": "Compare the selected GitHub project and its preview address with the agreed destination. Open the intended page and confirm the project identity before saving changes.",
+          "proof": "The approved project and the preview page match."
         },
         {
           "id": "preview/2",
           "title": "Prepare for feedback",
-          "body": "Make sure reviewers can point to a specific page or section."
+          "body": "Make sure reviewers can point to a specific page or section.",
+          "how": "Open the intended section, copy its direct link and try it in a fresh browser view. Check that a reviewer can identify the same section on a phone.",
+          "proof": "The shared link leads reviewers to the correct page and section."
         },
         {
           "id": "preview/3",
           "title": "Review and save",
-          "body": "Review the changes and save a version the team can identify."
+          "body": "Review the changes and save a version the team can identify.",
+          "how": "Review the proposed changes together and remove unrelated edits or private material. Save the agreed changes in GitHub with a descriptive message and record the resulting revision.",
+          "proof": "The saved revision contains only the reviewed changes."
         },
         {
           "id": "preview/4",
           "title": "Check the update",
-          "body": "Open the updated preview on a phone and a desktop."
+          "body": "Open the updated preview on a phone and a desktop.",
+          "how": "Confirm the preview has published the intended revision and open the shared address in a fresh session. Repeat the changed interaction on desktop and mobile, then return through a related link.",
+          "proof": "The intended change is visible and usable at both widths."
         },
         {
           "id": "preview/5",
           "title": "Share the verified preview link",
-          "body": "Share the working preview link directly so reviewers can open it in their browser."
+          "body": "Share the working preview link directly so reviewers can open it in their browser.",
+          "how": "Use the exact browser address you tested and give a short description of what changed. Include the relevant section link so the reviewer can go straight to the decision. Deliver the clickable URL directly. Never substitute a ZIP archive or an HTML file.",
+          "proof": "The reviewer can open the verified preview directly without downloading anything."
         }
       ],
       "next": [
@@ -633,32 +779,44 @@
         {
           "id": "capture/1",
           "title": "Open the right version",
-          "body": "Check that the page reflects the design you intend to review."
+          "body": "Check that the page reflects the design you intend to review.",
+          "how": "Open the latest preview link from the project and check the page title. Compare a recent change, such as the new headline, with the version you were asked to review.",
+          "proof": "The page title and recent change both match."
         },
         {
           "id": "capture/2",
           "title": "Mark the problem",
-          "body": "Point to the issue and describe what you expected instead."
+          "body": "Point to the issue and describe what you expected instead.",
+          "how": "Place a marker on the exact control or line of text. Describe the action, what happened and what you expected, such as “I opened the menu and it covered the close button.”",
+          "proof": "Another person can locate the issue and repeat the action."
         },
         {
           "id": "capture/3",
           "title": "Record a walkthrough",
-          "body": "If helpful, record a short demonstration without including private information."
+          "body": "If helpful, record a short demonstration without including private information.",
+          "how": "Close unrelated tabs, silence notifications and clear personal details from view. Record only the page, starting one step before the problem and ending with the result visible.",
+          "proof": "Playback shows the trigger and result without private material."
         },
         {
           "id": "capture/4",
           "title": "Review the evidence",
-          "body": "Check that each note and recording clearly shows the issue."
+          "body": "Check that each note and recording clearly shows the issue.",
+          "how": "Open each marker and play its recording. If the pointer hides the target or a voice note refers to “this one,” add the visible label to the note.",
+          "proof": "Every note identifies its target even with sound off."
         },
         {
           "id": "capture/5",
           "title": "Inspect search or photos",
-          "body": "Flag inaccurate descriptions or images in their page context."
+          "body": "Flag inaccurate descriptions or images in their page context.",
+          "how": "Read the search description beside the page heading and look at each photo beside its caption. Mark the exact phrase or image that gives the wrong impression and explain the mismatch.",
+          "proof": "Each flagged item includes its page location and the reason it could mislead."
         },
         {
           "id": "capture/6",
           "title": "Save the batch",
-          "body": "Gather the comments together before sending them."
+          "body": "Gather the comments together before sending them.",
+          "how": "Group the notes for this review into one draft. Save it and reopen the list to check the last comment and its attachments before sending.",
+          "proof": "The reopened draft contains the expected number of notes and attachments."
         }
       ],
       "next": [
@@ -689,32 +847,44 @@
         {
           "id": "send/1",
           "title": "Confirm intent",
-          "body": "Review the comments and choose whether to send or revise them."
+          "body": "Review the comments and choose whether to send or revise them.",
+          "how": "Read the draft once in the order the team will receive it. Choose Edit to correct a note, cancel to hold the draft, or confirm when the whole set is ready.",
+          "proof": "Only the set the reviewer confirmed moves to submission."
         },
         {
           "id": "send/2",
           "title": "Match notes to media",
-          "body": "Check that every note has the intended supporting material."
+          "body": "Check that every note has the intended supporting material.",
+          "how": "Start with the first note and open each attached clip or image beside it. Compare the visible target with the marker and correct any misplaced attachment before proceeding.",
+          "proof": "Every attachment opens beside the issue it illustrates."
         },
         {
           "id": "send/3",
           "title": "Check the destination",
-          "body": "Confirm the correct project is ready to receive the feedback."
+          "body": "Confirm the correct project is ready to receive the feedback.",
+          "how": "Compare the project name and preview address on the submission with the original invitation. If they differ, keep the draft private and resolve the destination first.",
+          "proof": "The project and preview address match the invitation."
         },
         {
           "id": "send/4",
           "title": "Complete the submission",
-          "body": "Retry interrupted items without duplicating completed ones."
+          "body": "Retry interrupted items without duplicating completed ones.",
+          "how": "Send the confirmed set once and wait for the item statuses. If the connection drops, check for a receipt first and retry only items shown as incomplete.",
+          "proof": "Each intended item appears once in the received set."
         },
         {
           "id": "send/5",
           "title": "Finish and track",
-          "body": "Look for confirmation that the complete submission arrived."
+          "body": "Look for confirmation that the complete submission arrived.",
+          "how": "Open the confirmation and compare the received notes and media counts with the draft. Keep the receipt reference with the project so you can check progress later.",
+          "proof": "The receipt identifies the right project and accounts for the entire draft."
         },
         {
           "id": "send/6",
           "title": "Begin review and backup",
-          "body": "Allow review and private preservation to proceed independently."
+          "body": "Allow review and private preservation to proceed independently.",
+          "how": "Use the same receipt to start the review and the private backup. Track the two outcomes separately so a delayed backup can be retried while the analyst reads the feedback.",
+          "proof": "Review and backup each have a status tied to the same receipt."
         }
       ],
       "next": [
@@ -745,32 +915,44 @@
         {
           "id": "backup/1",
           "title": "List confirmed receipts",
-          "body": "Include only submissions the reviewer confirmed for this project."
+          "body": "Include only submissions the reviewer confirmed for this project.",
+          "how": "Filter the project’s receipts to confirmed submissions. Compare each reference against completed backups and keep new or incomplete records on the list.",
+          "proof": "The list excludes drafts, other projects and completed backups."
         },
         {
           "id": "backup/2",
           "title": "Check the archive destination",
-          "body": "Confirm only the intended people can reach the backup."
+          "body": "Confirm only the intended people can reach the backup.",
+          "how": "Inspect who has access to the exact destination folder, including access inherited from its parent. Pause the upload if anyone outside the approved audience can open it.",
+          "proof": "The folder has no public link or unintended viewers."
         },
         {
           "id": "backup/3",
           "title": "Read the originals",
-          "body": "Gather every original item associated with each submission."
+          "body": "Gather every original item associated with each submission.",
+          "how": "Use the receipt to list each attachment in its original order. Collect the full original audio, video and images privately, keeping the notes and time markers linked to their source.",
+          "proof": "Every listed attachment has a complete original and a matching note reference."
         },
         {
           "id": "backup/4",
           "title": "Compare each copy",
-          "body": "Check that each copy matches the original."
+          "body": "Check that each copy matches the original.",
+          "how": "Compare each copy’s byte count and SHA-256 checksum with the original. If either differs, isolate that copy and retry from the original before moving on.",
+          "proof": "Both values match for every copy."
         },
         {
           "id": "backup/5",
           "title": "Verify each upload",
-          "body": "Verify that every item can be recovered privately."
+          "body": "Verify that every item can be recovered privately.",
+          "how": "Open each saved item from the private folder using the intended account. Check its location, access list and stored size, then compare its contents with the verified copy.",
+          "proof": "Each saved item is recoverable, identical and restricted to the intended audience."
         },
         {
           "id": "backup/6",
           "title": "Write completion last",
-          "body": "Mark the backup complete only after accounting for every item."
+          "body": "Mark the backup complete only after accounting for every item.",
+          "how": "Reconcile the verified items against the receipt one last time. Save a private index with the notes, markers, playback cues and working links only after every item passes.",
+          "proof": "A completed index resolves every receipt item to a verified copy."
         }
       ],
       "next": [
@@ -796,32 +978,44 @@
         {
           "id": "triage/1",
           "title": "Find open feedback",
-          "body": "Find the outstanding requests for this project."
+          "body": "Find the outstanding requests for this project.",
+          "how": "Open the project’s feedback list and filter for unresolved requests. Separate new submissions from requests already assigned or waiting on an owner decision.",
+          "proof": "Each open request appears once with its next action."
         },
         {
           "id": "triage/2",
           "title": "Read the submission",
-          "body": "Read every note in the context of the reviewed page."
+          "body": "Read every note in the context of the reviewed page.",
+          "how": "Open the reviewed page and follow the markers in order. Read each note with the heading, nearby controls and page state visible, then flag anything you cannot identify.",
+          "proof": "Each note maps to a page element or a specific unanswered question."
         },
         {
           "id": "triage/3",
           "title": "Inspect all media",
-          "body": "Watch or listen to the supporting material from start to finish."
+          "body": "Watch or listen to the supporting material from start to finish.",
+          "how": "Watch each clip from the beginning and listen to the full audio, including separate voice notes. Record the time of the triggering action and any later clarification that changes its meaning.",
+          "proof": "Every recording is accounted for with a finding or a playback issue."
         },
         {
           "id": "triage/4",
           "title": "Reproduce the problem",
-          "body": "Repeat the reported action at the same screen size."
+          "body": "Repeat the reported action at the same screen size.",
+          "how": "Set the preview to the reported screen width and restore the same scroll position and menu state. Repeat the actions in order and compare the result with the recording.",
+          "proof": "The test records the width, actions and whether the issue appeared."
         },
         {
           "id": "triage/5",
           "title": "Trace the pattern",
-          "body": "Look for the same issue in related sections and other pages."
+          "body": "Look for the same issue in related sections and other pages.",
+          "how": "Find another instance of the same layout or control on this page and on a related page. Try the same action at the same width and record where it works as well as where it fails.",
+          "proof": "The findings distinguish affected instances from working examples."
         },
         {
           "id": "triage/6",
           "title": "Separate problem and remedy",
-          "body": "Describe the underlying problem separately from the suggested fix."
+          "body": "Describe the underlying problem separately from the suggested fix.",
+          "how": "Write the visitor’s obstacle in one sentence, then put the suggested change on a separate line. For example, a hidden close button is the problem and a shorter menu is one possible remedy.",
+          "proof": "The success criterion still makes sense if the suggested fix changes."
         }
       ],
       "next": [
@@ -847,22 +1041,30 @@
         {
           "id": "policy/1",
           "title": "Apply the current rule",
-          "body": "Send current requests to the designated human reviewer."
+          "body": "Send current requests to the designated human reviewer.",
+          "how": "Identify the person authorized to decide on this project. Route the proposal to that person and leave it pending until they record a decision.",
+          "proof": "No request enters the work queue without a human decision."
         },
         {
           "id": "policy/2",
           "title": "Define a future exception",
-          "body": "Treat any future exception as a proposal requiring separate approval."
+          "body": "Treat any future exception as a proposal requiring separate approval.",
+          "how": "Write a future exception as a draft with a narrow change type, exclusions and an example that must still go to a person. Keep current requests on the human review path while the owner considers the policy separately.",
+          "proof": "The draft exception grants no current approval."
         },
         {
           "id": "policy/3",
           "title": "Split independent items",
-          "body": "Separate unrelated changes so the owner can decide each one."
+          "body": "Separate unrelated changes so the owner can decide each one.",
+          "how": "Split unrelated requests, such as a heading correction and a menu redesign, into separate choices. Link each choice to its original note and identify any dependencies.",
+          "proof": "The owner can accept one change without accepting the other."
         },
         {
           "id": "policy/4",
           "title": "Exclude risky work",
-          "body": "Set aside sensitive or wider changes for individual review."
+          "body": "Set aside sensitive or wider changes for individual review.",
+          "how": "Flag anything that would change access, collect information, introduce an unsupported claim or extend beyond the preview. Remove it from routine edits and identify who must assess it separately.",
+          "proof": "The remaining scope contains only clearly bounded preview changes."
         }
       ],
       "next": [
@@ -893,22 +1095,30 @@
         {
           "id": "human/1",
           "title": "Prepare a private proposal",
-          "body": "Explain the issue, affected pages and recommended change in plain language."
+          "body": "Explain the issue, affected pages and recommended change in plain language.",
+          "how": "Describe what the visitor cannot do, where it happens and the smallest change likely to help. State how the team will test it and call out any related pages left unchanged.",
+          "proof": "The proposal names the problem, affected pages, remedy and test."
         },
         {
           "id": "human/2",
           "title": "Give the owner the link",
-          "body": "Give the owner a private link to review the proposal."
+          "body": "Give the owner a private link to review the proposal.",
+          "how": "Open the private decision link and check that it shows the correct request and version. Send that link directly to the designated owner through the approved private channel.",
+          "proof": "The owner can see the intended proposal and its supporting evidence."
         },
         {
           "id": "human/3",
           "title": "Review before deciding",
-          "body": "Compare the proposal with the original feedback before deciding."
+          "body": "Compare the proposal with the original feedback before deciding.",
+          "how": "Read the original notes and replay the relevant moments beside the proposed change. Check whether the remedy solves the reported problem and narrow or hold any part that goes further.",
+          "proof": "Every accepted change traces back to the original feedback."
         },
         {
           "id": "human/4",
           "title": "Record the scope",
-          "body": "Record exactly which changes the owner has accepted."
+          "body": "Record exactly which changes the owner has accepted.",
+          "how": "Save the owner’s decision with the exact pages, elements and changes they accepted. Record exclusions explicitly and keep permission to publish as a separate decision.",
+          "proof": "The recorded scope identifies what may change on the preview and what must stay untouched."
         }
       ],
       "next": [
@@ -939,22 +1149,30 @@
         {
           "id": "hold/1",
           "title": "Clarify before starting",
-          "body": "Ask about missing details before assigning the request."
+          "body": "Ask about missing details before assigning the request.",
+          "how": "Point to the missing detail and explain how it changes the work. Ask one focused question, such as whether a spacing change applies to the homepage alone or every matching section.",
+          "proof": "The request stays unassigned until the missing boundary is clear."
         },
         {
           "id": "hold/2",
           "title": "Pause work in progress",
-          "body": "Pause if new information changes what the team understood."
+          "body": "Pause if new information changes what the team understood.",
+          "how": "Stop editing if new evidence changes the agreed interpretation. Preserve the current draft privately and show the owner which assumption changed and which pages it affects.",
+          "proof": "No disputed change reaches the shared preview while the request is paused."
         },
         {
           "id": "hold/3",
           "title": "Handle expiry or conflict",
-          "body": "Return unclear, outdated or conflicting decisions to the owner."
+          "body": "Return unclear, outdated or conflicting decisions to the owner.",
+          "how": "Compare the dates, versions and wording of the conflicting decisions. Return the specific conflict or expired authorization to the owner for a fresh decision on the current version.",
+          "proof": "The outdated decision cannot be used to start or resume work."
         },
         {
           "id": "hold/4",
           "title": "Resume safely",
-          "body": "Continue once the owner confirms the current scope."
+          "body": "Continue once the owner confirms the current scope.",
+          "how": "Read the owner’s updated decision alongside the paused draft. Confirm the current version and assignment, then continue only with the parts the owner reconfirmed.",
+          "proof": "The resumed task cites a current decision and matches its boundaries."
         }
       ],
       "next": [
@@ -980,27 +1198,37 @@
         {
           "id": "queue/1",
           "title": "Check project access",
-          "body": "Confirm the assigned person can reach the right project."
+          "body": "Confirm the assigned person can reach the right project.",
+          "how": "Open the assigned project and follow its preview link using your usual account. Check that the project name and page match the request before taking responsibility.",
+          "proof": "The assignee can reach both the request and the correct preview."
         },
         {
           "id": "queue/2",
           "title": "Select approved work",
-          "body": "Choose a request with current approval."
+          "body": "Choose a request with current approval.",
+          "how": "Filter the queue to approved requests and open one unassigned item. Check the latest decision, any expiry and any newer hold before selecting it.",
+          "proof": "The selected item has active approval with no later hold."
         },
         {
           "id": "queue/3",
           "title": "Confirm one assignee",
-          "body": "Make sure only one person takes responsibility for this change."
+          "body": "Make sure only one person takes responsibility for this change.",
+          "how": "Claim the request once, then refresh it to confirm the assignment. If someone else is listed, leave the work with that person and avoid a second edit.",
+          "proof": "Exactly one active assignee appears on the request."
         },
         {
           "id": "queue/4",
           "title": "Confirm the interpretation",
-          "body": "Compare the agreed work with the original feedback."
+          "body": "Compare the agreed work with the original feedback.",
+          "how": "Compare the accepted scope with the marked page and original recording. List the changes you plan to make and return any mismatch to the owner before editing.",
+          "proof": "All planned edits fit the decision and address the reported issue."
         },
         {
           "id": "queue/5",
           "title": "Share the estimate",
-          "body": "Share a realistic estimate when work begins."
+          "body": "Share a realistic estimate when work begins.",
+          "how": "Estimate the time to make the edit, check related pages and verify deployment. Mark the request in progress with a realistic finish window and revise it if a delay changes the estimate.",
+          "proof": "The reviewer can see when testing and delivery are expected to finish."
         }
       ],
       "next": [
@@ -1036,27 +1264,37 @@
         {
           "id": "edit/1",
           "title": "Isolate the change",
-          "body": "Limit changes to the parts the owner approved."
+          "body": "Limit changes to the parts the owner approved.",
+          "how": "Record the starting preview version and list the approved elements. Limit the edit to those elements and check whether any shared layout would also affect excluded pages.",
+          "proof": "The change list contains only approved elements and pages."
         },
         {
           "id": "edit/2",
           "title": "Fix the cause",
-          "body": "Address the cause across the agreed pages."
+          "body": "Address the cause across the agreed pages.",
+          "how": "Compare a failing example with a working one to isolate the cause. Apply the smallest reversible fix to the approved instances and check that the same interaction now works across them.",
+          "proof": "Every approved instance passes the original action without changing excluded examples."
         },
         {
           "id": "edit/3",
           "title": "Run the project checks",
-          "body": "Test the updated behavior and nearby features."
+          "body": "Test the updated behavior and nearby features.",
+          "how": "Run the project’s required checks and repeat the original interaction. Exercise neighboring controls, keyboard navigation and a narrow screen to catch side effects.",
+          "proof": "The required checks pass and adjacent controls still work."
         },
         {
           "id": "edit/4",
           "title": "Check for conflicts",
-          "body": "Check for newer work or decisions before saving."
+          "body": "Check for newer work or decisions before saving.",
+          "how": "Refresh the assignment and owner decision immediately before saving. Compare the latest shared revision with your starting point and pause if another edit or decision has intervened.",
+          "proof": "The assignment, scope and starting revision are still current at save time."
         },
         {
           "id": "edit/5",
           "title": "Preserve prior work",
-          "body": "Keep earlier work intact and preserve a way back."
+          "body": "Keep earlier work intact and preserve a way back.",
+          "how": "Review the final differences and save only the intended changes as a new preview revision. Keep the preceding revision available so this change can be reversed without replacing anyone else’s work.",
+          "proof": "The new revision preserves earlier work and has a clear reversal path."
         }
       ],
       "next": [
@@ -1087,27 +1325,37 @@
         {
           "id": "verify/1",
           "title": "Report progress",
-          "body": "Let the reviewer know the update is being tested."
+          "body": "Let the reviewer know the update is being tested.",
+          "how": "Move the request into testing once the preview edit is saved. Tell the reviewer which behavior is being checked and leave the result pending until the deployed page passes.",
+          "proof": "The status shows testing in progress without claiming completion."
         },
         {
           "id": "verify/2",
           "title": "Confirm the latest version",
-          "body": "Open the shared preview and confirm the latest change appears."
+          "body": "Open the shared preview and confirm the latest change appears.",
+          "how": "Wait for the saved revision to deploy, then open the shared preview link in a fresh session with the intended access. Check the final address, deployed version and visible change on the affected page.",
+          "proof": "The shared address serves the expected revision and shows the change."
         },
         {
           "id": "verify/3",
           "title": "Repeat the task",
-          "body": "Repeat the reported task at its original size and on mobile."
+          "body": "Repeat the reported task at its original size and on mobile.",
+          "how": "Repeat the recorded action at the original width, then try it on a phone-sized screen. Check that the target remains visible, reachable and usable through the entire task.",
+          "proof": "The task works at the original width and on mobile without clipping or obstruction."
         },
         {
           "id": "verify/4",
           "title": "Handle failures",
-          "body": "Keep the request open if any expected result is missing."
+          "body": "Keep the request open if any expected result is missing.",
+          "how": "Record the failing step, page, screen width and actual result. Return a fixable issue for correction or report the exact blocker, then repeat the failed test on the next deployed version.",
+          "proof": "A failed or unverified test keeps the request open."
         },
         {
           "id": "verify/5",
           "title": "Return a verified result",
-          "body": "Share the verified link with a short description of what changed."
+          "body": "Share the verified link with a short description of what changed.",
+          "how": "Open the exact link you plan to send and confirm it reaches the updated section. Share only the clickable preview link and a short description of the change and checks.",
+          "proof": "The reviewer can inspect the verified change in a browser without downloading anything."
         }
       ],
       "next": [
@@ -1143,17 +1391,23 @@
         {
           "id": "client/1",
           "title": "Compare to the brief",
-          "body": "Walk through the main visitor tasks against the agreed brief."
+          "body": "Walk through the main visitor tasks against the agreed brief.",
+          "how": "Open the reviewed preview and follow the main visitor journeys from the brief. For each journey, compare the visible outcome with the agreed goal on desktop and phone.",
+          "proof": "Every priority journey has a recorded result against the brief."
         },
         {
           "id": "client/2",
           "title": "Request changes",
-          "body": "Point out any remaining concerns for another review."
+          "body": "Point out any remaining concerns for another review.",
+          "how": "Mark the exact place where a goal still falls short. Describe the expected outcome and submit the remaining concern against the version you just reviewed.",
+          "proof": "The follow-up identifies the reviewed version, location and unresolved outcome."
         },
         {
           "id": "client/3",
           "title": "Accept the design",
-          "body": "Confirm the exact design that should move forward."
+          "body": "Confirm the exact design that should move forward.",
+          "how": "Confirm the exact preview revision and pages that meet the brief. Record design acceptance for that version and leave the launch decision for the separate release review.",
+          "proof": "The accepted version is identifiable and remains separate from publication approval."
         }
       ],
       "next": [
@@ -1184,17 +1438,23 @@
         {
           "id": "freeze/1",
           "title": "Lock the reference",
-          "body": "Keep a record of the version the client accepted."
+          "body": "Keep a record of the version the client accepted.",
+          "how": "Record the accepted preview address, revision and approval date together. Keep a read-only reference for each page type, including mobile layouts and expanded menus, so later edits can be compared with the exact decision.",
+          "proof": "A second reviewer can reopen the accepted revision and identify every approved page type."
         },
         {
           "id": "freeze/2",
           "title": "Plan content ownership",
-          "body": "Agree on who maintains shared information and individual pages."
+          "body": "Agree on who maintains shared information and individual pages.",
+          "how": "List recurring items such as opening hours, navigation, offers and staff profiles. For each one, name the editing role, the person who approves corrections and where the information should be changed. Assign page-specific copy separately.",
+          "proof": "Each shared item has one editing location and a named owner."
         },
         {
           "id": "freeze/3",
           "title": "Confirm staging authority",
-          "body": "Obtain separate permission to prepare the working site for testing."
+          "body": "Obtain separate permission to prepare the working site for testing.",
+          "how": "Show the owner the intended staging address and list the pages, features and integrations to be prepared there. Record the approved scope, restrictions and end date before beginning work. Keep public release as a separate decision.",
+          "proof": "The approval identifies the staging destination, permitted work and restrictions."
         }
       ],
       "next": [
@@ -1220,47 +1480,65 @@
         {
           "id": "wp/1",
           "title": "Isolate staging",
-          "body": "Keep work in progress separate from the public site."
+          "body": "Keep work in progress separate from the public site.",
+          "how": "Set up the approved test site with restricted access and discourage indexing. Use sample records and keep real payments, outbound messages and live bookings disabled. Check the test address in a signed-out browser.",
+          "proof": "An unauthenticated visitor cannot view staging, and test actions cannot reach real recipients."
         },
         {
           "id": "wp/2",
           "title": "Review editing tools",
-          "body": "Check that the chosen tools support the agreed features."
+          "body": "Check that the chosen tools support the agreed features.",
+          "how": "Match each required feature to an available WordPress or Elementor control. Check the installed versions and licenses, then try the most demanding layout or interaction on a sample page using the editor’s actual role.",
+          "proof": "Every required feature has a tested editing method or a recorded blocker."
         },
         {
           "id": "wp/3",
           "title": "Apply the design",
-          "body": "Apply the approved design consistently throughout the site."
+          "body": "Apply the approved design consistently throughout the site.",
+          "how": "Set the approved colors, type scale, content widths and spacing in the theme and global style controls. Apply those settings to a representative heading, button, paragraph and card. Compare the results at phone and desktop widths.",
+          "proof": "The sample components match the approved design using shared style settings."
         },
         {
           "id": "wp/4",
           "title": "Create structured content",
-          "body": "Organize repeated information so editors can update it once."
+          "body": "Organize repeated information so editors can update it once.",
+          "how": "Choose a repeated item, such as a team profile, and define fields for its name, image, description and links. Connect its listing card and detail page to the same record. Change one field and preview both views.",
+          "proof": "One saved edit updates both the listing and detail page."
         },
         {
           "id": "wp/5",
           "title": "Build global templates",
-          "body": "Create shared layouts for navigation and common page elements."
+          "body": "Create shared layouts for navigation and common page elements.",
+          "how": "Build the header, footer and recurring page layouts in the theme builder. Specify where each template appears and where it must be excluded. Visit one matching page and one exception to check the display rules.",
+          "proof": "Each test page has exactly the intended header, content layout and footer."
         },
         {
           "id": "wp/6",
           "title": "Translate each section",
-          "body": "Recreate each section with controls the editing team can use."
+          "body": "Recreate each section with controls the editing team can use.",
+          "how": "Work down the approved page section by section. Use editable containers, headings, images, text and buttons, with a repeated item template for lists. Check reading order, link destinations and image crops on narrow screens.",
+          "proof": "An editor can change the text, media and actions in each section through native controls."
         },
         {
           "id": "wp/7",
           "title": "Prove one editable page",
-          "body": "Have an editor change one example page and review the result."
+          "body": "Have an editor change one example page and review the result.",
+          "how": "Have an editor open a representative page, change a heading, replace a photo and update a button link. Preview the result on phone and desktop, then restore the starting revision. Note any action that required developer help.",
+          "proof": "The editor completes the edits and restores the page without touching code."
         },
         {
           "id": "wp/8",
           "title": "Populate and reconcile",
-          "body": "Compare all completed pages with the approved content list."
+          "body": "Compare all completed pages with the approved content list.",
+          "how": "Compare the approved sitemap with the staging page list, matching each address to its template and content record. Flag missing pages, duplicate routes, draft copy and unresolved images. Check redirects for retired addresses against the agreed plan.",
+          "proof": "Every approved address has a working destination or a documented release decision."
         },
         {
           "id": "wp/9",
           "title": "Test approved services",
-          "body": "Connect only the services the project owner authorized for testing."
+          "body": "Connect only the services the project owner authorized for testing.",
+          "how": "Check each integration against the owner’s approved test list. Use its test mode and a fictional entry to confirm the expected response, destination and error handling. Keep an integration disconnected when a safe test destination is unavailable.",
+          "proof": "Each approved test reaches only its designated test destination, or has a recorded blocker."
         }
       ],
       "next": [
@@ -1286,27 +1564,37 @@
         {
           "id": "stage/1",
           "title": "Compare section by section",
-          "body": "Compare each section with its approved design."
+          "body": "Compare each section with its approved design.",
+          "how": "Open the accepted preview and staging side by side at matching widths. Compare each section’s order, typography, imagery, spacing and interactive states. Record discrepancies against the page and section they affect.",
+          "proof": "Each visible difference is fixed and rechecked or explicitly accepted."
         },
         {
           "id": "stage/2",
           "title": "Run the release checks",
-          "body": "Check accessibility, navigation, loading and search visibility settings."
+          "body": "Check accessibility, navigation, loading and search visibility settings.",
+          "how": "Navigate key pages with the keyboard, including menus and dialogs, and check focus, headings and image descriptions. Inspect broken links, slow assets, redirects, page titles and canonical addresses. Keep staging restricted while checking the planned public search settings.",
+          "proof": "The release checklist includes results for navigation, accessibility, loading and search settings."
         },
         {
           "id": "stage/3",
           "title": "Rehearse real journeys safely",
-          "body": "Try common tasks with sample information and no real transactions."
+          "body": "Try common tasks with sample information and no real transactions.",
+          "how": "Walk through common tasks from their normal entry pages, including a phone visit from a service page. Use fictional data in test mode and exercise success, invalid input, cancellation and retry. Inspect the test destination for duplicate or missing entries.",
+          "proof": "Each journey ends as expected with no real booking, charge or outgoing customer message."
         },
         {
           "id": "stage/4",
           "title": "Obtain client acceptance",
-          "body": "Ask the client to review the site and confirm any outstanding concerns."
+          "body": "Ask the client to review the site and confirm any outstanding concerns.",
+          "how": "Give the client the staging link, revision and a short list of tasks to try. Ask them to review the final copy, key actions and editing experience. Attach their decision and any exceptions to that exact revision.",
+          "proof": "The client has accepted the specific staging version or listed the changes still required."
         },
         {
           "id": "stage/5",
           "title": "Make the go or hold decision",
-          "body": "Wait for an explicit release decision from the authorized owner."
+          "body": "Wait for an explicit release decision from the authorized owner.",
+          "how": "Present the approved staging version, test results, unresolved risks and recovery plan to the release owner. Record whether to launch or hold, including the destination and permitted release window. Keep the current public site in place until launch is authorized.",
+          "proof": "An explicit release decision covers the exact version, destination and timing."
         }
       ],
       "next": [
@@ -1342,32 +1630,44 @@
         {
           "id": "launch/1",
           "title": "Prepare the window",
-          "body": "Confirm the launch time, responsible people and recovery plan."
+          "body": "Confirm the launch time, responsible people and recovery plan.",
+          "how": "Confirm the release time and time zone with the people responsible for deployment, testing and recovery. Verify the previous version can be restored and agree on which failures require a rollback. Arrange how to preserve any new submissions during the change.",
+          "proof": "A named recovery lead can identify the restore point and the conditions for using it."
         },
         {
           "id": "launch/2",
           "title": "Deploy the accepted build",
-          "body": "Publish only the version approved for release."
+          "body": "Publish only the version approved for release.",
+          "how": "Match the release candidate to the version the owner approved. Apply the agreed deployment procedure during the authorized window, preserving current customer activity and excluding test records. Stop if the candidate or destination differs.",
+          "proof": "The public deployment record identifies the exact approved revision and destination."
         },
         {
           "id": "launch/3",
           "title": "Check production settings",
-          "body": "Check that visitors and search engines can reach the intended pages."
+          "body": "Check that visitors and search engines can reach the intended pages.",
+          "how": "Open the public address in a signed-out browser and verify the final secure destination. Check representative old links, canonical URLs, search visibility and the sitemap against the launch plan. Confirm private pages remain restricted.",
+          "proof": "Public pages resolve to the intended domain, while private areas remain inaccessible to visitors."
         },
         {
           "id": "launch/4",
           "title": "Try the live site",
-          "body": "Try key journeys on the public site from desktop and mobile."
+          "body": "Try key journeys on the public site from desktop and mobile.",
+          "how": "Use desktop and phone browsers to open the homepage, a key landing page and a previously bookmarked address. Follow the main navigation and call to action to the expected destination. Stop before any real submission or payment unless a live test is separately authorized.",
+          "proof": "Both device checks reach the intended destinations without broken links or blocked controls."
         },
         {
           "id": "launch/5",
           "title": "Roll back if needed",
-          "body": "Restore the previous version if an agreed stop condition occurs."
+          "body": "Restore the previous version if an agreed stop condition occurs.",
+          "how": "If an agreed stop condition occurs, inform the release lead and pause further changes. Follow the authorized recovery plan, protecting records created since launch. Reopen the affected pages and repeat the test that failed.",
+          "proof": "The restored version passes the failed journey and recent records are accounted for."
         },
         {
           "id": "launch/6",
           "title": "Record success",
-          "body": "Record the working address and the checks completed after launch."
+          "body": "Record the working address and the checks completed after launch.",
+          "how": "Record the public URL, deployed revision, release time and results of the live checks. Link remaining issues to an owner and a retest date. Give the team the verified browser link and a concise description of what changed.",
+          "proof": "The release record opens the working site and identifies the revision that passed testing."
         }
       ],
       "next": [
@@ -1398,27 +1698,37 @@
         {
           "id": "care/1",
           "title": "Hand over the system",
-          "body": "Show editors where to make changes and how to request help."
+          "body": "Show editors where to make changes and how to request help.",
+          "how": "Walk editors through a common update, such as changing hours, previewing the result and requesting approval. Have one editor repeat the task on staging. Show where to report a problem and how to identify the affected page.",
+          "proof": "An editor can complete the sample update and explain how to request help."
         },
         {
           "id": "care/2",
           "title": "Monitor the rollout",
-          "body": "Watch for broken links, unexpected traffic changes and failed tasks."
+          "body": "Watch for broken links, unexpected traffic changes and failed tasks.",
+          "how": "Compare page errors, visits and completed tasks with a similar period before launch. Investigate sudden changes by page and device, checking measurement issues before attributing a drop to the design. Assign each confirmed problem for follow-up.",
+          "proof": "Each material change has a documented explanation or an assigned investigation."
         },
         {
           "id": "care/3",
           "title": "Maintain quality",
-          "body": "Review page accuracy, accessibility and performance regularly."
+          "body": "Review page accuracy, accessibility and performance regularly.",
+          "how": "Set a review date for content likely to expire, including offers, hours and team information. Retest a sample from each page type for keyboard access, broken links and loading speed. Record the result and schedule repairs for regressions.",
+          "proof": "The maintenance log records the tested pages, results, owners and next review date."
         },
         {
           "id": "care/4",
           "title": "Improve with evidence",
-          "body": "Choose improvements based on visitor behavior and feedback."
+          "body": "Choose improvements based on visitor behavior and feedback.",
+          "how": "Choose one recurring complaint or point where visitors leave a task. Define the improvement you expect and the measure that would show it. Test an approved change against a comparable baseline before deciding whether to keep it.",
+          "proof": "A before-and-after comparison supports a decision to keep, revise or reverse the change."
         },
         {
           "id": "care/5",
           "title": "Preserve continuity",
-          "body": "Keep the latest decisions and next steps available to the team."
+          "body": "Keep the latest decisions and next steps available to the team.",
+          "how": "Update the project record with the current revision, verified website link, last decision and outstanding work. Link to the authoritative source and identify the next person responsible. Keep private evidence in its approved location.",
+          "proof": "A new team member can locate the current version and identify the next authorized action."
         }
       ],
       "next": [
@@ -1454,27 +1764,37 @@
         {
           "id": "editorial/1",
           "title": "Choose a reviewer",
-          "body": "Choose someone qualified to check accuracy and permissions."
+          "body": "Choose someone qualified to check accuracy and permissions.",
+          "how": "Identify which facts, claims and images need review. Choose a subject expert for accuracy and a person authorized to clear any usage rights. Tell each reviewer what decision is needed.",
+          "proof": "Each factual or rights question has a designated qualified reviewer."
         },
         {
           "id": "editorial/2",
           "title": "Create a version",
-          "body": "Prepare a specific draft for review."
+          "body": "Prepare a specific draft for review.",
+          "how": "Prepare a dated draft with the headline, copy, images, captions and destination links in context. Include the intended audience, publishing channel and supporting references. Give the draft a version identifier so the decision stays attached to the reviewed wording.",
+          "proof": "Reviewers can open one identifiable draft and see its intended use."
         },
         {
           "id": "editorial/3",
           "title": "Decide and revise",
-          "body": "Record requested changes and return the revised draft for approval."
+          "body": "Record requested changes and return the revised draft for approval.",
+          "how": "Record each requested revision beside the wording or image it affects. Prepare a new version, summarize what changed and return it to the reviewer. Keep the earlier decision with the earlier version.",
+          "proof": "The final decision names the exact draft that will be used."
         },
         {
           "id": "editorial/4",
           "title": "Limit standing permission",
-          "body": "Define when an ongoing permission expires or needs another review."
+          "body": "Define when an ongoing permission expires or needs another review.",
+          "how": "For recurring content, describe which edits the owner allows, for which audience and until what date. Give an example of an allowed update and a change that needs fresh review. Record who can withdraw that permission.",
+          "proof": "The editor can distinguish a permitted repeat update from one requiring new approval."
         },
         {
           "id": "editorial/5",
           "title": "Separate distribution",
-          "body": "Confirm each additional publishing destination separately."
+          "body": "Confirm each additional publishing destination separately.",
+          "how": "List every proposed channel and check the wording, image rights, audience and timing for each. Route changes in format or audience back to the appropriate reviewer. Leave a destination unpublished until its permission is confirmed.",
+          "proof": "Every scheduled destination has a matching approved version and permission."
         }
       ],
       "next": [
@@ -1500,22 +1820,30 @@
         {
           "id": "events/1",
           "title": "Check eligibility",
-          "body": "Identify which approved requests could benefit from an alert."
+          "body": "Identify which approved requests could benefit from an alert.",
+          "how": "For planning only, list the points where someone needs to act, such as a request awaiting review. For each proposed alert, identify the recipient role and what they would do next. Exclude events that need no action.",
+          "proof": "Each proposed alert is tied to a recipient role and a specific decision."
         },
         {
           "id": "events/2",
           "title": "Request approval",
-          "body": "Seek separate approval before introducing automated notifications."
+          "body": "Seek separate approval before introducing automated notifications.",
+          "how": "Draft a proposal showing when notifications would occur, who would receive them and how they could be paused. Include a fictional example and the fallback when delivery fails. Keep notifications off pending a separate decision.",
+          "proof": "The proposal identifies the approval owner and leaves all delivery inactive."
         },
         {
           "id": "events/3",
           "title": "Send the minimum",
-          "body": "Include only the information needed to find the request."
+          "body": "Include only the information needed to find the request.",
+          "how": "As a planning exercise, write a sample alert with a generic status and a link to the authorized review space. Omit comment text, names, recordings and access details. Review the wording as it might appear on a locked phone.",
+          "proof": "The sample explains the next action without revealing the contents of a request."
         },
         {
           "id": "events/4",
           "title": "Test delivery and fallback",
-          "body": "Plan for missed or repeated alerts so work remains visible."
+          "body": "Plan for missed or repeated alerts so work remains visible.",
+          "how": "Plan test cases for an alert arriving twice, arriving late or never arriving. Use fictional requests to describe how a reviewer would find the original item and avoid doing the work twice. Define how unresolved delivery issues would be noticed.",
+          "proof": "The proposed test plan preserves one review decision in every delivery scenario."
         }
       ],
       "next": [
@@ -1541,27 +1869,37 @@
         {
           "id": "portal/1",
           "title": "Define the target",
-          "body": "Identify what reviewers should be able to do in one place."
+          "body": "Identify what reviewers should be able to do in one place.",
+          "how": "For the proposed portal, sketch the path from opening a project to reviewing a change and seeing its outcome. Label each screen with the reviewer’s main task and the information needed to complete it.",
+          "proof": "The proposed screen sequence covers opening, commenting, deciding and checking the result."
         },
         {
           "id": "portal/2",
           "title": "Design access by project",
-          "body": "Plan how each reviewer will see only the appropriate projects."
+          "body": "Plan how each reviewer will see only the appropriate projects.",
+          "how": "Draft a table of which roles could view, comment or approve within each project. Use two fictional projects to illustrate what happens when the same person has different roles. Include a case where their access has ended.",
+          "proof": "The plan specifies the allowed and denied actions for each sample role and project."
         },
         {
           "id": "portal/3",
           "title": "Preserve browser capture",
-          "body": "Keep comments and demonstrations tied to the page being reviewed."
+          "body": "Keep comments and demonstrations tied to the page being reviewed.",
+          "how": "Sketch how a reviewer would mark a page, describe the issue and optionally record a demonstration with consent. Show the page revision, screen width and marker alongside the draft. Include controls to inspect, revise or discard the draft before submission.",
+          "proof": "A mock review connects each comment to its page and gives the reviewer a clear choice before sending."
         },
         {
           "id": "portal/4",
           "title": "Migrate without loss",
-          "body": "Plan how to preserve existing feedback and decisions."
+          "body": "Plan how to preserve existing feedback and decisions.",
+          "how": "Plan how each existing request, attachment, decision and status would match a destination record. Design a rehearsal with fictional examples, including an unresolved item and a revised decision. Define how to pause and recover if anything is missing.",
+          "proof": "The migration plan includes reconciliation of both totals and individual record relationships."
         },
         {
           "id": "portal/5",
           "title": "Test the transition",
-          "body": "Confirm the proposed experience works before replacing the current one."
+          "body": "Confirm the proposed experience works before replacing the current one.",
+          "how": "Prepare a pilot checklist for opening a project, leaving feedback, confirming approval and checking the updated preview on phone and desktop. Define who would review the pilot and which failures would prevent a switch. Keep the existing review process available until a separate transition decision.",
+          "proof": "The pilot plan names acceptance checks, a decision owner and a fallback route."
         }
       ],
       "next": [
@@ -1576,7 +1914,7 @@
     }
   ],
   "title": "Website project flow",
-  "prompt": "Open https://github.com/createlocalmarketing/dev/blob/main/0-websites/README.md with the GitHub connection. Read the latest workflow on main. Make the requested public chart edits only in 0-websites/, test them, commit without force, and verify the updated public link. Keep client records and internal code private.",
+  "prompt": "Read https://github.com/createlocalmarketing/dev/blob/main/0-websites/README.md using the GitHub connection. Follow the 30 stages in workflow.json. Each step has a task, method and acceptance check. Use review-demo.js to understand the feedback example. Confirm project scope separately. For requested public chart edits, change only 0-websites/ on main, run node verify.mjs, commit without force and verify the working link. Keep private material out of the public repository.",
   "overview": "Follow the path from a project brief to a working website, including feedback, approval and follow-up.",
   "example": "A reviewer can request another change or accept the design after checking the updated preview."
 }

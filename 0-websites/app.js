@@ -10,7 +10,7 @@ async function get(path,format='json'){
  return format==='text'?res.text():res.json();
 }
 async function load(){
- const data=await get('workflow.json');
+ const data=await get('workflow.json?v=12');
  init(data);
 }
 function init(D){
@@ -102,14 +102,16 @@ function reveal(force=false){const c=coords[active],sc=$('scroller');if(!c)retur
 }
 function setZoom(z){zoom=Math.max(.13,Math.min(1.8,z));draw();reveal(true)}
 $('more').onclick=()=>setZoom(zoom+.15);$('less').onclick=()=>setZoom(zoom-.15);$('whole').onclick=()=>setZoom(Math.min(1,($('scroller').clientHeight-5)/height));$('zoomLvl').onclick=()=>setZoom(1);
+const instruction=t=>`<div class="stepbody">${esc(t.body)}<p class="guide"><b>How to do it</b>${esc(t.how)}</p><p class="proof"><b>How to verify</b>${esc(t.proof)}</p></div>`;
 function details(id,n){
  let s=S[id],nexts=s.next,main=nexts.filter(r=>r.kind!=='planned'&&(['client','care'].includes(id)||r.kind!=='retry'||id==='hold')),other=nexts.filter(r=>!main.includes(r));
  const section=$('sheet');
  section.innerHTML=`<div class="topline"><button class="mobile plain" id="back">Back to map</button><span class="over">${pad(s.index)} · ${s.phase}</span><button class="sq" title="Copy step link" aria-label="Copy step link" id="permalink">${icon('link')}</button></div>
  <h2>${esc(s.title)}</h2><p class="blurb">${esc(s.summary)}</p><div class="role"><span class="chip">${icon('user',16)}</span>${esc(s.owner)}</div>
  ${s.basis==='proposed'||s.id==='policy'?'<div class="note">This path requires separate implementation. Website edits currently require human approval.</div>':''}
+ ${['capture','send','human','verify'].includes(id)?'<div class="flex" style="margin-top:13px"><button class="btn primary" data-to="demo">Try feedback</button>'+fileLink('review-demo.js','Example code')+'</div>':''}
  <div class="row subhead"><h3>${s.steps.length} steps</h3><button class="plain" id="expand">Expand all</button></div>
- <div class="steps">${s.steps.map((t,i)=>`<details data-step="${i+1}" ${i===n-1?'open':''}><summary><span class="num">${pad(i+1)}</span>${esc(t.title)}${icon('chev',16)}</summary><div class="stepbody">${esc(t.body)}</div></details>`).join('')}</div>
+ <div class="steps">${s.steps.map((t,i)=>`<details data-step="${i+1}" ${i===n-1?'open':''}><summary><span class="num">${pad(i+1)}</span>${esc(t.title)}${icon('chev',16)}</summary>${instruction(t)}</details>`).join('')}</div>
  <div class="result"><div class="line">${icon('check')}Stage deliverable</div>${esc(s.result)}</div>
  ${id==='start'||id==='preview'||id==='verify'?'<button class="btn" data-to="handoff">Share this workflow</button>':''}
  ${other.length?`<div class="moreLinks"><div class="tag">Other paths</div>${other.map(x=>`<button class="plain" data-to="${x.id}">${esc(x.label)} · ${x.kind==='planned'?'Proposed':esc(S[x.id].title)}</button>`).join('')}</div>`:''}`;
@@ -129,19 +131,25 @@ function audit(){
  const root=$('other');
  root.innerHTML=`<div class="doc"><div class="over">Create Local Marketing · Website workflow</div>
  <div class="row"><h1>All steps</h1>${button('start','View map')}</div>
- <p style="margin:12px 0">Select any step to open its place in the chart.</p>
+ <p style="margin:12px 0">Expand a step for instructions and a completion check, or jump to its place on the chart.</p>
  <label>Search all 169 steps<input id="filter" type="search" placeholder="Try preview, approval or launch"></label>
- <p id="found" class="mini" aria-live="polite" style="margin:12px 0"></p>
+ <div class="row" style="margin:14px 0"><p id="found" class="mini" aria-live="polite"></p><button class="btn" id="openSteps">Expand all</button></div>
  <div id="stepList"></div></div>`;
  function filter(){
   const q=$('filter').value.trim().toLowerCase();let count=0;
   $('stepList').innerHTML=D.stages.map(stage=>{
-   const rows=stage.steps.filter(t=>[stage.title,t.id,t.title,t.body].join(' ').toLowerCase().includes(q));
+   const rows=stage.steps.filter(t=>[stage.title,t.id,t.title,t.body,t.how,t.proof].join(' ').toLowerCase().includes(q));
    count+=rows.length;
-   return rows.length?`<section class="card"><h2>${pad(stage.index)} · ${esc(stage.title)}</h2>${rows.map(t=>`<button class="stepRow" data-to="${esc(t.id)}"><b>${esc(t.title)}</b><span>${esc(t.body)}</span></button>`).join('')}</section>`:'';
+   return rows.length?`<section class="card"><h2>${pad(stage.index)} · ${esc(stage.title)}</h2>${rows.map(t=>`<details><summary><span class="num">${pad(t.id.split('/')[1])}</span>${esc(t.title)}${icon('chev',16)}</summary>${instruction(t)}<div class="flex" style="margin:0 0 12px">${button(t.id,'Open in chart')}<button class="plain" data-ref="${esc(t.id)}">Copy step link</button></div></details>`).join('')}</section>`:'';
   }).join('');
-  $('found').textContent=count===1?'1 step':count+' steps';
+  $('openSteps').textContent='Expand all';$('openSteps').hidden=count===0;
+   $('found').textContent=count===1?'1 step':count+' steps';
  }
+ $('openSteps').onclick=()=>{
+  const steps=[...root.querySelectorAll('#stepList details')],expand=steps.some(el=>!el.open);
+  for(const el of steps)el.open=expand;
+  $('openSteps').textContent=expand?'Collapse all':'Expand all';
+ };
  $('filter').oninput=filter;filter();
 }
 function handoff(code){
@@ -161,7 +169,7 @@ function handoff(code){
  <section class="card" style="margin-top:20px"><div class="row"><h2>Update the shared workflow</h2><button id="copy" class="btn">${icon('copy',16)}Copy instructions</button></div>
  <p>${esc(D.prompt)}</p>
  <div class="flex" style="margin-top:15px">${fileLink('workflow.json','Workflow data')}${fileLink('AGENTS.md','Delivery rules')}${fileLink('app.js','Chart code')}</div></section>
- <section class="card" id="sourceCard"><h2>Review an update</h2><p>Open the preview, mark what needs attention and check the proposed change. After approval, the team updates the preview and verifies the result at the same link.</p><div class="flex" style="margin-top:15px">${button('capture','View review process')}${button('verify/5','Verify a change')}</div></section></div>`;
+ <section class="card" id="sourceCard"><h2>Review an update</h2><p>Open the preview, mark what needs attention and check the proposed change. After approval, the team updates the preview and verifies the result at the same link.</p><div class="flex" style="margin-top:15px">${button('demo','Try interactive feedback')}${fileLink('review-demo.js','Example code')}${button('capture','View review process')}${button('verify/5','Verify a change')}</div></section></div>`;
  $('copyEntry').onclick=()=>copy(ENTRY);$('copyPublic').onclick=()=>copy(LIVE);$('copy').onclick=()=>copy(D.prompt);
  if(code)requestAnimationFrame(()=>$('sourceCard').scrollIntoView());
 }
@@ -170,7 +178,7 @@ function find(){
  const run=()=>{let q=$('q').value.trim().toLowerCase(),hits=[];
  for(let s of D.stages){
     if(!q||[s.id,s.title,s.phase,s.owner].join(' ').toLowerCase().includes(q))hits.push([s.id,s.title,s.phase+' · '+s.steps.length+' steps']);
-    else for(let t of s.steps)if((t.id+' '+t.title+' '+t.body).toLowerCase().includes(q))hits.push([t.id,t.title,s.title])
+    else for(let t of s.steps)if((t.id+' '+t.title+' '+t.body+' '+t.how+' '+t.proof).toLowerCase().includes(q))hits.push([t.id,t.title,s.title])
  }
  $('finds').innerHTML=`<p class="mini" style="margin:12px 0">${hits.length?hits.length>60?'First 60 matches. Refine your search to narrow the list.':hits.length+' results':'No matches. Try another search.'}</p>`+hits.slice(0,60).map(([id,t,s])=>`<button data-to="${esc(id)}">${esc(t)}<span class="mini">${esc(s)}</span></button>`).join('')
  };$('q').oninput=run;$('q').focus();run()
@@ -181,18 +189,18 @@ function navigate(to,panel=true){
  render(panel);
 }
 function render(open=false){
- let [id,ref]=location.hash.slice(1).split('/');if(!Object.hasOwn(S,id)&&!Object.hasOwn(kinds,id)&&!['handoff','code','review'].includes(id))id='start';
+ let [id,ref]=location.hash.slice(1).split('/');if(!Object.hasOwn(S,id)&&!Object.hasOwn(kinds,id)&&!['handoff','code','review','demo'].includes(id))id='start';
  const inReview=id==='review';if(inReview)id='capture';
  const prior=view;
- if(Object.hasOwn(kinds,id))view='aud';
+ if(id==='demo')view='demo';else if(Object.hasOwn(kinds,id))view='aud';
  else if(id==='handoff'||id==='code')view='pass';
  else view=(id==='client'?prior==='loop':(S[id].index>=12&&S[id].index<=21)||['portal','events'].includes(id))?'loop':'home';
  $('panel').classList.remove('open');for(let el of document.querySelectorAll('nav button')){el.classList.toggle('active',el.id===view);el.setAttribute('aria-current',el.id===view?'page':'false')}
  let chart=view==='home'||view==='loop';$('map').hidden=!chart;$('other').hidden=chart;
- if(!chart){$('other').scrollTop=0;view==='aud'?audit(id,ref):handoff(id==='code');return}
+ if(!chart){$('other').scrollTop=0;view==='demo'?showReviewDemo($('other')):view==='aud'?audit(id,ref):handoff(id==='code');return}
  review=view==='loop';active=id;focusStep=(+ref>=1&&+ref<=S[id].steps.length&&Number.isInteger(+ref))?+ref:1;
  $('maptitle').textContent=review?'Live website review':'Website build map';
- $('metrics').innerHTML=review?'Human approval <span class="wide">· Dashed paths are proposed</span>':'30 stages · 169 steps <span class="wide">· Public workflow</span>';
+ $('metrics').innerHTML=review?'Human approval <span class="wide">· Dashed paths are proposed</span>':'30 stages · 169 steps <span class="wide">· Instructions and checks</span>';
  if(prior!==view||zoom<.58)zoom=1;
  draw();details(id,focusStep);reveal(prior!==view||id==='start');
  if(isMobile()&&open)$('panel').classList.add('open');
