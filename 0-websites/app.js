@@ -192,7 +192,7 @@ function render(open=false){
  if(!chart){$('other').scrollTop=0;view==='aud'?audit(id,ref):handoff(id==='code');return}
  review=view==='loop';active=id;focusStep=(+ref>=1&&+ref<=S[id].steps.length&&Number.isInteger(+ref))?+ref:1;
  $('maptitle').textContent=review?'Live website review':'Website build map';
- $('metrics').innerHTML=review?'Human approval <span class="wide">· Dashed paths are proposed</span>':'30 stages · 169 steps <span class="wide">· 3,346 marketing checks</span>';
+ $('metrics').innerHTML=review?'Human approval <span class="wide">· Dashed paths are proposed</span>':'30 stages · 169 steps <span class="wide">· Public workflow</span>';
  if(prior!==view||zoom<.58)zoom=1;
  draw();details(id,focusStep);reveal(prior!==view||id==='start');
  if(isMobile()&&open)$('panel').classList.add('open');
