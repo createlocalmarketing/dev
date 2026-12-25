@@ -119,10 +119,8 @@ label{display:block;font-size:12px;font-weight:550;color:#514c56}label>*{display
 /* The spotlight remains transparent and interactive over the original controls. */
 #am-spot,#am-pointer,#am-scrim{position:fixed;display:block;pointer-events:none}
 :is(#am-spot,#am-pointer,#am-scrim)[hidden],body:has(#modal[open],#am-welcome[open]) :is(#am-spot,#am-pointer,#am-scrim){display:none!important}
-#am-spot{z-index:1002;border:2px solid #ffe4ed;box-shadow:0 0 0 2px #f67e9c,0 0 30px 3px #ff789166,0 0 0 250vmax rgba(20,12,22,.77);border-radius:17px}
-#am-spot:after{content:'';position:absolute;inset:-7px;border:1.5px solid #ffb9cc;border-radius:inherit;animation:am-pulse 2s ease-out infinite;pointer-events:none}
-@keyframes am-pulse{0%{opacity:.85}75%,100%{opacity:0;inset:-14px}}
-#am-scrim{inset:0;z-index:1001;pointer-events:auto;touch-action:pinch-zoom;overscroll-behavior:contain}
+#am-spot{z-index:1002;border:2px solid rgba(190,59,94,.55);box-shadow:0 0 0 1px #ffffffa8;border-radius:17px}
+#am-scrim{inset:0;z-index:1001;background:rgba(20,12,22,.42);opacity:0}
 #am-pointer{width:17px;height:17px;background:#fff;transform:translate(-50%,-42%) rotate(45deg);border-top:1px solid #f8e9e9;border-left:1px solid #f8e9e9;z-index:1005}
 body.am-touring .am-highlight{outline:none!important;box-shadow:none!important}
 body.am-touring .page{padding-bottom:calc(var(--am-bottom) + 75vh)!important}
@@ -136,4 +134,70 @@ body.am-touring .page{padding-bottom:calc(var(--am-bottom) + 75vh)!important}
 @media(max-width:740px){#am-guide{width:min(415px,calc(100vw - 22px));padding:12px 16px;border-radius:19px}#am-guide .am-learning h3{font-size:24px;margin:7px 0}#am-guide .am-learning p{font-size:13.5px;line-height:1.39}#am-guide .am-exercise{padding:10px;font-size:12.5px}#am-guide .am-foot{margin-top:12px}}
 @media(max-height:640px),(max-width:350px){#am-guide{padding:9px 12px;max-height:calc(100dvh - 180px)}#am-guide .am-learning h3{font-size:21px;margin:5px 0}#am-guide .am-learning p{font-size:12px;margin:4px 0}#am-guide .am-exercise{padding:6px 8px;font-size:11.5px}#am-guide .am-foot{margin-top:5px}#am-guide .am-foot button{padding:6px 8px;min-height:34px}}
 @media(max-height:480px){#am-guide{max-height:calc(100dvh - 158px)}#am-guide .am-exercise{display:none}#am-guide .am-foot{position:sticky;bottom:0;background:#fff}#am-guide .am-learning h3{font-size:17px}#am-guide .am-ghead{height:25px}}
-@media(prefers-reduced-motion:reduce){#am-spot:after{animation:none;opacity:.45}}
+@media(prefers-reduced-motion:reduce){#am-scrim{opacity:0!important}}
+
+/* Each tour stop measures the complete control in its final layout. */
+body.am-touring .page{animation:none!important}
+body.am-touring .shell,body.am-touring .am-highlight{transition:none!important}
+body.am-touring .am-highlight{transform:none!important}
+body.am-touring .tools .field input{min-width:0;width:100%}
+body.am-touring .tools .field svg{flex:none}
+body.am-touring .tabs{gap:5px}
+body.am-touring #listing .rowmain{margin-block:5px;padding-block:10px}
+body.am-touring #am-guide{overscroll-behavior:contain}
+@media(max-height:480px){
+ body.am-touring .realtile{padding:7px;gap:2px}
+ body.am-touring .realtile strong{font-size:23px}
+ body.am-touring .realtile small{font-size:11px}
+ body.am-touring #am-guide .am-foot{margin-top:4px;bottom:-1px;background:#fff}
+}
+
+#am-guide{
+ --am-safe-top:env(safe-area-inset-top,0px);--am-safe-right:env(safe-area-inset-right,0px);
+ --am-safe-bottom:env(safe-area-inset-bottom,0px);--am-safe-left:env(safe-area-inset-left,0px);
+ overflow-wrap:anywhere;
+}
+body.am-touring .tools .field{height:auto;min-height:42px;padding-block:6px}
+body.am-touring #am-guide .am-foot{flex-wrap:wrap}
+@media(max-width:740px),(pointer:coarse){
+ body.am-touring .tools .field input,body.am-touring .tools select,body.am-touring #jump{font-size:max(16px,1em)}
+ body.am-touring #am-guide .am-foot{gap:4px}
+ body.am-touring #am-guide .am-foot button{padding-inline:7px}
+}
+#am-guide.am-typing:not([hidden]){display:flex;align-items:center;justify-content:space-between;gap:3px;flex-wrap:wrap;padding:5px 9px 8px;box-shadow:0 3px 15px #1e071424}
+#am-guide.am-typing :is(.am-learning,.am-tag,.am-try,.am-fold){display:none}
+#am-guide.am-typing .am-ghead{height:auto;gap:2px}
+#am-guide.am-typing .am-foot{margin:0;padding:0;position:static}
+#am-guide.am-typing .am-foot button{min-height:36px;padding:6px}
+
+@media(max-width:740px) and (min-height:481px){
+ #am-guide .am-tag span{white-space:normal;overflow:visible;line-height:1.2}
+ #am-guide .am-ghead button,#am-guide .am-foot button{min-height:40px}
+ #am-guide .am-fold,#am-guide .am-exit{min-width:36px}
+}
+
+body.am-touring .shell{padding-left:env(safe-area-inset-left,0px);padding-right:env(safe-area-inset-right,0px)}
+body.am-touring .shell header{top:env(safe-area-inset-top,0px)}
+@media(max-width:739px){
+ body.am-touring .shell.am-zoomed{width:var(--am-view-width);margin-left:var(--am-pan-x)}
+ body.am-touring .shell.am-zoomed header{top:calc(env(safe-area-inset-top,0px) + var(--am-pan-y));padding-inline:10px;gap:4px}
+ body.am-touring .shell.am-zoomed header .moblogo img{width:54px}
+ body.am-touring .shell.am-zoomed header>.btn.dark span{display:none}
+}
+
+/* Keep the welcome at a stable height as inline video loads. */
+#am-welcome[data-screen=greeting] .am-picture{min-height:0;height:min(64vw,39dvh,320px)}
+#am-welcome .am-picture video{position:absolute;inset:0;width:100%;height:100%;background:transparent;object-fit:cover;object-position:50% 50%;opacity:0;pointer-events:none;transition:opacity .25s}
+#am-welcome .am-picture.am-running video{opacity:1}
+#am-welcome .am-picture.am-running i{display:none}
+@media(max-height:670px){#am-welcome[data-screen=greeting] .am-picture{height:min(63vw,32dvh)}}
+@media(prefers-reduced-motion:reduce){#am-welcome .am-picture video{display:none}}
+
+/* Preserve large body text and wrap the phone controls independently. */
+#am-welcome[data-screen=greeting] .am-card>*{max-width:100%;min-width:0;overflow-wrap:anywhere}
+#am-welcome[data-screen=greeting] .am-card h1{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+#am-welcome[data-screen=greeting] :is(.am-cta,.am-under button){min-width:0;white-space:normal;overflow-wrap:anywhere;line-height:1.32}
+#am-welcome[data-screen=greeting] .am-under{flex-wrap:wrap}
+#am-welcome[data-screen=greeting] .am-under button{flex:1 0 auto;max-width:100%;min-height:42px}
+#am-welcome[data-screen=greeting] .am-cta{padding:10px 12px}
+#am-welcome[data-screen=greeting] .am-cta svg{flex-shrink:0}
