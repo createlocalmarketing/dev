@@ -117,6 +117,7 @@ heart:'M12 21 3 12C-2 5 7-2 12 6 17-2 26 5 21 12Z',layers:'M12 2 2 7l10 5 10-5z 
 'use strict';
 
 const ticketType='Change request|Article idea|Content feedback|Day note|Equipment issue|Website update|Question|Other';
+let returnDay=null;
 const taskKey=k=>['queue','tickets'].includes(k);
 const whenMT=iso=>new Intl.DateTimeFormat('sv-SE',{timeZone:'America/Denver'}).format(new Date(iso));
 const timeMT=iso=>new Date(iso).toLocaleTimeString('en-US',{timeZone:'America/Denver',hour:'numeric',minute:'2-digit'});
@@ -133,7 +134,7 @@ function historyOfChanges(n){
  if(old&&JSON.stringify(old)===JSON.stringify(r))continue;
  const kind=!old?'Added':r.status!==old.status?'Status changed':'Updated';
  if(!old&&!r.created)r.created=date;
- if(taskKey(k)&&r.status==='Done'&&old?.status!=='Done')r.closed=date;
+ if(taskKey(k)&&r.status==='Done'&&old?.status!=='Done')r.closed=r.kind==='Day note'?(r.date||date):date;
  else if(taskKey(k)&&r.status!=='Done')delete r.closed;
  log.push({date,at,key:k,record:r.id,author:who(),before:old?.status||'',status:r.status||'',title:r.title,kind,prior:taskKey(k)?old:undefined,after:taskKey(k)?structuredClone(r):undefined})
  }
@@ -174,7 +175,7 @@ function daily(d){
  const work=(list,emptyText)=>list.length?list.map(([k,r],i)=>find(k,r.id)?row(k,r,i):`<div class="event">${E(r.title)} · archived</div>`).join(''):`<div class="caption">${emptyText}</div>`;
  const reports=['reports','results','runs','deliverables','history'].flatMap(k=>rows(k).filter(r=>r.date===d&&match(r,query)).map(r=>[k,r]));
  const log=[...timeline,...comments].sort((a,b)=>b.at.localeCompare(a.at));
- return `<div class="daily"><div class="daymove">${iconbtn('earlier','left','Previous day')}${btn('backcal',I('calendar',15)+'Back to calendar','all')}${iconbtn('later','right','Next day')}</div><div class="dayhead"><div><h2>${fmt(d,true)}</h2><small>${pending.length} pending · ${finished.length} completed · ${comments.length} comments</small></div><div class="flex">${can()?btn('ticket',I('plus',15)+'Request','btn dark')+btn('daynote',I('pen',14)+'Note','btn')+btn('taskday','Add task','btn'):''}</div></div>
+ return `<div class="daily"><div class="daymove">${iconbtn('earlier','left','Previous day')}${btn('backcal',I('calendar',15)+'Back to calendar','all')}${iconbtn('later','right','Next day')}</div><div class="dayhead"><div><h2>${fmt(d,true)}</h2><small>${pending.length} pending · ${finished.length} completed · ${comments.length} ${comments.length===1?'comment':'comments'}</small></div><div class="flex">${can()?btn('ticket',I('plus',15)+'Request','btn dark')+btn('daynote',I('pen',14)+'Note','btn')+btn('taskday','Add task','btn'):''}</div></div>
  <div class="split"><section class="card"><div class="cap"><h2>Pending · ${pending.length}</h2></div>${work(pending,'No pending work recorded.')}</section>
  <section class="card"><div class="cap"><h2>Completed · ${finished.length}</h2></div>${work(finished,'No completions logged on this day.')}</section></div>
  <div class="split"><section class="card"><div class="cap"><h2>Day history · ${log.length}</h2></div>${log.length?log.map(c=>{let html=`<small>${timeMT(c.at)} MT · ${E(c.author)}</small><strong>${E(c.title||find(c.key,c.record)?.title||'Discussion')}</strong><p>${E(c.text||(c.kind+(c.status?' · '+(c.before?c.before+' → ':'')+c.status:'')))}</p>`;return find(c.key,c.record)?goto(c.key+'/'+c.record,html,'event'): `<div class="event">${html}</div>`}).join(''):'<div class="caption">No edits or comments recorded.</div>'}</section>
@@ -265,6 +266,7 @@ async function start(){
 }
 function route(){
  if(!state)return;
+ if(!location.hash.includes('/'))returnDay=null;
  let [k,id]=location.hash.slice(1).split('/');if(!Object.hasOwn(views,k))k='home';
  if(k!==cur){query=filter=kind=sort='';view=k==='schedule'?'calendar':'list';cur=k;window.scrollTo(0,0)}
  if(cur==='schedule'&&/^\d{4}-\d{2}-\d{2}$/.test(id)&&Number.isFinite(Date.parse(id))){selected=id;month=id.slice(0,7);view='calendar';id=''}
@@ -421,6 +423,10 @@ function edit(k,id='',defaults={}){
  if(k==='schedule'&&v.frequency==='Once'&&!v.date)throw Error('Choose a date for this review.');
  if(k==='finance'&&rows(k).some(x=>x.service===v.service&&x.month===v.month&&x.id!==id))throw Error('That month already has a model for this entry. Edit the existing model.');
  if(k==='roi'&&+v.capital<=0)throw Error('Enter a positive investment amount.');
+ if(k==='tickets'&&v.kind==='Day note'){
+ if(!v.notes&&!v.result)throw Error('Enter your day note in Notes.');
+ v.status='Done';v.closed=v.date||day();v.result=v.notes||v.result
+ }
  if(taskKey(k)&&v.status==='Done'&&!v.result)throw Error('Record the result before closing this action.');
  if(['reports','compliance'].includes(k)&&v.status==='Verified'&&(!v.result||!v.link||!v.owner||!v.date))throw Error('Verification requires a date, owner, result and evidence link.');
  if(k==='approvals'&&v.status!=='Pending'&&(!v.result||!v.owner||!v.date))throw Error('Add the decision reason, date and responsible person.');
@@ -456,8 +462,8 @@ function draft(r){
  popup('Briefing draft · '+r.title,`<p>Review the role, source records and any bracketed text. No email is sent.</p><textarea id="draft" rows="14">${E(txt)}</textarea><div class="flex">${btn('copydraft','Copy draft','btn dark')}</div>`)
 }
 function settings(){
- popup('Workspace settings',`<h2>${E(sessionName())}</h2><p>${server?'Signed in as '+E(session.role)+'. Changes are saved on this private server.':demo?'Sample data is saved only in this browser. Keep private records and backups off this public preview.':'The file contains private business records. Changes are saved in this browser for this file location. Export a backup before moving the file or changing devices.'}</p><div class="picks">${goto('audit',I('history')+'Activity log','btn')}${goto('integrations',I('plug')+'Connections','btn')}${btn('backup',I('down')+'Export backup','btn dark')}${server?btn('logout','Sign out','btn'):btn('name','Comment as '+E(who()),'btn')}${demo?btn('reset','Reset sample data','btn'):''}</div>${!demo&&session.role==='admin'?'<label>Restore workspace data from a dashboard backup<input id="restore" type="file" accept=".json"></label><p>Restoring replaces the current records. The activity log is retained. Download a backup first.</p>':''}<p class="caption">No automatic publishing, messages or scheduled jobs. Keep patient details in approved systems.</p>`);
- if($('#restore'))$('#restore').onchange=async e=>{try{let file=e.target.files[0];if(!file)return;let data=JSON.parse(await file.text());if(data.workspace!=='amor-private-1')throw Error('Select a private Amor dashboard backup.');validate(data.state);if(confirm('Replace this workspace with '+file.name+'?')){data.state.comments=state.comments||[];await save(data.state,'Restored workspace backup');go('home')}}catch(err){fail(err)}}
+ popup('Workspace settings',`<h2>${E(sessionName())}</h2><p>${server?'Signed in as '+E(session.role)+'. Changes are saved on this private server.':demo?'Sample data is saved only in this browser. Keep private records and backups off this public preview.':'The file contains private business records. Changes are saved in this browser for this file location. Export a backup before moving the file or changing devices.'}</p><div class="picks">${goto('audit',I('history')+'Activity log','btn')}${goto('integrations',I('plug')+'Connections','btn')}${btn('backup',I('down')+'Export backup','btn dark')}${server?btn('logout','Sign out','btn'):btn('name','Comment as '+E(who()),'btn')}${demo?btn('reset','Reset sample data','btn'):''}</div>${!demo&&session.role==='admin'?'<label>Restore workspace data from a dashboard backup<input id="restore" type="file" accept=".json"></label><p>Restoring replaces the current records. The activity log is retained. A server restore keeps existing signed discussions. Download a backup first.</p>':''}<p class="caption">No automatic publishing, messages or scheduled jobs. Keep patient details in approved systems.</p>`);
+ if($('#restore'))$('#restore').onchange=async e=>{try{let file=e.target.files[0];if(!file)return;let data=JSON.parse(await file.text());if(data.workspace!=='amor-private-1')throw Error('Select a private Amor dashboard backup.');validate(data.state);if(confirm('Replace this workspace with '+file.name+'?')){if(server)data.state.comments=state.comments||[];await save(data.state,'Restored workspace backup');go('home')}}catch(err){fail(err)}}
 }
 async function action(a,k,id,p){
  if(a==='backcal'){document.querySelector('.calcontrols').scrollIntoView({block:'start',behavior:'smooth'});return}
@@ -467,7 +473,7 @@ async function action(a,k,id,p){
  if(a==='reply'){$('#message').dataset.reply=k;$('#respond').innerHTML=btn('unreply','Reply to '+E((state.comments||[]).find(x=>x.id===k)?.author)+' ×','btn');$('#message').elements.text.focus();return}
  if(a==='unreply'){$('#message').dataset.reply='';$('#respond').innerHTML='';return}
  if(a==='discuss'){$('#conversation').scrollIntoView({block:'center'});$('#message')?.elements.text.focus({preventScroll:true});return}
- if(a==='ticket'||a==='daynote'||a==='taskday')return edit(a==='taskday'?'queue':'tickets','',{date:cur==='schedule'?selected:day(),kind:a==='daynote'?'Day note':'Change request',title:a==='daynote'?'Day note · '+fmt(selected):''});
+ if(a==='ticket'||a==='daynote'||a==='taskday'){if(cur==='schedule')returnDay=selected;return edit(a==='taskday'?'queue':'tickets','',{date:cur==='schedule'?selected:day(),kind:a==='daynote'?'Day note':'Change request',title:a==='daynote'?'Day note · '+fmt(selected):''})}
  if(a==='name'){const v=prompt('Display name for local comments. This is not a signed-in identity.',who());if(v?.trim()){sessionStorage.setItem('amor-display',v.trim().slice(0,60));settings()}return}
  if(a==='settings')return settings();
  if(a==='sync'){const fresh=await api('state');if(fresh.version!==version){state=fresh.state;version=fresh.version;events=(await api('audit')).events;stale=false;route();note('Loaded team updates.')}else note('Up to date.');return}
@@ -483,7 +489,7 @@ async function action(a,k,id,p){
  if(a==='related'){
  let r=find(id,p),f=Object.keys(ref).find(f=>ref[f]===id),defaults={owner:r.owner||'',service:r.service||'',cat:r.cat||'',link:r.link||''};
  if(f)defaults[f]=p;
- if(k==='queue')Object.assign(defaults,{title:r.title,notes:r.action||r.notes||'',link:id==='tickets'?'#tickets/'+p:defaults.link});
+ if(k==='queue')Object.assign(defaults,{title:r.title,notes:r.action||r.notes||'',link:id==='tickets'?'#tickets/'+p:defaults.link,due:r.due||''});
  if(k==='finance'||k==='roi')defaults.title=r.title;
  if(k==='campaigns')defaults.notes=r.video||'';
  if(k==='research')defaults.notes=r.watch||'';
@@ -505,14 +511,19 @@ async function action(a,k,id,p){
 }
 document.addEventListener('click',e=>{
  const anchor=e.target.closest('a[href^="#"]');
- if(anchor){document.body.classList.remove('menu');if(modal.open)modal.close();if(anchor.hash===location.hash){e.preventDefault();route()}return}
+ if(anchor){
+ if(anchor.closest('.daily,.agenda')&&cur==='schedule')returnDay=selected;
+ else if(!modal.open||!anchor.hash.includes('/'))returnDay=null;
+ document.body.classList.remove('menu');if(modal.open)modal.close();if(anchor.hash===location.hash){e.preventDefault();route()}return}
  const target=e.target.closest('[data-do]');if(target){e.preventDefault();document.body.classList.toggle('menu',target.dataset.do==='menu'&&document.body.classList.contains('menu'));action(...target.dataset.do.split(':')).catch(fail)}
 });
-document.addEventListener('keydown',e=>{if(e.key==='Escape')document.body.classList.remove('menu');if(state&&e.key.toLowerCase()==='k'&&(e.metaKey||e.ctrlKey)){e.preventDefault();search()}});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')document.body.classList.remove('menu');if(!$('#entry')&&state&&e.key.toLowerCase()==='k'&&(e.metaKey||e.ctrlKey)){e.preventDefault();search()}});
 document.addEventListener('input',e=>{if(e.target.id==='query'){query=e.target.value;showList()}});
 document.addEventListener('change',e=>{let t=e.target;if(t.id==='jump'&&t.value){jump(t.value);$('.daily').scrollIntoView({block:'start',behavior:'smooth'})}if(['kind','sort','filter'].includes(t.id)){if(t.id==='kind')kind=t.value;if(t.id==='sort')sort=t.value;if(t.id==='filter')filter=t.value;showList()}});
 modal.addEventListener('click',e=>{if(e.target===modal&&e.clientX<modal.getBoundingClientRect().left||e.target===modal&&e.clientX>modal.getBoundingClientRect().right)dismiss()});
-function dismiss(){if(location.hash.includes('/')&&cur!=='schedule')history.replaceState(null,'','#'+cur);else if(cur==='schedule')history.replaceState(null,'','#schedule/'+selected);modal.close()}
+function dismiss(){
+ if(returnDay){let d=returnDay;returnDay=null;modal.close();history.replaceState(null,'','#schedule/'+d);route();$('.daily')?.scrollIntoView({block:'start'});return}
+ if(location.hash.includes('/')&&cur!=='schedule')history.replaceState(null,'','#'+cur);else if(cur==='schedule')history.replaceState(null,'','#schedule/'+selected);modal.close()}
  modal.addEventListener('cancel',e=>{e.preventDefault();dismiss()});
 let dragging='';
 document.addEventListener('dragstart',e=>{let t=e.target.closest('[data-drag]');if(t&&can()){dragging=t.dataset.drag;e.dataTransfer.setData('text/plain',dragging)}});
