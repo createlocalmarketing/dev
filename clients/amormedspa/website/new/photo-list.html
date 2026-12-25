@@ -20,10 +20,13 @@ h1,h2,h3,h4,p{margin:0}h1,h2{font:normal clamp(38px,4.4vw,66px)/1.05 var(--serif
 .wrap{width:min(1440px,92%);margin:auto}
 .flex,.act,.actions,.summary,.pager,.thumb,.status,.status button,.line,.scope,.crumb,.location,.tools,.reset,.move,.caption{display:flex;align-items:center;gap:10px}
 .flex,.summary,.scope,.tools,.caption{justify-content:space-between}
-header{background:var(--ink);color:white}
-header .flex{height:78px}
-header img{display:block;width:131px}
-@supports(mask-image:url("")){header a:first-child{background:var(--pink);mask:url(./media/amor-med-spa-aesthetics-logo.webp) center/contain no-repeat}header img{opacity:0}}
+header{background:#fff;border-bottom:1px solid var(--line)}
+header .flex{height:108px}
+header a:first-child{display:grid;justify-items:center;gap:4px;font:500 11px/1.15 "Helvetica Neue",Arial,sans-serif}
+header .mark{display:block;overflow:hidden;aspect-ratio:580/140;width:126px}
+header .mark img{width:100%;display:block;filter:brightness(0)}
+header .label{padding:4px 9px;border-radius:5px;background:var(--pink)}
+header a:last-child{padding:11px 14px;border-radius:8px;background:var(--ink);color:white}
 header a:last-child,.act{font-size:14px;font-weight:600;display:inline-flex;align-items:center;gap:10px}
 header a:last-child svg,header a:last-child:hover{color:var(--pink)}
 .heading{padding:40px 0 29px;gap:20px;align-items:flex-end}
@@ -122,7 +125,7 @@ aside{position:static}aside h2{display:none}
 .group{padding-top:14px}
 }
 @media(max-width:740px){
-header .flex{height:66px}header img{width:102px}header a:last-child{font-size:13px}
+header .flex{height:90px}header .mark{width:100px}header a:first-child{font-size:9px}header a:last-child{padding:10px;font-size:12px;gap:5px}
 .heading{gap:14px;padding-top:22px}.heading p{font-size:14px;margin-top:8px}
 .actions{gap:8px;width:100%}.actions .act{font-size:13px;flex:1;padding:9px}
 .tools{flex-direction:column-reverse;align-items:stretch;gap:10px;padding-block:12px}
@@ -160,20 +163,31 @@ h1{font-size:23pt;margin:5pt 0}h2,h3,.crumb{break-after:avoid}
 .line .act.review{border-color:var(--ink);background:#fff}
 .line .act.review:hover{color:#fff;background:var(--ink)}
 @media(max-width:760px){.line .placement-actions{grid-column:1/-1;grid-template-columns:repeat(auto-fit,minmax(147px,1fr))}.line .placement-actions .act{grid-column:auto;font-size:13px;gap:5px}}
-@media print{.placement-actions .review{display:none}}
+.line .act.dashboard,.caption .act.dashboard{font-weight:600;min-height:44px}
+.line .act.dashboard:hover,.caption .act.dashboard:hover{color:white;background:var(--ink);border-color:var(--ink)}
+@media(max-width:760px){.line .placement-actions .act{padding-inline:8px;white-space:normal;gap:4px;font-size:13px}}
+@media print{.placement-actions .review,.placement-actions .dashboard{display:none}}
+@media screen{
+.line .act.site,.caption .act.site{background:#111;color:white;border-color:#111;min-height:48px;font-weight:650;justify-content:space-between;gap:14px;padding-inline:16px;font-size:15px}
+.line .act.site svg,.caption .act.site svg{color:var(--pink);width:18px;height:18px;stroke-width:2}
+.line .act.site:hover,.caption .act.site:hover{background:#303030}
+.line .act.review{border-color:var(--line);min-height:44px}
+.line .act.dashboard,.line .act.review{justify-content:space-between}
+}
+@media(max-width:760px){.line .placement-actions .act.site{grid-column:1/-1;font-size:15px;padding-inline:14px}.caption a.act{width:100%;justify-content:space-between}.caption{gap:8px}}
 </style>
 </head>
 <body>
 <header><div class="wrap flex">
-<a href="./"><img src="./media/amor-med-spa-aesthetics-logo.webp" alt="Amor Med Spa &amp; Aesthetics"></a>
-<a href="./" target="_blank" rel="noopener noreferrer">Website Preview <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3h7v7m0-7L10 14m0-10H4v16h16v-6"/></svg></a>
+<a href="./"><span class="mark"><img src="./media/amor-med-spa-aesthetics-logo.webp" alt="Amor"></span><span class="label">Med Spa &amp; Aesthetics Studio</span><span>in St. George, UT</span></a>
+<a href="./" target="_blank" rel="noopener noreferrer">Website <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3h7v7m0-7L10 14m0-10H4v16h16v-6"/></svg></a>
 </div></header>
 <main class="wrap">
 <div class="heading flex">
 <div>
 <strong class="printonly">Amor Med Spa &amp; Aesthetics</strong>
 <h1>Photo &amp; Video Library</h1>
-<p>Select a thumbnail to preview it. Open a placement to see it on the site. Choose Review Photo to comment or suggest a replacement.</p>
+<p>See each photo on the website. Open Photo Approvals to keep it, try another or choose your own.</p>
 </div>
 <div class="actions">
 <button class="act" id="export" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M3 15v6h18v-6"/></svg>Export CSV</button>
@@ -248,18 +262,25 @@ const by=(items,key)=>{
  }
  return groups;
 };
+function dashboardLink(item){
+ const a=node('a','act dashboard','Photo Approvals');
+ a.href='https://dashboard.amormedspa.com/#photos/'+encodeURIComponent(item.id);
+ a.target='_blank';a.rel='nofollow noopener noreferrer';
+ a.setAttribute('aria-label','Photo Approvals for '+item.subject+' on '+item.page+' in a new tab');
+ a.append(next());return a;
+}
 function reviewLink(item){
- const a=node('a','act review','Review Photo');
+ const a=node('a','act review','Design feedback');
  a.href='./review.html?mode=photo&spot='+encodeURIComponent(item.id);
  a.target='_blank';a.rel='noopener noreferrer';
- a.setAttribute('aria-label','Review '+item.subject+' on '+item.page);
+ a.setAttribute('aria-label','Design feedback for '+item.subject+' on '+item.page);
  a.prepend(icon('M4 3h16v14H9l-5 4V3z M8 8h8M8 12h5'));return a;
 }
 function locationLink(item){
- const a=node('a','act','Open Placement');
+ const a=node('a','act site','View on website');
  a.href=item.href;a.target='_blank';a.rel='nofollow noopener noreferrer';
- a.setAttribute('aria-label','Open '+item.subject+' in '+item.page+' in a new tab');
- a.append(next());return a;
+ a.setAttribute('aria-label','View on website · '+item.subject+' in '+item.page+' in a new tab');
+ a.append(icon('M14 3h7v7m0-7L10 14m0-10H4v16h16v-6'));return a;
 }
 function preview(item){
  const video=item.type==='Video';
@@ -270,7 +291,8 @@ function preview(item){
  $('.stage').replaceChildren(media);
  $('#caption').textContent=title(item.subject);
  $('.caption p').textContent=[title(item.page),title(item.section),item.id].join(' · ');
- $('.caption a')?.remove();$('.caption').append(locationLink(item));
+ $$('.caption a').forEach(a=>a.remove());$('.caption').append(locationLink(item));
+ if(!video)$('.caption').append(dashboardLink(item));
  dialog.showModal();
  if(video)media.play().catch(()=>{});
 }
@@ -306,7 +328,7 @@ function row(item,forPrint){
  if(exists)meta.append(node('p','filename',item.src.split('/').pop()));
  const buttons=node('div','placement-actions');
  buttons.append(locationLink(item));
- if(!forPrint&&item.type==='Photo')buttons.append(reviewLink(item));
+ if(!forPrint&&item.type==='Photo')buttons.append(dashboardLink(item),reviewLink(item));
  line.append(thumbnail(item,forPrint),meta,buttons);
  return line;
 }

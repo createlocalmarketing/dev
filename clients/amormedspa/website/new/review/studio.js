@@ -36,13 +36,14 @@ const hints={comment:'Click anything to leave feedback.',circle:'Drag around an 
 let mode=Object.prototype.hasOwnProperty.call(hints,params.get('mode'))?params.get('mode'):'comment';
 let doc,current='/',seo,scale=1,back=[],pending=null,drag=null,timer,session=null,editing=null,editEl=null,filter='All',notes=[],db,busy=false,painting=false,lastHover;
 const pendingShots=new WeakMap();
-const savedImages=new Map(),subjects=new Map();
+const savedImages=new Map(),subjects=new Map(),dashboardPhotos=new Set();
 $('client').textContent=project.name;document.title=project.name+' · Site Review | Create Local Marketing';
 let spot='',activeSpot=null,storageFailed=false;
 const inventory=fetch(new URL('src/media-index.json',root)).then(r=>r.ok?r.json():[]).then(rows=>Array.isArray(rows)?rows:[]).catch(()=>[]);
 let indexBySource=new Map();
 inventory.then(rows=>{
  for(const entry of rows){
+  if(entry.type==='Photo')dashboardPhotos.add(entry.id);
   subjects.set(entry.id,entry.subject);if(!entry.src)continue;
   indexBySource.set(entry.src,entry.id);
   if(entry.area==='Shared')indexBySource.set(new URL(entry.href,root).searchParams.get('media'),entry.id)
@@ -456,11 +457,19 @@ function duplicate(p){
  if(other)return 'Already selected in note '+other.number;
  return ''
 }
+function dashboardReview(id,chosen){
+ if(!dashboardPhotos.has(id))return '';
+ const url='https://dashboard.amormedspa.com/#photos/'+encodeURIComponent(id);
+ const canDownload=chosen&&!chosen.duplicate&&chosen.data?.startsWith('data:image/webp;base64,');
+ return '<div class="privateReview"><a target="_blank" rel="nofollow noopener noreferrer" href="'+url+'">'+icon('lock')+'Photo Approvals'+icon('next')+'</a>'+
+ '<p class="small">Choose a photo for this spot in the dashboard. Your design notes stay here.</p>'+
+ (canDownload?'<a id="selectedDownload" download>'+icon('download')+'Download selected for dashboard</a>':'')+'</div>'
+}
 function photoEditor(){
  const n=editing,chosen=n.photos[n.choice],dest=$('photoEditor');
  if(chosen){chosen.duplicate=duplicate(chosen);chosen.filename=photoName(n,chosen)}
  reapply();if(chosen)preview(editEl,chosen);
- dest.innerHTML=(n.slotId?'<button id="copySpot" class="soft wide">'+icon('link')+'Copy link · '+esc(n.slotId)+'</button>':'')+
+ dest.innerHTML=dashboardReview(n.slotId,chosen)+(n.slotId?'<button id="copySpot" class="soft wide">'+icon('link')+'Copy link · '+esc(n.slotId)+'</button>':'')+
  (n.photos.length?'<div class="candidates">'+n.photos.map((p,i)=>'<button data-pick="'+i+'" aria-pressed="'+(i===n.choice)+'"><img alt="Photo '+(i+1)+'" src="'+p.data+'">Option '+(i+1)+'</button>').join('')+'</div>':'')+
  (chosen?'<div class="row">'+btn('original','Original','eye')+btn('omit','Remove','trash','plain red')+'</div>'+
  '<div class="filename"><span id="proposalName">'+esc(chosen.filename)+'</span><br>'+chosen.width+' × '+chosen.height+' · '+Math.ceil(chosen.size/1024)+' KB</div>'+
@@ -469,12 +478,14 @@ function photoEditor(){
  (chosen&&editEl&&chosen.width<editEl.getBoundingClientRect().width?'<div class="warn">Smaller than this photo frame. A larger original would look sharper.</div>':'')+
  (n.photos.length<3?'<label class="drop" id="drop">'+icon('photo')+'<b>'+(n.photos.length?'Add another option':'Drop photos here or choose files')+'</b><span class="small">Up to 3 approved JPG, PNG or WebP files</span><input aria-label="Add replacement photos" type="file" multiple accept="image/jpeg,image/webp,image/png" id="files"></label>':'')+
  '<span class="small" id="working">Proposals stay here until you send. Only use photos approved for the website.</span>';
+ const localCopy=$('selectedDownload');
+ if(localCopy){localCopy.href=chosen.data;localCopy.download=chosen.filename}
  if($('copySpot'))$('copySpot').onclick=()=>copy(spotLink(n.slotId),'Link copied. It opens this photo slot without your local edits.');
  $$('[data-pick]').forEach(b=>b.onclick=()=>{if(busy)return;n.choice=+b.dataset.pick;photoEditor()});
  if(chosen){
   $('original').onclick=()=>{if(busy)return;n.choice=-1;photoEditor()};
   $('omit').onclick=()=>{if(busy)return;n.photos.splice(n.choice,1);n.choice=-1;photoEditor()};
-  $('alt').oninput=e=>{chosen.alt=e.target.value;chosen.filename=photoName(n,chosen);$('proposalName').textContent=chosen.filename;if(editEl?.matches('img'))editEl.alt=chosen.alt}
+  $('alt').oninput=e=>{chosen.alt=e.target.value;chosen.filename=photoName(n,chosen);$('proposalName').textContent=chosen.filename;if(localCopy)localCopy.download=chosen.filename;if(editEl?.matches('img'))editEl.alt=chosen.alt}
  }
  if($('files')){
   $('files').onchange=e=>addPhotos(e.target.files);
