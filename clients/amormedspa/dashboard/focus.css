@@ -201,3 +201,14 @@ body.am-touring .shell header{top:env(safe-area-inset-top,0px)}
 #am-welcome[data-screen=greeting] .am-under button{flex:1 0 auto;max-width:100%;min-height:42px}
 #am-welcome[data-screen=greeting] .am-cta{padding:10px 12px}
 #am-welcome[data-screen=greeting] .am-cta svg{flex-shrink:0}
+
+/* Dash reveal */
+#am-welcome[data-screen=greeting] .am-card{padding-inline:clamp(17px,5.1vw,39px);padding-block:clamp(14px,2.25dvh,23px) clamp(8px,1.35dvh,15px)}
+#am-welcome[data-screen=greeting] .am-card h2{font-weight:620;font-size:clamp(15px,min(4.45vw,2.3dvh),20px);letter-spacing:-.038em;line-height:1.25;margin:clamp(13px,2.3dvh,21px) auto clamp(8px,1.3dvh,12px);text-wrap:balance}
+#am-welcome[data-screen=greeting] .am-dedication{font:normal clamp(18px,2.65dvh,23px)/1.05 Georgia,serif;letter-spacing:-.037em;color:#441328;margin:0 auto clamp(7px,1.35dvh,14px);text-wrap:balance}
+#am-welcome[data-screen=greeting] .am-dedication em{color:#931d41}
+#am-welcome[data-screen=greeting] .am-coffee{font-size:clamp(13px,1.75dvh,15px);line-height:1.38;max-width:337px;letter-spacing:-.01em;margin:0 auto clamp(11px,1.95dvh,18px);text-wrap:balance}
+#am-welcome[data-screen=greeting] .am-picture{height:min(64vw,35dvh,320px)}
+#am-welcome[data-screen=greeting] .am-under{max-width:335px;margin-top:5px}
+@media(max-height:680px){#am-welcome[data-screen=greeting] .am-picture{height:min(64vw,31dvh)}
+#am-welcome[data-screen=greeting] .am-card h1{font-size:clamp(33px,6.7dvh,44px)}}

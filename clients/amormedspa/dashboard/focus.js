@@ -562,7 +562,7 @@ const parcel=`<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke
 const sym=(n,s=16)=>I(n,s);
 const box=document.createElement('dialog'), guide=document.createElement('section');
 box.id='am-welcome';box.setAttribute('aria-labelledby','am-greeting');
-guide.id='am-guide';guide.setAttribute('role','region');guide.setAttribute('aria-label','Interactive platform tour');guide.hidden=true;
+guide.id='am-guide';guide.setAttribute('role','region');guide.setAttribute('aria-label','Interactive dashboard tour');guide.hidden=true;
 document.body.append(box,guide);
 const pick=(act,t,c='',label='')=>`<button type="button" data-am="${act}" class="${c}" ${label?`aria-label="${E(label)}" title="${E(label)}"`:''}>${t}</button>`;
 let ready=false,active=false,pos=0,spot=null,paused=false,slot='';
@@ -617,15 +617,15 @@ function welcome(){
  showPage('greeting',`<div class="am-spread"><div class="am-picture"><img src="${E(base)}amor-iphone.jpg" alt="An iPhone showing the dashboard rests against an Amor Christmas present">${shine()}</div>
  <div class="am-card"><div class="am-logo">${logo}</div><div class="am-stars" aria-hidden="true"><b></b>✦<b></b></div>
  <h1 id="am-greeting">${christmas?'Merry<br><em>Christmas!</em>':'Welcome<br><em>to Amor</em>'}</h1>
- <h2>Welcome to your new platform.</h2>
- <p>Meet the heart and brain of Amor. Plan your day, explore research and turn ideas into action.</p>
+ <h2>${christmas?'Unwrap your new Amor dashboard.':'Welcome to your Amor dashboard.'}</h2>
+ <p class="am-dedication">You’re the heart of Amor.<br><em>Here’s your second brain.</em></p><p class="am-coffee">Before your first client, catch up on treatment news, see what’s due and find the spark for your next Reel.</p>
  ${pick('begin',`Take the interactive tour ${sym('arrow',19)}`,'am-cta')}
  <div class="am-under">${pick('index','Choose a feature')}${pick('open','Open dashboard')}</div>
  </div></div>`);
 }
 function index(){
  let visited=seen();
- showPage('index',`<div class="am-inner"><div class="am-kicker">${parcel} AMOR &nbsp; / &nbsp; GUIDED TOUR</div><h2 id="am-greeting">Explore your platform</h2>
+ showPage('index',`<div class="am-inner"><div class="am-kicker">${parcel} AMOR &nbsp; / &nbsp; GUIDED TOUR</div><h2 id="am-greeting">Explore your dashboard</h2>
  <p>${visited.size} of ${steps.length} stops visited. Pick a feature or start at the beginning.</p>
  <div class="am-under">${pick('begin',sym('history')+' Start over')}${pick('resume',visited.size?'Continue tour '+sym('arrow'):'Begin tour '+sym('arrow'))}</div>
  <div class="am-index">${chapters.map(([chapter,keys])=>`<section><h3>${E(chapter)}</h3>${keys.map(key=>{
