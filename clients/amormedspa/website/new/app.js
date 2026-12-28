@@ -737,3 +737,141 @@ document.querySelectorAll('[data-season]').forEach(row=>{
  window.addEventListener('resize',()=>{if(!panel.hidden)fitPanel()})
  window.addEventListener('pageshow',hide)
 })()
+
+// Only the development website uses the public photo decisions. No sign-in,
+// browser storage, dashboard frame or visitor information is needed.
+;(() => {
+ const home='https://createlocalmarketing.github.io/dev/clients/amormedspa/website/new/'
+ if(!location.href.startsWith(home)||!document.querySelector('meta[name="robots" i]')?.content.toLowerCase().includes('noindex'))return
+ const endpoint='https://dashboard.amormedspa.com/dev-photos/v1/'
+ const path=location.pathname.slice(new URL(home).pathname.length).replace(/index\.html$/,'')||'./'
+ const applied=new Map(),pending=new Map(),style=document.createElement('style')
+ style.textContent=`
+ html body [data-dev-placement]:is([data-shot],.ft-logo){
+   background-image:var(--dev-photo)!important;background-position:center!important;background-size:cover!important;
+   background-repeat:no-repeat!important;border:0!important;color:transparent!important;font-size:0!important}
+ html body .ft-logo[data-dev-placement]{background-size:contain!important}
+ html body .brand:has(img[data-dev-placement])::before,
+ html body [data-dev-placement]:is([data-shot],.ft-logo)::before,
+ html body [data-dev-placement]:is([data-shot],.ft-logo)::after{display:none!important}
+ html body .brand img[data-dev-placement]{opacity:1!important}`
+ document.head.append(style)
+ function forget(el){
+  const old=applied.get(el)
+  if(!old)return
+  for(const [node,attr,value] of old.attrs){
+   if(value===null)node.removeAttribute(attr)
+   else node.setAttribute(attr,value)
+  }
+  el.style.removeProperty('--dev-photo')
+  delete el.dataset.devPlacement
+  delete el.dataset.devRev
+  applied.delete(el)
+ }
+ function display(el,entry,url){
+  forget(el)
+  const attrs=[]
+  function set(node,key,value){
+   if(!node)return
+   attrs.push([node,key,node.getAttribute(key)])
+   if(value===null)node.removeAttribute(key)
+   else node.setAttribute(key,value)
+  }
+  const alt=(entry.stock?'Envato preview for evaluation · ':'')+entry.alt
+  const original=el.getAttribute('src')
+  if(el.tagName==='IMG'){
+   for(const node of [el,...(el.closest('picture')?.querySelectorAll('source')||[])])set(node,'srcset',null)
+   set(el.closest('a.cp-photo'),'href',url)
+   set(el,'alt',alt)
+   set(el,'referrerpolicy','no-referrer')
+   set(el,'crossorigin','anonymous')
+   set(el,'src',url)
+  }else{
+   el.style.setProperty('--dev-photo','url("'+url+'")')
+   set(el,'aria-label',alt)
+  }
+  set(el,'title',entry.stock?'Envato · Development review only':alt)
+  el.dataset.devPlacement=entry.id
+  el.dataset.devRev=entry.rev
+  applied.set(el,{attrs,original})
+ }
+ function replace(el,entry){
+  if(applied.has(el)&&el.dataset.devRev===entry.rev||pending.get(el)?.rev===entry.rev)return
+  const url=endpoint+'images/'+entry.rev+'.webp'
+  const image=new Image()
+  image.crossOrigin='anonymous'
+  image.referrerPolicy='no-referrer'
+  const job={rev:entry.rev,image}
+  pending.set(el,job)
+  image.onload=()=>{
+   if(pending.get(el)!==job)return
+   pending.delete(el)
+   if(el.isConnected)display(el,entry,url)
+  }
+  image.onerror=()=>{
+   if(pending.get(el)!==job)return
+   pending.delete(el)
+   forget(el)
+  }
+  image.src=url
+ }
+ let entries=[],updating=false,scheduled=false,ready=false
+ function paint(){
+  const shots=new Map(),images=new Map(),active=new Set()
+  for(const entry of entries){
+   if(entry.src)images.set(entry.src,entry)
+   else shots.set(entry.id,entry)
+  }
+  for(const el of document.querySelectorAll('img,[data-shot],.ft-logo')){
+   const src=applied.get(el)?.original||el.getAttribute('src')
+   const row=el.classList.contains('ft-logo')?entries.find(x=>x.id==='IM-E7E3583E'):
+     el.dataset.shot?shots.get(el.dataset.shot):src==='media/amor-med-spa-aesthetics-logo.webp'?
+     entries.find(x=>x.id==='IM-C82EB75D'):images.get(src)
+   if(!row)continue
+   active.add(el)
+   replace(el,row)
+  }
+  for(const el of pending.keys())if(!active.has(el))pending.delete(el)
+  for(const el of applied.keys())if(!active.has(el))forget(el)
+ }
+ function repaint(){
+  if(!ready||scheduled||!entries.length)return
+  scheduled=true
+  requestAnimationFrame(()=>{scheduled=false;paint()})
+ }
+ async function refresh(){
+  if(updating||document.hidden)return
+  updating=true
+  const abort=new AbortController(),timeout=setTimeout(()=>abort.abort(),8000)
+  try{
+   const response=await fetch(endpoint+'index.json',{mode:'cors',credentials:'omit',referrerPolicy:'no-referrer',cache:'no-store',redirect:'error',signal:abort.signal})
+   if(!response.ok)return
+   const data=await response.json()
+   if(data.version!==1||!Array.isArray(data.photos))return
+   entries=data.photos.filter(x=>x&&typeof x.alt==='string'&&typeof x.src==='string'&&
+    /^[A-Za-z0-9_-]{1,96}$/.test(x.id)&&/^[a-f0-9]{32}$/.test(x.rev)&&
+    (x.area==='Pages'?x.path===path:x.area==='Shared'||x.area==='Menus'))
+   if(ready)paint()
+  }catch{
+   // Keep the shipped page usable if the photo service is offline.
+  }finally{clearTimeout(timeout);updating=false}
+ }
+ function start(){
+  ready=true
+  new MutationObserver(repaint).observe(document.body,{childList:true,subtree:true,attributes:true,attributeFilter:['src','data-shot']})
+  paint()
+ }
+ // Let ?media= links locate their original filename before replacing the image.
+ const marker=document.querySelector('script[src*="media-targets.js"]')
+ if(marker&&document.readyState!=='complete'){
+  const resume=()=>{if(!ready)start()}
+  marker.addEventListener('load',resume,{once:true})
+  marker.addEventListener('error',resume,{once:true})
+  setTimeout(resume,1800)
+ }else start()
+ refresh()
+ addEventListener('pageshow',e=>{if(e.persisted)refresh()})
+ addEventListener('focus',refresh)
+ document.addEventListener('visibilitychange',refresh)
+ setInterval(refresh,15000)
+})()
