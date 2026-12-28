@@ -759,6 +759,9 @@ document.querySelectorAll('[data-season]').forEach(row=>{
  function forget(el){
   const old=applied.get(el)
   if(!old)return
+  // Drop the retired URL before restoring referrer and CORS attributes.
+  // Changing those flags on a live src can re-request a revoked photo.
+  if(el.tagName==='IMG')el.removeAttribute('src')
   for(const [node,attr,value] of old.attrs){
    if(value===null)node.removeAttribute(attr)
    else node.setAttribute(attr,value)
