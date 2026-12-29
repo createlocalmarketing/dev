@@ -81,7 +81,7 @@ p button[data-weather]{color:#096660;text-decoration:underline;text-underline-of
 .sv-wx button:focus-visible{outline:2px solid var(--wx-ink);outline-offset:2px}
 .sv-wx .wx-head button:focus-visible{outline-color:white}
 @media (hover:hover){
-  .sv-wx :is(.wx-week,.wx-switch,.wx-ranges) button:hover,.sv-wx .wx-retry:hover{background:var(--sv-orange,#ff9357);border-color:var(--sv-orange,#ff9357);color:white;text-shadow:var(--sv-label-shadow)}
+  .sv-wx :is(.wx-week,.wx-switch,.wx-ranges) button:hover,.sv-wx .wx-retry:hover{background:var(--sv-orange,#ff9357);border-color:var(--sv-orange,#ff9357);color:white;text-shadow:var(--sv-label-shadow,0 1px 2px #522300b3)}
   .sv-wx .wx-week button:hover :is(span,svg){color:white}
   .sv-wx .wx-week button:hover :is(.wx-sun,.wx-moon){stroke:currentColor}
   .sv-wx .wx-week button:hover .wx-cloud{fill:none}

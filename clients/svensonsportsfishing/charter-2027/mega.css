@@ -12,9 +12,8 @@
 /* One surface, with a direct link and a separate menu trigger. */
 .svm-book{
   position:absolute;right:0;min-height:47px;align-items:stretch;gap:0;
-  color:#fff;background:var(--sv-green,#0d746f);border-radius:7px
+  color:#fff;background:var(--sv-orange,#ff9357);text-shadow:var(--sv-label-shadow,0 1px 2px #522300b3);border-radius:7px
 }
-.svm-book:is(:hover,:focus-within,.svm-on){background:var(--sv-orange,#ff9357);text-shadow:var(--sv-label-shadow)}
 .svm-pair.svm-book>:is(.main-book,.svm-expand){
   position:static;min-height:inherit;height:auto;align-items:center;justify-content:center;
   color:inherit;text-shadow:inherit;background:transparent;box-shadow:none;

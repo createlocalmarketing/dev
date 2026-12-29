@@ -303,7 +303,7 @@
       paintForecast(days[date],head);
     } else if (date>shift(today,7)) {
       add(data,'small','Forecast pending');
-      add(data,'p','This date is outside the forecast window. Check back around '+label(shift(date,-6))+' and again the night before your trip.');
+      add(data,'p','NOAA publishes forecasts up to seven days ahead. Check back around '+label(shift(date,-6))+' for this date, or select “Next 7 days” for the current outlook.');
     } else if (view.loading) {
       add(data,'p','Checking the Clover Pass forecast…');
     } else if (view.error) {
@@ -367,8 +367,8 @@
     centered.textContent = local ? 'Around today' : 'Trip · '+tripDay.format(Date.parse(anchor));
     centered.setAttribute('aria-pressed',String(!next));
     upcoming.setAttribute('aria-pressed',String(next));
-    get('.wx-range').textContent = range.formatRange(Date.parse(start),Date.parse(dates[6]));
-    note.textContent = [view.inRange ? 'High / low in °F.' : '',historyLoading ? 'Past days use Ketchikan Airport readings.' : '',!local ? 'Your trip stays on '+tripDay.format(Date.parse(anchor))+'.' : ''].filter(Boolean).join(' ');
+    get('.wx-range').textContent = range.formatRange ? range.formatRange(Date.parse(start),Date.parse(dates[6])) : range.format(Date.parse(start))+' – '+range.format(Date.parse(dates[6]));
+    note.textContent = [view.inRange ? 'High / low in °F.' : '',historyLoading ? 'Past days use Ketchikan Airport readings.' : '',!local ? (next ? 'Your trip stays on '+tripDay.format(Date.parse(anchor))+'.' : 'Three days before and after your trip on '+tripDay.format(Date.parse(anchor))+'.') : ''].filter(Boolean).join(' ');
     drawWeek();
     detail();
     if (!dialog.open) dialog.showModal();

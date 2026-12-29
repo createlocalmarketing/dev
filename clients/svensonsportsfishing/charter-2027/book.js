@@ -101,6 +101,7 @@ const compactClock=t=>S.time(S.minutes(t)).replace(' ','&nbsp;');
 const nAnglers = n => n===1?'1 angler':`${n} anglers`;
 const chip = label => `<span class="chip">${label}</span>`;
 const paths={
+  forecast:'M7 19a5 5 0 0 1 0-10 6 6 0 0 1 11 3 3 3 0 0 1 0 7Z',
   left:'M15 5l-7 7 7 7',right:'M9 5l7 7-7 7',next:'M3 12h18m-7-7 7 7-7 7',check:'M4 13l5 5L20 6',
   calendar:'M4 5h16v16H4zM4 10h16M8 3v4m8-4v4',
   clock:'M22 12A10 10 0 1 1 2 12a10 10 0 1 1 20 0M12 6v6l4 3',
@@ -198,7 +199,7 @@ function timing() {
   </div>`;
 }
 function dateStep(){
-  return panel(2,`<div class="when"><span>May – September 2027 · Alaska time</span><button type="button" data-weather="${q.date}">Weather forecast ${icon("next")}</button></div>
+  return panel(2,`<div class="when"><span>May – September 2027 · Alaska time</span><button type="button" data-weather="${q.date}" aria-haspopup="dialog">${icon("forecast")} 7-day forecast</button></div>
     ${overrideDate ? notice('That date falls outside the preview season. We selected June 14 so you can explore the calendar.','warning'):''}
     <div class="ship-base">${icon('boat')}<span>Every charter leaves from <strong>Clover Pass Marina</strong> in Ketchikan.</span></div>
     <div class="dategrid">${calendar()}

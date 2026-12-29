@@ -51,8 +51,9 @@ function publish(rel) {
       .replaceAll('engine.js?v=8','engine.js?v=9')
       .replaceAll('book.css?v=7','book.css?v=8')
       .replaceAll('catalog.js?v=9','catalog.js?v=11')
-      .replaceAll('weather.js?v=10','weather.js?v=11')
-      .replaceAll('weather.css?v=10','weather.css?v=11'));
+      .replaceAll('book.js?v=14','book.js?v=15')
+      .replaceAll('weather.js?v=10','weather.js?v=12')
+      .replaceAll('weather.css?v=10','weather.css?v=12'));
     pages++;
   } else if (rel==='angler.js') {
     fs.writeFileSync(dest, require('./cruise-copy.cjs').tripCard(fs.readFileSync(src,'utf8')));
@@ -116,7 +117,7 @@ function injectGuestUi(html,rel){
       '<link rel="alternate" hreflang="'+language+'" href="'+preview+'/'+dir+'/">').join('');
     html = html.replace(/<link[^>]*hreflang=[^>]+>/g,'').replace('</head>',alternates+'</head>');
   }
-  const css=(directory?'<link rel="stylesheet" href="/places.css?v=3">':'')+'<link rel="stylesheet" href="/mega.css?v=3"><link rel="stylesheet" href="/showcase.css?v=3">'+'<link rel="stylesheet" href="/nav.css?v=3"><link rel="stylesheet" href="/icons.css?v=3"><link rel="stylesheet" href="/actions.css?v=6">';
+  const css=(directory?'<link rel="stylesheet" href="/places.css?v=3">':'')+'<link rel="stylesheet" href="/mega.css?v=4"><link rel="stylesheet" href="/showcase.css?v=3">'+'<link rel="stylesheet" href="/nav.css?v=3"><link rel="stylesheet" href="/icons.css?v=3"><link rel="stylesheet" href="/actions.css?v=6">';
   const account='<script defer src="/angler.js?v=4"></script>';
   const ui='<script defer src="/nav.js?v=3"></script><script defer src="/icons.js?v=3"></script><script defer src="/visual-menu.js?v=3"></script>'+(directory?'<script defer src="/places.js?v=1"></script>':'')+'<script defer src="/showcase.js?v=4"></script>';
   if (rel==='book.html'){
