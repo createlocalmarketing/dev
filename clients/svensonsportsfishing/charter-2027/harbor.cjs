@@ -28,6 +28,7 @@ const itineraries = {
 };
 const shapes={
   map:'M3 5l6-2 6 2 6-2v16l-6 2-6-2-6 2z M9 3v16M15 5v16',
+  down:'M5 9l7 7 7-7',
   phone:'M6 3h3l2 5-3 2a14 14 0 0 0 6 6l2-3 5 2v3q0 3-3 3C10 20 4 14 3 6q0-3 3-3Z',
   route:'M12 2 22 12 12 22 2 12Z M9 15v-4h7m-3-3 3 3-3 3',
   open:'M14 4h6v6m0-6L9 15M10 4H4v16h16v-6',
@@ -73,12 +74,18 @@ module.exports=function harbor(html,rel){
   const linkTarget='target="_blank" rel="noopener noreferrer nofollow"';
   const list=items.map((b,i)=>`<li><a href="${htmlText(b.maps)}" ${linkTarget} data-location="${b.slug}" data-street="${htmlText(b.street)}" data-phone="${b.call}" data-profile="${b.href}" data-precise="${+b.precise}"${!i?' aria-current="location"':''}><span class="hb-pin" aria-hidden="true"></span><span><strong>${htmlText(b.title)}</strong><small>${htmlText(b.area)}</small></span>${icon('next')}</a></li>`).join('');
   const map=`<section class="hb${dir?'':' max'}" id="harbor-map" aria-labelledby="hb-title">
-    <div class="hb-head"><div><span class="hb-kicker">${icon('map')} Ketchikan, Alaska</span><h2 id="hb-title">${heading}</h2></div>
-    ${dir&&!profile?'<a href="#kp-results">View listings '+icon('next')+'</a>':'<a href="/directory/">All local places '+icon('next')+'</a>'}</div>
+    <details class="hb-accordion">
+      <summary class="hb-toggle" aria-controls="hb-content">
+        <h2 id="hb-title">
+          <span class="hb-heading"><span class="hb-kicker">${icon('map')} Ketchikan, Alaska</span>${heading}</span>
+          <span class="hb-switch" aria-hidden="true"><span class="hb-show">Show map</span><span class="hb-hide">Hide map</span>${icon('down')}</span>
+        </h2>
+      </summary>
+    <div id="hb-content">
     <div class="hb-shell">
       <div class="hb-sidebar"><div class="hb-label"><span>Places on the map</span><b id="hb-count">${items.length}</b></div><ul aria-label="Choose a place to show on the map">${list}</ul></div>
       <div class="hb-panel">
-        <div class="hb-view"><iframe title="Map for ${htmlText(first.title)}" loading="lazy" src="https://www.google.com/maps?q=${first.query}&amp;output=embed" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+        <div class="hb-view"><noscript><iframe title="Map for ${htmlText(first.title)}" loading="lazy" src="https://www.google.com/maps?q=${first.query}&amp;output=embed" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></noscript></div>
         <div class="hb-detail">
           <div aria-live="polite" aria-atomic="true"><strong id="hb-name">${htmlText(first.title)}</strong><p id="hb-address">${htmlText(first.street)}</p><p id="hb-caution"${first.precise?' hidden':''}>Area search only. Confirm the meeting point before traveling.</p></div>
           <div class="hb-links">
@@ -89,10 +96,12 @@ module.exports=function harbor(html,rel){
           <a class="hb-open" href="${htmlText(first.maps)}" ${linkTarget}>Open in Google Maps ${icon('open')}</a>
         </div>
       </div>
-    </div></section>`;
+    </div>
+    <div class="hb-head">${dir&&!profile?'<a href="#kp-results">View listings '+icon('next')+'</a>':'<a href="/directory/">All local places '+icon('next')+'</a>'}</div>
+    </div></details></section>`;
   if (!html.includes(anchor)) anchor='</main>';
   if(anchor==='</form>') html=html.replace(/<form id="directory-filters"[\s\S]*?<\/form>/,form=>form+map);
   else html=html.replace(anchor,map+anchor);
   if (!html.includes('id="harbor-map"')) throw new Error('Missing map mount on '+rel);
-  return html.replace('</head>','<link rel="stylesheet" href="/harbor.css?v=1"><script defer src="/harbor.js?v=1"></script></head>');
+  return html.replace('</head>','<link rel="stylesheet" href="/harbor.css?v=2"><script defer src="/harbor.js?v=2"></script></head>');
 };

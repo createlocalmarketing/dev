@@ -1,8 +1,21 @@
 /* Field guide map. Keep the directory filters and the map in a single flow. */
 .hb{margin-block:clamp(28px,4vw,52px);scroll-margin-top:110px;--hb-dark:var(--ocean,#083647);--hb-line:#cedfdd;--hb-teal:#086c67;--hb-orange:#f06428}
 .hb-head,.hb-kicker,.hb-head>a,.hb-label,.hb-links,.hb-links a,.hb-open{display:flex;align-items:center;gap:9px}
-.hb-head{align-items:flex-end;justify-content:space-between;margin-bottom:20px}
-.hb-head h2{font-size:clamp(28px,3vw,39px);margin:6px 0 0}
+.hb .hb-accordion{padding:0;border:0}
+.hb .hb-toggle{display:block;cursor:pointer;list-style:none;border:1px solid #bddbd7;border-radius:14px;padding:clamp(16px,1.7vw,24px) clamp(16px,2.2vw,32px);background:#eff8f6}
+.hb-toggle::marker{content:""}
+.hb-toggle::-webkit-details-marker{display:none}
+.hb-toggle:focus-visible{outline:3px solid var(--hb-teal);outline-offset:4px}
+.hb-toggle #hb-title{display:flex;align-items:center;justify-content:space-between;gap:14px;font:600 clamp(25px,2.3vw,34px)/1.12 var(--serif);letter-spacing:-.025em;margin:0;color:var(--hb-dark)}
+.hb-heading{min-width:0}
+.hb-kicker{margin-bottom:6px}
+.hb-switch{display:inline-flex;align-items:center;justify-content:center;gap:10px;flex:none;min-height:46px;padding:11px 18px;background:var(--sv-green,#0d746f);color:white;border-radius:7px;font:800 15px/1.3 var(--body);letter-spacing:0}
+.hb-toggle:is(:hover,:focus-visible) .hb-switch{background:var(--sv-orange,#cb4609)}
+.hb-hide,.hb-accordion[open] .hb-show{display:none}
+.hb-accordion[open] .hb-hide{display:inline}
+.hb-accordion[open] .hb-switch svg{transform:rotate(180deg)}
+#hb-content{padding-top:14px}
+.hb-head{justify-content:flex-end;margin:4px 0 0}
 .hb-kicker,.hb-label{font:800 12px/1.4 var(--body);letter-spacing:.1em;text-transform:uppercase}
 .hb-kicker,.hb-head>a,.hb-open,.hb-links a{color:var(--hb-teal)}
 .hb-head>a,.hb-open,.hb-links a{font:750 14px/1.35 var(--body);text-decoration:none}
@@ -33,13 +46,14 @@
 .hb-links{flex-wrap:wrap;gap:7px 10px;margin-top:14px}
 .hb-links a{padding:10px 14px;min-height:44px;border:1px solid #b2d4d1;border-radius:7px;justify-content:center}
 .hb-links a.hb-route{background:var(--hb-teal);border-color:var(--hb-teal);color:#fff}
-.hb-links a.hb-route:hover{background:#064e50}
+.hb-links a.hb-route:is(:hover,:focus-visible){background:var(--sv-orange,#cb4609);border-color:var(--sv-orange,#cb4609)}
 .hb-links a:not(.hb-route):hover{background:#edf8f6}
 .hb a.hb-open{display:inline-flex;margin-top:9px;min-height:32px;font-size:13px;gap:6px}
 .hb a.hb-open svg{height:15px;width:15px}
 .hb-open:hover,.hb-head>a:hover{text-decoration:underline;text-underline-offset:3px}
 @media(max-width:800px){
- .hb-head{align-items:start;flex-direction:column;margin-bottom:9px;gap:2px}
+ .hb-switch{gap:5px;min-height:44px;padding:10px 12px;font-size:14px}
+ .hb-toggle .hb-kicker{font-size:10px;gap:6px;letter-spacing:.075em}
  .hb-shell{display:block;border-radius:14px}
  .hb-sidebar{border-right:none}
  .hb .hb-sidebar ul{height:auto;max-height:166px;flex:none}
@@ -50,4 +64,11 @@
  .hb-detail{padding:16px}
  .hb-links a{font-size:13px;padding:10px;gap:6px}
  .hb-links{gap:8px}
+}
+@media(max-width:480px){
+ .hb .hb-toggle{padding:14px}
+ .hb-toggle #hb-title{font-size:23px;gap:9px}
+ .hb .hb-switch{width:44px;padding:0}
+ .hb .hb-switch span{display:none}
+ .hb-switch svg{width:22px;height:22px}
 }

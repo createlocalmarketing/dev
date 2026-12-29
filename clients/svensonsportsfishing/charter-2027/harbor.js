@@ -2,6 +2,8 @@
   const map = document.querySelector('#harbor-map');
   if (!map) return;
   const find = selector => map.querySelector(selector);
+  const accordion = find('.hb-accordion');
+  const view = find('.hb-view');
   const list = find('ul');
   const rows = new Map(Array.from(list.querySelectorAll('a[data-location]'), row => [row.dataset.location,row]));
   const selected = () => list.querySelector('[aria-current]');
@@ -10,12 +12,33 @@
   const currentPage = location.pathname.replace(/index\.html$/,'');
   const route = find('.hb-route'), call = find('.hb-call');
   function reveal(row) {
+    if (!accordion.open || map.hidden) return;
     const listBox = list.getBoundingClientRect(), box = row.getBoundingClientRect();
     if (box.top < listBox.top) list.scrollTop += box.top-listBox.top;
     else if (box.bottom > listBox.bottom) list.scrollTop += box.bottom-listBox.bottom;
   }
+  // Filtering can change the current place while closed. Defer the embed
+  // until someone opens the map, and retain it when reopening the same place.
+  function renderMap(row) {
+    if (!accordion.open || map.hidden || row.parentElement.hidden || view.dataset.place===row.dataset.location) return;
+    const query = new URL(row.href).searchParams.get('query');
+    const frame = document.createElement('iframe');
+    frame.title = 'Map for '+row.querySelector('strong').textContent;
+    frame.referrerPolicy = 'strict-origin-when-cross-origin';
+    frame.allowFullscreen = true;
+    frame.src = 'https://www.google.com/maps?q='+encodeURIComponent(query)+'&output=embed';
+    view.dataset.place = row.dataset.location;
+    view.replaceChildren(frame);
+  }
+  accordion.addEventListener('toggle',()=>{
+    if (accordion.open) {
+      renderMap(selected());
+      reveal(selected());
+    }
+  });
   function show(row) {
     if (!row || row.parentElement.hidden) return;
+    renderMap(row);
     const previous = selected();
     if (previous === row) { reveal(row); return; }
     previous.removeAttribute('aria-current');
@@ -25,12 +48,6 @@
     const {street,precise,phone,profile:href,location:slug} = row.dataset;
     const title = row.querySelector('strong').textContent;
     const query = new URL(row.href).searchParams.get('query');
-    const frame = find('iframe');
-    // A fresh frame keeps map selections out of the visitor's Back history.
-    const next = frame.cloneNode(false);
-    next.title = 'Map for '+title;
-    next.src = 'https://www.google.com/maps?q='+encodeURIComponent(query)+'&output=embed';
-    frame.replaceWith(next);
     find('#hb-name').textContent = title;
     find('#hb-address').textContent = street;
     find('#hb-caution').hidden = precise==='1';
@@ -48,6 +65,21 @@
     reveal(row);
   }
   const normalClick = event => !event.ctrlKey && !event.shiftKey && !event.altKey && !event.metaKey && event.button===0;
+  // Map links are explicit requests. Support late-rendered carousel links and
+  // repeated clicks on an anchor that is already in the address bar.
+  const openAnchor = () => {
+    if (location.hash==='#harbor-map' && !map.hidden) accordion.open=true;
+  };
+  window.addEventListener('hashchange',openAnchor);
+  document.addEventListener('click',event=>{
+    if (!normalClick(event)) return;
+    const link=event.target.closest('a[href]');
+    if (link && link.hash==='#harbor-map' && link.origin===location.origin &&
+        link.pathname===location.pathname && link.search===location.search && !map.hidden) {
+      accordion.open=true;
+    }
+  });
+  if (performance.getEntriesByType('navigation')[0]?.type!=='reload') openAnchor();
   for(const row of rows.values()) {
     row.tabIndex = row === initial ? 0 : -1;
     row.addEventListener('click',e=>{
@@ -75,6 +107,7 @@
     link.addEventListener('click',e=>{
       if (!normalClick(e)) return;
       e.preventDefault();
+      accordion.open=true;
       show(row);
       row.focus({preventScroll:true});
       map.scrollIntoView({block:'start'});
@@ -95,6 +128,7 @@
     }
     find('#hb-count').textContent = String(count);
     map.hidden = count===0;
+    if (!count) accordion.open=false;
     if(first && selected().parentElement.hidden) show(first);
     else if(first) reveal(selected());
   }
