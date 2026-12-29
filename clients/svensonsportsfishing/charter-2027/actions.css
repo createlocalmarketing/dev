@@ -1,5 +1,5 @@
 /* Guest actions. The same pair is used in feature panels, slides and photo cards. */
-:root{--sv-green:#0d746f;--sv-orange:#cb4609;--sv-outline:#086b66}
+:root{--sv-green:#0d746f;--sv-orange:#ff9357;--sv-label-shadow:0 1px 2px #522300b3;--sv-outline:#086b66}
 main .gallery#sv-read{scroll-margin-top:115px}
 main .sv-pair{
   display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:1fr;
@@ -22,7 +22,7 @@ body main .sv-pair>a.sv-choice{
 }
 body main .sv-pair>a.sv-choice:first-child{background:var(--wash);border-color:var(--edge);color:var(--edge)}
 body main .sv-pair>a.sv-choice:is(:hover,:focus-visible){
-  background:var(--sv-orange);border-color:var(--sv-orange);color:white;text-decoration:none;box-shadow:none;transform:none
+  background:var(--sv-orange);text-shadow:var(--sv-label-shadow);border-color:var(--sv-orange);color:white;text-decoration:none;box-shadow:none;transform:none
 }
 body main .sv-pair>a.sv-choice:focus-visible{outline:3px solid var(--on-focus);outline-offset:3px}
 main .sv-pair .sv-book-label{display:flex;flex-direction:column;align-items:center;gap:2px;min-width:0;color:inherit}
@@ -62,7 +62,7 @@ body main .sv-arrival .sv-story-link{margin-top:12px}
 body header .svm-tray :is(.svm-intro,.svm-tile) .svm-action svg{color:inherit}
 body header .svm-tray .svm-tile:is(:hover,:focus-visible) .svm-action,
 body main :is(.card .info a.text-link,.wf-zone .wf-btn,.wf-port .wf-btn,.sv-arrival .sv-story-link,.title-row .text-link):is(:hover,:focus-visible),
-body main .kp-category:is(:hover,:focus-visible) b{background:var(--sv-orange);color:white;text-decoration:none}
+body main .kp-category:is(:hover,:focus-visible) b{background:var(--sv-orange);text-shadow:var(--sv-label-shadow);color:white;text-decoration:none}
 body main :is(.card .info a.text-link,.wf-btn,.title-row .text-link,.story aside a.text-link,.dr-profile aside a.text-link,.kp-actions a:last-child,.kp-category b,.kp-shortcuts a:first-child)>svg:last-child,
 body main a.text-link>svg.next,body main a.btn>svg.next,body main .finder .btn>svg.next,body main .wf-jump a>svg:last-child{display:none}
 body main :is(.card .info a.text-link,.title-row .text-link,.story aside a.text-link,.dr-profile aside a.text-link,.kp-actions a:last-child,.kp-category b,.sv-arrival .sv-story-link,.wf-btn:not(.sv-pair a))::before{
@@ -83,7 +83,7 @@ main .card .info .sv-pair>a:first-child::after{content:"";position:absolute;inse
 main .card .info .sv-pair>a:last-child{position:relative}
 body main .kp-actions a:last-child{background:var(--sv-green);color:white;border-color:transparent}
 body main :is(.story aside a.text-link,.dr-profile aside a.text-link,.kp-actions a:last-child,.kp-shortcuts a:first-child,.wf-jump a):is(:hover,:focus-visible){
-  background:var(--sv-orange);border-color:var(--sv-orange);color:#fff;text-decoration:none
+  background:var(--sv-orange);text-shadow:var(--sv-label-shadow);border-color:var(--sv-orange);color:#fff;text-decoration:none
 }
 body .svm-pair.svm-book,body .svm-pair.svm-book>:is(.main-book,.svm-expand),
 body header .svm-tray .svm-intro .svm-action,
@@ -97,7 +97,7 @@ body header .svm-tray .svm-intro .svm-action:is(:hover,:focus-visible),
 body main .btn:is(.orange,.teal):not(.sv-pair a):is(:hover,:focus-visible),
 body main :is(.primary,.toCheckout):not(:disabled):is(:hover,:focus-visible),
 body #guest-panel .ga-main:not(:disabled):is(:hover,:focus-visible){
-  background:var(--sv-orange);color:white
+  background:var(--sv-orange);text-shadow:var(--sv-label-shadow);color:white
 }
 @media(prefers-reduced-motion:reduce){body main .sv-pair>a.sv-choice{transition:none}}
 
@@ -110,7 +110,7 @@ body #guest-panel .ga-main:not(:disabled):is(:hover,:focus-visible){
 .sv-fits .hour-tabs{margin:0;gap:6px}
 .sv-fits .hour-tabs button{min-width:50px;min-height:44px;padding:10px 13px}
 .sv-fits .hour-tabs button[aria-pressed=true]{background:var(--sv-green);color:#fff}
-.sv-fits .hour-tabs button:is(:hover,:focus-visible){background:var(--sv-orange);border-color:var(--sv-orange);color:#fff}
+.sv-fits .hour-tabs button:is(:hover,:focus-visible){background:var(--sv-orange);text-shadow:var(--sv-label-shadow);border-color:var(--sv-orange);color:#fff}
 .sv-fit-grid{display:grid;gap:18px;grid-template-columns:repeat(4,minmax(0,1fr))}
 .sv-fit-grid[data-count="3"]{grid-template-columns:repeat(3,minmax(0,1fr))}
 .sv-fit-grid[data-count="2"]{grid-template-columns:repeat(2,minmax(0,1fr))}

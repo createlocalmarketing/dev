@@ -103,5 +103,5 @@ module.exports=function harbor(html,rel){
   if(anchor==='</form>') html=html.replace(/<form id="directory-filters"[\s\S]*?<\/form>/,form=>form+map);
   else html=html.replace(anchor,map+anchor);
   if (!html.includes('id="harbor-map"')) throw new Error('Missing map mount on '+rel);
-  return html.replace('</head>','<link rel="stylesheet" href="/harbor.css?v=2"><script defer src="/harbor.js?v=2"></script></head>');
+  return html.replace('</head>','<link rel="stylesheet" href="/harbor.css?v=3"><script defer src="/harbor.js?v=2"></script></head>');
 };

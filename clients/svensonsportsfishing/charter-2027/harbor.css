@@ -10,7 +10,7 @@
 .hb-heading{min-width:0}
 .hb-kicker{margin-bottom:6px}
 .hb-switch{display:inline-flex;align-items:center;justify-content:center;gap:10px;flex:none;min-height:46px;padding:11px 18px;background:var(--sv-green,#0d746f);color:white;border-radius:7px;font:800 15px/1.3 var(--body);letter-spacing:0}
-.hb-toggle:is(:hover,:focus-visible) .hb-switch{background:var(--sv-orange,#cb4609)}
+.hb-toggle:is(:hover,:focus-visible) .hb-switch{text-shadow:var(--sv-label-shadow);background:var(--sv-orange,#ff9357)}
 .hb-hide,.hb-accordion[open] .hb-show{display:none}
 .hb-accordion[open] .hb-hide{display:inline}
 .hb-accordion[open] .hb-switch svg{transform:rotate(180deg)}
@@ -46,7 +46,7 @@
 .hb-links{flex-wrap:wrap;gap:7px 10px;margin-top:14px}
 .hb-links a{padding:10px 14px;min-height:44px;border:1px solid #b2d4d1;border-radius:7px;justify-content:center}
 .hb-links a.hb-route{background:var(--hb-teal);border-color:var(--hb-teal);color:#fff}
-.hb-links a.hb-route:is(:hover,:focus-visible){background:var(--sv-orange,#cb4609);border-color:var(--sv-orange,#cb4609)}
+.hb-links a.hb-route:is(:hover,:focus-visible){text-shadow:var(--sv-label-shadow);background:var(--sv-orange,#ff9357);border-color:var(--sv-orange,#ff9357)}
 .hb-links a:not(.hb-route):hover{background:#edf8f6}
 .hb a.hb-open{display:inline-flex;margin-top:9px;min-height:32px;font-size:13px;gap:6px}
 .hb a.hb-open svg{height:15px;width:15px}

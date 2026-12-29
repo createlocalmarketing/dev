@@ -10,11 +10,11 @@
 .svm-expand i svg{width:8px;height:8px;stroke-width:2.4}
 .svm-expand:is(:hover,[aria-expanded=true]) i{color:#052f3e;background:#aceade;border-color:#aceade;transform:rotate(180deg)}
 .svm-book{position:absolute;right:0;background:#ed631e;color:#08212b;border-radius:7px}
-.svm-book .main-book{position:static;min-width:0;width:auto;padding:0 6px 0 18px;font-size:15px;min-height:47px;color:#fff;background:#cb4609;border-radius:7px 0 0 7px}
+.svm-book .main-book{position:static;min-width:0;width:auto;padding:0 6px 0 18px;font-size:15px;min-height:47px;color:#fff;background:var(--sv-green,#0d746f);border-radius:7px 0 0 7px}
 .svm-book>a>svg,.svm-extra,.mast #svm-nav{display:none}
-.svm-book .svm-expand{background:#cb4609;color:white;width:36px;height:47px;border-radius:0 7px 7px 0}
+.svm-book .svm-expand{background:var(--sv-green,#0d746f);color:white;width:36px;height:47px;border-radius:0 7px 7px 0}
 .svm-book .svm-expand i{width:13px;height:13px}
-.svm-book:is(:hover,.svm-on)>*{background:#a83806;color:white}
+.svm-book:is(:hover,.svm-on)>*{background:var(--sv-orange,#ff9357);color:white}
 .utility .svm-expand{height:32px;width:23px}
 .utility .svm-pair>a>svg{width:15px;height:15px}
 .localbar .svm-pair{display:flex}

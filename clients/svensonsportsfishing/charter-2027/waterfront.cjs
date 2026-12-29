@@ -80,5 +80,5 @@ module.exports=(html,rel)=>{
    const gallery={'@context':'https://schema.org','@type':'ImageGallery','@id':root+'#catch-gallery',url:root,name:'Ketchikan fishing photos',isPartOf:{'@id':root+'#page'},image:pictures.map(([file,name,caption])=>({'@type':'ImageObject',name,caption,contentUrl:base+'/assets/'+file+'.webp'})),video:clips.slice(1).map(({id:v,title:name,description})=>({'@type':'VideoObject',name,description,publisher:{'@type':'Organization',name:'Svenson Sportfishing'},embedUrl:'https://www.youtube-nocookie.com/embed/'+v,url:'https://www.youtube.com/watch?v='+v,thumbnailUrl:'https://i.ytimg.com/vi/'+v+'/hqdefault.jpg'}))};
    html=html.replace('</head>','<script type="application/ld+json">'+JSON.stringify(gallery)+'</script></head>');
  }
- return html.replace('</head>','<link rel="stylesheet" href="/waterfront.css?v=3"><script defer src="/waterfront.js?v=2"></script></head>');
+ return html.replace('</head>','<link rel="stylesheet" href="/waterfront.css?v=4"><script defer src="/waterfront.js?v=2"></script></head>');
 };

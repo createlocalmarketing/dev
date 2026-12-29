@@ -12,7 +12,7 @@
 .wf-player aside{display:flex;flex-direction:column;justify-content:center;color:white;gap:13px;padding:30px}
 .wf-player video,.wf-player iframe{width:100%;border:0;aspect-ratio:16/9;object-fit:cover}
 .wf-player small,.wf-player aside a{color:#a8eadd}.wf-player aside a{font-size:14px;text-decoration:underline}
-.wf-player p{color:#deeeeb;font-size:15px}.wf-choices button[aria-pressed=true]{background:#be430c;color:white;border-color:#be430c}
+.wf-player p{color:#deeeeb;font-size:15px}.wf-choices button:is([aria-pressed=true],:hover,:focus-visible){background:var(--sv-orange,#ff9357);color:white;border-color:var(--sv-orange,#ff9357);text-shadow:var(--sv-label-shadow)}
 .wf-guest>div,.wf-news article,.wf-frame{display:flex;flex-direction:column;background:white;border:1px solid #d1e1df;overflow:hidden;border-radius:14px}
 .wf-news article>div,.wf-frame>div,.wf-guest>div{flex:1;display:flex;flex-direction:column;align-items:flex-start;padding:22px;gap:12px}
 .wf-guest>div{padding:clamp(23px,3vw,42px);background:#eaf6f2}
