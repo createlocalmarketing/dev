@@ -28,8 +28,7 @@ const info={
  events:['Events','/events/','What’s on in town','Find a local event for your visit and check the organizer’s details before heading out.','See the calendar'],
  blog:['Fishing blog','/blog/','Notes from Clover Pass','Read up on local species, planning a charter and taking your fish home.','Read all posts'],
  merch:['Sven’s Locker','/shop/','From the locker','Browse fishing shirts, warm layers and original designs for days ashore.','Visit the shop'],
- marina:['Clover Pass Marina','/contact/','Meet us at the dock','Check the marina location and tell the crew how you’re getting to Clover Pass.','Contact the crew'],
- weather:['Forecast','/plan/#weather','Weather at Clover Pass','Check the local outlook and plan for rain, wind and changing conditions on the water.','See forecast']
+ marina:['Clover Pass Marina','/contact/','Meet us at the dock','Check the marina location and tell the crew how you’re getting to Clover Pass.','Contact the crew']
 };
 const town=['directory','deals','guides','events','blog','merch'];
 const local=template.match(/<div class="localbar"[^>]*>.*?<\/div><\/div>/s)[0];
@@ -39,8 +38,10 @@ function pair(k,a='',cls=''){
  const [label,to]=info[k];
  return '<div class="svm-pair '+cls+'" data-menu="'+k+'">'+(a||'<a href="'+to+'">'+icon(k)+esc(label)+'</a>')+'<button type="button" aria-label="Open '+esc(label)+' menu" aria-expanded="false" aria-controls="svm-'+k+'" class="svm-expand"><i>'+down+'</i></button></div>';
 }
-const extra=['booking','marina','weather',...town];
-const primary='<nav id="svm-nav" aria-label="Main navigation"><div>'+['trips','cruise','rates'].map(k=>pair(k)).join('')+'</div><div>'+pair('crew')+pair('plan')+'<span class="spacer"></span></div><div class="svm-extra">'+extra.map(k=>pair(k)).join('')+'</div></nav>';
+// Forecast is a dialog action, never a disclosure or a navigation destination.
+const forecast='<button type="button" class="svm-forecast" data-weather="" aria-haspopup="dialog">'+icon('weather')+'7-day forecast</button>';
+const extra=pair('booking')+pair('marina')+forecast+town.map(k=>pair(k)).join('');
+const primary='<nav id="svm-nav" aria-label="Main navigation"><div>'+['trips','cruise','rates'].map(k=>pair(k)).join('')+'</div><div>'+pair('crew')+pair('plan')+'<span class="spacer"></span></div><div class="svm-extra">'+extra+'</div></nav>';
 const headers={
  trips:[[0,4],[4,6,'Short trips & comparisons','Have a tight port window? Compare the three-hour salmon tour with longer private charters.','/gilligan-salmon-tour/','See the short tour'],[6,10,'Aboard the fleet','Look at the boats and the catch, then check which species are around during your visit.','/captains/','Meet the crew']],
  plan:[[0,3],[3,6,'Booking help','Review your terms, get an answer or reach the crew before reserving a boat.','/book.html','Plan a charter'],[6,9,'Time ashore','Walk Creek Street, try a trail or find a local stop that fits the rest of your day.','/ketchikan/','Explore town']]
@@ -55,10 +56,10 @@ function renderPanels(out){
      const id='svm-'+k+'-group-'+i;
      const tiles=cards.slice(start,end).map(([title,desc,act,url,src,badge,alt],j)=>{
        if(!alt||!badge||!act||!title||!desc||!src.startsWith('/assets/')||!(fs.existsSync(path.join(__dirname,src))||fs.existsSync(path.join(out,src))))throw Error('Check '+title);
-       const attrs=(k==='booking'&&start+j<2?' data-plan="'+j+'"':'')+(k==='weather'&&start+j===0?' data-weather=""':'');
+       const attrs=k==='booking'&&start+j<2?' data-plan="'+j+'"':'';
        return '<a class="svm-tile" href="'+esc(url)+'"'+attrs+'><div class="svm-photo"><img src="'+esc(src)+'" alt="'+esc(alt)+'" loading="lazy" decoding="async" width="480" height="300"></div><div class="svm-detail"><small>'+esc(badge)+'</small><strong>'+esc(title)+'</strong><p>'+esc(desc)+'</p></div><span class="svm-action">'+esc(act)+arrow+'</span></a>';
      }).join('');
-     return '<div class="svm-group" id="'+id+'"><div class="svm-intro"><div class="svm-mark">'+icon(k)+'</div><strong>'+esc(title)+'</strong><p>'+esc(intro)+'</p><a class="svm-action" href="'+link+'"'+(k==='weather'?' data-weather=""':'')+(k==='booking'?' data-plan="0"':'')+'>'+esc(button)+arrow+'</a></div><div class="svm-row"><div class="svm-track" role="group" aria-label="'+esc(title)+'">'+tiles+'</div><div class="svm-pager" hidden><button type="button" aria-label="Previous '+esc(title)+' cards">'+arrow+'</button><span aria-live="polite"></span><button type="button" aria-label="Next '+esc(title)+' cards">'+arrow+'</button></div></div></div>';
+     return '<div class="svm-group" id="'+id+'"><div class="svm-intro"><div class="svm-mark">'+icon(k)+'</div><strong>'+esc(title)+'</strong><p>'+esc(intro)+'</p><a class="svm-action" href="'+link+'"'+(k==='booking'?' data-plan="0"':'')+'>'+esc(button)+arrow+'</a></div><div class="svm-row"><div class="svm-track" role="group" aria-label="'+esc(title)+'">'+tiles+'</div><div class="svm-pager" hidden><button type="button" aria-label="Previous '+esc(title)+' cards">'+arrow+'</button><span aria-live="polite"></span><button type="button" aria-label="Next '+esc(title)+' cards">'+arrow+'</button></div></div></div>';
    }).join('');
    return '<div role="region" class="svm-panel" id="svm-'+k+'" aria-label="'+esc(label)+'" hidden lang="en"><div class="svm-scroll">'+body+'</div><div class="svm-bottom"><button class="svm-return" type="button">'+arrow+'Main menu</button>'+(groups.length>1?'<select aria-label="Jump to group">'+groups.map((a,i)=>'<option value="'+i+'">'+esc(a[2]||heading)+'</option>').join('')+'</select>':'')+'</div></div>';
  }).join('');
@@ -73,7 +74,7 @@ module.exports=function prepare(out){
    }
    html=html.replace(/<nav aria-label="Main navigation">.*?<\/nav>/s,primary)
       .replace(/<a [^>]*class="btn orange main-book".*?<\/a>/s,a=>pair('booking',a,'svm-book'))
-      .replace(/<button [^>]*class="weather"[^>]*>.*?<\/button>/s,b=>pair('weather',b,'svm-utility'))
+      .replace(/<button [^>]*class="weather"[^>]*>.*?<\/button>/s,b=>b.replace('<button ', '<button aria-haspopup="dialog" '))
       .replace(/<a [^>]*class="u-extra"[^>]*>.*?<\/a>/gs,a=>pair(a.includes('deals/')?'deals':a.includes('shop/')?'merch':'marina',a,'svm-utility'))
       .replace('class="mobile"','class="mobile" aria-controls="svm-nav"');
    if(!html.includes('class="localbar"'))html=html.replace('</header>','</header>'+local.replaceAll('href="./','href="/'));

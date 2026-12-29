@@ -111,12 +111,5 @@ module.exports = {
     ["Clover Pass Resort","Look up lodging, boat rentals and catch care beside the marina.","View resort listing","/directory/business/clover-pass-resort/","/assets/all-day.webp","At the marina","Anglers beside a mixed catch at the Clover Pass dock"],
     ["Ride to the dock","Look up transportation from the ferry, your hotel or your cruise berth.","Look up local rides","/directory/transportation/","/assets/shuttle.webp","Transfers","A white passenger van parked by a waterfront visitor stop"],
     ["Boarding access","Ask about the ramp, the step aboard and the route to your seat.","Discuss boarding needs","/plan/#accessibility","/assets/boat-gear.webp","Mobility planning","Angler working a rod beside the boat’s rail"]
-  ],
-  weather: [
-    ["Ketchikan forecast","Check the local National Weather Service outlook before heading to the marina.","Open local forecast","/plan/#weather","/assets/hero-poster.webp","NOAA weather","A boat cutting through the channel between wooded islands"],
-    ["Weather for my trip","Choose a charter date to check whether its forecast is available.","Choose a date","/book.html","/assets/sv-ktn-harbor.webp","Charter planner","Fishing boats under snowy peaks in Ketchikan harbor"],
-    ["What to wear","Layer up for the wind on the run out and the quieter wait for a bite.","Pack for the weather","/travel-guides/what-to-wear/","/assets/boat-gear.webp","On deck","Angler working a rod beside the boat’s rail"],
-    ["Weather changes","Learn what to confirm with the crew if conditions affect your departure.","Review weather policy","/policies/","/assets/boat-salmon.webp","Trip decisions","A charter boat tracing a turn between forested shores"],
-    ["Rainy-day plans","Keep a shorter outing in mind for a wet afternoon ashore.","Explore rainy-day ideas","/travel-guides/rainy-day/","/assets/sv-ktn-creek.webp","In town","Whitewater over rocks in Ketchikan Creek"]
   ]
 };

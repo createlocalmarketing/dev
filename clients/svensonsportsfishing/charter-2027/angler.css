@@ -34,3 +34,20 @@
 .ga-invite{display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between;align-items:center;padding-block:10px;border-top:1px solid var(--rule)}
 .ga-invite input{min-width:0;flex-basis:100%}
 @media(max-width:760px){.ga-layout{display:flex;flex-direction:column;}#guest-photo{min-height:160px;background-position:50% 41%;padding:20px 24px}#guest-photo strong{font-size:26px}#guest-panel{padding:26px 20px}#guest-panel input{font-size:16px}.ga-trip{grid-template-columns:1fr;gap:12px;padding:12px}.ga-empty{padding:16px}#guest-panel .ga-main{width:100%}}
+
+/* Guest access stays on the branded site. Provider SDKs load only when enabled. */
+#guest-panel .ga-providers{display:grid;gap:10px;margin:20px auto 14px;max-width:400px}
+#guest-panel .ga-providers button{display:flex;align-items:center;justify-content:center;gap:11px;min-height:46px;width:100%;font-size:16px;border-radius:9px;border:1px solid #b8c9cb;text-decoration:none;background:white;color:#142c34}
+#guest-panel .ga-providers button:disabled{opacity:.76;cursor:not-allowed}
+#guest-panel .ga-providers #ga-apple{background:#000;color:white;border-color:#000}
+.ga-providers svg{height:20px;width:20px;flex-shrink:0}
+#guest-panel #ga-options{text-align:center;font-weight:550;line-height:1.45;font-size:13px}
+#ga-options:empty{display:none}
+.ga-separator{display:flex;align-items:center;gap:14px;font-size:14px;color:#4a6469}
+.ga-separator:before,.ga-separator:after{content:"";height:1px;flex:1;background:#c9d9d9}
+#guest-panel #ga-form label{margin-top:10px}
+#guest-panel #ga-form .ga-main{background:var(--sv-orange,#ff9357);color:#fff;text-shadow:var(--sv-label-shadow,0 1px 2px #522300b3)}
+#guest-panel #ga-form .ga-main:hover{box-shadow:0 0 0 2px #ff9357,inset 0 0 0 2px white}
+#guest-panel :is(button,a,input):focus-visible{outline:3px solid #ff9357;outline-offset:3px}
+#guest-panel .ga-staff{font-size:14px;margin-top:15px;padding-top:13px}
+@media(max-width:760px){#guest-photo{min-height:108px}#guest-panel{padding-block:22px}#guest-panel .ga-providers{margin:14px auto}}

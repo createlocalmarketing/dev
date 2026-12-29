@@ -13,7 +13,43 @@ const more='<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" f
 const icon=(d)=>'<svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" fill="none" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="'+d+'"/></svg>';
 const tools=[['Gallery','M3 4h18v16H3zM3 16l5-5 5 5 3-3 5 5M16 8h.1'],['Videos','M2 5h13v14H2zM15 10l7-4v12l-7-4z'],['Reviews','M3 4h18v13H8l-5 4zM7 9h10M7 13h6'],['News','M3 4h14v16H3zM17 7h4v11a2 2 0 0 1-2 2h-2M7 9h6M7 13h6M7 17h4'],['Deals','M3 13 13 3h8v8L11 21zM16 8h.1']];
 const names={reviews:'Reviews','photos-videos':'Videos',news:'News',blog:'News',deals:'Deals'};
-const {photos,pages}=require('./shore-guides.json');
+const {photos,pages:guides}=require('./shore-guides.json');
+const archive=guides['photos-videos'];
+const charterFilm={
+ title:'Fishing Ketchikan with Svenson Sportfishing',
+ description:'Fly over Ketchikan’s harbor, ride through Clover Passage and see the salmon and halibut Svenson guests brought back to the dock.',
+ file:'/assets/fishing-ketchikan-svenson-1080p.mp4',
+ poster:'/assets/fishing-ketchikan-poster.webp',
+ captions:'/assets/fishing-ketchikan-en.vtt',
+ actions:[['Compare charters','/ketchikan-fishing-charters/'],['Check Fishing Trips','/#booking-easy']]
+};
+// Use the narrated film on the archive page. Its lightbox owns the single VideoObject.
+const pages={...guides,'photos-videos':{
+ ...archive,
+ eyebrow:'Svenson Sportfishing · Clover Pass Marina',
+ heading:'Ketchikan charters and wildlife',
+ film:charterFilm,
+ gallery:[
+  {photo:'salmon-trip',heading:'Salmon on the back deck',body:'Three anglers show the salmon they brought to the boat. Look behind the cabin for the rods the crew uses to troll.',actions:[['Salmon charters','/ketchikan-salmon-fishing/'],['Watch the trip','#wf-videos']]},
+  {photo:'catch-halibut',heading:'A Pacific halibut at the rail',body:'A guest lifts a halibut beside the rail after the long pull up from the bottom. Compare the heavier tackle with a salmon setup.',actions:[['Boats and gear','/boats-and-gear/'],['Halibut trips','/ketchikan-halibut-fishing/']]},
+  {photo:'combo-trip',heading:'Back at Clover Pass Marina',body:'Salmon hang above the bottom fish on the dock. Allow at least six hours to fish for both species on a private charter.',actions:[['Combo trips','/salmon-halibut-combo-charter/'],['Check Fishing Trips','/#booking-easy']]}
+ ],
+ news:{...archive.news,photo:'trip-gear'},
+ deal:{...archive.deal,heading:'Two seats on a Misty Fjords cruise'},
+ faq:{...archive.faq,heading:'Ketchikan charter videos and guest photos',body:'Find the narrated charter film, wildlife clips and full-size guest photos.',
+ entries:[
+  ['What does the Ketchikan charter film show?','In one minute and twenty seconds, see Ketchikan’s waterfront, a close-up of a trolling reel, and photos of salmon and halibut caught by Svenson guests. Choose English captions in the player or open the film in the banner for the transcript.'],
+  ...archive.faq.entries.filter(([question])=>!question.includes('photo guide'))
+ ]}
+}};
+// The original catch thumbnails are too small for full-width features.
+for(const page of Object.values(pages)){
+ for(const item of [...page.gallery,page.review,page.news,page.deal,page.faq].filter(Boolean)){
+  if(item.photo==='salmon')item.photo='salmon-action';
+  if(item.photo==='fishing-line')item.photo='combo-trip';
+  if(item.photo==='crew-photo')item.photo='trip-gear';
+ }
+}
 const escape=v=>String(v).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
 const file=id=>'/assets/field/'+photos[id].slug+'.webp';
 function poster(p){return file(p.gallery.find(c=>!['ketchikan-blueberry-festival','ketchikan-alaska-fish-house','ketchikan-downtown-shuttle','ketchikan-hillside-homes'].includes(c.photo)).photo);}
@@ -36,11 +72,21 @@ function feature(story,review=false){
  const credit=review?'<p class="wf-source">Summary of '+escape(story.author)+'’s account · '+escape(story.source)+' · '+escape(story.date)+'</p>':'';
  return '<article class="wf-feature"><figure>'+img(story.photo)+(review?'<figcaption>'+escape(photos[story.photo].alt)+'</figcaption>':'')+'</figure><div><small>'+escape(mark)+'</small><h3>'+escape(story.heading)+'</h3><p>'+escape(story.body)+'</p>'+credit+pair(story.actions)+'</div></article>';
 }
+function archivePlayer(movie){
+ const play=icon('M7 4l12 8-12 8z');
+ const others=clips.map(({id,label,title,description})=>'<button type="button" data-film="'+(id||'boat')+'" data-title="'+escape(title)+'" data-caption="'+escape(description)+'" aria-pressed="false">'+play+escape(label)+'</button>').join('');
+ return '<div class="wf-player wf-cinema"><div class="wf-screen">'+
+   '<video preload="none" playsinline controls width="1920" height="1080" poster="'+movie.poster+'" aria-label="'+escape(movie.title)+'" aria-describedby="wf-synopsis">'+
+   '<source src="'+movie.file+'" type="video/mp4"><track kind="captions" srclang="en" label="English" src="'+movie.captions+'"></video></div>'+
+   '<aside><div class="wf-caption" aria-live="polite"><small>Narrated charter film · <time datetime="PT1M20S">1:20</time></small><h3>'+escape(movie.title)+'</h3><p id="wf-synopsis">'+escape(movie.description)+'</p></div>'+
+   pair(movie.actions)+'</aside>'+
+   '<section class="wf-choices" role="group" aria-label="Choose a film"><button type="button" data-film="charter" aria-pressed="true">'+play+'Fishing Ketchikan · 1:20</button>'+others+'</section></div>';
+}
 function media(page,key){
  const gallery='<div class="wf-gallery">'+page.gallery.map(card).join('')+'</div>';
  const guide=page.film;
- const choices=key!=='photos-videos'?'':'<div class="wf-choices" role="group" aria-label="Choose a film"><button type="button" data-film="guide" aria-pressed="true">Photo guide</button>'+clips.map(({id,label,title,description})=>'<button type="button" data-film="'+(id||'boat')+'" data-title="'+escape(title)+'" data-caption="'+escape(description)+'" aria-pressed="false">'+icon('M7 4l12 8-12 8z')+escape(label)+'</button>').join('')+'</div><p class="wf-service">Wildlife films play on YouTube when selected.</p>';
- const films='<div class="wf-player"><div><video preload="none" muted playsinline controls width="960" height="540" poster="'+poster(page)+'" aria-label="'+escape(guide.title)+'" aria-describedby="wf-tips"><source src="'+guide.file+'" type="video/mp4"></video></div><aside><div class="wf-caption" aria-live="polite"><small>Silent photo guide · 21 seconds</small><h3>'+escape(guide.title)+'</h3><p>'+escape(guide.description)+'</p><ol id="wf-tips">'+page.gallery.map(c=>'<li>'+escape(c.tip)+'</li>').join('')+'</ol></div>'+choices+pair(guide.actions)+'</aside></div>';
+ const films=key==='photos-videos'?archivePlayer(guide):
+  '<div class="wf-player"><div><video preload="none" muted playsinline controls width="960" height="540" poster="'+poster(page)+'" aria-label="'+escape(guide.title)+'" aria-describedby="wf-tips"><source src="'+guide.file+'" type="video/mp4"></video></div><aside><div class="wf-caption" aria-live="polite"><small>Silent photo guide · 21 seconds</small><h3>'+escape(guide.title)+'</h3><p>'+escape(guide.description)+'</p><ol id="wf-tips">'+page.gallery.map(c=>'<li>'+escape(c.tip)+'</li>').join('')+'</ol></div>'+pair(guide.actions)+'</aside></div>';
  const views=[gallery,films,feature(page.review,true),feature(page.news),feature(page.deal)];
  const start=tools.findIndex(([k])=>k===(names[key]||'Gallery'));
  return '<section class="wf-zone max" id="on-shore" aria-labelledby="wf-title"><div class="wf-top"><div><small>'+escape(page.eyebrow)+'</small><h2 id="wf-title">'+escape(page.heading)+'</h2></div><div class="wf-options" role="group" aria-label="Choose a section">'+tools.map(([k,d],i)=>'<button type="button" aria-controls="wf-'+k.toLowerCase()+'" aria-pressed="'+(i===start)+'">'+icon(d)+k+'</button>').join('')+'</div></div>'+views.map((v,i)=>'<div class="wf-pane" id="wf-'+tools[i][0].toLowerCase()+'"'+(i===start?'':' hidden')+'>'+v+'</div>').join('')+'<dialog class="wf-lightbox" aria-label="Photo viewer"><form method="dialog"><button aria-label="Close photo" value="close">×</button></form><div></div><div class="wf-step"><button type="button" aria-label="Previous photo">←</button><span aria-live="polite"></span><button type="button" aria-label="Next photo">→</button></div></dialog><p class="wf-checked">Content checked <time datetime="2026-12-29">December 29, 2026</time> · <a href="/editorial-policy/">Editorial policy</a></p></section>';
@@ -74,7 +120,7 @@ function describe(html,p,key,root){
    '@type':'ImageObject',name:c.heading,caption:c.body,description:photos[c.photo].alt,contentUrl:base+file(c.photo),width:photos[c.photo].width,height:photos[c.photo].height
  }))};
  const transcript=p.gallery.map(c=>c.tip).join(' ');
- const video={'@type':'VideoObject','@id':root+'#wf-videos',name:p.film.title,description:p.film.description,transcript,contentUrl:base+p.film.file,
+ const video=key==='photos-videos'?null:{'@type':'VideoObject','@id':root+'#wf-videos',name:p.film.title,description:p.film.description,transcript,contentUrl:base+p.film.file,
   thumbnailUrl:base+poster(p),duration:'PT21S',uploadDate:'2026-12-29',inLanguage:'en',publisher:{'@id':base+'/#operator'},isPartOf:ref};
  html=html.replace(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g,(tag,body)=>{
    const doc=JSON.parse(body),page=(doc['@graph']||[doc]).find(n=>n['@id']===ref['@id']);
@@ -83,10 +129,10 @@ function describe(html,p,key,root){
      if(entity['@type']==='Service')entity.name=p.h1;
      if(entity['@type']==='Article')entity.headline=p.h1;
    }
-   Object.assign(page,{name:p.h1,description:p.description,hasPart:[...(page.hasPart?[page.hasPart].flat():[]),{'@id':gallery['@id']},{'@id':video['@id']}]});
+   Object.assign(page,{name:p.h1,description:p.description,hasPart:[...(page.hasPart?[page.hasPart].flat():[]),{'@id':gallery['@id']},{'@id':video?video['@id']:root+'#fishing-ketchikan'}]});
    return '<script type="application/ld+json">'+JSON.stringify(doc).replaceAll('<','\\u003c')+'</script>';
  });
- return html.replace('</head>',[gallery,video].map(data=>'<script type="application/ld+json">'+JSON.stringify({'@context':'https://schema.org',...data}).replaceAll('<','\\u003c')+'</script>').join('')+'</head>');
+ return html.replace('</head>',[gallery,video].filter(Boolean).map(data=>'<script type="application/ld+json">'+JSON.stringify({'@context':'https://schema.org',...data}).replaceAll('<','\\u003c')+'</script>').join('')+'</head>');
 }
 module.exports=(html,rel)=>{
  const key=rel.replace(/\/?index\.html$/,'');
@@ -114,9 +160,12 @@ module.exports=(html,rel)=>{
  }
  if(!html.includes(insert))insert='</main>';
  html=html.replace(insert,section+insert).replace('</main>',answers+'</main>');
- return html.replace('</head>','<link rel="stylesheet" href="/waterfront.css?v=6"><script defer src="/waterfront.js?v=3"></script></head>');
+ return html.replace('</head>','<link rel="stylesheet" href="/waterfront.css?v=7"><script defer src="/waterfront.js?v=4"></script></head>');
 };
 module.exports.prepare=out=>{
+ for(const asset of [charterFilm.captions])fs.accessSync(path.join(out,asset));
+ // Exclude the retired photo lesson from the published assets, including stale builds.
+ for(const ext of ['mp4','vtt'])fs.rmSync(path.join(out,'assets','guides','wildlife-photography.'+ext),{force:true});
  const dir=path.join(out,'assets','field');
  fs.mkdirSync(dir,{recursive:true});
  for(const [id,p] of Object.entries(photos))fs.copyFileSync(path.join(out,'assets',id+'.webp'),path.join(dir,p.slug+'.webp'));
@@ -125,10 +174,13 @@ module.exports.prepare=out=>{
  const rows=JSON.parse(fs.readFileSync(catalog,'utf8').replace(/^window\.SV_CATALOG=/,'').replace(/;\s*$/,''));
  for(const row of rows){
    const key=row.route.replace(/\/$/,'');
+   const route=key?'/'+key+'/':'/';
+   const brief=require('./search-copy.json')[route];
+   if(brief){row.title=brief.h1;row.description=brief.description;row.terms+=' '+brief.h1}
    if(!Object.hasOwn(pages,key))continue;
    const p=pages[key];
-   row.title=p.h1;
-   row.description=p.description;
+   row.title=brief?.h1||p.h1;
+   row.description=brief?.description||p.description;
    if(key==='gilligan-salmon-tour')row.cover='guest-catch';
    row.terms+=' '+p.heading+' '+p.gallery.map(x=>x.heading).join(' ');
  }
@@ -139,7 +191,7 @@ module.exports.prepare=out=>{
    if(new Set(values.map(selector)).size!==values.length)throw Error('Repeated field guide content');
  }
  for(const p of values){
-   fs.accessSync(path.join(out,p.film.file));
+   if(p.film!==charterFilm)fs.accessSync(path.join(out,p.film.file));
    if(p.gallery.length!==3||new Set(p.gallery.map(c=>c.photo)).size!==3)throw Error('Check photos for '+p.title);
    for(const item of [...p.gallery,p.film,p.news,p.review,p.deal]){
      if(item.actions.length!==2)throw Error('Missing actions on '+p.title);

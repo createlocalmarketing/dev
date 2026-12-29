@@ -131,6 +131,12 @@ function visualMenus(markup){
    box.scrollTo({top:row.offsetTop-box.children[0].offsetTop,behavior:reduce.matches?'instant':'smooth'});
  };
  toggle.onclick=()=>{const open=nav.classList.contains('opened');dismiss();savedY=0;drawer(!open)};
+ // Restore focus to the visible menu toggle when the mobile forecast closes.
+ // weather.js owns the single delegated click that opens the dialog.
+ nav.querySelector('.svm-forecast')?.addEventListener('click',()=>{
+   drawer(false);
+   toggle.focus({preventScroll:true});
+ });
  doc.addEventListener('click',e=>{
    if(!e.target.closest('.svm-expand,.svm-tray,.mobile,.svm-mini')){
      dismiss();if(!nav.contains(e.target))drawer(false);

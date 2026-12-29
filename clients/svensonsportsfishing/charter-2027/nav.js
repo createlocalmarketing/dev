@@ -91,7 +91,7 @@
     const staff = document.createElement('a');
     staff.className = 'sv-staff';
     staff.lang = key;
-    staff.href = '/dashboard/';
+    staff.href = '/dashboard/?staff';
     staff.innerHTML = lineIcon('M5 10h14a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1zm2 0V7a5 5 0 1 1 10 0v3m-5 4v3', 'sv-lock') + staffText;
     const demo = footer.querySelector('a[href$="dashboard.html"]:not(#dashboard)');
     if (demo) demo.replaceWith(staff);

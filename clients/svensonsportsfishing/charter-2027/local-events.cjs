@@ -72,10 +72,10 @@ const cards=events.map(([month,days,label,title,time,place,note,picture,link],i)
 }).join('');
 const schema={'@context':'https://schema.org','@type':'ItemList','@id':'https://svenson.createlocalmarketing.com/events/#local-events',name:'2027 events in and around Ketchikan',numberOfItems:events.length,itemListElement:eventItems};
 const calendar=`<section class="ke-events max" aria-labelledby="ke-heading">
- <div class="ke-control" id="calendar" hidden><button type="button" id="ke-toggle" aria-controls="ke-month" aria-expanded="false">${cal}<span>Events calendar<small>Choose a day in 2027</small></span><b>Open calendar</b>${icon('M6 9l6 6 6-6')}</button>
+ <div class="ke-control" id="calendar" hidden><h2 class="sv-fit-status">Ketchikan events calendar</h2><button type="button" id="ke-toggle" aria-controls="ke-month" aria-expanded="false">${cal}<span>Events calendar<small>Choose a day in 2027</small></span><b>Open calendar</b>${icon('M6 9l6 6 6-6')}</button>
  <div id="ke-month" hidden><div class="ke-picker"><div class="ke-nav"><button type="button" aria-label="Previous month" data-month-shift="-1">${icon('M15 6l-6 6 6 6')}</button><strong aria-live="polite"></strong><button type="button" aria-label="Next month" data-month-shift="1">${icon('M9 6l6 6-6 6')}</button></div>
  <div class="ke-days" role="group" aria-label="Days of the month"></div><p>Highlighted dates have events.</p></div>
- <div class="ke-agenda"><h3></h3><div aria-live="polite"></div><a href="#local-events" id="ke-view">View listings</a></div></div></div>
+ <div class="ke-agenda"><h3>Events this month</h3><div aria-live="polite"></div><a href="#local-events" id="ke-view">View listings</a></div></div></div>
  <div class="ke-head" id="local-events"><div><span class="kicker">2027 · Alaska time</span><h2 id="ke-heading">Local events</h2></div>
  <div class="ke-filters" hidden><label for="ke-filter">Month</label><select id="ke-filter"><option value="">All months</option>${months.map((month,i)=>`<option value="${pad(i+1)}">${month}</option>`).join('')}</select><button type="button" id="ke-reset">Show all</button></div></div>
  <p id="ke-status" role="status">${events.length} events. Check each organizer’s schedule before leaving the ship.</p>

@@ -20,6 +20,13 @@ safety-survival salmon-halibut-combo-charter search shop site-map sitemap terms
 things-to-do travel-guides trip-planning what-to-bring`.split(/\s+/);
 const out = path.join(__dirname, 'dist');
 let pages = 0;
+// Configure the three finished media URLs at build time. No film source in this web root.
+const visitorOrigin=new URL(process.env.SVENSON_VISITOR_BASE).origin;
+const cinema=visitorOrigin+'/cinema/';
+function screens(html){
+  return html.replaceAll('__FRAME_ORIGIN__',visitorOrigin).replace(/(?:https:\/\/svenson\.createlocalmarketing\.com|(?:\.\.\/|\.\/)*)\/?assets\/(fishing-ketchikan-svenson-1080p\.mp4|ketchikan-harbor-clover-passage\.mp4|fishing-ketchikan-poster\.webp)/g,(_,name)=>cinema+name)
+   .replace(/<video\b[^>]*>/g,tag=>tag.includes('/cinema/')?tag.replace('<video ','<video crossorigin="anonymous" '):tag);
+}
 function publish(rel) {
   const src = path.join(__dirname, rel);
   const dest = path.join(out, rel);
@@ -37,24 +44,26 @@ function publish(rel) {
     if (!html.includes('noindex') || !html.includes(preview + '/')) {
       throw Error('Check preview metadata for ' + rel);
     }
-    let page=injectGuestUi(html,rel);
+    let page=require('./search-copy.cjs')(require('./banner-photos.cjs')(injectGuestUi(html,rel),rel),rel);
     // Only booking and dispatch need the full cruise calendar.
     if (page.includes('book.js?')||rel==='dashboard.html'){
       page=page.replace(/<script defer src="[^"]*engine\.js[^"]*"><\/script>/,
         '<script defer src="/cruise-schedule.js?v=20261002"></script><script defer src="/engine.js?v=10"></script>');
       if(!page.includes('cruise-schedule.js')) throw Error('Missing ship schedule on '+rel);
     }
-    fs.writeFileSync(dest,page
+    fs.writeFileSync(dest,screens(page)
       .replace('Try the Ketchikan charter planner with sample dates, group pricing and license options.','Plan a charter from Clover Pass Marina with scheduled Ketchikan cruise calls, group rates and license options.')
       .replace('Fictional details only. No actual payments or bookings.', 'Use fictional guest details. No live bookings or payments.')
       .replace('src="dashboard.js"','src="dashboard.js?v=3"')
       .replaceAll('engine.js?v=8','engine.js?v=10')
       .replaceAll('book.css?v=7','book.css?v=9')
-      .replaceAll('catalog.js?v=9','catalog.js?v=11')
+      .replaceAll('catalog.js?v=9','catalog.js?v=12')
       .replaceAll('book.js?v=14','book.js?v=17')
       .replaceAll('weather.js?v=10','weather.js?v=13')
-      .replaceAll('weather.css?v=10','weather.css?v=13'));
+      .replaceAll('weather.css?v=10','weather.css?v=14'));
     pages++;
+  } else if (rel==='dashboard/frame.js') {
+    fs.writeFileSync(dest,fs.readFileSync(src,'utf8').replaceAll('__FRAME_ORIGIN__',visitorOrigin));
   } else if (rel==='showcase.js') {
     const carousel=require('./deals-pages.cjs').showcase(fs.readFileSync(src,'utf8'));
     fs.writeFileSync(dest,require('./local-events.cjs').showcase(carousel.replace("function companion(panel){","function companion(panel){\n    if(panel.querySelector('.sv-copy .sv-pair'))return;")));
@@ -82,6 +91,7 @@ menu = require('./mega.cjs')(out);
 
 
 for (const rel of roots) publish(rel);
+fs.rmSync(path.join(out,'assets/svenson-ketchikan-fishing-charters.mp4'),{force:true});
 for (const file of fs.readdirSync(__dirname)) {
   if (/\.(html|css|js)$/.test(file) || file === 'robots.txt') publish(file);
 }
@@ -124,9 +134,9 @@ function injectGuestUi(html,rel){
       '<link rel="alternate" hreflang="'+language+'" href="'+preview+'/'+dir+'/">').join('');
     html = html.replace(/<link[^>]*hreflang=[^>]+>/g,'').replace('</head>',alternates+'</head>');
   }
-  const css=(directory?'<link rel="stylesheet" href="/places.css?v=3">':'')+'<link rel="stylesheet" href="/mega.css?v=4"><link rel="stylesheet" href="/showcase.css?v=3">'+'<link rel="stylesheet" href="/nav.css?v=3"><link rel="stylesheet" href="/icons.css?v=3"><link rel="stylesheet" href="/actions.css?v=6">';
-  const account='<script defer src="/angler.js?v=5"></script>';
-  const ui='<script defer src="/nav.js?v=3"></script><script defer src="/icons.js?v=3"></script><script defer src="/visual-menu.js?v=3"></script>'+(directory?'<script defer src="/places.js?v=1"></script>':'')+'<script defer src="/showcase.js?v=5"></script>';
+  const css=(directory?'<link rel="stylesheet" href="/places.css?v=3">':'')+'<link rel="stylesheet" href="/mega.css?v=5"><link rel="stylesheet" href="/showcase.css?v=3">'+'<link rel="stylesheet" href="/nav.css?v=3"><link rel="stylesheet" href="/icons.css?v=3"><link rel="stylesheet" href="/actions.css?v=6"><link rel="stylesheet" href="/charter-brand.css?v=3">';
+  const account='<script defer src="/angler.js?v=6"></script>';
+  const ui='<script defer src="/nav.js?v=4"></script><script defer src="/icons.js?v=3"></script><script defer src="/visual-menu.js?v=4"></script>'+(directory?'<script defer src="/places.js?v=1"></script>':'')+'<script defer src="/showcase.js?v=6"></script>';
   if (rel==='book.html'){
     html=html.replace(/<script defer src="book\.js[^"]*"><\/script>/,'');
     return html.replace('</head>',css+account+'<script defer src="/book.js?v=14"></script>'+ui+'</head>');

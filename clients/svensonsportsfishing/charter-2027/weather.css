@@ -147,3 +147,11 @@ p button[data-weather]{color:#096660;text-decoration:underline;text-underline-of
  .sv-wx button.wx-confirm{padding:10px;font-size:13px}
  .sv-wx button.wx-confirm svg{display:none}
 }
+
+/* Persist the slider accent after hover, including in the crew calendar. */
+.sv-wx :is(.wx-week,.wx-ranges,.wx-switch) button[aria-pressed=true],
+.sv-wx button.wx-confirm{
+ background:var(--sv-orange,#ff9357);border-color:var(--sv-orange,#ff9357);color:#fff;
+ text-shadow:var(--sv-label-shadow,0 1px 2px #522300b3)
+}
+.sv-wx .wx-week button[aria-pressed=true] :is(.wx-sun,.wx-moon){stroke:currentColor}

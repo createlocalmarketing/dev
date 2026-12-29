@@ -1,0 +1,340 @@
+{
+  "/": {
+    "title": "Ketchikan Fishing Charters, Alaska | Svenson Sportfishing",
+    "h1": "Ketchikan Fishing Charters",
+    "description": "Fish for salmon, halibut or both with the Svenson family from Clover Pass Marina. Compare private trips from three to ten hours for two to six guests per boat.",
+    "lead": "Fish for salmon or halibut with the Svenson family from Clover Pass Marina. Plan a private trip for two to six anglers per boat, for one day or several.",
+    "intent": "Find a private Ketchikan charter and start a single-day or multi-day trip."
+  },
+  "/ketchikan-fishing-charters/": {
+    "title": "Ketchikan Fishing Trips by Species & Duration | Svenson",
+    "h1": "Ketchikan Fishing Trips",
+    "description": "Compare private trips from Clover Pass Marina. Allow three hours for a short salmon troll, at least four for halibut or six to fish for both.",
+    "lead": "Compare private charters from Clover Pass. Choose three hours for salmon, four or more for halibut, or at least six to fish for both. We recommend eight for a combo trip.",
+    "intent": "Compare fishing methods and the shortest trip for each target."
+  },
+  "/ketchikan-salmon-fishing/": {
+    "title": "Ketchikan Salmon Fishing Charters & Trolling | Svenson",
+    "h1": "Ketchikan salmon fishing charters",
+    "description": "Compare three- to ten-hour salmon charters from Clover Pass Marina. Learn how trolling works, which runs to ask about and when to check king stamp rules.",
+    "lead": "Troll the shoreline near Clover Pass on a private boat. Choose a three-hour tour or fish for four, six, eight or ten hours. Ask which salmon are running on your dates.",
+    "intent": "Choose a salmon trolling trip by available hours and season."
+  },
+  "/ketchikan-halibut-fishing/": {
+    "title": "Private Halibut Fishing Charters in Ketchikan | Svenson",
+    "h1": "Ketchikan halibut fishing charters",
+    "description": "Compare four-, six-, eight- and ten-hour halibut trips from Clover Pass. See how bottom fishing works and where to check Area 2C notices for your date.",
+    "lead": "Feel for a bite as your bait drifts along the seafloor. Halibut trips start at four hours. An eight- or ten-hour day gives the captain more time to try another spot.",
+    "intent": "Compare halibut charter lengths and understand the physical work of a deep drop."
+  },
+  "/salmon-halibut-combo-charter/": {
+    "title": "Salmon & Halibut Combo Charters in Ketchikan | Svenson",
+    "h1": "Ketchikan salmon and halibut combo charters",
+    "description": "Troll for salmon and bottom fish for halibut on one private trip. Compare six, eight and ten hours from Clover Pass Marina and see why we recommend eight.",
+    "lead": "Combo trips start at six hours. We recommend eight so you have time to troll for salmon, move between grounds and switch to heavier halibut tackle.",
+    "intent": "Decide between the six-hour minimum and longer mixed-species trips."
+  },
+  "/all-day-fishing-charters/": {
+    "title": "Full-Day Ketchikan Fishing Charters, 8 or 10 Hours | Svenson",
+    "h1": "Full-day fishing charters in Ketchikan",
+    "description": "Compare eight- and ten-hour private trips for salmon, halibut or both. Plan lunch on board, travel to Clover Pass and time to handle your catch afterward.",
+    "lead": "Choose eight or ten hours for salmon, halibut or both. The extra two hours on a ten-hour trip give the captain more time to change grounds or make another drift.",
+    "intent": "Compare the two full-day durations and plan time before and after fishing."
+  },
+  "/gilligan-salmon-tour/": {
+    "title": "Gilligan’s 3-Hour Salmon Tour in Ketchikan | Svenson",
+    "h1": "Gilligan’s three-hour salmon tour in Ketchikan",
+    "description": "Preview a private three-hour salmon charter from Clover Pass Marina at $250 per angler. Check your cruise stop against the fishing time and both transfers.",
+    "lead": "Three hours, one target and a little friendly competition for the first salmon. Preview the private tour at $250 per angler before tax. Allow extra time for transfers.",
+    "intent": "Evaluate the short salmon-only tour against price and time ashore."
+  },
+  "/rates/": {
+    "title": "Ketchikan Fishing Charter Rates by Group Size | Svenson",
+    "h1": "Private fishing charter rates in Ketchikan",
+    "description": "Preview per-person rates by trip length and group size. See how seven anglers split between two private boats and which costs come on top of the charter.",
+    "lead": "Choose a trip length and find the column for the number of people on each boat. A party of seven pays the four-person rate on one boat and the three-person rate on the other.",
+    "intent": "Estimate the cost for a party, including separately priced boats."
+  },
+  "/cruise-ship-fishing/": {
+    "title": "Ketchikan Cruise Ship Fishing Charters & Pickup | Svenson",
+    "h1": "Ketchikan fishing trips for cruise guests",
+    "description": "Select your ship and date to see how a charter fits between arrival and all-aboard. Include both transfers to and from Clover Pass Marina in Ketchikan.",
+    "lead": "Select your ship and Ketchikan arrival date. Allow time to get off the ship, ride to Clover Pass Marina for your charter and return before all-aboard.",
+    "intent": "Check the usable fishing window for a specific ship and port date."
+  },
+  "/trip-planning/": {
+    "title": "What to Bring on a Ketchikan Fishing Charter | Svenson",
+    "h1": "What to bring on a Ketchikan fishing charter",
+    "description": "Pack a waterproof shell, layers and shoes with grip. Check your license, confirm the meeting point and plan for your catch before leaving for Clover Pass.",
+    "lead": "Pack a small bag with warm layers and rain gear, and wear shoes that grip a wet deck. The night before your trip, check your fishing license and confirm when to meet the crew.",
+    "intent": "Prepare gear and documents for a day on the boat."
+  },
+  "/captains/": {
+    "title": "Meet Our Ketchikan Fishing Captains | Svenson Sportfishing",
+    "h1": "Meet the captains at Svenson Sportfishing",
+    "description": "Meet Axel and Leif Svenson and Conner and Sammy Vacca. Read about their early fishing trips and how to request a captain for your Ketchikan charter.",
+    "lead": "Meet Axel and Leif Svenson and Conner and Sammy Vacca. From a dockside halibut at age twelve to a first king salmon at four, their stories start close to the water.",
+    "intent": "Learn who runs the boats and how to request a returning captain."
+  },
+  "/boats-and-gear/": {
+    "title": "Ketchikan Charter Boats, Trolling Rods & Gear | Svenson",
+    "h1": "Charter boats and fishing gear in Ketchikan",
+    "description": "See how the crew rigs salmon rods and halibut tackle. Check boat capacity, boarding steps, seating and life jacket sizes for your group at Clover Pass.",
+    "lead": "Each private boat carries up to six guests. See how the crew sets a salmon rod on a downrigger and why a halibut rig needs more weight. Ask about seating and boarding for your group.",
+    "intent": "Assess the fishing equipment and whether the boat fits the party."
+  },
+  "/alaska-fishing-guide/": {
+    "title": "Alaska Fishing Guide to Salmon, Halibut & More | Svenson",
+    "h1": "An Alaska fishing guide for Ketchikan visitors",
+    "description": "Identify five Pacific salmon species, compare trolling with bottom fishing and find guidance on licenses, local waters and getting your fish home.",
+    "lead": "A king is a Chinook and a silver is a coho. Learn to identify five Pacific salmon and see how fishing for halibut, rockfish and lingcod differs from trolling.",
+    "intent": "Identify common species and choose the relevant fishing method and guide."
+  },
+  "/fishing-seasons/ketchikan/": {
+    "title": "Ketchikan Fishing Seasons for Salmon & Halibut | Svenson",
+    "h1": "When to fish for salmon and halibut in Ketchikan",
+    "description": "Compare early-summer king salmon opportunities with later coho runs near Clover Pass. Check local reports and halibut guidance for your dates.",
+    "lead": "Ask about king salmon for an early-summer visit and silver salmon later in the season. Runs shift from week to week. For halibut, check the guidance for the specific day you plan to fish.",
+    "intent": "Match a travel window to likely salmon runs and date-specific halibut guidance."
+  },
+  "/fishing-reports/": {
+    "title": "Ketchikan Fishing Reports & Alaska Fishery Orders | Svenson",
+    "h1": "Ketchikan fishing reports and local orders",
+    "description": "Find the Alaska Department of Fish and Game report for Ketchikan, check the issue date and look up current orders for your fishing area and target species.",
+    "lead": "Start with the marine section of the Ketchikan report. Check when it was written, then look up the orders that apply to your trip date and fishing grounds.",
+    "intent": "Locate dated saltwater fishing reports and distinguish catch activity from regulations."
+  },
+  "/fish-processing-and-shipping/": {
+    "title": "Fish Processing & Shipping from Ketchikan | Svenson",
+    "h1": "Fish processing and shipping in Ketchikan",
+    "description": "Compare shipping frozen fish with taking it as checked baggage. Ask a Clover Pass processor about portions, vacuum sealing, packing charges and pickup times.",
+    "lead": "Flying home with your catch? Ask when your fish will be frozen and boxed for pickup. If you prefer delivery, compare processing, packing and freight charges and choose a day you’ll be home.",
+    "intent": "Choose between checked baggage and delivery and plan a processor handoff."
+  },
+  "/fishing-license/": {
+    "title": "Alaska Fishing Licenses & King Salmon Stamps | Svenson",
+    "h1": "Alaska fishing licenses and king salmon stamps",
+    "description": "Estimate license and king salmon stamp costs for a Ketchikan charter. Compare one- and three-day options and check eligibility with Alaska Fish and Game.",
+    "lead": "Start with each angler’s age, residency and fishing dates. Compare one- and three-day nonresident licenses, then check whether anyone targeting king salmon needs a stamp.",
+    "intent": "Estimate individual license costs and locate the official eligibility rules."
+  },
+  "/faq/": {
+    "title": "Ketchikan Fishing Charter FAQs | Svenson Sportfishing",
+    "h1": "Ketchikan fishing charter FAQs",
+    "description": "Find answers about private boat capacity, cruise pickup, fishing licenses and gear. Learn what to ask before shipping fish or changing a charter date.",
+    "lead": "Can seven guests fish together? Will a charter fit between your ship’s arrival and all-aboard? Find answers about boat assignments, pickup, licenses and taking your fish home.",
+    "intent": "Resolve common practical questions before booking."
+  },
+  "/policies/": {
+    "title": "Charter Deposits, Changes & Cancellations | Svenson",
+    "h1": "Fishing charter deposits and cancellations",
+    "description": "Review the sample deposit and balance, find out who to contact about a schedule change and check which terms apply if weather affects a Ketchikan trip.",
+    "lead": "Check the deposit, payment deadline and cancellation terms in your booking confirmation. If your ship’s schedule changes, contact the crew with your charter date and booking reference.",
+    "intent": "Understand what to confirm in writing and how to request a change."
+  },
+  "/reviews/": {
+    "title": "Svenson Sportfishing Reviews from Ketchikan Guests",
+    "h1": "Svenson Sportfishing guest reviews",
+    "description": "Read accounts from first-time anglers, families and friends who fished with Svenson in Ketchikan. Compare their time aboard, group size and fishing experience.",
+    "lead": "See what first-time anglers and families remember about fishing with our captains. Compare reviews from groups your size and see how long they spent on the water.",
+    "intent": "Evaluate the charter through guest accounts relevant to the reader’s group."
+  },
+  "/photos-videos/": {
+    "title": "Ketchikan Fishing Videos & Charter Photos | Svenson",
+    "h1": "Ketchikan fishing videos and charter photos",
+    "description": "Watch Fishing Ketchikan, an 80-second film about salmon and halibut trips. See Svenson guest photos and wildlife footage from Southeast Alaska.",
+    "lead": "Watch a private charter unfold in 80 seconds, from the Ketchikan waterfront to the catch rack at Clover Pass. Then explore guest photos and wildlife clips.",
+    "intent": "View real charter photos and wildlife footage from the Svenson archive."
+  },
+  "/plan/": {
+    "title": "Getting to Clover Pass Marina in Ketchikan | Svenson",
+    "h1": "Ketchikan weather and directions to Clover Pass Marina",
+    "description": "Plan the trip from Ketchikan’s airport ferry, downtown cruise docks or Ward Cove to Clover Pass Marina. Check transfer timing and confirm your pickup point.",
+    "lead": "Every Svenson charter departs from Clover Pass Marina. Flying in? Allow time for the airport ferry. Arriving by cruise ship? Confirm your berth and where to meet your driver.",
+    "intent": "Plan the transfer to the single charter departure location."
+  },
+  "/ketchikan/": {
+    "title": "Ketchikan Cruise Port to Creek Street on Foot | Svenson",
+    "h1": "Walking from Ketchikan’s cruise docks to Creek Street",
+    "description": "Plan a walk from the downtown Ketchikan cruise docks to Creek Street. Find waterfront history, a lunch stop and ideas for a longer stay in town.",
+    "lead": "From the downtown berths, follow the waterfront toward Creek Street’s colorful houses on pilings. Leave time to walk the boardwalk, stop for lunch and get back to your ship.",
+    "intent": "Plan an independent shore walk before or after a charter."
+  },
+  "/directory/": {
+    "title": "Ketchikan Business Directory & Visitor Map | Svenson",
+    "h1": "Ketchikan business directory and map",
+    "description": "Search Ketchikan restaurants, lodging, transportation and fish processors by category or neighborhood. Open the map, save places and call a business directly.",
+    "lead": "Find breakfast near your berth, a ride to Clover Pass or a processor for your catch. Filter by neighborhood or category, then open the map to see which stops fit your day.",
+    "intent": "Locate and contact businesses that serve visitors and anglers."
+  },
+  "/contact/": {
+    "title": "Contact Svenson Sportfishing in Ketchikan | Call or Text",
+    "h1": "Contact the Svenson Sportfishing crew",
+    "description": "Call or text (907) 617-7465 about a private Ketchikan charter. Confirm a meeting point at Clover Pass Marina or send your cruise times to arrange pickup.",
+    "lead": "Call or text (907) 617-7465 with your fishing dates, group size and target species. If you’re arriving by cruise ship, include the ship’s name and the time you need to be back aboard.",
+    "intent": "Reach the crew to confirm trip details, charter requests and pickup."
+  },
+  "/directory/business/annabelles-keg-chowder-house/": {
+    "title": "Annabelle’s Famous Keg & Chowder House, Ketchikan",
+    "h1": "Annabelle’s Famous Keg & Chowder House",
+    "description": "Find Annabelle’s at 326 Front Street in downtown Ketchikan. Call ahead for chowder, seafood and a table for your group after a day on the water.",
+    "lead": "A bowl of chowder is a short walk from the downtown waterfront at this Front Street seafood restaurant."
+  },
+  "/directory/business/inter-island-ferry-authority/": {
+    "title": "Inter-Island Ferry Authority in Ketchikan | Svenson",
+    "h1": "Ketchikan’s Inter-Island Ferry Authority terminal",
+    "description": "Find the Tongass Avenue terminal and check the Inter-Island Ferry Authority’s sailing times and vehicle space for Prince of Wales Island.",
+    "lead": "Taking a vehicle to Prince of Wales Island? Check deck space for your sailing before heading to the Ketchikan terminal."
+  },
+  "/directory/business/tongass-historical-museum/": {
+    "title": "Tongass Historical Museum in Ketchikan | Svenson",
+    "h1": "Tongass Historical Museum",
+    "description": "Find the Tongass Historical Museum on Dock Street in Ketchikan. Explore the town’s fishing history and plan a second stop at the Totem Heritage Center.",
+    "lead": "See how the fishing industry shaped daily life in Ketchikan at this downtown museum on Dock Street."
+  },
+  "/directory/food/cruise-port/": {
+    "title": "Ketchikan restaurants near the cruise port | Svenson",
+    "h1": "Ketchikan restaurants near the cruise port",
+    "description": "Find five restaurants near the downtown Ketchikan cruise berths. Use the map to plan a meal and the walk back to your ship or shuttle.",
+    "lead": "Look for chowder on Front Street or a burger on Main Street. Check the route back to your berth or shuttle before you sit down."
+  },
+  "/directory/hunting/": {
+    "title": "Hunting in Ketchikan, Alaska | Guides and services",
+    "h1": "Hunting in Ketchikan",
+    "description": "Find Ketchikan hunting guides, taxidermy and game processing contacts. Call ahead to plan access, drop-off and freight around your travel dates.",
+    "lead": "Ask a local guide about access and travel time. If you leave on a weekend, check when the processor can take your game and arrange freight."
+  },
+  "/directory/stay/cabins/": {
+    "title": "Cabins in Ketchikan | Waterfront and Ward Lake",
+    "h1": "Cabins in Ketchikan",
+    "description": "Compare a waterfront cabin at Chinook Shores Lodge with a public-use cabin near Ward Lake. Find locations and contacts for your Ketchikan stay.",
+    "lead": "Would you rather wake up by the docks or in the woods? Compare Chinook Shores Lodge with the public-use cabin near Ward Lake."
+  },
+  "/directory/stay/campgrounds/": {
+    "title": "Campgrounds in Ketchikan | Settlers Cove and Signal Creek",
+    "h1": "Campgrounds in Ketchikan",
+    "description": "Compare coastal camping at Settlers Cove with a forest campsite at Signal Creek near Ward Lake. Check the map and vehicle access before you go.",
+    "lead": "Pick the coast at Settlers Cove or a wooded site near Ward Lake at Signal Creek. Check vehicle access before choosing a campsite."
+  },
+  "/directory/stay/hotels/": {
+    "title": "Ketchikan hotels near downtown and the ferry | Svenson",
+    "h1": "Ketchikan hotels",
+    "description": "Compare three Ketchikan hotels by location, from the hillside above downtown to Sea Level Drive and the airport ferry. Find addresses and contact details.",
+    "lead": "Choose a room above downtown or stay closer to the airport ferry. Map the drive to Clover Pass Marina before an early charter."
+  },
+  "/directory/stay/": {
+    "title": "Ketchikan lodging for fishing trips | Svenson",
+    "h1": "Ketchikan lodging",
+    "description": "Compare hotels, lodges, cabins and campsites in Ketchikan. Plan an early departure for Clover Pass Marina and ask about freezer space for your catch.",
+    "lead": "Start with the trip from your room to the marina. Ask your host about early checkout, parking and freezer space if you plan to take fish home."
+  },
+  "/directory/stay/inns/": {
+    "title": "Inns in Ketchikan | A stay on Creek Street",
+    "h1": "Inns in Ketchikan",
+    "description": "Find the Inn at Creek Street in downtown Ketchikan. Check the Stedman Street address and confirm which building to use for check-in.",
+    "lead": "Staying at the Inn at Creek Street? Confirm which building handles check-in before giving your driver a drop-off address."
+  },
+  "/directory/stay/lodges/": {
+    "title": "Ketchikan fishing lodges and downtown stays | Svenson",
+    "h1": "Ketchikan fishing lodges and downtown stays",
+    "description": "Compare Chinook Shores Lodge and Clover Pass Resort with Cape Fox Lodge above downtown. Map the trip from your lodging to the fishing docks.",
+    "lead": "Stay near the docks in North Tongass or above downtown at Cape Fox Lodge. Check the drive to your boat before choosing a room."
+  },
+  "/directory/stay/motels/": {
+    "title": "Motels in Ketchikan | Sea Level Drive overnight stay",
+    "h1": "Motels in Ketchikan",
+    "description": "Find Super 8 by Wyndham Ketchikan on Sea Level Drive. Check the motel’s location and plan the ride to Clover Pass Marina before your charter.",
+    "lead": "For a night between your flight and a morning charter, check the Sea Level Drive address and arrange your ride to the marina."
+  },
+  "/directory/stay/rv-parks/": {
+    "title": "Ketchikan RV parks and camping | Signal Creek",
+    "h1": "RV camping near Ketchikan",
+    "description": "Considering Signal Creek Campground by Ward Lake? Check campsite dimensions, vehicle access and utilities before bringing your RV to Ketchikan.",
+    "lead": "Look up the length of your RV and trailer before choosing a site at Signal Creek. Check the campsite dimensions and available utilities."
+  },
+  "/directory/stay/vacation-rentals/": {
+    "title": "Vacation rentals in Ketchikan | Alaska Travelers",
+    "h1": "Vacation rentals in Ketchikan",
+    "description": "Find vacation rentals through Alaska Travelers and compare Ketchikan neighborhoods by drive time to Clover Pass Marina before a morning charter.",
+    "lead": "Ask for the rental’s location before you reserve. A few extra miles can change how early you need to leave for Clover Pass Marina."
+  },
+  "/directory/submit-a-business/": {
+    "title": "Suggest a Ketchikan business | Svenson directory",
+    "h1": "Suggest a Ketchikan business",
+    "description": "Draft a new Ketchikan business listing or correct an existing entry. Review the guidelines and download your suggestion to share with the Svenson team.",
+    "lead": "Use public business details to suggest a listing or explain what changed. You can download your draft and share it with the team."
+  },
+  "/events/annual-calendar/": {
+    "title": "How to use Ketchikan’s events calendar | Svenson",
+    "h1": "How to use Ketchikan’s events calendar",
+    "description": "Find events for your day in Ketchikan. Check the organizer’s schedule against your ship’s arrival, pickup point and return deadline in Alaska time.",
+    "lead": "Start with the date you’ll be ashore. Compare event times with your pickup and return plans, especially when a festival spans several days."
+  },
+  "/inside-ketchikan/history/saxman-totem/": {
+    "title": "Saxman Totem Park near Ketchikan, Alaska | Svenson",
+    "h1": "Visiting Saxman Totem Park near Ketchikan, Alaska",
+    "description": "Plan a visit to Saxman Totem Park south of Ketchikan, Alaska. Check access and learn about the artists and families connected to the carved poles.",
+    "lead": "In Saxman, south of Ketchikan, leave time to hear the stories behind the poles at Totem Park. Ask before photographing or sharing what you see."
+  },
+  "/inside-ketchikan/history/ward-cove/": {
+    "title": "Ward Cove from pulp mill to cruise terminal | Svenson",
+    "h1": "Ward Cove from pulp mill to cruise terminal",
+    "description": "Learn how a former pulp mill became the Ward Cove cruise terminal north of Ketchikan. See what to look for on shore and plan your transfer into town.",
+    "lead": "Before heading to your shuttle, take a look at the room ships have to turn at Ward Cove. The former pulp mill needed that space too."
+  },
+  "/news/visitor-notices/": {
+    "title": "Port and visitor notices for Ketchikan | Svenson",
+    "h1": "Port and visitor notices for Ketchikan",
+    "description": "Check your Ketchikan berth, shuttle meeting point and all-aboard time. Learn which changes to share with your charter crew before leaving the ship.",
+    "lead": "Match your ship and date to the port calendar, then check the ship’s latest instructions. Let the crew know if your berth or return time changes."
+  },
+  "/parks-public-lands/": {
+    "title": "Misty Fjords and parks near Ketchikan | Svenson",
+    "h1": "Misty Fjords and public lands near Ketchikan",
+    "description": "Compare a trip to Misty Fjords with a walk at Ward Lake, Settlers Cove or Totem Bight. Check transport and access before leaving Ketchikan.",
+    "lead": "How far can you go before you need to be back? Compare a forest walk near town with a trip beyond the road system to Misty Fjords."
+  },
+  "/real-estate/": {
+    "title": "Ketchikan real estate and rental resources | Svenson",
+    "h1": "Ketchikan real estate and rental resources",
+    "description": "Find local tools to check a Ketchikan parcel, compare rental terms and verify a real estate professional. This guide has no live listings.",
+    "lead": "Planning a longer stay? Start with the address, check year-round access and look up the parcel. This guide covers local resources and has no live listings."
+  },
+  "/sitemap/": {
+    "title": "Svenson site map | Ketchikan fishing and travel",
+    "h1": "Svenson site map",
+    "description": "Find fishing charters, rates, trip guides, local business listings and events in Ketchikan. Browse Svenson Sportfishing pages by subject.",
+    "lead": "Browse charter options, trip planning resources and the Ketchikan directory by topic."
+  },
+  "/things-to-do/historic-downtown/": {
+    "title": "Self-guided Ketchikan walking tour to Creek Street",
+    "h1": "A downtown Ketchikan walking tour",
+    "description": "Follow a self-guided Ketchikan walking tour from the waterfront to Creek Street. Choose a museum or neighborhood detour and allow time to get back.",
+    "lead": "Mark your return point before you leave the waterfront. Follow the boardwalk toward Creek Street, then pick a museum or a neighborhood walk if time allows."
+  },
+  "/things-to-do/museums/": {
+    "title": "Two Ketchikan museums for a day ashore | Svenson",
+    "h1": "Two Ketchikan museums for a day ashore",
+    "description": "Compare the Tongass Historical Museum and Totem Heritage Center. Decide where to start and which Ketchikan collection to visit on a short port call.",
+    "lead": "Would you like to see how the harbor changed or learn about carving? Pick the collection that interests you most and leave time to get back to your ship."
+  },
+  "/travel-guides/catch-shipping-checklist/": {
+    "title": "Getting your catch home from Ketchikan | Svenson",
+    "h1": "Getting your catch home from Ketchikan",
+    "description": "Compare a flight box with fish delivery from Ketchikan. Use the checklist to confirm processing costs, shipping dates and who will receive your catch.",
+    "lead": "Start with the day you’ll be home. A box for tomorrow’s flight and a delivery after another four days at sea take different planning."
+  },
+  "/travel-guides/transport-without-car/": {
+    "title": "Getting around Ketchikan without a car | Svenson",
+    "h1": "Getting around Ketchikan without a car",
+    "description": "Plan a route from your berth or hotel to Clover Pass Marina. Compare the borough bus with a crew pickup and check the return trip before leaving.",
+    "lead": "Write down your exact pickup point and the time you need to be back. A ride from Ward Cove into downtown can still leave a second leg to the marina."
+  },
+  "/blog/two-mornings-or-one-full-day/": {
+    "title": "Multi-Day Ketchikan Fishing Trips or One Full Day? | Svenson",
+    "h1": "Ketchikan fishing trips, two mornings or one full day?",
+    "lead": "Would you rather troll for four hours on two mornings or spend eight hours aboard in one day? Compare time on the water, round trips to the marina and the cost of each plan.",
+    "description": "Compare two mornings with one full day on a private Ketchikan fishing charter. Plan transfers to Clover Pass Marina, fishing time and overnight stays.",
+    "intent": "Compare the logistics of a multi-day fishing trip with an eight-hour charter."
+  }
+}

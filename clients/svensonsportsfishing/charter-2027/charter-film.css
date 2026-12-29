@@ -49,3 +49,11 @@ main .sv-film-link:is(:hover,:focus-visible){background:#096963;border-color:whi
  .sv-film-head{padding:6px 12px}
  .sv-film-head small{display:none}
 }
+.sv-film-screen{position:relative}
+.sv-film-screen video{display:block}
+.sv-film-screen button.sv-sound{
+ position:absolute;top:12px;right:12px;padding:10px 15px;border-radius:7px;background:#052b39ec;
+ color:#fff;font-size:14px;line-height:1.4;font-weight:800;border:2px solid var(--sv-orange);min-height:44px
+}
+.sv-film-screen button.sv-sound[hidden]{display:none}
+.sv-film-screen button.sv-sound:hover{background:var(--sv-orange);text-shadow:var(--sv-label-shadow)}

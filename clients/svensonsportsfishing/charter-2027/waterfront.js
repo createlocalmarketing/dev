@@ -17,7 +17,7 @@
    const id=button.dataset.film;
    pane.querySelector('video')?.pause();
    for(const b of films)b.setAttribute('aria-pressed',String(button===b));
-   if(id==='guide'){
+   if(id==='charter'){
      pane.replaceChildren(clip);
      caption.replaceChildren(...initial.cloneNode(true).childNodes);
      return;
@@ -47,6 +47,17 @@
    caption.append(direct);
  }
  for(const b of films)b.onclick=()=>film(b);
+ const modal=document.querySelector('.sv-film-dialog');
+ if(films.length&&modal){
+   // The banner can open the dialog via replaceState, which does not fire hashchange.
+   const pauseInline=()=>{
+     if(!modal.open)return;
+     pane.querySelector('video')?.pause();
+     if(pane.querySelector('iframe'))film(films[0]);
+   };
+   new MutationObserver(pauseInline).observe(modal,{attributes:true,attributeFilter:['open']});
+   pauseInline();
+ }
  function activate(id,jump){
    if(!all.some(p=>p.id===id))return;
    if(id!=='wf-videos'){clip.pause();if(films.length)film(films[0]);}
