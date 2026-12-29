@@ -462,18 +462,23 @@ const US_CA='AK AL AR AZ CA CO CT DC DE FL GA HI IA ID IL IN KS KY LA MA MD ME M
 const kingWindow=()=>q.species!=='halibut'&&fishingDays().some(d=>d.slice(5)>='06-15'&&d.slice(5)<='07-31');
 const otherCoverage=code=>q.king&&(code.startsWith('stamp')?'sport fishing license':code.startsWith('sport')?'king stamp':'');
 const nonresident=p=>['Nonresident','International (Nonresident Alien)'].includes(p.residency);
+// Invited guests also use field index zero. Only the purchaser must be 18 today.
+// A name alone suffices for guests who are under 16 on every fishing day.
+function guestBirthDateLimit(){
+  const last=fishingDays().at(-1);
+  return `${Number(last.slice(0,4))-16}${last.slice(4)}`;
+}
 const fields=(p,i)=>{
   const id=`person-${i}-`;
   const control=(k,label,options=null,attrs='',optional=false)=>`<label for="${id+k}">${label}${optional?' <span>Optional</span>':''}
     <${options?'select':'input'} id="${id+k}" data-person="${i}" data-entry="${k}" autocomplete="off" ${optional?'':'required'} ${attrs} ${options?'':`value="${escapeHTML(p[k]||'')}"`}>
       ${options?options.map((opt,j)=>`<option value="${j?opt:''}" ${opt===p[k]?'selected':''}>${opt}</option>`).join('')+'</select>':''}
   </label>`;
-  const cutoff=`${Number(q.date.slice(0,4))-16}${q.date.slice(4)}`;
+  const cutoff=invitePage?guestBirthDateLimit():S.payerBirthDateLimit();
   const contacts=control('phone','Phone',null,'type="tel" maxlength="24"')+control('email','Email',null,'type="email" maxlength="100"');
   const fullName=control('first','Full legal first name',null,'type="text" maxlength="80"')+control('last','Full legal last name',null,'type="text" maxlength="80"');
   return `<div class="person-grid">
     ${fullName}
-    ${p.minor?'':`
       ${control('middle','Middle initial',null,'type="text" maxlength="1"',true)}
       ${control('suffix','Suffix',['None','Jr.','Sr.','II','III','IV','V'], '',true)}
       ${control('dob','Date of birth',null,`type="date" min="1900-01-01" max="${cutoff}"`)}
@@ -489,18 +494,17 @@ const fields=(p,i)=>{
       <label class="check wide"><input type="checkbox" data-person="${i}" data-entry="noID" ${p.noID?'checked':''}>I don’t have a state-issued driver’s license or ID</label>
       ${p.noID?'':control('issuer','State or province',['Choose state / province',...US_CA])+control('id','Driver’s license or ID number',null,'type="text" maxlength="40" placeholder="Test ID only" spellcheck="false"')}
       ${p.residency&&!nonresident(p)?'<small class="wide">Use the official store for resident or military eligibility. Check with the crew before using nonresident items.</small>':''}
-    `}
   </div>`;
 };
 function validation(p) {
   if(!p.first?.trim())return ['first','Add a first name.'];
   if(!p.last?.trim())return ['last','Add a last name.'];
-  if(p.minor)return null;
+  if(!S.validBirthDate(p.dob))return ['dob','Choose a valid date of birth.'];
+  if(!invitePage&&!S.canPurchase(p.dob))return ['dob','Angler 1 must be 18 or older when booking.'];
+  if(invitePage&&p.dob>guestBirthDateLimit())return ['dob','If you’ll be under 16 for the whole trip, ask the purchaser to mark you as under 16. Only your name is needed.'];
   const contact=contactValidation(p,0);if(contact)return contact;
   if(!p.home)return ['home','Choose your home state or province.'];
   if(hasLicense(q.licenses[0])&&!p.licenseNo?.trim())return ['licenseNo','Enter a fictional license number for your existing coverage.'];
-  if(!p.dob||p.dob<'1900-01-01')return ['dob','Choose a valid date of birth.'];
-  if(p.dob>`${Number(q.date.slice(0,4))-16}${q.date.slice(4)}`)return ['dob','Choose the under-16 option for an angler under 16 on the trip date.'];
   if(!p.gender)return ['gender','Choose a gender or prefer not to state.'];
   if(!p.residency)return ['residency','Select the angler’s residency.'];
   if(p.residency==='Resident'){
@@ -562,7 +566,7 @@ function inviteChannel(p,i){
 function contactValidation(p,i){
   if(!p.first?.trim())return ['first','Enter a first name for this angler.'];
   if(!p.last?.trim())return ['last','Enter a last name for this angler.'];
-  if(p.minor)return null;
+  if(i>0&&p.minor)return null;
   if((i===0||p.email)&&!emailValid(p.email))return ['email','Use a test email like angler@example.com.'];
   if((i===0||p.phone)&&!phoneValid(p.phone))return ['phone','Enter a valid test phone number.'];
   if(i>0&&!p.phone&&!p.email)return ['email','Add an email address or phone number for this invitation.'];
@@ -592,9 +596,9 @@ function profile(p,i,boatIndex,unitFee){
   const held=otherCoverage(code);
   return `<div class="person" id="angler-${i}">
     <div class="person-head"><b>${icon('person')} Angler ${i+1}${i===0?' · Paying guest':''}</b>${q.anglers>6?`<small>Group ${boatIndex+1}</small>`:''}
-      <label class="check"><input type="checkbox" data-person="${i}" data-entry="minor" ${p.minor?'checked':''}>${multiDay()?'Under 16 on every fishing day':'Under 16 on trip day'}</label>
+      ${i>0?`<label class="check"><input type="checkbox" data-person="${i}" data-entry="minor" ${p.minor?'checked':''}>${multiDay()?'Under 16 on every fishing day':'Under 16 on trip day'}</label>`:'<small>Age 18+</small>'}
     </div>
-    ${p.minor?`<p>Name only. No invitation, license or stamp charge. A free harvest record card may apply.</p>`:`
+    ${i>0&&p.minor?`<p>Name only. No invitation, license or stamp charge. A free harvest record card may apply.</p>`:`
     <label class="product"><span class="sr">Angler ${i+1} license choice</span><select aria-label="Angler ${i+1} license choice" data-field="license-${i}">
       ${products.map(x=>`<option value="${x}" ${code===x?'selected':''}>${displayProduct(x,unitFee)}</option>`).join('')}</select></label>
       ${!i&&held?`<label class="check"><input type="checkbox" data-person="${i}" data-entry="held" ${p.held?'checked':''}>I already hold a valid ${held} for this trip.</label>`:''}`}
@@ -650,7 +654,7 @@ function partySummary(){
   const missing=people.filter((p,i)=>i>0&&contactValidation(p,i)).length;
   return `<div class="roster-cta">
     <div><b>Other anglers · ${people.length-1}</b>
-    <p class="small">${missing?`${missing} ${missing===1?'guest needs':'guests need'} a name and an invite method. Children under 16 only need a name.`:'Contact details ready. Adult guests will complete their own forms.'}</p></div>
+    <p class="small">${missing?`${missing} ${missing===1?'guest needs':'guests need'} details. Enter just a name for guests under 16.`:'Guest details complete. Only guests 16 or older need an invitation.'}</p></div>
     <button data-roster="open">${missing?'Add anglers':'Edit anglers'} ${icon('next')}</button>
   </div>`;
 }
@@ -658,14 +662,14 @@ function guestScreen(){
   const v=priceFor(q);
   const allocation=v.lines.flatMap((line,index)=>Array(line.anglers).fill(index));
   return `<section id="roster"><span class="eyebrow">Angler 1 · Paying guest</span><h1>Invite the rest of your party</h1>
-    <p>Enter each guest’s name and either a phone number or an email. They’ll use their own invitation to complete their license details. Select any license items you want to cover for them here.</p>
+    <p>Enter each guest’s name. For guests 16 or older, add a phone number or email so they can complete their own forms. You can choose their license coverage here.</p>
     <div class="demo-row"><b>Use fictional contacts only</b><button data-fill-roster>Fill test contacts</button></div>
     <div class="license">
       <div class="deadline"><b>Missing forms appear under your order</b>
         <p>Ketchikan is often a late cruise stop. Fill out forms before sailing to avoid limited internet at sea. If a form is missing, reminders are planned for these dates in Alaska time. This test sends no messages.</p>
         ${reminderPlan()}
       </div>
-      ${q.licenses.length>2&&!people[0].minor?`<button class="copy-coverage" data-copy>Use Angler 1’s coverage for all adults</button>`:''}
+      ${q.licenses.length>2?`<button class="copy-coverage" data-copy>Use Angler 1’s coverage for guests 16+</button>`:''}
       <p>${multiDay()?coverageNote():fullDay()?'Only 3-day products are offered on full-day trips.':''} ${S.creditDays(q).length?`Each price includes the ${money(v.itemFee)} online booking fee per license or stamp.`:''}</p>
       ${people.slice(1).map((p,j)=>profile(p,j+1,allocation[j+1],v.itemFee)).join('')}
       <div class="license-totals">
@@ -729,7 +733,7 @@ function licensePanel(done=false){
     <div class="license-head"><h3>Alaska fishing licenses</h3><b>${nAnglers(q.anglers)}</b></div>
     <p>Choose coverage for each guest. You can buy directly or preview a license credit with Svenson for check-in at the dock. All credits and payments here are simulated.</p>
     ${fees}${store}
-    <p>Angler 1 pays for the party. Other adult anglers receive an invitation to complete their own details. Guests under 16 need only a name and an adult to handle payment.</p>
+    <p><strong>Angler 1 pays for the group and must be 18 or older when booking.</strong> For additional anglers, enter just a name for anyone under 16 and invite guests 16 or older to complete their own forms.</p>
     ${hasKing?`<label class="check"><input data-field="king" type="checkbox" ${q.king?'checked':''}>We plan to fish for king salmon</label>
       ${kingWindow()?`<p class="king-tip">June 15 – July 31 · We recommend a king stamp for this trip if you plan to fish for kings. Check openings with your captain.</p>`:''}
       ${q.king?'<p>Anglers targeting kings generally need both a sport fishing license and a king stamp. Buy only missing items. Exemptions apply.</p>':''}`:''}
@@ -1097,6 +1101,7 @@ function change(name,value,trigger){
 function updateEntry(el) {
   const {person,entry}=el.dataset;
   const i=Number(person),p=people[i];
+  if(!p||(entry==='minor'&&i===0))return;
   const value=el.type==='checkbox'?el.checked:el.value;
   if(p[entry]===value)return;
   p[entry]=value;
@@ -1184,7 +1189,7 @@ async function advance(){
       return fail('This offer changed. Please review the new total or enter a different code.');
     }
   }
-  const input={...q,licenses:[...q.licenses],detailsReady:people.map((p,i)=>i===0||!!p.minor),invites:people.map(inviteChannel)};
+  const input={...q,licenses:[...q.licenses],payer18Plus:S.canPurchase(payer.dob),detailsReady:people.map((p,i)=>i===0||!!p.minor),invites:people.map(inviteChannel)};
   let r;
   if(signedIn){
     saving=true;
@@ -1201,19 +1206,16 @@ root.addEventListener('click',event=>{
   const el=event.target.closest('button');
   if(!el||el.disabled||receipt||saving)return;
   const d=el.dataset;
-  if(d.sample!==undefined){if(!invitePage&&people[0].minor){people[0].first='Sample';people[0].last='Child';render();return;}return demoPayer();}
+  if(d.sample!==undefined)return demoPayer();
   if(invitePage){
     if(el.id==='submit-invite')return completeInvite(el);
     return;
   }
   if(d.fillRoster!==undefined)return demoRoster();
   if(d.copy!==undefined){
-    if(!people[0].minor){
-      q.licenses=q.licenses.map((k,i)=>people[i].minor?'exempt':q.licenses[0]);
-      q.licenseConsent=false;
-      render();
-    }
-    return;
+    q.licenses=q.licenses.map((k,i)=>i>0&&people[i].minor?'exempt':q.licenses[0]);
+    q.licenseConsent=false;
+    return render();
   }
   if(d.roster==='open')return showRoster(true);
   if(d.roster==='back')return showRoster(false);

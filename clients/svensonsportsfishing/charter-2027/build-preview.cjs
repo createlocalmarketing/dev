@@ -48,17 +48,17 @@ function publish(rel) {
     // Only booking and dispatch need the full cruise calendar.
     if (page.includes('book.js?')||rel==='dashboard.html'){
       page=page.replace(/<script defer src="[^"]*engine\.js[^"]*"><\/script>/,
-        '<script defer src="/cruise-schedule.js?v=20261002"></script><script defer src="/engine.js?v=10"></script>');
+        '<script defer src="/cruise-schedule.js?v=20261002"></script><script defer src="/engine.js?v=11"></script>');
       if(!page.includes('cruise-schedule.js')) throw Error('Missing ship schedule on '+rel);
     }
     fs.writeFileSync(dest,screens(page)
       .replace('Try the Ketchikan charter planner with sample dates, group pricing and license options.','Plan a charter from Clover Pass Marina with scheduled Ketchikan cruise calls, group rates and license options.')
       .replace('Fictional details only. No actual payments or bookings.', 'Use fictional guest details. No live bookings or payments.')
       .replace('src="dashboard.js"','src="dashboard.js?v=3"')
-      .replaceAll('engine.js?v=8','engine.js?v=10')
+      .replaceAll('engine.js?v=8','engine.js?v=11')
       .replaceAll('book.css?v=7','book.css?v=9')
       .replaceAll('catalog.js?v=9','catalog.js?v=12')
-      .replaceAll('book.js?v=14','book.js?v=17')
+      .replaceAll('book.js?v=14','book.js?v=18')
       .replaceAll('weather.js?v=10','weather.js?v=13')
       .replaceAll('weather.css?v=10','weather.css?v=14'));
     pages++;

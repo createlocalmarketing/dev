@@ -8,10 +8,40 @@ global.SvensonBridge={
   write:data=>{store=data;writes++;return true}
 };
 const first='2027-07-01', second='2027-07-02', third='2027-07-03', fourth='2027-07-04';
-const base={date:first,start:360,species:'salmon',hours:4,travel:'land',privacy:'private',anglers:2,detailsReady:[true,false],invites:['payer','email']};
+const base={payer18Plus:true,date:first,start:360,species:'salmon',hours:4,travel:'land',privacy:'private',anglers:2,detailsReady:[true,false],invites:['payer','email']};
 const trip={...base,dates:[first,second]};
 const cents=n=>Math.round(n*100);
 test.beforeEach(()=>{store=S.seed();writes=0});
+
+test('purchaser must have turned 18 by the booking date in Ketchikan',()=>{
+  const evening=new Date('2026-12-30T08:59:59Z');
+  assert.equal(S.payerBirthDateLimit(evening),'2008-12-29');
+  assert.equal(S.canPurchase('2008-12-29',evening),true);
+  assert.equal(S.canPurchase('2008-12-30',evening),false);
+  assert.equal(S.canPurchase('2008-12-30',new Date('2026-12-30T09:00:00Z')),true);
+  assert.equal(S.payerBirthDateLimit(new Date('2028-02-29T12:00Z')),'2010-02-28');
+  for(const value of [undefined,'','1999-02-29','2009-01-01','2013-05-01']){
+    assert.equal(S.canPurchase(value,evening),false);
+  }
+});
+
+test('only additional anglers may use the name-only option',()=>{
+  const party={...trip,invites:['payer','minor'],detailsReady:[true,true],licenses:['self','exempt']};
+  for(const payer18Plus of [undefined,false,'true',1]){
+    assert.match(S.book({...party,payer18Plus}).error,/18 or older/);
+  }
+  assert.equal(S.book({...party,invites:['minor','minor']}).ok,false);
+  assert.equal(writes,0);
+  const result=S.book(party);
+  assert.ok(result.ok);
+  assert.equal(writes,1);
+  for(const b of result.bookings){
+    assert.deepEqual(b.invites,['payer','minor']);
+    assert.deepEqual(S.reminders(b).missing,[]);
+    assert.equal(b.quote.licenseCredit,0);
+    assert.equal('payer18Plus' in b,false);
+  }
+});
 
 test('one date keeps the original pricing, boat and departure choices',()=>{
   const quote=S.quote(base);

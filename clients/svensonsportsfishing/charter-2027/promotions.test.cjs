@@ -4,7 +4,7 @@ const assert=require('node:assert/strict');
 const S=require('./engine.js');
 let store;
 global.SvensonBridge={read:()=>store,write:data=>{store=data;return true}};
-const base={date:'2027-07-01',start:360,hours:8,species:'halibut',travel:'land',privacy:'private',
+const base={payer18Plus:true,date:'2027-07-01',start:360,hours:8,species:'halibut',travel:'land',privacy:'private',
   anglers:2,detailsReady:[true],offer:'halibut250'};
 const newDeal={title:'Halibut from the dock',code:'dock-250',active:true,hours:8,species:'halibut',min:2,base:250,extra:0,freeShuttle:true};
 const cents=value=>Math.round(value*100);

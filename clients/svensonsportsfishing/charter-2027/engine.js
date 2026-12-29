@@ -3,6 +3,18 @@
   'use strict';
   const KEY = 'svenson.dispatch.preview.2027.v8';
   const today = '2027-06-14';
+  // Use the actual booking date in Ketchikan, independent of the demo fleet's clock.
+  const localDay=new Intl.DateTimeFormat('en-US',{timeZone:'America/Anchorage',year:'numeric',month:'2-digit',day:'2-digit'});
+  function payerBirthDateLimit(now=new Date()){
+    const {year,month,day}=Object.fromEntries(localDay.formatToParts(now).map(p=>[p.type,p.value]));
+    // Eighteen years before Feb 29 is always a non-leap year.
+    return `${Number(year)-18}-${month}-${month==='02'&&day==='29'?'28':day}`;
+  }
+  function validBirthDate(dob){
+    return typeof dob==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(dob)&&dob>='1900-01-01'&&
+      Number.isFinite(Date.parse(dob))&&new Date(dob).toISOString().slice(0,10)===dob;
+  }
+  const canPurchase=(dob,now)=>validBirthDate(dob)&&dob<=payerBirthDateLimit(now);
   const boats = [1, 2, 3, 4];
   const starts = {3:[6,10,14,17],4:[6,11,16],6:[6,13],8:[6,11],10:[6,9]};
   const species = ['salmon','halibut','combo'];
@@ -323,6 +335,7 @@
     }
     if(selected.some(k=>k.startsWith('both')||k.startsWith('stamp')) && (q.king!==true||q.species==='halibut'))return {ok:false,error:'King stamps are for guests targeting king salmon.'};
     if(q.offer&&!offerFor(q,d))return {ok:false,error:'This offer is unavailable for that trip.'};
+    if(q.payer18Plus!==true)return {ok:false,error:'Angler 1 must be 18 or older when booking.'};
     if(!Array.isArray(q.detailsReady)||q.detailsReady[0]!==true)return {ok:false,error:'Complete the form for Angler 1 before checkout.'};
     if(q.invites!==undefined&&(!Array.isArray(q.invites)||q.invites.some((v,i)=>i===0?v!=='payer':!['minor','complete','email','phone','missing'].includes(v)))){
       return {ok:false,error:'Check the invitation method for each guest.'};
@@ -544,7 +557,7 @@
     const {other,...previous}=current;
     return save({...(other||seed(!!enabled)),other:previous});
   }
-  const api={KEY,ensurePromotions,offerFor,validDates,creditDays,marina,calls,sailing,cruiseWindow,transfer,minutes,seed,guest,completeGuest,reminder,sharing,split,durations,itinerary,reminders,formStatus,today,boats,starts,species,time,state,quote,slots,book,group,active,matches,merge,update,rates,offer,products,fee,fulfill,reset:()=>save(seed())};
+  const api={KEY,payerBirthDateLimit,validBirthDate,canPurchase,ensurePromotions,offerFor,validDates,creditDays,marina,calls,sailing,cruiseWindow,transfer,minutes,seed,guest,completeGuest,reminder,sharing,split,durations,itinerary,reminders,formStatus,today,boats,starts,species,time,state,quote,slots,book,group,active,matches,merge,update,rates,offer,products,fee,fulfill,reset:()=>save(seed())};
   root.Svenson=api;
   if(typeof module!=='undefined'&&module.exports)module.exports=api;
 })(globalThis);
