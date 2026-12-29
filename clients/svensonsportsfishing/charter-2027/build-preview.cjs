@@ -51,7 +51,7 @@ function publish(rel) {
       .replaceAll('engine.js?v=8','engine.js?v=9')
       .replaceAll('book.css?v=7','book.css?v=8')
       .replaceAll('catalog.js?v=9','catalog.js?v=11')
-      .replaceAll('book.js?v=14','book.js?v=15')
+      .replaceAll('book.js?v=14','book.js?v=16')
       .replaceAll('weather.js?v=10','weather.js?v=12')
       .replaceAll('weather.css?v=10','weather.css?v=12'));
     pages++;

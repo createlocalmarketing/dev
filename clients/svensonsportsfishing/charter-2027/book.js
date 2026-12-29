@@ -252,7 +252,7 @@ function groupStep(){
 }
 function tripStep(){
   const combo=q.species==='combo';
-  const special=q.species==='salmon';
+  const tourNote=q.species==='halibut'?'Switch to salmon only for this tour.':'Salmon only · Just enough time to reel in a story.';
   const desc={4:combo?'6 hr minimum':'Half day',6:combo?'Minimum':'Extended',8:'Full day',10:'Full day'};
   const rate3=S.quote({...q,species:'salmon',hours:3}).rate;
   return panel(3,`<p>Choose your catch and time on the water for ${shortDate(q.date)}.</p>
@@ -264,7 +264,7 @@ function tripStep(){
     <h3>Time on the water</h3>
     ${combo?`<p class="combo-note"><strong>6 hours minimum · 8 recommended.</strong> A full day gives your captain more time to switch grounds between salmon and halibut.</p>`:''}
     <div class="lengths">${[4,6,8,10].map(h=>opt('hours',h,`<strong>${h} hr</strong><small>${desc[h]}</small>${combo&&h===8?'<b class="best">Recommended</b>':''}`,'',!S.durations(q.species).includes(h))).join('')}</div>
-    ${special?opt('hours',3,`${icon('boat')}<span><b>Gilligan’s 3-hour tour</b><small>Salmon only · Just enough time to reel in a story.</small></span><span><b>${money(rate3)} / person</b><small>30% deposit</small></span>${tick}`,'gilligan'):''}
+    ${!combo?opt('hours',3,`${icon('boat')}<span><b>Gilligan’s 3-hour tour</b><small>${tourNote}</small></span><span><b>${money(rate3)} / person</b><small>30% deposit</small></span>${tick}`,'gilligan'):''}
     ${fullDay()?`<p class="small">For full-day trips, we offer only 3-day licenses through the booking process. Already covered? Bring your valid license.</p>`:''}
     ${cr()?`<p class="small">We’ll check each departure against your ship’s port times.</p>`:''}
     ${q.anglers>6?boatPlan():''}`);
@@ -747,6 +747,13 @@ function change(name,value,trigger){
     people[i].held=false;
     return refresh(trigger);
   }
+  // Gilligan’s is a separate salmon charter, never a three-hour halibut booking.
+  const switchTour=name==='hours' && value===3 && q.species==='halibut';
+  if(switchTour){
+    q.hours=3;
+    name='species';
+    value='salmon';
+  }
   q[name]=value;
   if(name==='species'&&!S.durations(q.species).includes(q.hours))q.hours=q.species==='combo'?8:4;
   if(name==='king'||name==='species'){
@@ -775,6 +782,7 @@ function change(name,value,trigger){
   if(!['start','payment','processing','hold','king','licenseConsent'].includes(name))q.start=null;
   if(['date','start','hours','anglers','privacy','travel','ship','shuttle'].includes(name))q.licenseConsent=false;
   refresh(trigger);
+  if(switchTour)$('#announce').textContent='Switched to Gilligan’s three-hour salmon tour. '+$('#announce').textContent;
   if(name==='ship' && q.ship)$('#announce').textContent=q.ship+' in Ketchikan, '+S.time(S.minutes(q.arrival))+' to '+S.time(S.minutes(q.departure))+', Alaska time.';
   if(name==='date')window.SvensonWeather?.(q.date);
 }
