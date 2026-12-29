@@ -1,0 +1,53 @@
+/* Field guide map. Keep the directory filters and the map in a single flow. */
+.hb{margin-block:clamp(28px,4vw,52px);scroll-margin-top:110px;--hb-dark:var(--ocean,#083647);--hb-line:#cedfdd;--hb-teal:#086c67;--hb-orange:#f06428}
+.hb-head,.hb-kicker,.hb-head>a,.hb-label,.hb-links,.hb-links a,.hb-open{display:flex;align-items:center;gap:9px}
+.hb-head{align-items:flex-end;justify-content:space-between;margin-bottom:20px}
+.hb-head h2{font-size:clamp(28px,3vw,39px);margin:6px 0 0}
+.hb-kicker,.hb-label{font:800 12px/1.4 var(--body);letter-spacing:.1em;text-transform:uppercase}
+.hb-kicker,.hb-head>a,.hb-open,.hb-links a{color:var(--hb-teal)}
+.hb-head>a,.hb-open,.hb-links a{font:750 14px/1.35 var(--body);text-decoration:none}
+.hb-head>a{min-height:44px;white-space:nowrap}
+.hb-shell{background:white;border:1px solid var(--hb-line);border-radius:18px;box-shadow:0 8px 24px #07374609;overflow:hidden;display:grid;grid-template-columns:clamp(275px,32%,385px) minmax(0,1fr)}
+.hb-sidebar{display:flex;flex-direction:column;border-right:1px solid var(--hb-line);min-width:0}
+.hb-label{justify-content:space-between;background:var(--hb-dark);color:white;padding:14px 19px}
+.hb-label b{background:var(--glass,#b2ece2);color:var(--hb-dark);padding:4px 10px;border-radius:30px;font-size:13px;letter-spacing:0}
+.hb .hb-sidebar ul{min-height:0;height:0;flex:auto;list-style:none;margin:0;padding:0;overflow:auto;scrollbar-color:#73aaa6 #eff7f6;scrollbar-width:thin;counter-reset:place}
+.hb .hb-sidebar li{margin:0;padding:0;counter-increment:place}
+.hb [data-location]{display:flex;align-items:center;text-align:left;text-decoration:none;gap:13px;padding:17px 16px;border-bottom:1px solid #dfebea;color:var(--ink);line-height:1.4;font-size:15px;overflow-wrap:anywhere}
+.hb [data-location] strong{font-weight:750}
+.hb [data-location] small{display:block;color:#45626c;font-size:13px;line-height:1.4;margin-top:4px}
+.hb [data-location] svg{flex:none;margin-left:auto;color:var(--hb-teal)}
+.hb [data-location]:hover{background:#eff8f7}
+.hb [data-location][aria-current]{box-shadow:inset 4px 0 var(--hb-orange);background:#dff3ef}
+.hb [data-location]:focus-visible{outline-offset:-4px}
+.hb-pin{display:grid;place-items:center;width:30px;height:30px;background:#eff8f7;color:var(--hb-teal);border:1px solid #a8d2ce;flex:none;border-radius:50% 50% 50% 8px;transform:rotate(-45deg)}
+.hb-pin::after{content:counter(place);font-weight:800;font-size:12px;transform:rotate(45deg)}
+.hb [aria-current] .hb-pin{background:var(--hb-teal);color:white;border-color:var(--hb-teal)}
+.hb-panel{min-width:0;display:flex;flex-direction:column}
+.hb-view{position:relative;min-height:clamp(280px,25vw,366px);background:#e5f0ed;flex:auto}
+.hb-view iframe{position:absolute;inset:0;width:100%;height:100%;border:none;display:block}
+.hb-detail{padding:21px 24px 17px;border-top:1px solid var(--hb-line)}
+.hb #hb-name{display:block;font:600 clamp(21px,2vw,26px)/1.22 var(--serif);letter-spacing:-.025em;text-wrap:balance}
+.hb .hb-detail p{font-size:14px;line-height:1.5;margin:6px 0 0;color:#405f68}
+.hb .hb-detail #hb-caution{font-size:13px;color:#85401d}
+.hb-links{flex-wrap:wrap;gap:7px 10px;margin-top:14px}
+.hb-links a{padding:10px 14px;min-height:44px;border:1px solid #b2d4d1;border-radius:7px;justify-content:center}
+.hb-links a.hb-route{background:var(--hb-teal);border-color:var(--hb-teal);color:#fff}
+.hb-links a.hb-route:hover{background:#064e50}
+.hb-links a:not(.hb-route):hover{background:#edf8f6}
+.hb a.hb-open{display:inline-flex;margin-top:9px;min-height:32px;font-size:13px;gap:6px}
+.hb a.hb-open svg{height:15px;width:15px}
+.hb-open:hover,.hb-head>a:hover{text-decoration:underline;text-underline-offset:3px}
+@media(max-width:800px){
+ .hb-head{align-items:start;flex-direction:column;margin-bottom:9px;gap:2px}
+ .hb-shell{display:block;border-radius:14px}
+ .hb-sidebar{border-right:none}
+ .hb .hb-sidebar ul{height:auto;max-height:166px;flex:none}
+ .hb-label{padding:10px 14px}
+ .hb [data-location]{padding:11px 14px;line-height:1.3;font-size:14px}
+ .hb [data-location] small{margin-top:2px;font-size:12px}
+ .hb-view{min-height:clamp(222px,57vw,300px)}
+ .hb-detail{padding:16px}
+ .hb-links a{font-size:13px;padding:10px;gap:6px}
+ .hb-links{gap:8px}
+}

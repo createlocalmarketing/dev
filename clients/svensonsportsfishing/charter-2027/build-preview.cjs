@@ -26,7 +26,8 @@ function publish(rel) {
     for (const file of fs.readdirSync(src)) {
       if (!file.startsWith('.')) publish(path.join(rel, file));
     }
-  } else if (!info.isFile()) {
+  } else if (rel==='mega.js')return;
+  else if (!info.isFile()) {
     throw Error('Unexpected special file in preview: ' + rel);
   } else if (rel.endsWith('.html')) {
     const html = fs.readFileSync(src,'utf8').replaceAll(previous, preview);
@@ -44,6 +45,10 @@ for (const required of ['index.html','book.html','dashboard.html','directory/ind
 }
 if (!fs.readFileSync(path.join(__dirname,'robots.txt'),'utf8').includes('Disallow: /')) throw Error('Missing preview exclusion');
 fs.mkdirSync(out, {recursive:true});
+const menu = require('./mega.cjs')(out);
+const places = require('./places.cjs');
+const harbor = require('./harbor.cjs');
+const waterfront = require('./waterfront.cjs');
 for (const rel of roots) publish(rel);
 for (const file of fs.readdirSync(__dirname)) {
   if (/\.(html|css|js)$/.test(file) || file === 'robots.txt') publish(file);
@@ -55,15 +60,25 @@ console.log('Prepared',pages,'preview pages for',preview);
 // Redirects and the isolated staff application have no visitor navigation.
 function injectGuestUi(html,rel){
   if (!/<script[^>]+src="[^"]*\b(?:site|book)\.js(?:\?|")/.test(html))return html;
+  const descriptions={'combo-trip':'A mixed catch on the rack at Clover Pass Marina','salmon-action':'An angler holding a salmon at the dock','ketchikan-creek-street':'Colorful storefronts on the Creek Street boardwalk','ketchikan-tongass-trail':'Wooden trail through the Tongass rainforest'};
+  html=html.replace(/<img [^>]*alt=""[^>]*>/g,tag=>{
+    const file=tag.match(/assets\/([a-z-]+)\.webp/);
+    if(!file||!descriptions[file[1]])return tag;
+    return tag.replace('alt=""','alt="'+descriptions[file[1]]+'"');
+  });
+  html=menu(html,rel).replace('site.js?v=9','site.js?v=10');
+  const directory=rel.startsWith('directory/');
+  if (directory)html=places(html,rel);
+  html=waterfront(harbor(html,rel),rel);
   const guides = {en:'trip-planning',es:'es',fr:'fr',de:'de',ja:'ja'};
   if (Object.values(guides).some(dir=>rel===dir+'/index.html')){
     const alternates = Object.entries({...guides,'x-default':guides.en}).map(([language,dir])=>
       '<link rel="alternate" hreflang="'+language+'" href="'+preview+'/'+dir+'/">').join('');
     html = html.replace(/<link[^>]*hreflang=[^>]+>/g,'').replace('</head>',alternates+'</head>');
   }
-  const css='<link rel="stylesheet" href="/nav.css?v=3"><link rel="stylesheet" href="/icons.css?v=3">';
+  const css=(directory?'<link rel="stylesheet" href="/places.css?v=1">':'')+'<link rel="stylesheet" href="/mega.css?v=1"><link rel="stylesheet" href="/showcase.css?v=1">'+'<link rel="stylesheet" href="/nav.css?v=3"><link rel="stylesheet" href="/icons.css?v=3">';
   const account='<script defer src="/angler.js?v=3"></script>';
-  const ui='<script defer src="/nav.js?v=3"></script><script defer src="/icons.js?v=3"></script>';
+  const ui='<script defer src="/nav.js?v=3"></script><script defer src="/icons.js?v=3"></script><script defer src="/visual-menu.js?v=1"></script>'+(directory?'<script defer src="/places.js?v=1"></script>':'')+'<script defer src="/showcase.js?v=1"></script>';
   if (rel==='book.html'){
     html=html.replace(/<script defer src="book\.js[^"]*"><\/script>/,'');
     return html.replace('</head>',css+account+'<script defer src="/book.js?v=12"></script>'+ui+'</head>');

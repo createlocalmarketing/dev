@@ -18,6 +18,7 @@
    }catch{}
  }
  if(location.protocol.startsWith('http'))weather();
+ if(!document.getElementById('svm-nav')){
  const nav=$('nav'), mobile=$('.mobile');
  function closeMenu(){
    all('.drop').forEach(b=>{b.setAttribute('aria-expanded','false');b.nextElementSibling.hidden=true})
@@ -28,6 +29,7 @@
  document.addEventListener('click',e=>{if(!e.target.closest('.navigation'))mobileToggle(false)});
  document.addEventListener('focusin',e=>{if(!e.target.closest('.navigation'))mobileToggle(false)});
  document.addEventListener('keydown',e=>{if(e.key==='Escape'){const menu=$('.drop[aria-expanded=true]');if(menu){closeMenu();menu.focus()}else if(nav.classList.contains('opened')){mobileToggle(false);mobile.focus()}}});
+ }
  all('[data-open]').forEach(b=>b.onclick=()=>document.getElementById(b.dataset.open).showModal());
  all('dialog').forEach(d=>{d.onclick=e=>{if(e.target===d||e.target.closest('.close'))d.close()}});
  const shots=all('.photo img'),viewer=$('#viewer');

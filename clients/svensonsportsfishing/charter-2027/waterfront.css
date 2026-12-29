@@ -1,0 +1,37 @@
+.wf-zone{margin-block:70px;scroll-margin-top:96px}
+.wf-zone small{font-size:12px;font-weight:800;letter-spacing:.09em;text-transform:uppercase;color:#087368}
+.wf-top,.wf-options,.wf-options button,.wf-btn,.wf-step,.wf-choices,.wf-jump,.wf-jump a{display:flex;align-items:center;flex-wrap:wrap;gap:8px}
+.wf-top{justify-content:space-between;gap:22px;margin-bottom:26px}
+.wf-top h2{margin-top:6px;font-size:clamp(32px,3.4vw,49px)}
+.wf-options button,.wf-choices button,.wf-jump a{border:1px solid #b8d6d0;border-radius:8px;font-weight:750;padding:10px 13px;min-height:44px;font-size:14px;color:#0b544e;background:#fff}
+.wf-options button[aria-pressed=true],.wf-options button:hover,.wf-jump a:hover{background:#063644;color:white;border-color:#063644}
+.wf-gallery,.wf-news,.wf-guest,.wf-player{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-bottom:20px}
+.wf-guest{grid-template-columns:1fr 1fr}
+.wf-player{grid-template-columns:minmax(0,1.65fr) 1fr;background:#062e39;border-radius:17px;overflow:hidden;gap:0}
+.wf-player>div{display:grid;place-items:center;background:#03191f}
+.wf-player aside{display:flex;flex-direction:column;justify-content:center;color:white;gap:13px;padding:30px}
+.wf-player video,.wf-player iframe{width:100%;border:0;aspect-ratio:16/9;object-fit:cover}
+.wf-player small,.wf-player aside a{color:#a8eadd}.wf-player aside a{font-size:14px;text-decoration:underline}
+.wf-player p{color:#deeeeb;font-size:15px}.wf-choices button[aria-pressed=true]{background:#be430c;color:white;border-color:#be430c}
+.wf-guest>div,.wf-news article,.wf-frame{display:flex;flex-direction:column;background:white;border:1px solid #d1e1df;overflow:hidden;border-radius:14px}
+.wf-news article>div,.wf-frame>div,.wf-guest>div{flex:1;display:flex;flex-direction:column;align-items:flex-start;padding:22px;gap:12px}
+.wf-guest>div{padding:clamp(23px,3vw,42px);background:#eaf6f2}
+.wf-guest blockquote{font:italic 500 23px/1.4 var(--serif);margin:10px 0}
+.wf-news p,.wf-frame p,.wf-guest p{font-size:15px;margin:0 0 6px}
+.wf-frame img,.wf-news img{width:100%;height:auto;aspect-ratio:1.7;object-fit:cover}
+.wf-frame button{position:relative}.wf-frame button span{position:absolute;bottom:13px;right:13px;background:#073342e8;border:1px solid #ffffff78;color:white;border-radius:50%;width:40px;height:40px;font-size:20px}
+.wf-zone .wf-btn,.wf-port .wf-btn{margin-top:auto;display:inline-flex;gap:12px;min-height:43px;background:#076a61;color:white;font-size:14px;line-height:1.3;font-weight:750;padding:12px 16px;border-radius:8px;text-decoration:none}
+.wf-zone .wf-btn:hover,.wf-port .wf-btn:hover{background:#092e3c}
+.wf-pane>p{margin-bottom:18px}
+.wf-lightbox{position:fixed;width:min(95%,780px);padding:0;color:#073844;max-height:92dvh;overflow:auto}
+.wf-lightbox form{position:sticky;height:0;top:8px;z-index:3}
+.wf-lightbox form button,.wf-step button{height:44px;width:44px;border-radius:50%;background:#063744;color:white;font-size:23px}
+.wf-lightbox form button{position:absolute;right:10px}
+.wf-lightbox img{height:48dvh;object-fit:contain;background:#03212b}.wf-lightbox>div>div{padding:18px 25px 6px}
+.wf-lightbox p{margin:6px 0 14px}.wf-step{justify-content:center;gap:20px;padding:10px 0 16px}
+.wf-jump{margin-top:25px;justify-content:center}.wf-jump a{justify-content:space-between}
+.wf-port>article>section{display:grid;grid-template-columns:minmax(150px,34%) 1fr;gap:24px;align-items:center;margin:0 0 36px}
+.wf-port>article>section>img{border-radius:14px;height:100%;max-height:310px;min-height:210px;object-fit:cover}
+.wf-port .wf-btn{margin-top:14px}
+@media(max-width:880px){.wf-zone{margin-block:40px}.wf-gallery,.wf-news{grid-template-columns:1fr 1fr}.wf-options button,.wf-jump a{padding:8px 10px;font-size:13px}.wf-player{grid-template-columns:1fr}.wf-player aside{padding:20px}}
+@media(max-width:610px){.wf-gallery,.wf-news,.wf-guest,.wf-port>article>section{grid-template-columns:minmax(0,1fr)}.wf-port>article>section>img{height:200px;min-height:0}.wf-jump a{flex:1 1 43%}.wf-options button{justify-content:center;flex:1 1 28%;padding:8px 5px;gap:5px}.wf-options svg{width:16px}}
