@@ -1,16 +1,16 @@
 .kp-icon{flex:none;vertical-align:middle}
 .dr-main [hidden],#kp-day [hidden]{display:none!important}
-.dr-main :is(.dr-nav,.kp-header,.kp-head,.kp-actions,.kp-direct,.kp-shortcuts){display:flex;align-items:center;flex-wrap:wrap;gap:10px 18px}
+.dr-main :is(.dr-nav,.kp-header,.kp-head,.kp-direct,.kp-shortcuts){display:flex;align-items:center;flex-wrap:wrap;gap:10px 18px}
 .dr-main .dr-nav{position:static;box-shadow:none;width:auto;background:transparent;padding:0}
 .kp-header,.kp-head{justify-content:space-between}
 .kp-header{margin:6px 0 22px}
 .kp-header h2{font-size:clamp(27px,3vw,39px)}
-.dr-main :is(.kp-day,[data-kp-save],.kp-add,.kp-actions a,.kp-direct a,.kp-source,.kp-shortcuts a){display:inline-flex;align-items:center;justify-content:center;gap:7px;font-size:14px;line-height:1.3;font-weight:750;min-height:42px;border:0;flex-direction:row;height:auto;color:var(--teal);padding:0;background:none;border-radius:0}
-.dr-main :is(.kp-actions a,.kp-direct a,.kp-shortcuts a,.kp-source,.kp-itin a):hover,.kp-place h3 a:hover,#kp-list a:hover{text-decoration:underline;text-underline-offset:4px;box-shadow:none}
-.dr-main .kp-day,.dr-main .kp-add,.dr-main .kp-direct a:first-child{background:var(--ocean);color:white;padding:10px 16px;border-radius:9px}
+.dr-main :is(.kp-day,[data-kp-save],.kp-add,.kp-direct a,.kp-source,.kp-shortcuts a){display:inline-flex;align-items:center;justify-content:center;gap:7px;font-size:14px;line-height:1.3;font-weight:750;min-height:42px;border:0;flex-direction:row;height:auto;color:var(--teal);padding:0;background:none;border-radius:0}
+.dr-main :is(.kp-direct a,.kp-shortcuts a,.kp-source,.kp-itin a):hover,.kp-place h3 a:hover,#kp-list a:hover{text-decoration:underline;text-underline-offset:4px;box-shadow:none}
+.dr-main button.kp-day,.dr-main button.kp-add{background:var(--sv-green);color:white;padding:10px 16px;border-radius:9px}
 .dr-nav .kp-day{margin-left:auto}
 .kp-day b{background:var(--glass);color:var(--ink);padding:3px 8px;border-radius:20px;margin-left:3px}
-.dr-main :is(.kp-day,.kp-add,.kp-direct a:first-child):hover{background:var(--teal)}
+.dr-main button:is(.kp-day,.kp-add):is(:hover,:focus-visible){background:var(--sv-orange);text-shadow:var(--sv-label-shadow)}
 .dr-main #directory-filters{margin-top:0;scroll-margin-top:130px}
 #directory-filters .kp-sort{flex:1 1 155px}
 #kp-results,#day-ideas{scroll-margin-top:135px}
@@ -24,7 +24,7 @@
 .kp-photo{position:relative;overflow:hidden}
 .kp-photo img{display:block;width:100%;height:auto;aspect-ratio:2.15;object-fit:cover}
 .kp-photo strong{position:absolute;bottom:12px;left:16px;padding:5px 11px;background:#082f3fed;color:white;border-radius:7px;font-size:13px;letter-spacing:.02em}
-.kp-itin,.kp-place{padding:clamp(17px,1.6vw,25px)}
+.kp-itin,.kp-copy{padding:clamp(17px,1.6vw,25px)}
 .kp-itin{display:flex;flex-direction:column;flex:1;background:linear-gradient(150deg,#f0f9f7,#fff)}
 .kp-itin h3{font-size:26px}
 .kp-itin p{font-size:15px;margin:12px 0}
@@ -44,17 +44,10 @@
 .kp-place:hover{border-color:#99c1bd;box-shadow:0 7px 30px #0e3c4b10}
 .dr-cards .kp-place h3{margin-top:12px;text-wrap:balance}
 .dr-cards .kp-place h3 a{display:inline;background:none;padding:0;border:0}
-.kp-place .kp-street{display:flex;align-items:flex-start;gap:6px;font-size:13px;line-height:1.5;color:#315863;font-weight:700;margin:11px 0 0}
 .kp-place .kp-icon{width:17px;height:17px}
-.kp-bottom{margin-top:auto}
 .dr-main .kp-source{font-size:12px;color:#48626a;gap:4px;line-height:1.4;font-weight:600;min-height:34px}
 .dr-main .kp-source svg{width:15px;height:15px}
-.dr-main .kp-actions{border-top:1px solid var(--rule);padding-top:8px;margin-bottom:-7px;gap:0 13px}
-.dr-main .kp-actions a{font-size:13px;gap:5px}
-.dr-main .kp-actions a:last-child{margin-left:auto;color:var(--ink)}
-.dr-main .kp-actions a:last-child svg{color:#b9481a}
 .kp-direct{margin-bottom:4px}
-.dr-main .kp-direct a{font-size:16px}
 .dr-main .kp-direct [data-kp-save]{font-size:15px;padding:10px 16px}
 .kp-tip{margin-top:28px;border-left:4px solid var(--fire);padding:4px 0 4px 22px}
 .kp-tip h2{display:flex;align-items:center;gap:8px;margin:0}
@@ -73,9 +66,9 @@
 #kp-list button:disabled{opacity:.35;cursor:default}
 #kp-text{width:100%;height:110px;padding:6px 9px;font:inherit}
 #kp-status{margin-top:10px}
-@media(min-width:781px){.dr-main .kp-n1,.dr-main .kp-n2{grid-template-columns:repeat(2,minmax(0,1fr))}.dr-main .kp-n1 .kp-place{grid-column:1/-1;background:linear-gradient(110deg,#fff 30%,#eff9f6)}.kp-n1 .kp-place h3{font-size:32px}.kp-n1 .kp-place p{max-width:750px}.kp-n1 .kp-place .kp-actions a{font-size:15px}}
+@media(min-width:781px){.dr-main .kp-n1,.dr-main .kp-n2{grid-template-columns:repeat(2,minmax(0,1fr))}.dr-main .kp-n1 .kp-place{grid-column:1/-1;background:linear-gradient(110deg,#fff 30%,#eff9f6)}.kp-n1 .kp-place h3{font-size:32px}.kp-n1 .kp-place p{max-width:750px}}
 @media(max-width:900px){.kp-routes{grid-template-columns:1fr}.kp-routes article{display:grid;grid-template-columns:37% 1fr}.kp-photo img{height:100%;position:absolute;inset:0}.dr-main .dr-nav .kp-day{margin-left:0}}
-@media(max-width:600px){.kp-routes article{display:flex}.kp-photo img{position:static;height:auto}.kp-itin li a{min-height:44px}.dr-main .kp-header{gap:15px}.kp-header .kp-day{width:100%}.dr-main .kp-shortcuts{gap:0 16px}.dr-main .kp-shortcuts a{font-size:12px}.dr-main .kp-actions{gap:0 8px}.dr-main .kp-actions a{font-size:12px}.dr-main .kp-actions a svg{width:15px}#kp-list li{display:grid;grid-template-columns:25px 1fr repeat(2,42px)}#kp-list li div{grid-column:2/-1}#kp-list button:first-of-type{grid-column:2;justify-self:end}.kp-tip{padding-left:15px}}
+@media(max-width:600px){.kp-routes article{display:flex}.kp-photo img{position:static;height:auto}.kp-itin li a{min-height:44px}.dr-main .kp-header{gap:15px}.kp-header .kp-day{width:100%}.dr-main .kp-shortcuts{gap:0 16px}.dr-main .kp-shortcuts a{font-size:12px}#kp-list li{display:grid;grid-template-columns:25px 1fr repeat(2,42px)}#kp-list li div{grid-column:2/-1}#kp-list button:first-of-type{grid-column:2;justify-self:end}.kp-tip{padding-left:15px}}
 .dr-main .dr-groups{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:15px}
 .dr-main .dr-groups .kp-category{padding:0 0 13px;flex-direction:column;align-items:start;overflow:hidden;border-radius:14px;gap:10px;font-size:15px}
 .kp-category img{width:100%;height:auto;aspect-ratio:1.85;object-fit:cover}
@@ -88,18 +81,85 @@
 @media(max-width:1100px){.dr-main .dr-groups{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:720px){.dr-main .dr-groups{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.kp-category :is(strong,span,b){margin:0 10px}.dr-main .dr-groups .kp-category{font-size:14px}.kp-category strong{gap:5px}.kp-category strong svg{width:17px}}
 .dr-main .dr-groups{align-items:stretch}
-.dr-main button.kp-day,.dr-main button.kp-add{background:var(--ocean);color:white;padding:10px 16px;border-radius:9px}
 .dr-main .kp-plans .kp-day{display:none}
 .dr-main button[data-kp-save]{font-size:13px;background:#edf6f3;border-radius:8px;padding:7px 11px;gap:5px;flex:none}
 .dr-main button[data-kp-save][aria-pressed=true]{background:var(--teal);color:white}
 .dr-main .kp-add{margin-top:auto}
 .dr-main :is(.kp-category,.kp-photo) img{opacity:1;visibility:visible}
-.dr-profile .kp-facade{margin:-26px -26px 22px;position:relative;overflow:hidden;border-radius:12px 12px 0 0}
-.kp-facade img{display:block;width:100%;height:auto;aspect-ratio:1.75;object-fit:cover}
-.kp-facade figcaption{position:absolute;bottom:0;left:0;width:100%;padding:32px 15px 11px;background:linear-gradient(transparent,#051e29ee);font:650 13px/1.4 var(--body);color:white}
 .kp-category img[src$="hillside-homes.webp"]{object-fit:contain;background:#dce9e9}
 .dr-main .kp-category{position:relative}
 .dr-main .kp-category .kp-context{position:absolute;top:7px;left:7px;max-width:calc(100% - 14px);padding:5px 7px;background:#042b3bd9;border-radius:5px;color:white;font:700 11px/1.2 var(--body);pointer-events:none}
 .dr-main .kp-category img[src$="blueberry-festival.webp"]{width:205%;max-width:none;align-self:center;aspect-ratio:3.7925}
-.kp-facade img[src$="alaska-fish-house.webp"]{width:118%;max-width:none;aspect-ratio:2.065;margin-left:-9%}
 .dr-main .kp-category img[src$="hillside-homes.webp"]{width:230%;max-width:none;align-self:center;aspect-ratio:4.255;object-fit:cover}
+
+/* Business photography is independent of the card copy and saved-day state. */
+.kp-view{position:relative;isolation:isolate;overflow:hidden;aspect-ratio:1.92;margin:0;background:#dcecea}
+.dr-profile aside .kp-view{margin:-26px -26px 22px;border-radius:12px 12px 0 0}
+.dr-main .kp-view>a{display:block;position:absolute;inset:0;border:0;padding:0;border-radius:0;background:none}
+.dr-main .kp-view img{
+  position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover;opacity:1;visibility:visible;
+  transform:scale(var(--crop,1));transition:transform .28s ease
+}
+.kp-view[data-scene=meal]{--crop:1.18}
+.kp-view[data-scene=festival]{--crop:2.06}
+.kp-view[data-scene=homes]{--crop:2.08}
+.kp-view[data-scene=shuttle]{--crop:1.08}
+.kp-view[data-scene=catch] img{object-position:50% 32%}
+.kp-view[data-scene=salmon] img{object-position:50% 63%}
+.kp-view:is([data-scene=meal],[data-scene=salmon]) button[data-kp-save]{right:auto;left:12px}
+.kp-view figcaption{
+  position:absolute;bottom:0;left:0;width:100%;display:flex;align-items:center;gap:7px;
+  padding:38px 17px 13px;color:white;background:linear-gradient(transparent,rgba(1,28,36,.87));
+  font:700 12px/1.4 var(--body);text-shadow:0 1px 3px #001319b3;pointer-events:none
+}
+.kp-view figcaption .kp-icon{width:16px;height:16px}
+.dr-main .kp-view button[data-kp-save]{
+  position:absolute;right:12px;top:12px;background:#fffffff5;color:var(--sv-outline);min-height:40px;
+  padding:8px 12px;box-shadow:0 2px 8px #062e3920;border-radius:9px;border:1px solid #fff9
+}
+.dr-main .kp-view button[data-kp-save][aria-pressed=true]{background:var(--sv-green);color:white}
+.dr-main .kp-view button[data-kp-save]:is(:hover,:focus-visible){
+  color:white;background:var(--sv-orange);text-shadow:var(--sv-label-shadow)
+}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){
+  .kp-view>a:hover img{transform:scale(calc(var(--crop,1) * 1.04))}
+}
+.kp-copy{flex:1;display:flex;flex-direction:column;min-width:0;container-type:inline-size}
+.dr-cards .kp-copy .kp-head small svg{color:#c45721}
+.dr-cards .kp-copy h3{margin-top:10px}
+.dr-cards .kp-copy h3 a:hover{color:var(--sv-outline);box-shadow:none}
+.dr-cards .kp-copy .kp-street{margin:4px 0 0;line-height:1.4}
+.dr-cards .kp-copy .kp-map{
+  display:inline-flex;flex-direction:row;align-items:center;gap:6px;max-width:100%;min-height:36px;
+  border:0;padding:4px 0;height:auto;border-radius:0;background:none;box-shadow:none;
+  color:var(--sv-outline);font-size:13px;line-height:1.45;text-decoration:none
+}
+.kp-map b{font-weight:650;color:#365962}
+.kp-map u{flex:none;white-space:nowrap;font-weight:800;text-underline-offset:3px;margin-left:3px}
+.kp-map:is(:hover,:focus-visible) b{color:var(--sv-outline);text-decoration:underline;text-underline-offset:3px}
+.dr-cards .kp-copy .kp-summary{margin:7px 0 21px;line-height:1.65}
+body main .kp-copy .kp-actions{
+  display:grid;grid-template-columns:repeat(2,minmax(0,1fr));margin:auto 0 0;gap:10px;max-width:490px
+}
+body main .kp-actions>a.sv-choice{flex-direction:row;font-size:14px;min-height:49px}
+.dr-main .kp-number{font-weight:inherit;white-space:nowrap}
+.dr-main .kp-dial{display:none}
+.dr-main .kp-direct .sv-pair{flex:1 1 320px;max-width:400px;margin:0;grid-template-columns:repeat(2,minmax(0,1fr))}
+.dr-main .kp-direct .sv-pair:has(>a:only-child){max-width:200px;grid-template-columns:1fr}
+.dr-main .kp-direct [data-kp-save]{min-height:48px}
+@container(max-width:319px){
+  .kp-copy .kp-number{display:none}
+  .kp-copy .kp-dial{display:inline}
+  body main .kp-actions>a.sv-choice{font-size:13px;gap:5px}
+}
+@container(max-width:235px){body main .kp-copy .kp-actions{grid-template-columns:minmax(0,1fr)}}
+@media(min-width:781px){
+  .dr-main .kp-n1 .kp-place{display:grid;grid-template-columns:40% minmax(0,1fr)}
+  .kp-n1 .kp-view{aspect-ratio:auto;min-height:280px}
+  .kp-n1 .kp-copy{justify-content:center;padding:clamp(24px,3vw,45px)}
+  body main .kp-n1 .kp-copy .kp-actions{margin-top:0}
+}
+@media(max-width:430px){
+  .dr-main .kp-direct .sv-pair{grid-template-columns:1fr}
+  .dr-cards .kp-copy .kp-map,.dr-main .kp-view button[data-kp-save]{min-height:44px}
+}

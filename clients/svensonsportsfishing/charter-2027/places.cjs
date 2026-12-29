@@ -123,6 +123,9 @@ taxis|Share your pickup location, party size and luggage count with dispatch bef
 const escape=s=>String(s).replaceAll('&','&amp;').replaceAll('"','&quot;').replaceAll('<','&lt;').replaceAll('>','&gt;');
 const plain=s=>s.replace(/<[^>]*>/g,'').replaceAll('&amp;','&').replaceAll('&#x27;',"'").replaceAll('&quot;','"').trim();
 const paths={
+ camera:'M3 6h4l2-3h6l2 3h4a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1Z M16 13a4 4 0 1 1-8 0 4 4 0 1 1 8 0',
+ info:'M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0 M12 11v5 M12 7.5v.2',
+ site:'M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0 M2 12h20 M12 2c-5 5-5 15 0 20 5-5 5-15 0-20Z',
  map:'M3 5l6-2 6 2 6-2v16l-6 2-6-2-6 2z M9 3v16M15 5v16',
  pin:'M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0 M15 10a3 3 0 1 1-6 0 3 3 0 1 1 6 0',
  save:'M5 3h14v18l-7-5-7 5z',
@@ -144,9 +147,15 @@ for (const id of fs.readdirSync(businessDir)) {
   records[id]={title,area,street,precise,map,url,phone,info,previous:grab(/<aside>.*?<p>(.*?)<\/p>/s)};
 }
 const external=(href,label,css='')=>`<a class="${css}" href="${escape(href)}" target="_blank" rel="noopener noreferrer nofollow">${label}</a>`;
-const phoneLink=b=>b.phone?`<a href="tel:${b.phone.startsWith('+')?'':'+'+(b.phone.replace(/\D/g,'').length===10?'1':'')}${b.phone.replace(/[^0-9+]/g,'')}">${icon('call')}${escape(b.phone)}</a>`:'';
-const webLink=b=>external(b.url,(/visitktn.com|alaskafieldguide/.test(b.url)?'Visitor guide':/recreation.gov|reserveamerica/.test(b.url)?'Check reservations':'Website')+icon('open'));
-const mapLink=b=>external(b.map,icon('pin')+(b.precise?'Map':'Map search'));
+function phoneLink(b,css=''){
+  if(!b.phone)return '';
+  const number=b.phone.replace(/\D/g,'');
+  return `<a class="${css}" href="tel:+${number.length===10?'1':''}${number}" aria-label="Call ${escape(b.title)} at ${escape(b.phone)}">${icon('call')}<b class="kp-number">${escape(b.phone)}</b><b class="kp-dial">Call</b></a>`;
+}
+function webLink(b,css=''){
+  const label=/visitktn.com|alaskafieldguide/.test(b.url)?'Visitor guide':/recreation.gov|reserveamerica/.test(b.url)?'Reservations':'Website';
+  return external(b.url,icon('site')+label,css);
+}
 const source=b=>b.info.source&&b.info.date?external(b.info.source,'Contact source checked '+escape(b.info.date)+icon('open'),'kp-source'):'';
 const save=id=>`<button type="button" data-kp-save="${id}" aria-pressed="false" aria-label="Save ${escape(records[id].title)}" hidden>${icon('save')}<b>Save</b></button>`;
 const day=`<button type="button" class="kp-day" data-kp-day hidden>${icon('map')} My Ketchikan day <b data-kp-count>0</b></button>`;
@@ -213,10 +222,92 @@ const imageLabels={
  catch:'Clover Pass',salmon:'Local catch',gear:'On the water',history:'Dockside'
 };
 const cardScene={floatplane:'floatplaneView',wildlife:'eagleView','wildlife-viewing':'eagleView',helicopter:'valleyView','public-cabins':'valleyView','hunting-outfitters':'valleyView','cruise-area':'portView','cruise-port':'portView','cruise-excursions':'binocularsView','visitor-centers':'portView','fishing-rentals':'harborView',fuel:'harborView',ferry:'harborView','airport-ferry':'floatplaneView',camping:'creekView',campgrounds:'valleyView','equipment-rentals':'harborView','gift-shops':'creek','performances':'town','car-rentals':'shuttle','pharmacy':'shuttle',motels:'town'};
+// Keep verified photos separate from editorial views of the area. Only the
+// former describe a business. The same selection follows each place everywhere.
 const listingPhoto={'alaska-fish-house':'meal','tongass-historical-museum':'museum','downtown-shuttle':'shuttle'};
-function profilePhoto(key){
-  const picture=scenes[listingPhoto[key]];
-  return picture?`<figure class="kp-facade"><img src="/assets/${picture[0]}.webp" alt="${picture[1]}" width="640" height="427" decoding="async"><figcaption>${picture[1]}</figcaption></figure>`:'';
+const localViews=keyed(`
+108-tap-house-burger-bar|portView
+5th-day-taxidermy|valleyView
+airport-lounge-snack-bar|floatplaneView
+alaska-air-cargo|town
+alaska-car-rental-ketchikan|harborView
+alaska-eagle-arts|creek
+alaska-fishing-company-processing-shipping|salmon
+alaska-legends-cider-wine|harborView
+alaska-travelers|homes
+annabelles-keg-chowder-house|shuttle
+baleen-brewing-co|creekView
+bering-sea-crab-tour|harborView
+budget-car-rental-ketchikan-airport|floatplaneView
+cape-fox-lodge|portView
+cape-fox-tours|walk
+chinook-shores-lodge|forest
+clover-pass-resort|catch
+dsantas-restaurant|creek
+dalin-charters-guiding|forest
+family-air-tours|floatplaneView
+fat-stans-sports-bar-pizzeria|town
+fedex-ship-center|water
+fish-creek-company|creekView
+fishes-and-dishes|festival
+good-fortune-chinese-restaurant|creek
+heen-kahidi-dining-room-cape-fox-lodge|portView
+highlander-laundromat|shuttle
+inn-at-creek-street|creek
+inter-island-ferry-authority|boat
+island-wings-air-service|valleyView
+kawanti-adventures|eagleView
+airport-ferry|forest
+ketchikan-fishing-company-processing|history
+ketchikan-kayak-company|water
+ketchikan-mining-company|jewelry
+ketchikan-visitors-bureau|binocularsView
+ketchikan-yellow-taxi|portView
+lesters-wild-game-processing|trail
+peacehealth-medical-center|town
+petro-one-town-center|harborView
+safeway-ketchikan|homes
+salmon-etc|salmon
+settlers-cove-state-recreation-site|walk
+signal-creek-campground|valleyView
+sourdough-cab-company|creek
+super-8-ketchikan|town
+ward-lake-cabin|trail
+temsco-helicopters-ketchikan|forest
+the-landing-hotel|harborView
+the-tipsy-crab|portView
+totem-heritage-center|creekView
+tongass-outfitters|gear
+`);
+const locationNames={portView:'Downtown Ketchikan',floatplaneView:'Ketchikan floatplane',town:'Ketchikan waterfront',
+  valleyView:'Revillagigedo Island',harborView:'Ketchikan harbor',catch:'Clover Pass Marina',shuttle:'Downtown Ketchikan',
+  forest:'Ketchikan waters',history:'From the Svenson archive',jewelry:'Local jewelry display',boat:'Svenson on the water',binocularsView:'A day on the ship'};
+function placePicture(key,href){
+  const match=listingPhoto[key], sceneKey=match||localViews[key]||'town';
+  const [image,alt]=scenes[sceneKey];
+  const caption=match?records[key].title:locationNames[sceneKey]||imageLabels[sceneKey];
+  const photo=`<img src="/assets/${image}.webp" alt="${escape(alt)}" width="640" height="360" decoding="async"${href?' loading="lazy"':''}>`;
+  const content=href?`<a href="${href}" tabindex="-1" aria-label="View ${escape(records[key].title)}">${photo}</a>`:photo;
+  return `<figure class="kp-view" data-scene="${sceneKey}">${content}<figcaption>${icon('camera')}${escape(caption)}</figcaption>${href?save(key):''}</figure>`;
+}
+function listingCard(attrs,href,key,label,name,desc){
+  const b=records[key];
+  if(b.info.address&&b.street!==b.previous)attrs=attrs.replace('data-terms="','data-terms="'+escape(b.street)+' ').replace(escape(b.previous)+'"','"');
+  const address=b.precise?b.street.split(', Ketchikan')[0]+' · '+b.area:b.area;
+  const contactClass='kp-contact sv-choice';
+  return `<article ${attrs} class="kp-place" data-kp-id="${key}">
+    ${placePicture(key,href)}
+    <div class="kp-copy">
+      <div class="kp-head">${label}</div>
+      <h3><a href="${href}">${name}</a></h3>
+      <p class="kp-street">${external(b.map,icon('pin')+'<b>'+escape(address)+'</b><u>Map</u>','kp-map')}</p>
+      <p class="kp-summary">${desc}</p>
+      <div class="kp-actions sv-pair sv-compact">
+        ${phoneLink(b,contactClass)||webLink(b,contactClass)}
+        <a class="kp-details sv-choice" href="${href}" aria-label="View details for ${name}">${icon('info')}View details</a>
+      </div>
+    </div>
+  </article>`;
 }
 function scene(key,parent){
  return scenes[cardScene[key]||Object.keys(byScene).find(name=>byScene[name].split(' ').includes(key))||groups[key]?.[0]||groups[parent]?.[0]||'town'];
@@ -242,12 +333,8 @@ module.exports=function places(html,rel){
   const profile=segments[0]==='business',home=!segments.length;
   const id=segments[1];
   const count=(html.match(/<article data-cat=/g)||[]).length;
-  html=html.replace(cards,(_,attrs,href,key,label,name,desc)=>{
-    const b=records[key];
-    if(b.info.address&&b.street!==b.previous)attrs=attrs.replace('data-terms="','data-terms="'+escape(b.street)+' ').replace(escape(b.previous)+'"','"');
-    const street=b.precise?b.street.split(', Ketchikan')[0]:b.area;
-    return `<article ${attrs} class="kp-place" data-kp-id="${key}"><div class="kp-head">${label}${save(key)}</div><h3><a href="${href}">${name}</a></h3><p class="kp-street">${icon('pin')}${escape(street)}${b.precise?' · '+escape(b.area):''}</p><p>${desc}</p><div class="kp-bottom">${source(b)}<div class="kp-actions">${phoneLink(b)||webLink(b)}${mapLink(b)}<a href="${href}" aria-label="Details for ${name}">Details ${icon('arrow')}</a></div></div></article>`;
-  });
+  html=html.replace(cards,(_,attrs,href,key,label,name,desc)=>listingCard(attrs,href,key,label,name,desc));
+  if(count!==(html.match(/class="kp-place"/g)||[]).length) throw Error('Unformatted business card on '+rel);
   if(profile){
     const b=records[id];
     if(b.info.source)html=html.replace(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g,(raw,txt)=>{
@@ -259,9 +346,9 @@ module.exports=function places(html,rel){
       return '<script type="application/ld+json">'+JSON.stringify(node).replaceAll('<','\\u003c')+'</script>';
     });
     const mapcopy=b.precise?'Open street address in Maps':'Search for this place in Maps';
-    const aside=`<aside>${profilePhoto(id)}<h2>${icon('pin')}${escape(b.area)}</h2><p>${escape(b.street)}</p>${external(b.map,mapcopy+icon('open'),'text-link')}${b.precise?'':'<p class="kp-caution">Area shown. Confirm the exact meeting point before traveling.</p>'}`;
+    const aside=`<aside>${placePicture(id)}<h2>${icon('pin')}${escape(b.area)}</h2><p>${escape(b.street)}</p>${external(b.map,mapcopy+icon('open'),'text-link')}${b.precise?'':'<p class="kp-caution">Area shown. Confirm the exact meeting point before traveling.</p>'}`;
     html=html.replace(/(<nav class="dr-nav".*?)<\/nav>/s,'$1'+day+'</nav>')
-      .replace(/<div class="dr-links">.*?<\/article>/s,`<div class="dr-links kp-direct">${webLink(b)}${phoneLink(b)}${save(id)}</div>${source(b)}<div class="kp-tip"><h2>${icon('map')} Plan your stop</h2><p>${escape(b.info.note||tips[id])}</p></div></article>`)
+      .replace(/<div class="dr-links">.*?<\/article>/s,`<div class="dr-links kp-direct"><div class="sv-pair sv-compact">${phoneLink(b,'sv-choice')}${webLink(b,'sv-choice')}</div>${save(id)}</div>${source(b)}<div class="kp-tip"><h2>${icon('map')} Plan your stop</h2><p>${escape(b.info.note||tips[id])}</p></div></article>`)
       .replace(/(<div class="dr-profile">.*?)<aside>.*?(?=<div>)/s,'$1'+aside);
   }else{
     html=photographic(html,segments[0],id);

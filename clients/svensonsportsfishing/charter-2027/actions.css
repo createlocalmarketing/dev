@@ -63,26 +63,23 @@ body header .svm-tray :is(.svm-intro,.svm-tile) .svm-action svg{color:inherit}
 body header .svm-tray .svm-tile:is(:hover,:focus-visible) .svm-action,
 body main :is(.card .info a.text-link,.wf-zone .wf-btn,.wf-port .wf-btn,.sv-arrival .sv-story-link,.title-row .text-link):is(:hover,:focus-visible),
 body main .kp-category:is(:hover,:focus-visible) b{background:var(--sv-orange);text-shadow:var(--sv-label-shadow);color:white;text-decoration:none}
-body main :is(.card .info a.text-link,.wf-btn,.title-row .text-link,.story aside a.text-link,.dr-profile aside a.text-link,.kp-actions a:last-child,.kp-category b,.kp-shortcuts a:first-child)>svg:last-child,
+body main :is(.card .info a.text-link,.wf-btn,.title-row .text-link,.story aside a.text-link,.dr-profile aside a.text-link,.kp-category b,.kp-shortcuts a:first-child)>svg:last-child,
 body main a.text-link>svg.next,body main a.btn>svg.next,body main .finder .btn>svg.next,body main .wf-jump a>svg:last-child{display:none}
-body main :is(.card .info a.text-link,.title-row .text-link,.story aside a.text-link,.dr-profile aside a.text-link,.kp-actions a:last-child,.kp-category b,.sv-arrival .sv-story-link,.wf-btn:not(.sv-pair a))::before{
+body main :is(.card .info a.text-link,.title-row .text-link,.story aside a.text-link,.dr-profile aside a.text-link,.kp-category b,.sv-arrival .sv-story-link,.wf-btn:not(.sv-pair a))::before{
   content:"";order:2;width:8px;height:8px;border:solid currentColor;border-width:2px 2px 0 0;
   flex:none;transform:rotate(45deg);margin-right:3px
 }
 body main :is(.story aside,.dr-profile aside) a.text-link,
-body main .kp-actions a:last-child,body main .kp-shortcuts a:first-child,body main .wf-jump a{
+body main .kp-shortcuts a:first-child,body main .wf-jump a{
   display:flex;align-items:center;justify-content:space-between;gap:10px;
   color:var(--sv-outline);background:white;border:1px solid var(--sv-outline);border-radius:6px;
   min-height:44px;line-height:1.3;padding:10px 14px;text-align:left;text-decoration:none
 }
 body main :is(.story aside,.dr-profile aside) a.text-link{margin:8px 0;width:100%}
 body main .kp-category b{align-self:stretch}
-body main .kp-actions{display:grid;grid-template-columns:1fr auto;gap:5px 8px;padding-top:8px;margin-bottom:0}
-body main .kp-actions a:last-child{grid-column:1/-1;width:100%}
 main .card .info .sv-pair>a:first-child::after{content:"";position:absolute;inset:0}
 main .card .info .sv-pair>a:last-child{position:relative}
-body main .kp-actions a:last-child{background:var(--sv-green);color:white;border-color:transparent}
-body main :is(.story aside a.text-link,.dr-profile aside a.text-link,.kp-actions a:last-child,.kp-shortcuts a:first-child,.wf-jump a):is(:hover,:focus-visible){
+body main :is(.story aside a.text-link,.dr-profile aside a.text-link,.kp-shortcuts a:first-child,.wf-jump a):is(:hover,:focus-visible){
   background:var(--sv-orange);text-shadow:var(--sv-label-shadow);border-color:var(--sv-orange);color:#fff;text-decoration:none
 }
 body .svm-pair.svm-book,body .svm-pair.svm-book>:is(.main-book,.svm-expand),

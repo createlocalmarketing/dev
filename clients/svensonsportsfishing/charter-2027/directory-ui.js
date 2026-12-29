@@ -6,7 +6,7 @@
     const id = key => document.getElementById(key);
     const clean = s => s.toLowerCase().normalize('NFKD').replace(/\p{M}/gu,'').replace(/['’]/g,'').replace(/[^a-z0-9]+/g,' ').trim();
     const index = [...document.querySelectorAll('#directory-results [data-cat]')].map(el => ({
-      el, tags:el.dataset.cat.split(' '), haystack:clean([el.innerText,el.dataset.terms,el.dataset.cat].join(' '))
+      el, tags:el.dataset.cat.split(' '), haystack:clean([el.querySelector('.kp-copy')?.innerText || el.innerText,el.dataset.terms,el.dataset.cat].join(' '))
     }));
     const update = () => {
       const words = clean(id('search').value).split(' ');

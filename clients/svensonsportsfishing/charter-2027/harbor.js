@@ -102,7 +102,7 @@
   // Directory cards retain their independent Google Maps fallback without JS.
   for (const card of document.querySelectorAll('[data-kp-id]')) {
     const row = rows.get(card.dataset.kpId);
-    const link = card.querySelector('.kp-actions a[href^="https://www.google.com/maps/search/"]');
+    const link = card.querySelector('.kp-map, .kp-actions a[href^="https://www.google.com/maps/search/"]');
     if (!row || !link) continue;
     link.addEventListener('click',e=>{
       if (!normalClick(e)) return;
