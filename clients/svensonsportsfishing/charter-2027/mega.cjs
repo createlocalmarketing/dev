@@ -45,7 +45,7 @@ const headers={
  trips:[[0,4],[4,6,'Short trips & comparisons','Have a tight port window? Compare the three-hour salmon tour with longer private charters.','/gilligan-salmon-tour/','See the short tour'],[6,10,'Aboard the fleet','Look at the boats and the catch, then check which species are around during your visit.','/captains/','Meet the crew']],
  plan:[[0,3],[3,6,'Booking help','Review your terms, get an answer or reach the crew before reserving a boat.','/book.html','Plan a charter'],[6,9,'Time ashore','Walk Creek Street, try a trail or find a local stop that fits the rest of your day.','/ketchikan/','Explore town']]
 };
-function renderPanels(){
+function renderPanels(out){
  return Object.entries(info).map(([k,[label,to,heading,copy,cta]])=>{
    const cards=menus[k];
    if(!cards?.length)throw Error(k+' has no cards');
@@ -54,7 +54,7 @@ function renderPanels(){
    let body=groups.map(([start,end,title=heading,intro=copy,link=to,button=cta],i)=>{
      const id='svm-'+k+'-group-'+i;
      const tiles=cards.slice(start,end).map(([title,desc,act,url,src,badge,alt],j)=>{
-       if(!alt||!badge||!act||!title||!desc||!src.startsWith('/assets/')||!fs.existsSync(path.join(__dirname,src)))throw Error('Check '+title);
+       if(!alt||!badge||!act||!title||!desc||!src.startsWith('/assets/')||!(fs.existsSync(path.join(__dirname,src))||fs.existsSync(path.join(out,src))))throw Error('Check '+title);
        const attrs=(k==='booking'&&start+j<2?' data-plan="'+j+'"':'')+(k==='weather'&&start+j===0?' data-weather=""':'');
        return '<a class="svm-tile" href="'+esc(url)+'"'+attrs+'><div class="svm-photo"><img src="'+esc(src)+'" alt="'+esc(alt)+'" loading="lazy" decoding="async" width="480" height="300"></div><div class="svm-detail"><small>'+esc(badge)+'</small><strong>'+esc(title)+'</strong><p>'+esc(desc)+'</p></div><span class="svm-action">'+esc(act)+arrow+'</span></a>';
      }).join('');
@@ -66,7 +66,7 @@ function renderPanels(){
 module.exports=function prepare(out){
  // Keep shared photo cards in one cacheable file, with real destination anchors in the static header.
  const init=fs.readFileSync(path.join(__dirname,'mega.js'),'utf8');
- fs.writeFileSync(path.join(out,'visual-menu.js'),'('+init+')('+JSON.stringify(renderPanels())+');');
+ fs.writeFileSync(path.join(out,'visual-menu.js'),'('+init+')('+JSON.stringify(renderPanels(out))+');');
  return function enhance(html,rel){
    if(rel==='book.html'){
      return html.replace('<span class="location">','<button type="button" class="svm-mini" aria-expanded="false" aria-controls="svm-nav" aria-label="Open site menu">'+svg('M3 6h18M3 12h18M3 18h18')+'</button>'+primary+'<span class="location">');

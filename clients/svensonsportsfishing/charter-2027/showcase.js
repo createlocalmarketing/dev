@@ -24,6 +24,11 @@
     const link=make('a','sv-story-link',label);link.href=href;link.append(icon('next'));return link;
   }
   const stories={
+    flight:['sv-ktn-floatplane','Flightseeing','See the islands from above','Ask about the takeoff point, weather policy and the time you’ll be back at the dock.','Explore floatplane tours','/directory/tours/floatplane/','A floatplane along the Ketchikan waterfront'],
+    wild:['sv-ktn-eagle','Alaska wildlife','Look for eagles','Bring binoculars and ask how much time the outing spends on the water. Sightings change from day to day.','Explore wildlife tours','/directory/tours/wildlife/','A bald eagle perched in tall grasses in Alaska'],
+    harbor:['sv-ktn-harbor','Ketchikan harbor','Start at the waterfront','Find a stop near the harbor and check where to meet before you leave the ship.','Explore the map','/directory/#harbor-map','Ketchikan fishing boats below mountains at dusk'],
+    island:['sv-ktn-valley','Revillagigedo Island','Trade pavement for a trail','Check the terrain and travel time to the trailhead before you choose a walk.','Compare local hikes','/hiking-trails/','A forested valley on Revillagigedo Island'],
+    fromShip:['sv-ktn-port','Cruise guests','Make your port hours count','Work back from the all-aboard time and allow for the ride to the marina and the return transfer.','Plan a port day','/cruise-ship-fishing/','Hillside houses on the waterfront from a ship’s rail'],
     salmon:['salmon-trip','Salmon fishing','Follow the shoreline','Watch the rods as you troll past forested islands. Choose a short trip or spend a full day working the shoreline.','Compare salmon trips','/ketchikan-salmon-fishing/','Three anglers display salmon on the back deck'],
     halibut:['catch-halibut','Halibut fishing','Try a deeper line','A baited rig takes you down to the seafloor. Learn how bottom fishing works and how much time to allow.','Explore halibut trips','/ketchikan-halibut-fishing/','An angler holds up a halibut beside the rail'],
     combo:['combo-trip','Salmon and halibut','Fish both ways','Plan at least six hours to troll and bottom fish. Eight hours gives the crew more time to change grounds.','See combination trips','/salmon-halibut-combo-charter/','A group with salmon and halibut at Clover Pass Marina'],
@@ -56,17 +61,19 @@
   };
   const labels=translations[lang]||['Trip highlights','Previous slide','Next slide','Slide'];
   const paths=[
-    [/cruise|port-|guest-trip|last-port/,['short','van','fishing','town']],
+    [/floatplane|airport|transportation|ferr(y|ies)/,['flight','harbor','van','town']],
+    [/tours|wildlife|outdoors|hunting|park|hiking|trail/,['wild','island','flight','forest']],
+    [/cruise|port-|guest-trip|last-port/,['short','fromShip','van','fishing','town']],
     [/combo|eight-hours/,['salmon','halibut','day']],
     [/salmon|troll|gilligan/,['guide','combo','licenses','fleet']],
     [/halibut|rockfish/,['combo','shipping','licenses']],
     [/all-day|rates|captain|boats|seven-angler|policies|gear/,['crew','fishing','group','fleet']],
     [/process|shipping|game-care/,['shipping','town','guide','van']],
     [/blog|license|fishing-report|fishing-guide|season/,['guide','licenses','salmon','halibut']],
-    [/food|restaurant|dining|cafe|bar|shop|market|deal/,['itinerary','food','directory','town']],
-    [/stay|transportation|airport|travel-guides|family|events|plan/,['town','outdoors','food','port']],
+    [/food|restaurant|dining|cafe|bar|shop|market|deal/,['itinerary','harbor','food','directory','town']],
+    [/stay|transportation|airport|travel-guides|family|events|plan/,['island','town','fromShip','food','port']],
     [/outdoors|hunting|wildlife|hiking|park|safety|things-to-do|trail/,['forest','itinerary','town','outdoors']],
-    [/directory|ketchikan|history|advertise|estate|news|listing/,['food','forest','itinerary','town','directory']],
+    [/directory|ketchikan|history|advertise|estate|news|listing/,['harbor','wild','food','forest','itinerary','town','directory']],
     [/book|account|faq|contact|accessibility/,['packing','van','licenses','group','fishing']]
   ];
   function anchor(node,id){
@@ -92,7 +99,7 @@
       context=category.pathname;
       const name=category.textContent.trim();
       const business=main.querySelector('.dr-profile h1')?.textContent.trim();
-      const firstPicture=/food/.test(context)?stories.food:/outdoors|hunting/.test(context)?stories.forest:/transportation/.test(context)?stories.town:stories.directory;
+      const firstPicture=/food/.test(context)?stories.harbor:/outdoors|hunting/.test(context)?stories.island:/transportation/.test(context)?stories.town:/tours/.test(context)?stories.wild:/stay/.test(context)?stories.fromShip:stories.directory;
       selected.push([firstPicture[0],'Ketchikan area guide',name,'Looking beyond '+(business||'this listing')+'? Compare other local options and confirm hours directly with each business.','Explore '+name.toLowerCase(),category.pathname,firstPicture[6]]);
       occupied.add(firstPicture[0]);
     }

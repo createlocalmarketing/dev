@@ -45,15 +45,21 @@ for (const required of ['index.html','book.html','dashboard.html','directory/ind
 }
 if (!fs.readFileSync(path.join(__dirname,'robots.txt'),'utf8').includes('Disallow: /')) throw Error('Missing preview exclusion');
 fs.mkdirSync(out, {recursive:true});
-const menu = require('./mega.cjs')(out);
-const places = require('./places.cjs');
-const harbor = require('./harbor.cjs');
-const waterfront = require('./waterfront.cjs');
+const places=require('./places.cjs'), harbor=require('./harbor.cjs'), waterfront=require('./waterfront.cjs');
+let menu;
+const build=async()=>{
+await require('./photo-set.cjs')(out);
+menu = require('./mega.cjs')(out);
+
+
+
 for (const rel of roots) publish(rel);
 for (const file of fs.readdirSync(__dirname)) {
   if (/\.(html|css|js)$/.test(file) || file === 'robots.txt') publish(file);
 }
 console.log('Prepared',pages,'preview pages for',preview);
+};
+build().catch(err=>{console.error(err);process.exitCode=1});
 
 
 // Every visitor page gets the same navigation, session state and section marks.
@@ -76,9 +82,9 @@ function injectGuestUi(html,rel){
       '<link rel="alternate" hreflang="'+language+'" href="'+preview+'/'+dir+'/">').join('');
     html = html.replace(/<link[^>]*hreflang=[^>]+>/g,'').replace('</head>',alternates+'</head>');
   }
-  const css=(directory?'<link rel="stylesheet" href="/places.css?v=1">':'')+'<link rel="stylesheet" href="/mega.css?v=1"><link rel="stylesheet" href="/showcase.css?v=1">'+'<link rel="stylesheet" href="/nav.css?v=3"><link rel="stylesheet" href="/icons.css?v=3">';
+  const css=(directory?'<link rel="stylesheet" href="/places.css?v=2">':'')+'<link rel="stylesheet" href="/mega.css?v=1"><link rel="stylesheet" href="/showcase.css?v=1">'+'<link rel="stylesheet" href="/nav.css?v=3"><link rel="stylesheet" href="/icons.css?v=3">';
   const account='<script defer src="/angler.js?v=3"></script>';
-  const ui='<script defer src="/nav.js?v=3"></script><script defer src="/icons.js?v=3"></script><script defer src="/visual-menu.js?v=1"></script>'+(directory?'<script defer src="/places.js?v=1"></script>':'')+'<script defer src="/showcase.js?v=1"></script>';
+  const ui='<script defer src="/nav.js?v=3"></script><script defer src="/icons.js?v=3"></script><script defer src="/visual-menu.js?v=2"></script>'+(directory?'<script defer src="/places.js?v=1"></script>':'')+'<script defer src="/showcase.js?v=2"></script>';
   if (rel==='book.html'){
     html=html.replace(/<script defer src="book\.js[^"]*"><\/script>/,'');
     return html.replace('</head>',css+account+'<script defer src="/book.js?v=12"></script>'+ui+'</head>');

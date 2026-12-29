@@ -17,7 +17,10 @@ const pictures=[
  ['combo-trip','Back at Clover Pass','Salmon and bottom fish on the rack at the end of a charter.','/salmon-halibut-combo-charter/','Plan a combo trip'],
  ['boat-gear','Ready for a strike','A rod bends over the rail as an angler works the line.','/boats-and-gear/','See the gear'],
  ['ketchikan-creek-street','On the boardwalk','Brightly painted shops line the boardwalk on Creek Street.','/ketchikan/','Walk through town'],
- ['ketchikan-tongass-trail','Under the canopy','A wooden trail cuts through the green understory of the Tongass.','/hiking-trails/','Pick a trail']
+ ['ketchikan-tongass-trail','Under the canopy','A wooden trail cuts through the green understory of the Tongass.','/hiking-trails/','Pick a trail'],
+ ['sv-ktn-floatplane','Above the waterfront','A floatplane crosses the harbor below Ketchikan’s hillside homes.','/directory/tours/floatplane/','Find flightseeing tours'],
+ ['sv-ktn-eagle','A lookout in the grass','A bald eagle perches among tall grasses in Alaska. Bring binoculars to look for birds from the boat.','/directory/tours/wildlife/','Find wildlife tours'],
+ ['sv-ktn-creek','Ketchikan Creek','Water rushes between mossy rocks upstream of the boardwalk.','/things-to-do/historic-downtown/','Explore downtown']
 ];
 const more='<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>';
 const a=(url,label)=>'<a class="wf-btn" href="'+url+'"'+(url.startsWith('https:')?' target="_blank" rel="noopener noreferrer"':'')+'>'+label+more+'</a>';
@@ -39,8 +42,8 @@ function media(first){
  const dated='<div class="wf-news">'+[
  ['guest-trip','Cruise calendar','The 2027 port schedule','The city still listed the 2027 berthing calendar as forthcoming on December 29. Recheck your ship’s berth before arranging a pickup.','https://www.ketchikan.gov/port','Check port notices'],
  ['ketchikan-creek-street','Getting around','Downtown shuttle stops','The downtown route serves designated stops. Use the borough schedule for your visit date and arrange the trip to Clover Pass separately.','https://www.kgbak.us/145/Transit','See transit updates'],
- ['fishing-report','Fishing updates','Before choosing a species','Check the dated Ketchikan notices and emergency orders. Ask your captain how a change affects the fishing grounds on your date.','/news/fishing-hunting/','Follow fishing updates']
- ].map(([file,rubric,title,desc,url,label])=>'<article>'+img(file,{'guest-trip':'Ketchikan’s waterfront with cruise ships alongside the docks','ketchikan-creek-street':'The Creek Street boardwalk in downtown Ketchikan','fishing-report':'A fishing day in Ketchikan'}[file])+'<div><small>'+rubric+'</small><h3>'+title+'</h3><p>'+desc+'</p>'+a(url,label)+'</div></article>').join('')+'</div>'+a('/news/','Browse local news &amp; notices');
+ ['sv-ktn-harbor','Fishing updates','Before choosing a species','Check the dated Ketchikan notices and emergency orders. Ask your captain how a change affects the fishing grounds on your date.','/news/fishing-hunting/','Follow fishing updates']
+ ].map(([file,rubric,title,desc,url,label])=>'<article>'+img(file,{'sv-ktn-harbor':'Ketchikan’s fishing boats under snowy peaks','guest-trip':'Ketchikan’s waterfront with cruise ships alongside the docks','ketchikan-creek-street':'The Creek Street boardwalk in downtown Ketchikan','fishing-report':'A fishing day in Ketchikan'}[file])+'<div><small>'+rubric+'</small><h3>'+title+'</h3><p>'+desc+'</p>'+a(url,label)+'</div></article>').join('')+'</div>'+a('/news/','Browse local news &amp; notices');
  const deals='<div class="wf-guest"><div><small>2027 TourSaver · Lodging</small><h3>$100 off at The Landing Hotel</h3><p>Book at least two nights. Call the hotel directly for a new reservation and mention the coupon on your first call. Online reservations do not qualify. Subject to availability.</p>'+a('https://toursaver.com/the-landing-hotel/','Check the hotel terms')+'</div><div><small>2027 TourSaver · Mill Street</small><h3>Two beer flights for the price of one</h3><p>At Baleen Brewing, buy one flight and present the applicable coupon on arrival for a second. The provider lists savings up to $17. For guests of legal drinking age.</p>'+a('https://toursaver.com/baleen-brewing-company/','Check the brewery terms')+'</div></div><p>Both offers require a purchased 2027 Alaska TourSaver book or app and expire December 31, 2027. Leave print coupons attached. Confirm availability with each provider.</p>'+a('/deals/','Check more local offers');
  const views=[gallery,films,guest,dated,deals];
  const start=tools.findIndex(([k])=>k===first);
@@ -63,7 +66,7 @@ module.exports=(html,rel)=>{
  if(key==='cruise-ship-fishing'){
    const jumps='<div class="wf-jump max">'+[['harbor-map','Map &amp; pickup'],['wf-gallery','Photo gallery'],['wf-videos','Watch videos'],['wf-reviews','Guest reviews'],['wf-news','Port news'],['wf-deals','Local offers']].map(([id,t])=>'<a href="#'+id+'">'+t+more+'</a>').join('')+'</div>';
    html=html.replace('<section class="max decision">',jumps+'<section class="max decision">');
-   const steps=[['guest-trip','Cruise ships along the Ketchikan waterfront','#harbor-map','Find your stop'],['shuttle','The van used for transfers to Clover Pass','/contact/','Confirm a pickup'],['boat-gear','Trolling aboard a charter boat','#trip-fit','Try the port planner'],['trip-island','The Inside Passage near Ketchikan','tel:+19076177465','Call the crew']];
+   const steps=[['sv-ktn-port','Downtown Ketchikan seen from a cruise ship’s rail','#harbor-map','Find your stop'],['shuttle','The van used for transfers to Clover Pass','/contact/','Confirm a pickup'],['boat-gear','Trolling aboard a charter boat','#trip-fit','Try the port planner'],['sv-ktn-binoculars','A cruise passenger scanning the coast through binoculars','tel:+19076177465','Call the crew']];
    let n=0;
    html=html.replace(/<div class="max story section"><article>([\s\S]*?)<\/article>/,(_,body)=>'<div class="max story section wf-port"><article>'+body.replace(/<section>([\s\S]*?)<\/section>/g,(match,text)=>{
     if(n>=steps.length)return match;
@@ -77,5 +80,5 @@ module.exports=(html,rel)=>{
    const gallery={'@context':'https://schema.org','@type':'ImageGallery','@id':root+'#catch-gallery',url:root,name:'Ketchikan fishing photos',isPartOf:{'@id':root+'#page'},image:pictures.map(([file,name,caption])=>({'@type':'ImageObject',name,caption,contentUrl:base+'/assets/'+file+'.webp'})),video:clips.slice(1).map(({id:v,title:name,description})=>({'@type':'VideoObject',name,description,publisher:{'@type':'Organization',name:'Svenson Sportfishing'},embedUrl:'https://www.youtube-nocookie.com/embed/'+v,url:'https://www.youtube.com/watch?v='+v,thumbnailUrl:'https://i.ytimg.com/vi/'+v+'/hqdefault.jpg'}))};
    html=html.replace('</head>','<script type="application/ld+json">'+JSON.stringify(gallery)+'</script></head>');
  }
- return html.replace('</head>','<link rel="stylesheet" href="/waterfront.css?v=2"><script defer src="/waterfront.js?v=2"></script></head>');
+ return html.replace('</head>','<link rel="stylesheet" href="/waterfront.css?v=3"><script defer src="/waterfront.js?v=2"></script></head>');
 };
