@@ -55,9 +55,18 @@ console.log('Prepared',pages,'preview pages for',preview);
 // Redirects and the isolated staff application have no visitor navigation.
 function injectGuestUi(html,rel){
   if (!/<script[^>]+src="[^"]*\b(?:site|book)\.js(?:\?|")/.test(html))return html;
-  const bundle='<link rel="stylesheet" href="/nav.css?v=3"><link rel="stylesheet" href="/icons.css?v=3">'+
-    '<script defer src="/angler.js?v=3"></script><script defer src="/nav.js?v=3"></script><script defer src="/icons.js?v=3"></script>';
-  return html.replace('</head>',bundle+'</head>').replace(/(<script defer src="[^"]*book\.js)\?v=\d+/,'$1?v=12')
-   .replace(/<script defer src="([^"]*book\.js[^"]*)"><\/script>/,'<script defer src="$1"></script>')
-   .replace(/(<script defer src="[^"]*book\.js[^"]*"><\/script>)(.*?<script defer src="\/angler\.js[^"]*"><\/script>)/s,'$2$1');
+  const guides = {en:'trip-planning',es:'es',fr:'fr',de:'de',ja:'ja'};
+  if (Object.values(guides).some(dir=>rel===dir+'/index.html')){
+    const alternates = Object.entries({...guides,'x-default':guides.en}).map(([language,dir])=>
+      '<link rel="alternate" hreflang="'+language+'" href="'+preview+'/'+dir+'/">').join('');
+    html = html.replace(/<link[^>]*hreflang=[^>]+>/g,'').replace('</head>',alternates+'</head>');
+  }
+  const css='<link rel="stylesheet" href="/nav.css?v=3"><link rel="stylesheet" href="/icons.css?v=3">';
+  const account='<script defer src="/angler.js?v=3"></script>';
+  const ui='<script defer src="/nav.js?v=3"></script><script defer src="/icons.js?v=3"></script>';
+  if (rel==='book.html'){
+    html=html.replace(/<script defer src="book\.js[^"]*"><\/script>/,'');
+    return html.replace('</head>',css+account+'<script defer src="/book.js?v=12"></script>'+ui+'</head>');
+  }
+  return html.replace('</head>',css+account+ui+'</head>');
 }
