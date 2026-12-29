@@ -89,13 +89,59 @@
  function render(){
    const n=+form.elements.anglers.value,k=form.elements.king.checked;
    const code=(k?'both':'sport')+form.elements.days.value;
-   const q={anglers:n,king:k,species:'salmon',date:'2027-06-14',hours:4,privacy:n===1?'shared':'private',licenses:Array(n).fill(code)};
+   const q={anglers:n,king:k,species:'salmon',date:'2027-06-30',hours:4,privacy:'private',licenses:Array(n).fill(code)};
    const v=S.quote(q);
    const row=(name,amount)=>'<div><span>'+name+'</span><strong>'+usd(amount)+'</strong></div>';
-   document.querySelector('#totals').innerHTML='<h3>License estimate</h3>'+row('State sport licenses × '+n,v.licenseTotal/(k?2:1))+(k?row('State king stamps × '+n,v.licenseTotal/2):'')+row('Svenson assistance · '+v.items+' × '+usd(v.serviceFee/v.items),v.serviceFee)+row('Per angler',v.licenseCredit/n)+row('Total for '+n,v.licenseCredit);
+   document.querySelector('#totals').innerHTML='<h3>License estimate</h3>'+row('State sport licenses × '+n,v.licenseTotal/(k?2:1))+(k?row('State king stamps × '+n,v.licenseTotal/2):'')+row('Online booking fee · '+v.items+' × '+usd(v.serviceFee/v.items),v.serviceFee)+row('Per angler',v.licenseCredit/n)+row('Total for '+n,v.licenseCredit);
    document.querySelector('.estimate a').href='../book.html?mode=express&species=salmon&anglers='+n+'&coverage='+code;
  }
  form.addEventListener('change',render);
  form.onsubmit=e=>e.preventDefault();
  window.addEventListener('storage',render);window.addEventListener('pageshow',render);render()
+})();
+
+(() => {
+ const root=document.body.dataset.root;
+ const $=s=>document.querySelector(s), list=s=>Array.from(document.querySelectorAll(s));
+ const S=window.Svenson;
+ const money=n=>n.toLocaleString('en-US',{style:'currency',currency:'USD',maximumFractionDigits:Number.isInteger(n)?0:2});
+ const dlg=$('#discover'),query=$('#discover input'),box=$('#discover .found');
+ const norm=str=>str.toLowerCase().normalize('NFD').replace(/[^a-z0-9]+/g,' ').trim();
+ function results(){
+  const queryWords=norm(query.value).split(' ').filter(Boolean);
+  const featured=['gilligan-salmon-tour/','salmon-halibut-combo-charter/','rates/','cruise-ship-fishing/','fishing-license/','captains/'];
+  const results=window.SV_CATALOG.map(page=>{
+   const head=norm(page.title),hint=norm(page.terms+' '+page.section),body=norm(page.description);
+   const scores=queryWords.map(word=>head.includes(word)?7:hint.includes(word)?4:body.includes(word)?1:0);
+   return {page,score:queryWords.length?scores.includes(0)?0:scores.reduce((a,b)=>a+b,0):featured.length-featured.indexOf(page.route)};
+  }).filter(({page,score})=>queryWords.length?score>0:featured.includes(page.route)).sort((a,b)=>b.score-a.score);
+  box.replaceChildren();
+  const hint=document.createElement('p');hint.textContent=queryWords.length?results.length?results.length+' matches':'Try another search, like “salmon” or “rates”.':'Popular pages'; box.append(hint);
+  for(const {page} of results){
+    const a=document.createElement('a'),strong=document.createElement('strong'),caption=document.createElement('small');
+    a.href=root+(page.route||'index.html'); strong.textContent=page.title;caption.textContent=page.section+' ↗';a.append(strong,caption);box.append(a);
+  }
+ }
+ query.oninput=results;
+ query.onkeydown=e=>{if(e.key==='Enter')box.querySelector('a')?.click()};
+ $('[data-open="discover"]').onclick=()=>{query.value='';results();dlg.showModal();query.focus()};
+ document.addEventListener('keydown',e=>{if(e.key==='/'&&!document.querySelector('dialog[open]')&&!e.target.closest('input,select,textarea')){e.preventDefault();$('[data-open=discover]').click()}});
+ list('[data-duration]').forEach(b=>b.onclick=()=>{
+   list('[data-duration]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));
+   list('[data-times]').forEach(x=>x.hidden=b.dataset.duration!=='0'&&!x.dataset.times.split(' ').includes(b.dataset.duration))
+ });
+ const form=$('#boatcalc');
+ if(form&&S){
+  const f=form.elements;
+  function refresh(){
+   const fish=f.species.value,opts=S.durations(fish),hours=+f.namedItem('length').value;
+   const len=opts.includes(hours)?hours:8;
+   f.namedItem('length').replaceChildren(...opts.map(h=>new Option(h+' hr',h,false,h===len)));
+   const q=S.quote({species:fish,hours:len,anglers:+f.anglers.value,privacy:'private',date:'2027-06-30'});
+   $('#boatsum').innerHTML='<h3>'+q.lines.length+' private boat'+(q.lines.length===1?'':'s')+'</h3>'+q.lines.map((item,i)=>'<div><span>Boat '+(i+1)+' · '+item.anglers+' × '+money(item.rate)+'</span><b>'+money(item.subtotal)+'</b></div>').join('')+'<div><strong>Charter subtotal</strong><strong>'+money(q.subtotal)+'</strong></div><p>Sample rate before taxes and optional extras.</p>';
+  }
+  form.onchange=refresh;window.addEventListener('storage',refresh);window.addEventListener('pageshow',refresh);refresh();
+ }
+ const fix=()=>document.body.classList.toggle('scrolled',window.scrollY>(document.body.classList.contains('scrolled')?65:120));
+ window.addEventListener('scroll',fix,{passive:true});fix()
 })();

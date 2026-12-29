@@ -11,3 +11,11 @@ table{width:100%;border-collapse:collapse;text-align:left;white-space:nowrap;fon
 @media print{aside,header,.tools,button,footer{display:none!important}.surface{margin:0}main{padding:0}.card{break-inside:avoid}}
 .credit-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(310px,100%),1fr));list-style:none;gap:15px;margin:0;padding:0}.credit{display:flex;flex-direction:column;align-items:stretch;gap:12px;padding:16px;background:#f7faf9;border:1px solid #dce7e7;border-radius:12px}.credit .row.wrap:last-child{margin-top:auto}.credit .btn{font-size:12px;white-space:normal}.credit .sub{font-size:12px}#fee .row{align-items:end}#fee input{max-width:190px}
 @media(min-width:761px) and (max-width:1130px){.sail.short{font-size:10px;padding:0 4px}.boat .sub{font-size:10px}.boat{gap:6px}}
+.inset{margin:0 20px 18px}
+.stat .text{font-size:inherit}
+@media(max-width:760px){.inset{margin:0 14px 14px}.rates td:first-child{white-space:normal}.rates th{min-width:55px}.pair a.btn{white-space:normal}.credit .tag{white-space:normal}.rates td{white-space:normal}.head>div{min-width:0}}
+.form-alert{display:flex;align-items:center;gap:14px;border-radius:14px;border:1px solid #efc29f;background:#fff4e9;color:#87401f;padding:16px 21px}
+.form-alert h2,.form-alert .mark{color:#89370f}.form-alert .mark{background:#ffe0c3}.form-alert p{font-size:13px;margin-top:4px}.form-alert .btn{margin-left:auto;border-color:#edc1a5}
+.passengers{display:grid;gap:8px}.passengers h3{margin:6px 0}.passenger{padding:13px 14px;background:#f6faf9;border-radius:10px;border:1px solid #d7e6e4;display:grid;gap:8px}
+.passenger .btn{padding:6px 9px;min-height:34px;font-size:12px}.guest-result:empty{display:none}.guest-result input{width:100%}
+@media(max-width:760px){.form-alert{flex-wrap:wrap;padding:14px 15px;gap:10px}.form-alert .mark{display:none}.form-alert h2{font-size:16px}.form-alert p{font-size:12px}.form-alert .btn{width:100%}.passengers{grid-template-columns:minmax(0,1fr)}.passenger{padding:11px}}

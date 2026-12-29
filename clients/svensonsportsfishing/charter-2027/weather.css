@@ -1,0 +1,15 @@
+.sv-wx{width:min(440px,92vw);max-width:none;max-height:90dvh;background:#fff;border:0;padding:0;border-radius:17px;color:#0b3541;box-shadow:0 18px 95px #021d2690;font:500 15px/1.6 "Plus Jakarta Sans",sans-serif}
+.sv-wx::backdrop{background:#041f2b99;backdrop-filter:blur(3px)}
+.wx-head{display:flex;justify-content:space-between;align-items:center;background:linear-gradient(125deg,#063343,#096960);color:white;padding:22px 6%}
+.wx-head h2{color:white;font:600 30px/1.15 Fraunces,Georgia,serif;letter-spacing:-.03em;margin:5px 0}
+.wx-head small,.sv-wx #wx-data small{font-weight:800;font-size:11px;letter-spacing:.08em}
+.wx-head button{font:400 27px/1 sans-serif;cursor:pointer;flex:0 0 38px;border:1px solid #fff8;background:none;color:white;height:38px;border-radius:50%;padding:0}
+.wx-body{padding:6%}
+.wx-body h3{font:650 25px/1.2 Fraunces,Georgia,serif;color:#0c3742;margin:0}
+.wx-body p{font-size:14px;color:#42636c;margin:8px 0}
+.wx-body .wx-sub{font-size:13px}
+.wx-body a{color:#046861;font-weight:800;text-decoration:underline;font-size:14px}
+#wx-data{background:#e8f6f4;padding:15px 17px;margin:18px 0;border-radius:11px;font-size:14px;color:#0a615b}
+#wx-data strong{display:block;font:650 22px/1.28 Fraunces,Georgia,serif;margin:5px 0}
+#wx-data p{margin:4px 0}
+button[data-weather]{cursor:pointer}
