@@ -1,0 +1,37 @@
+
+/* Svenson section and footer linework */
+svg.sv-glyph{display:inline-block;flex:none;pointer-events:none;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round;vertical-align:middle}
+.sv-label-mark.kicker::before{display:none}
+.sv-label-mark .sv-glyph{width:21px;height:21px;color:#d55521;stroke-width:1.85}
+.band .sv-label-mark .sv-glyph,.feature:not(.reverse) .sv-label-mark .sv-glyph,.ending .sv-label-mark .sv-glyph{color:#ff995e}
+.card .sv-label-mark .sv-glyph,.eyebrow.sv-label-mark .sv-glyph{width:18px;height:18px}
+.sv-head-mark>.sv-glyph{color:#08736e;width:.86em;height:.86em;max-width:31px;max-height:31px;vertical-align:-.045em;margin-right:.34em}
+#boatsum .sv-glyph,.feature:not(.reverse) .sv-head-mark>.sv-glyph{color:#90e2d9}
+.dr-cards small .sv-glyph,.dr-groups .sv-glyph{width:1.3em;height:1.3em;color:var(--teal)}
+footer .foot-grid a.sv-foot-mark,footer .foot-grid a.sv-foot-mark:not(.phone),footer .foot-grid strong.sv-foot-mark,footer .townlegal .sv-foot-mark,footer .foot-end .sv-foot-mark{display:flex;align-items:baseline;gap:.6em}
+footer .sv-foot-mark>.sv-glyph{width:1.15em;height:1.15em;color:#85d2c7;align-self:flex-start;margin-top:.24em;stroke-width:1.8}
+footer .foot-grid strong.sv-foot-mark{gap:.5em}
+footer .foot-grid strong .sv-glyph{color:#ff985a;width:1.25em;height:1.25em;margin-top:.19em}
+footer .foot-grid p.sv-foot-mark{position:relative;padding-left:1.75em}
+footer .foot-grid p.sv-foot-mark .sv-glyph{position:absolute;left:0}
+footer .foot-grid a.sv-foot-mark:hover,footer .foot-grid a.sv-foot-mark:focus-visible{color:white}
+footer a.sv-foot-mark:is(:hover,:focus-visible) .sv-glyph{color:#ffa774}
+@media(max-width:1000px){
+  footer .foot-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  footer .foot-grid>div:first-child{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;gap:12px 28px}
+  footer .foot-grid>div:first-child .logo,footer .foot-grid>div:first-child .phone{margin:0}
+}
+@media(max-width:620px){
+  footer .foot-grid>div:first-child{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:5px 17px}
+  footer .foot-grid>div:first-child .logo{grid-row:span 2}
+  footer .foot-grid a.sv-foot-mark:not(.phone),footer .foot-grid a.sv-foot-mark{gap:.45em;line-height:1.45;padding:7px 0;overflow-wrap:anywhere}
+  footer .sv-foot-mark>.sv-glyph{margin-top:.15em}
+  footer .foot-grid strong.sv-foot-mark{margin-bottom:6px}
+  .sv-head-mark>.sv-glyph{height:.82em;width:.82em;margin-right:.27em}
+}
+footer .foot-grid .sv-social{display:flex;align-items:center;gap:10px;margin-top:18px}
+footer .foot-grid .sv-social a:not(.phone){display:grid;place-items:center;width:44px;height:44px;border-radius:50%;color:#b3ece3;background:#103f4a;border:1px solid #34606b;padding:0}
+footer .foot-grid .sv-social a:first-child svg{fill:currentColor;stroke:none}
+footer .foot-grid .sv-social a:is(:hover,:focus-visible){color:#052734;background:#b3ece3;border-color:transparent}
+@media(max-width:1000px){footer .foot-grid .sv-social{margin-top:0}}
+@media(max-width:620px){footer .foot-grid>div:first-child .logo{grid-row:span 3}}

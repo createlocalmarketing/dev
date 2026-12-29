@@ -3,7 +3,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 const previous = 'https://svenson-sportfishing-previe-e606j.kinsta.page';
 const preview = 'https://svenson.createlocalmarketing.com';
-const roots = `about-svenson accessibility accessibility-statement advertise
+const roots = `dashboard account fr ja about-svenson accessibility accessibility-statement advertise
 alaska-fishing-guide alaska-history alaska-hunting-guide
 all-day-fishing-charters assets blog boats-and-gear book captains contact
 cruise-guests cruise-ship-fishing de deals directory editorial-policy es events
@@ -33,7 +33,7 @@ function publish(rel) {
     if (!html.includes('noindex') || !html.includes(preview + '/')) {
       throw Error('Check preview metadata for ' + rel);
     }
-    fs.writeFileSync(dest,html);
+    fs.writeFileSync(dest,injectGuestUi(html,rel));
     pages++;
   } else {
     fs.copyFileSync(src,dest);
@@ -49,3 +49,15 @@ for (const file of fs.readdirSync(__dirname)) {
   if (/\.(html|css|js)$/.test(file) || file === 'robots.txt') publish(file);
 }
 console.log('Prepared',pages,'preview pages for',preview);
+
+
+// Every visitor page gets the same navigation, session state and section marks.
+// Redirects and the isolated staff application have no visitor navigation.
+function injectGuestUi(html,rel){
+  if (!/<script[^>]+src="[^"]*\b(?:site|book)\.js(?:\?|")/.test(html))return html;
+  const bundle='<link rel="stylesheet" href="/nav.css?v=3"><link rel="stylesheet" href="/icons.css?v=3">'+
+    '<script defer src="/angler.js?v=3"></script><script defer src="/nav.js?v=3"></script><script defer src="/icons.js?v=3"></script>';
+  return html.replace('</head>',bundle+'</head>').replace(/(<script defer src="[^"]*book\.js)\?v=\d+/,'$1?v=12')
+   .replace(/<script defer src="([^"]*book\.js[^"]*)"><\/script>/,'<script defer src="$1"></script>')
+   .replace(/(<script defer src="[^"]*book\.js[^"]*"><\/script>)(.*?<script defer src="\/angler\.js[^"]*"><\/script>)/s,'$2$1');
+}

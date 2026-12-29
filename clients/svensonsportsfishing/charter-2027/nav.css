@@ -1,0 +1,63 @@
+
+/* Keep account and language controls visible in the utility row. */
+header .sv-member, footer a.sv-staff, header .sv-switch, header .sv-languages a {
+  display:inline-flex; align-items:center; gap:6px; text-decoration:none; font-weight:700;
+}
+header .sv-member, header .sv-switch {
+  min-height:34px; color:#fff; white-space:nowrap; flex-shrink:0;
+}
+header .sv-member:hover, header .sv-switch:hover, header .sv-switch[aria-expanded="true"]{ color:#a4eee2 }
+.sv-person,.sv-lock,.sv-chevron,.sv-checked{ flex:none; width:16px; height:16px }
+.sv-person,.sv-chevron{ color:#88d9d0 }
+footer .sv-lock{ width:14px; height:14px }
+.sv-guides{ position:relative; flex:none; z-index:20 }
+header .sv-switch{ padding:0 2px; gap:4px }
+.sv-switch .sv-chevron{ width:14px; height:14px; transition:transform .16s }
+.sv-switch[aria-expanded="true"] .sv-chevron{ transform:rotate(180deg) }
+header .sv-flag{ display:block; width:22px; height:22px; border-radius:50%; overflow:hidden; flex:none; stroke:none; box-shadow:0 0 0 1px #ffffff57 }
+header .sv-languages{
+  position:absolute; right:0; top:calc(100% + 4px); width:min(213px,84vw);
+  max-height:calc(100dvh - 86px); overscroll-behavior:contain; overflow:auto;
+  background:#fff; padding:6px; border:1px solid #b9d2d2; border-radius:13px;
+  box-shadow:0 12px 35px #062d4050; color:#092f3e; text-align:left;
+}
+.sv-languages strong{ display:block; padding:7px 11px 9px; font-size:11px; color:#45636b; font-weight:800; text-transform:uppercase; letter-spacing:.085em }
+header .sv-languages a{ display:flex; gap:12px; font-size:14px; line-height:1.35; color:#092f3e; padding:9px 12px; min-height:44px; border-radius:8px }
+header .sv-languages .sv-flag{ width:24px; height:24px; box-shadow:0 0 0 1px #092f3e24 }
+.sv-languages .sv-checked{ margin-inline-start:auto; color:#096963; stroke-width:2.5 }
+header .sv-languages a[aria-current]{ background:#e2f6f2; color:#086862 }
+header .sv-languages a:is(:hover,:focus-visible){ background:#083647; color:#fff; outline-offset:-2px }
+header .sv-languages a:is(:hover,:focus-visible) .sv-checked{ color:#87e7dc }
+.mast .sv-member{ padding-left:16px; margin-left:8px; border-left:1px solid #ffffff40; font-size:.875rem }
+.mast .sv-guides{ margin-left:7px }
+.mast + main footer{ flex-wrap:wrap }
+.mast + main footer .sv-staff{ white-space:nowrap }
+@media(max-width:1080px){ .utility a.u-extra[href*="contact/"]{ display:none } }
+@media(max-width:730px){
+  .utility .sv-member, .utility .sv-switch{ min-height:32px; gap:4px }
+  .utility .sv-switch .sv-flag{ width:20px; height:20px }
+  .utility .sv-switch .sv-chevron{ width:12px }
+  .utility .sv-person{ width:15px; height:15px }
+  .mast .sv-member{ padding-left:10px; margin-left:0; font-size:.8rem }
+  .mast .sv-guides{ margin-left:0 }
+}
+@media(max-width:580px){ .utility #clock{ display:none } }
+@media(max-width:465px){
+  .utility .max{ width:94% }
+  .mast .back{ font-size:0; gap:0; justify-content:center; width:30px }
+  .mast .back svg{ height:19px; width:19px }
+  .mast .frame{ gap:6px }
+  .mast .sv-member{ padding-left:8px }
+  .mast + main footer{ row-gap:14px }
+}
+@media(max-width:410px){
+  .utility .max > span:first-child{ font-size:0; gap:0 }
+  .utility .max > span:first-child .loc{ width:12px; height:13px }
+  .utility .max > span:first-child::after{ content:"Ketchikan"; font-size:11px; margin-left:4px }
+}
+@media(max-width:370px){
+  .utility .max > span:first-child{ display:none }
+  .utility .max{ width:92% }
+  .mast .brand{ width:92px }
+}
+@media(prefers-reduced-motion:reduce){ .sv-switch .sv-chevron{ transition:none } }

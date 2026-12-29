@@ -1,5 +1,13 @@
-(() => {
+(async () => {
 'use strict';
+try { await window.prepareCharter?.() } catch (e) {
+ const planner=document.querySelector('#planner');
+ planner.innerHTML='<section><h1>Trip planner</h1><p role="alert"></p><a href="/account/">Open my account</a> · <a href="/book.html">Reload planner</a></section>';
+ planner.querySelector('p').textContent=e.message;
+ return;
+}
+const signedIn=!!window.submitCharter;
+let saving=false;
 const $ = selector => document.querySelector(selector);
 const S = window.Svenson;
 const link = new URLSearchParams(location.search);
@@ -500,7 +508,7 @@ function licensePanel(done=false){
       ${linksForGuests()}
       ${missing?`<p>Missing forms for ${nAnglers(missing)}. Sample reminders only, in Alaska time.</p>${reminderPlan()}`:''}
       <p>Names and identification were cleared. The dashboard keeps only product selections and completion status for this example.</p>
-      <a href="dashboard.html?date=${q.date}#license">Review license requests ${icon('next')}</a>${fees}${store}</div>`;
+      <a href="${receipt.account?'/account/':'dashboard.html?date='+q.date+'#license'}">Review license requests ${icon('next')}</a>${fees}${store}</div>`;
   }
   const service=v.itemFee;
   const base=S.state().fee;
@@ -603,10 +611,10 @@ function finish() {
     <p class="eyebrow">Demo only · ${escapeHTML(b.id)}</p>
     <h1>${b.status==='Matching'?'Waiting for a group':'Demo booking complete'}</h1>
     <p>${b.status==='Matching'?`Boat ${b.boat} is waiting for enough anglers to confirm. `:`Your sample trip is on ${b.boats.length>1?"boats "+b.boats.join(", "):"boat "+b.boat}. `}No real trip was reserved, no payment was made and no message was sent.</p>
-    ${!receipt.persisted?notice('This browser blocked storage. Your example will disappear on reload.','warning'):notice('Your demo is saved in this browser. You can review it in the booking dashboard.')}
+    ${receipt.account?notice('Your preview trip is saved to My trips and staff dispatch. Create angler invitation links in My trips.'):!receipt.persisted?notice('This browser blocked storage. Your example will disappear on reload.','warning'):notice('Your demo is saved in this browser. You can review it in the booking dashboard.')}
     ${b.adjustment?`<p>The group met its minimum. Your demo payment dropped by ${money(b.adjustment)} to the shared rate.</p>`:''}
     ${licensePanel(true)}
-    <div class="actions"><a href="book.html">Plan another trip</a><a class="primary" href="dashboard.html?date=${q.date}">View dashboard ${icon('next')}</a></div>
+    <div class="actions"><a href="book.html">Plan another trip</a><a class="primary" href="${receipt.account?'/account/':'dashboard.html?date='+q.date}">${receipt.account?'My trips':'View dashboard'} ${icon('next')}</a></div>
   </section>`;
 }
 function actions(){
@@ -627,7 +635,8 @@ function render(){
   const params=new URLSearchParams({date:q.date,species:q.species,length:q.hours,anglers:q.anglers,privacy:q.privacy,cruise:Number(cr())});
   if(!express)params.set('mode','express');
   mode.href='book.html?'+params;
-  $('#dashboard').href='dashboard.html?date='+q.date;
+  $('#dashboard').href=signedIn?'/account/':'dashboard.html?date='+q.date;
+  if(signedIn)$('#dashboard').textContent='My trips';
   const stages=[groupStep,dateStep,tripStep,timeStep,checkout];
   const guided=()=>stages[step-1]();
   const all=()=>deal ? offerIntro()+dateStep()+timeStep()+checkout() :
@@ -748,8 +757,8 @@ function fail(msg){
   error.focus({preventScroll:true});
   error.scrollIntoView({block:'center'});
 }
-function advance(){
-  if(receipt)return;
+async function advance(){
+  if(receipt||saving)return;
   if((step>=2||express)&&calendarLock(q.date)) return fail('Choose a different day on the calendar for this species.');
   if((step>=2||express)&&cr()&&(!q.arrival||!q.departure||q.arrival>=q.departure))return fail('Enter a ship arrival time before your departure time.');
   if((step>=4||express)&&!selected()){
@@ -772,7 +781,14 @@ function advance(){
     consent.reportValidity();
     return;
   }
-  const r=S.book({...q,detailsReady:people.map((p,i)=>i===0||!!p.minor),invites:people.map(inviteChannel)});
+  const input={...q,licenses:[...q.licenses],detailsReady:people.map((p,i)=>i===0||!!p.minor),invites:people.map(inviteChannel)};
+  let r;
+  if(signedIn){
+    saving=true;
+    const layout=$('.layout');layout.inert=true;
+    $('#announce').textContent='Saving your sample charter…';
+    try{r=await window.submitCharter(input)}finally{saving=false;layout.inert=false}
+  }else r=S.book(input);
   if(!r.ok)return fail(r.error||'This trip is unavailable. Please choose a different time.');
   people=[];
   receipt=r;
@@ -780,7 +796,7 @@ function advance(){
 }
 document.addEventListener('click',event=>{
   const el=event.target.closest('button');
-  if(!el||el.disabled||receipt)return;
+  if(!el||el.disabled||receipt||saving)return;
   const d=el.dataset;
   if(d.sample!==undefined){if(!invitePage&&people[0].minor){people[0].first='Sample';people[0].last='Child';render();return;}return demoPayer();}
   if(invitePage){
