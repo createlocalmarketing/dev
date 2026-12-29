@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="theme-color" content="#083647">
+  <title>Fleet dispatch | Svenson Sportfishing</title>
+  <link rel="icon" href="assets/mark.svg">
+  <link href="assets/fonts.css" rel="stylesheet">
+  <link href="dashboard.css" rel="stylesheet">
+  <script defer src="engine.js"></script>
+  <script defer src="dashboard.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div id="shade" hidden></div>
+  <aside id="side" aria-label="Charter operations">
+    <div class="brand"><a href="./"><img src="assets/svenson-logo-v2.png" alt="Svenson Sportfishing home"></a><button id="close" aria-label="Close navigation" data-icon="close"></button></div>
+    <nav id="nav" aria-label="Operations menu"></nav>
+    <div class="bottom"><a href="./"><span data-icon="external"></span> Guest website</a><button id="reset"><span data-icon="reset"></span> Reset sample data</button></div>
+  </aside>
+  <div class="surface">
+    <header>
+      <div class="row"><button id="menu" aria-label="Open navigation" aria-expanded="false" aria-controls="side" data-icon="menu"></button><span class="location"><span data-icon="pin"></span>Clover Pass Marina <span class="sub">/ &nbsp; Ketchikan, AK</span></span></div>
+      <div class="row"><span class="demo"><i></i> Preview</span><span class="sub">Local data only</span></div>
+    </header>
+    <main id="main" tabindex="-1">
+      <div class="heading"><div><small id="category">Operations</small><h1>Fleet dispatch</h1></div><div class="tools" id="tools"></div></div>
+      <div id="content"></div>
+      <footer>Training preview with sample reservations. No real bookings, charges, refunds or messages. Changes stay in this browser.</footer>
+    </main>
+  </div>
+  <dialog aria-labelledby="dialog-title"><div id="panel"></div></dialog>
+  <div id="toast" role="status" hidden></div>
+  <noscript>Enable JavaScript to use the local dispatch preview.</noscript>
+</body>
+</html>
