@@ -4,7 +4,13 @@ const fs=require('node:fs'),path=require('node:path');
 const base='https://svenson.createlocalmarketing.com';
 const archive='https://www.svensonsportfishing.com/photosvideos.html';
 const reviews='https://www.svensonsportfishing.com/charter-reviews.html';
-const videos=['uj2NX9fw9A0','ZcHF5Z8MLMA','JXqQLnGMHEM'];
+// Titles verified against the three embedded Svenson players on Dec 29, 2026.
+const clips=[
+ {id:'',label:'Boat ride',title:'Across the Inside Passage',description:'Follow the wake of a Svenson charter boat between the forested islands outside Ketchikan.'},
+ {id:'uj2NX9fw9A0',label:'Feeding whale',title:'Whale feeding in Ketchikan',description:'Watch a whale feeding in the waters off Ketchikan, filmed by the Svenson crew.'},
+ {id:'ZcHF5Z8MLMA',label:'Sleeper shark',title:'An unexpected catch',description:'The crew films a sleeper shark on the line. Svenson estimated its weight at 700 pounds.'},
+ {id:'JXqQLnGMHEM',label:'Sea lions',title:'Sea lions from above',description:'See Alaska’s sea lions from the air in this close-up drone footage from the crew.'}
+];
 const pictures=[
  ['salmon-trip','Salmon on deck','Three guests holding salmon by the cabin after a day of trolling.','/ketchikan-salmon-fishing/','Explore salmon fishing'],
  ['catch-halibut','A Pacific halibut','A guest shows the flat profile of a halibut beside the rail.','/ketchikan-halibut-fishing/','See halibut trips'],
@@ -22,7 +28,13 @@ const icon=(d)=>'<svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="
 const tools=[['Gallery','M3 4h18v16H3zM3 16l5-5 5 5 3-3 5 5M16 8h.1'],['Videos','M2 5h13v14H2zM15 10l7-4v12l-7-4z'],['Reviews','M3 4h18v13H8l-5 4zM7 9h10M7 13h6'],['News','M3 4h14v16H3zM17 7h4v11a2 2 0 0 1-2 2h-2M7 9h6M7 13h6M7 17h4'],['Deals','M3 13 13 3h8v8L11 21zM16 8h.1']];
 function media(first){
  const gallery='<div class="wf-gallery">'+pictures.map(photoCard).join('')+'</div>'+a('/photos-videos/','Browse the full catch gallery');
- const films='<div class="wf-player"><div><video preload="none" muted playsinline loop controls poster="/assets/hero-poster.webp" aria-label="A Svenson charter boat on the Inside Passage"><source src="/assets/svenson-hero-background.mp4" type="video/mp4"></video></div><aside><small>From the Svenson archive</small><h3>On the water</h3><p>Play a clip here or choose one of the crew’s three YouTube videos. External playback loads only after you select a film.</p><div class="wf-choices"><button type="button" data-film="" aria-pressed="true">Boat footage</button>'+videos.map((v,i)=>'<button type="button" data-film="'+v+'" aria-pressed="false">Film 0'+(i+1)+'</button>').join('')+'</div><a id="wf-original" href="'+archive+'" target="_blank" rel="noopener">Visit Svenson’s original gallery ↗</a><a href="https://www.facebook.com/svensonsportfishing/posts/1618533585105596/" target="_blank" rel="noopener">See the crew’s Facebook post ↗</a></aside></div>';
+ const choices=clips.map(({id,label,title,description},i)=>
+   '<button type="button" data-film="'+id+'" data-title="'+title+'" data-caption="'+description+'" aria-pressed="'+(!i)+'">'+icon('M7 4l12 8-12 8z')+label+'</button>'
+ ).join('');
+ const films='<div class="wf-player"><div><video preload="none" muted playsinline loop controls poster="/assets/hero-poster.webp" aria-label="A Svenson charter boat on the Inside Passage"><source src="/assets/svenson-hero-background.mp4" type="video/mp4"></video></div>'+
+   '<aside><small>From the Svenson archive</small><div class="wf-caption" aria-live="polite" aria-atomic="true"><h3>'+clips[0].title+'</h3><p>'+clips[0].description+'</p></div>'+
+   '<div class="wf-choices" role="group" aria-label="Choose a film">'+choices+'</div><p class="wf-service">Selecting a wildlife film loads the YouTube player.</p>'+
+   '<a id="wf-original" href="'+archive+'" target="_blank" rel="noopener">Visit Svenson’s original gallery ↗</a><a href="https://www.facebook.com/svensonsportfishing/posts/1618533585105596/" target="_blank" rel="noopener">See the crew’s Facebook post ↗</a></aside></div>';
  const guest='<div class="wf-guest"><div><small>Cruise guest · June 5, 2016</small><h3>A smaller boat for a port day</h3><blockquote>“We were in town on a cruise and I wanted something different from the crowds”</blockquote><p>Marcus C. also recalled seeing whales, bald eagles and deer that day.</p>'+a(reviews,'Read the original reviews')+'</div><div><small>Salmon charter · July 20, 2016</small><h3>One day on the salmon grounds</h3><blockquote>“AWESOME DAY.... salmon fishing can’t wait to go again....”</blockquote><p>Cindy B. shared this after her trip. These archive excerpts describe individual days on the water.</p>'+a('/ketchikan-salmon-fishing/','Compare salmon trips')+'</div></div>';
  const dated='<div class="wf-news">'+[
  ['guest-trip','Cruise calendar','The 2027 port schedule','The city still listed the 2027 berthing calendar as forthcoming on December 29. Recheck your ship’s berth before arranging a pickup.','https://www.ketchikan.gov/port','Check port notices'],
@@ -62,8 +74,8 @@ module.exports=(html,rel)=>{
  if(!html.includes(insert))insert='</main>';
  html=html.replace(insert,section+insert);
  if(key==='photos-videos'){
-   const gallery={'@context':'https://schema.org','@type':'ImageGallery','@id':root+'#catch-gallery',url:root,name:'Ketchikan fishing photos',isPartOf:{'@id':root+'#page'},image:pictures.map(([file,name,caption])=>({'@type':'ImageObject',name,caption,contentUrl:base+'/assets/'+file+'.webp'})),video:videos.map((v,i)=>({'@type':'VideoObject',name:'Svenson Sportfishing · Archive film '+(i+1),embedUrl:'https://www.youtube-nocookie.com/embed/'+v,url:'https://www.youtube.com/watch?v='+v,thumbnailUrl:'https://i.ytimg.com/vi/'+v+'/hqdefault.jpg'}))};
+   const gallery={'@context':'https://schema.org','@type':'ImageGallery','@id':root+'#catch-gallery',url:root,name:'Ketchikan fishing photos',isPartOf:{'@id':root+'#page'},image:pictures.map(([file,name,caption])=>({'@type':'ImageObject',name,caption,contentUrl:base+'/assets/'+file+'.webp'})),video:clips.slice(1).map(({id:v,title:name,description})=>({'@type':'VideoObject',name,description,publisher:{'@type':'Organization',name:'Svenson Sportfishing'},embedUrl:'https://www.youtube-nocookie.com/embed/'+v,url:'https://www.youtube.com/watch?v='+v,thumbnailUrl:'https://i.ytimg.com/vi/'+v+'/hqdefault.jpg'}))};
    html=html.replace('</head>','<script type="application/ld+json">'+JSON.stringify(gallery)+'</script></head>');
  }
- return html.replace('</head>','<link rel="stylesheet" href="/waterfront.css?v=1"><script defer src="/waterfront.js?v=1"></script></head>');
+ return html.replace('</head>','<link rel="stylesheet" href="/waterfront.css?v=2"><script defer src="/waterfront.js?v=2"></script></head>');
 };

@@ -35,3 +35,13 @@
 .wf-port .wf-btn{margin-top:14px}
 @media(max-width:880px){.wf-zone{margin-block:40px}.wf-gallery,.wf-news{grid-template-columns:1fr 1fr}.wf-options button,.wf-jump a{padding:8px 10px;font-size:13px}.wf-player{grid-template-columns:1fr}.wf-player aside{padding:20px}}
 @media(max-width:610px){.wf-gallery,.wf-news,.wf-guest,.wf-port>article>section{grid-template-columns:minmax(0,1fr)}.wf-port>article>section>img{height:200px;min-height:0}.wf-jump a{flex:1 1 43%}.wf-options button{justify-content:center;flex:1 1 28%;padding:8px 5px;gap:5px}.wf-options svg{width:16px}}
+
+.wf-caption h3{font-size:clamp(24px,2vw,32px);line-height:1.1;color:white;margin:0 0 10px}
+.wf-caption p,.wf-player .wf-service{margin:0}
+.wf-player .wf-service{font-size:13px;color:#c3deda;line-height:1.4}
+.wf-choices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+.wf-choices button{display:flex;align-items:center;justify-content:flex-start;gap:6px;line-height:1.2;text-align:left;padding:10px}
+.wf-choices button svg{flex:none;width:15px;height:15px;fill:currentColor}
+.wf-choices button:hover,.wf-choices button:focus-visible{outline:2px solid #6eddd2;outline-offset:2px}
+@media(max-width:980px){.wf-player{grid-template-columns:1fr}.wf-player aside{padding:20px}}
+@media(max-width:420px){.wf-choices button{padding:8px 6px;font-size:13px}.wf-player aside{padding:16px}}

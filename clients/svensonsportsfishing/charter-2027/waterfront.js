@@ -9,10 +9,12 @@
  function film(button){
    const id=button.dataset.film;
    clip.pause();
+   area.querySelector('.wf-caption h3').textContent=button.dataset.title;
+   area.querySelector('.wf-caption p').textContent=button.dataset.caption;
    for(const b of films)b.setAttribute('aria-pressed',String(button===b));
    if(!id){pane.replaceChildren(clip);original.href=url;original.textContent='Visit Svenson’s original gallery ↗';return}
    const frame=document.createElement('iframe');
-   frame.title='Svenson Sportfishing '+button.textContent;
+   frame.title=button.dataset.title+' · Svenson Sportfishing';
    frame.src='https://www.youtube-nocookie.com/embed/'+id+'?rel=0';
    frame.allow='encrypted-media; picture-in-picture; fullscreen';
    frame.referrerPolicy='strict-origin-when-cross-origin';
