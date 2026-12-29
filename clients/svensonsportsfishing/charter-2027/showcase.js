@@ -16,12 +16,57 @@
     svg.setAttribute('viewBox','0 0 24 24');svg.setAttribute('aria-hidden','true');svg.setAttribute('class','sv-story-icon');
     path.setAttribute('d',({
       next:'M4 12h16m-7-7 7 7-7 7',prev:'M20 12H4m7-7-7 7 7 7',
+      calendar:'M5 5h14q2 0 2 2v12q0 2-2 2H5q-2 0-2-2V7q0-2 2-2ZM7.5 3v4m9-4v4M3 10h18M8 15l2.5 2.5L16 13',
       guide:'M21.5 12a9.5 9.5 0 1 1-19 0 9.5 9.5 0 1 1 19 0ZM7.5 16.5l3-6 6-3-3 6Z',
       zoom:'M14 4h6v6M20 4l-7 7M4 14v6h6M4 20l7-7'
     })[name]);svg.append(path);return svg;
   };
   function action(label,href){
-    const link=make('a','sv-story-link',label);link.href=href;link.append(icon('next'));return link;
+    const link=make('a','sv-story-link',label);link.href=href;return link;
+  }
+  // Keep keyboard order identical to the visual order. The booking destination
+  // carries the selected trip into the planner, including express and cruise URLs.
+  const tripOptions={
+    '/ketchikan-salmon-fishing/':['Salmon trips','species=salmon','Salmon fishing'],
+    '/ketchikan-halibut-fishing/':['Halibut trips','species=halibut','Halibut fishing'],
+    '/salmon-halibut-combo-charter/':['Combo trips','species=combo&length=8','Salmon & halibut'],
+    '/all-day-fishing-charters/':['Full days','length=8','Full-day charter'],
+    '/gilligan-salmon-tour/':['Tour details','species=salmon&length=3','3-hour salmon tour'],
+    '/cruise-ship-fishing/':['Cruise details','cruise=1','Cruise pickup'],
+    '/rates/':['Group rates','privacy=private','Private charter'],
+    '/captains/':['Our crew'], '/boats-and-gear/':['Boats & gear'],
+    '/alaska-fishing-guide/':['Fishing guide'], '/fish-processing-and-shipping/':['Catch care'],
+    '/ketchikan-fishing-charters/':['Our trips']
+  };
+  const isPlanner=a=>a.pathname==='/book.html'||a.pathname==='/book/';
+  function pair(row,detail,primary,compact=false){
+    row.classList.add('sv-pair');
+    if(compact)row.classList.add('sv-compact');
+    row.append(detail,primary);
+    for(const link of [detail,primary]){
+      link.classList.add('sv-choice');
+      link.querySelectorAll('svg.next,svg.kp-icon').forEach(el=>el.remove());
+    }
+    if(!isPlanner(primary))return;
+    const params=new URL(primary.href).searchParams;
+    const title=primary.textContent.trim();
+    const label=make('span','sv-book-label');
+    const note=params.has('cruise')?'Cruise pickup':params.get('length')==='3'?'3-hour salmon tour':
+      ({salmon:'Salmon fishing',halibut:'Halibut fishing',combo:'Salmon & halibut'})[params.get('species')]||
+      (Number(params.get('length'))>=8?'Full-day charter':'Private charter');
+    const wording=title==='Plan a charter'?'Book now':title;
+    if(!compact)label.append(make('small','',note));
+    label.append(make('b','',wording));
+    primary.replaceChildren(icon('calendar'),label);
+  }
+  function photoPair(detail,title){
+    const row=make('div','sv-photo-actions');
+    const [short,query,trip]=tripOptions[detail.pathname]||[];
+    if(short)detail.textContent=short;
+    const book=action('Book now','/book.html'+(query?'?'+query:''));
+    book.setAttribute('aria-label','Book now · '+(trip||'Private charter')+' · '+title);
+    pair(row,detail,book,true);
+    return row;
   }
   const stories={
     flight:['sv-ktn-floatplane','Flightseeing','See the islands from above','Ask about the takeoff point, weather policy and the time you’ll be back at the dock.','Explore floatplane tours','/directory/tours/floatplane/','A floatplane along the Ketchikan waterfront'],
@@ -152,7 +197,12 @@
       next.splice(0,2,...(route==='/deals'||dest==='/deals'?['Travel guides','/travel-guides/']:['Compare trips','/ketchikan-fishing-charters/']));
     }
     const secondary=make('a','sv-companion',next[0]),links=make('div','sv-story-actions');
-    secondary.href=next[1];first.before(links);links.append(first,secondary);
+    secondary.href=next[1];first.before(links);
+    if(isPlanner(secondary)){
+      const option=tripOptions[first.hash?location.pathname:first.pathname];
+      if(option?.[1]&&!secondary.search)secondary.search=option[1];
+      pair(links,first,secondary);
+    }else pair(links,secondary,first);
   }
   const ride={
     en:['Pause slideshow','Play slideshow'],es:['Pausar carrusel','Iniciar carrusel'],fr:['Suspendre le diaporama','Lire le diaporama'],de:['Diashow anhalten','Diashow starten'],ja:['スライドを停止','スライドを再生']
@@ -280,7 +330,40 @@
     panels.forEach(companion);
     carousel(section,panels,false);
   }
+  main.querySelectorAll('.actions').forEach(row=>{
+    const links=row.querySelectorAll(':scope > a');
+    if(links.length!==2||row.children.length!==2)return;
+    const [primary,detail]=links;
+    pair(row,detail,primary);
+  });
   hero();
+  // A charter card can go straight to the correct trip. Preserve the full
+  // card's original hit area for details and place booking above that layer.
+  main.querySelectorAll('.card .info > a.text-link').forEach(detail=>{
+    if(!tripOptions[detail.pathname]?.[1]||detail.hash)return;
+    const parent=detail.parentElement;
+    detail.classList.replace('text-link','sv-story-link');
+    parent.append(photoPair(detail,parent.querySelector('h2,h3')?.textContent||'Charter'));
+  });
+  main.querySelectorAll('.wf-frame').forEach(frame=>{
+    const detail=frame.querySelector('a.wf-btn');
+    if(!detail)return;
+    const parent=detail.parentElement;
+    detail.classList.replace('wf-btn','sv-story-link');
+    const local={
+      '/ketchikan/':['Creek Street','Local map','/directory/#harbor-map'],
+      '/hiking-trails/':['Hiking trails','Trip checklist','/trip-planning/'],
+      '/directory/tours/floatplane/':['Flightseeing','More tours','/directory/tours/'],
+      '/directory/tours/wildlife/':['Wildlife tours','More tours','/directory/tours/'],
+      '/things-to-do/historic-downtown/':['Downtown','Local map','/directory/#harbor-map']
+    }[detail.pathname];
+    if(local){
+      const row=make('div','sv-photo-actions');
+      detail.textContent=local[0];
+      pair(row,detail,action(local[1],local[2]),true);
+      parent.append(row);
+    }else parent.append(photoPair(detail,frame.querySelector('h3').textContent));
+  });
   const subjects={
     'salmon-action':['Salmon','Back at the marina','salmon'],'trip-captain':['Halibut','A catch worth lifting','halibut'],
     'trip-island':['Salmon','On the stern','salmon'],'fishing-report':['Family trip','Together at the dock','group'],
@@ -296,7 +379,7 @@
     const story=stories[topic],caption=make('div','sv-caption'),figure=make('article','sv-catch-card');
     const heading=make(main.querySelector('.gallery').closest('section')?.querySelector('h2')?'h3':'h2','',title);
     open.before(figure);figure.append(open,caption);
-    caption.append(make('span','sv-rubric',tag),heading,make('p','',img.alt),action(story[4],story[5]));
+    caption.append(make('span','sv-rubric',tag),heading,make('p','',img.alt),photoPair(action(story[4],story[5]),title));
   });
   const account=document.getElementById('guest-photo');
   if(account){

@@ -12,13 +12,8 @@
 svg.sv-story-icon{height:19px;width:19px;display:inline-block;vertical-align:middle;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
 .sv-rubric .sv-story-icon{color:#ff995e;width:21px;height:21px;stroke-width:1.75}
 .sv-showcase .sv-rubric.kicker::before{display:none}
-a.sv-story-link,.sv-showcase .sv-copy .btn{display:inline-flex;align-items:center;justify-content:center;gap:11px;background:#fa743d;color:#072a37;font:800 15px/1.38 var(--body,"Plus Jakarta Sans",Arial,sans-serif);border-radius:8px;margin-top:24px;text-decoration:none;min-height:50px;max-width:100%;padding:13px 21px;transition:background .18s,transform .18s}
-a.sv-story-link:hover,.sv-showcase .sv-copy .btn:hover{background:#ff946b;color:#032532;transform:translateY(-1px)}
-.sv-story-actions{display:flex;align-items:center;flex-wrap:wrap;gap:10px 16px;margin-top:23px}
-.sv-showcase .sv-copy .sv-story-actions :is(a.sv-story-link,a.btn){margin-top:0}
-.sv-showcase .sv-story-actions .sv-companion{display:inline-flex;align-items:center;justify-content:center;color:#ddf6f2;font:750 14px/1.35 var(--body,"Plus Jakarta Sans",Arial,sans-serif);text-decoration:underline;text-underline-offset:5px;text-decoration-color:#99cdcb;min-height:44px}
-.sv-showcase .sv-story-actions .sv-companion:hover{color:#fff;text-decoration-color:#ff995e}
-.sv-story-actions a:focus-visible{outline:3px solid #ffd180;outline-offset:4px}
+a.sv-story-link,.sv-showcase .sv-copy>.btn{display:inline-flex;align-items:center;justify-content:center;gap:11px;background:#fa743d;color:#072a37;font:800 15px/1.38 var(--body,"Plus Jakarta Sans",Arial,sans-serif);border-radius:8px;margin-top:24px;text-decoration:none;min-height:50px;max-width:100%;padding:13px 21px;transition:background .18s,transform .18s}
+a.sv-story-link:hover,.sv-showcase .sv-copy>.btn:hover{background:#ff946b;color:#032532;transform:translateY(-1px)}
 .sv-story-controls,.hero .controls{display:flex;justify-content:center;align-items:center;gap:1px;margin-top:24px;position:relative}
 .sv-story-controls button,.hero .controls button.sv-playback{display:grid;place-items:center;width:43px;height:43px;flex:none;border:0;padding:0;cursor:pointer;color:#fff}
 .sv-story-controls button.sv-arrow,.hero .controls button[data-dir]{width:43px;height:43px;color:#f6ffff;border:1px solid #93cdca80;background:#ffffff0d;border-radius:50%}
@@ -48,8 +43,6 @@ main.frame>.sv-followup,#guest-page>.sv-followup{width:100%;margin-bottom:25px}
 .sv-caption .sv-rubric{font-size:10px;color:#076b65;margin-bottom:8px}
 .sv-caption :is(h2,h3){font-size:clamp(21px,2vw,28px);line-height:1.13}
 .sv-caption p{font-size:14px;line-height:1.55;margin:11px 0 20px}
-.sv-caption .sv-story-link,.sv-arrival .sv-story-link{font-size:13px;padding:0;min-height:32px;color:#076862;background:none;margin-top:auto;text-align:left;gap:8px}
-.sv-caption .sv-story-link:hover,.sv-arrival .sv-story-link:hover{color:#073647;text-decoration:underline;background:none}
 .sv-arrival{margin-top:12px;font-size:14px}
 .sv-arrival p{font-size:13px;margin:4px 0;color:#38565d}
 #summary .cover>.sv-summary-link{position:absolute;top:12px;right:12px;margin:0;min-height:34px;padding:7px 11px;font-size:12px;background:#052b39ea;color:white;border:1px solid #ffffff80;gap:5px}
@@ -67,9 +60,7 @@ main.frame>.sv-followup,#guest-page>.sv-followup{width:100%;margin-bottom:25px}
  .sv-panel .sv-still{aspect-ratio:1.7;border-radius:11px}
  .sv-showcase .sv-copy :is(h1,h2){font-size:clamp(32px,7vw,42px);text-wrap:pretty}
  .sv-showcase .sv-copy p{margin-top:12px;line-height:1.55;font-size:15px}
- .sv-showcase .sv-copy :is(a.sv-story-link,.btn){margin-top:16px;min-height:45px;padding:12px 17px;font-size:14px}
- .sv-story-actions{gap:3px 13px;margin-top:16px}
- .sv-showcase .sv-story-actions .sv-companion{font-size:13px}
+ .sv-showcase .sv-copy>:is(a.sv-story-link,.btn){margin-top:16px;min-height:45px;padding:12px 17px;font-size:14px}
  .sv-showcase .sv-copy :is(.kicker,.sv-rubric){margin-bottom:9px;letter-spacing:.1em;font-size:10px}
  .sv-story-controls,.hero .controls{margin-top:17px}
  .hero .controls .sv-count{display:none}
@@ -81,8 +72,6 @@ main.frame>.sv-followup,#guest-page>.sv-followup{width:100%;margin-bottom:25px}
  .sv-count{margin-right:9px;font-size:11px;letter-spacing:.06em}
  .sv-story-controls button.sv-dot{width:26px}
  .sv-story-controls button.sv-playback{margin-left:0;width:36px}
- .sv-caption .sv-story-link{font-size:12px;gap:5px}
- .sv-caption .sv-story-link svg{width:16px}
 }
 @media(max-width:490px){
  .gallery:has(.sv-catch-card){grid-template-columns:100%;gap:20px}

@@ -73,6 +73,8 @@ function injectGuestUi(html,rel){
     return tag.replace('alt=""','alt="'+descriptions[file[1]]+'"');
   });
   html=menu(html,rel).replace('site.js?v=9','site.js?v=10');
+  // Keep the gallery deep link available before the carousel initializes.
+  html=html.replace('<div class="gallery">','<div class="gallery" id="sv-read">');
   const directory=rel.startsWith('directory/');
   if (directory)html=places(html,rel);
   html=waterfront(harbor(html,rel),rel);
@@ -82,9 +84,9 @@ function injectGuestUi(html,rel){
       '<link rel="alternate" hreflang="'+language+'" href="'+preview+'/'+dir+'/">').join('');
     html = html.replace(/<link[^>]*hreflang=[^>]+>/g,'').replace('</head>',alternates+'</head>');
   }
-  const css=(directory?'<link rel="stylesheet" href="/places.css?v=2">':'')+'<link rel="stylesheet" href="/mega.css?v=1"><link rel="stylesheet" href="/showcase.css?v=1">'+'<link rel="stylesheet" href="/nav.css?v=3"><link rel="stylesheet" href="/icons.css?v=3">';
+  const css=(directory?'<link rel="stylesheet" href="/places.css?v=2">':'')+'<link rel="stylesheet" href="/mega.css?v=1"><link rel="stylesheet" href="/showcase.css?v=2">'+'<link rel="stylesheet" href="/nav.css?v=3"><link rel="stylesheet" href="/icons.css?v=3"><link rel="stylesheet" href="/actions.css?v=1">';
   const account='<script defer src="/angler.js?v=3"></script>';
-  const ui='<script defer src="/nav.js?v=3"></script><script defer src="/icons.js?v=3"></script><script defer src="/visual-menu.js?v=2"></script>'+(directory?'<script defer src="/places.js?v=1"></script>':'')+'<script defer src="/showcase.js?v=2"></script>';
+  const ui='<script defer src="/nav.js?v=3"></script><script defer src="/icons.js?v=3"></script><script defer src="/visual-menu.js?v=2"></script>'+(directory?'<script defer src="/places.js?v=1"></script>':'')+'<script defer src="/showcase.js?v=3"></script>';
   if (rel==='book.html'){
     html=html.replace(/<script defer src="book\.js[^"]*"><\/script>/,'');
     return html.replace('</head>',css+account+'<script defer src="/book.js?v=12"></script>'+ui+'</head>');
