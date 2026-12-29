@@ -129,3 +129,21 @@ p button[data-weather]{color:#096660;text-decoration:underline;text-underline-of
   .sv-wx .wx-stats{margin-top:9px;padding-top:8px}
   .sv-wx .wx-source{margin-top:6px;padding-top:6px}
 }
+
+.sv-wx .wx-selection[hidden]{display:none}
+.sv-wx .wx-selection{position:sticky;bottom:0;z-index:1;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;border-top:1px solid #d3e1df;background:white;padding:15px 4.4%}
+.sv-wx .wx-selection small{color:var(--wx-teal)}
+.sv-wx .wx-selection strong{display:block;font-size:16px;line-height:1.55;font-weight:800}
+.sv-wx button.wx-confirm{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:12px 24px;border-radius:8px;background:var(--wx-teal);color:#fff;border:0;font-size:15px;font-weight:800;min-height:48px;transition:background-color .18s}
+.sv-wx button.wx-confirm:is(:hover,:focus-visible){background:var(--sv-orange,#ff9357);color:white;text-shadow:0 1px 2px #522300b3}
+@media(max-width:560px){
+ .sv-wx .wx-selection{gap:6px;padding:12px 14px}
+ .sv-wx .wx-selection strong{font-size:13px}
+ .sv-wx button.wx-confirm{font-size:14px;padding:10px 13px;gap:5px}
+}
+@media(max-width:360px){
+ .sv-wx .wx-selection{padding:9px}
+ .sv-wx .wx-selection strong{font-size:12px}
+ .sv-wx button.wx-confirm{padding:10px;font-size:13px}
+ .sv-wx button.wx-confirm svg{display:none}
+}

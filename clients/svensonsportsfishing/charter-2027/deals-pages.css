@@ -1,0 +1,54 @@
+/* Deal guides reuse the shared showcase, section typography and CTA pair. */
+main .dp-showcase .sv-rubric { color:#b2ece2 }
+main .dp-showcase .sv-copy h1 { font-size:clamp(34px,3.8vw,58px) }
+main .dp-showcase .sv-panel .sv-still { display:block }
+main .dp-nav { display:flex; flex-wrap:wrap; gap:9px; padding-block:clamp(20px,2.4vw,32px); border-bottom:1px solid var(--rule) }
+main .dp-nav>a { flex:1 0 auto; display:flex; justify-content:center; align-items:center; gap:8px; min-height:48px; padding:10px 12px; border:1px solid #bdd6d2; border-radius:8px; color:var(--ink); background:white; font:750 14px/1.35 var(--body); text-align:center }
+main .dp-nav>a svg { color:var(--teal); width:19px; height:19px }
+main .dp-nav>a[aria-current] { background:var(--sv-green); color:white; border-color:var(--sv-green) }
+main .dp-nav>a:is(:hover,:focus-visible) { color:white; background:var(--sv-orange); border-color:var(--sv-orange); text-shadow:var(--sv-label-shadow) }
+main .dp-nav>a:is([aria-current],:hover,:focus-visible) svg { color:inherit }
+main .dp-help { border-bottom:0; padding-block:32px 54px }
+.dp-section { scroll-margin-top:95px; padding-block:clamp(32px,4vw,60px); border-bottom:1px solid var(--rule) }
+.dp-section .sv-rubric { color:var(--teal); letter-spacing:.095em; gap:8px; margin-bottom:12px; font-size:12px }
+.dp-section .sv-rubric:before, #draft .sv-rubric:before { display:none }
+.dp-section .sv-rubric svg, #draft .sv-rubric svg { color:var(--teal) }
+.dp-section h2 { max-width:30ch; font-size:clamp(31px,3.2vw,48px) }
+.dp-section>p { max-width:76ch; margin-top:14px }
+.dp-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr)); gap:clamp(16px,2vw,26px); margin-top:26px }
+.dp-grid.dp-offers { margin-top:10px }
+.dp-card,.dp-feature { display:flex; flex-direction:column; overflow:hidden; border:1px solid var(--rule); border-radius:16px; background:white; min-width:0; box-shadow:0 6px 18px #08364708 }
+.dp-picture { position:relative; aspect-ratio:1.83; background:var(--off) }
+.dp-picture img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover }
+.dp-body { display:flex; flex:1; flex-direction:column; padding:clamp(18px,2vw,28px); min-width:0; overflow-wrap:anywhere }
+.dp-body :is(p,small) { margin-top:12px }
+.dp-body :is(p,small):last-of-type { margin-bottom:22px }
+.dp-body p:has(+small) { margin-bottom:0 }
+.dp-body small,.dp-section .dp-source { font:600 13px/1.65 var(--body); color:#456269 }
+.dp-body small { padding:12px 14px; background:var(--off); border-radius:7px }
+.dp-feature,.dp-offers>.dp-card:only-child { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.12fr); background:#edf7f4 }
+:is(.dp-feature,.dp-offers>.dp-card:only-child) .dp-body { padding:clamp(24px,3.6vw,50px) }
+:is(.dp-feature,.dp-offers>.dp-card:only-child) .dp-picture { aspect-ratio:auto; min-height:300px }
+:is(.dp-feature,.dp-offers>.dp-card:only-child) small { background:white; margin-bottom:0 }
+.dp-offers>.dp-card:only-child small { margin-bottom:22px }
+.dp-section .sv-status { color:var(--teal) }
+#draft .sv-rubric { color:var(--teal) }
+#draft { scroll-margin-top:95px }
+@media(max-width:800px) {
+  .dp-feature,.dp-offers>.dp-card:only-child { display:flex }
+  :is(.dp-feature,.dp-offers>.dp-card:only-child) .dp-picture { aspect-ratio:1.83; min-height:0 }
+  :is(.dp-feature,.dp-offers>.dp-card:only-child) .dp-body { padding:20px }
+  main .dp-nav { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px }
+  main .dp-nav>a { padding:9px 5px; font-size:13px; gap:5px; min-width:0; overflow-wrap:anywhere }
+  main .dp-nav>a:first-child:nth-last-child(odd) { grid-column:1/-1 }
+}
+@media(max-width:380px) {
+  main .dp-nav>a { font-size:12px }
+  main .dp-nav>a svg { width:16px; height:16px }
+}
+/* Some of the existing 640px photos have a pale matte baked into the asset.
+   Keep the actual image edge to edge, including on narrow hero slides. */
+:is(.dp-grid,.dp-showcase) img[src$="/ketchikan-downtown-shuttle-bus.webp"] { transform:scale(1.36) }
+:is(.dp-grid,.dp-showcase) img[src$="/alaska-fish-house-salmon-landing.webp"] { transform:scale(1.18) }
+:is(.dp-grid,.dp-showcase) img[src$="/ketchikan-blueberry-arts-festival-pie-contest.webp"] { transform:scale(2.06) }
+.dp-picture { overflow:hidden }

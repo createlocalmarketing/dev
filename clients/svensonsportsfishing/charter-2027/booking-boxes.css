@@ -1,0 +1,42 @@
+/* Destinations immediately below the banner. Each box has a single link target. */
+main .sv-trip-boxes {
+  display:grid; align-items:stretch; grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:clamp(12px,1.4vw,22px); margin-block:clamp(18px,2.35vw,34px) 0;
+}
+.sv-trip-boxes .sv-trip-box {
+  display:flex; flex-direction:column; border-radius:14px; overflow:hidden;
+  border:1px solid #cededb; background:#fff; color:var(--ink);
+  box-shadow:0 4px 14px #062e3906; text-decoration:none;
+}
+.sv-trip-box .sv-short-image {display:block;width:100%;height:clamp(108px,9.5vw,146px);object-fit:cover}
+.sv-trip-box .sv-short-copy {
+  display:flex; flex-direction:column; gap:8px; flex:1; padding:clamp(14px,1.3vw,20px);
+}
+.sv-short-copy strong {display:flex;align-items:center;gap:9px;font:650 clamp(19px,1.5vw,23px)/1.15 var(--serif);letter-spacing:-.035em;text-wrap:balance}
+.sv-short-copy .ic {width:20px;height:20px;color:var(--sv-outline)}
+.sv-short-copy .sv-short-note {font-size:14px;font-weight:550;line-height:1.55;color:#41616a;margin-bottom:6px}
+.sv-short-copy .sv-short-action {
+  display:grid; place-items:center; text-align:center; min-height:44px; margin-top:auto;
+  padding:9px 8px; border-radius:6px; background:var(--sv-green); color:#fff;
+  font-size:14px; font-weight:800; line-height:1.25; transition:background-color .18s;
+}
+main .sv-trip-box:is(:hover,:focus-visible) {border-color:var(--sv-green);text-decoration:none}
+.sv-trip-box:is(:hover,:focus-visible) .sv-short-action {
+  background:var(--sv-orange); color:white; text-shadow:var(--sv-label-shadow)
+}
+@media(max-width:980px) {
+  main .sv-trip-boxes {grid-template-columns:repeat(2,minmax(0,1fr))}
+  .sv-trip-box .sv-short-image {height:clamp(88px,19vw,140px)}
+}
+@media(max-width:580px) {
+  main .sv-trip-boxes {gap:10px}
+  .sv-trip-box .sv-short-copy {padding:12px;gap:6px}
+  .sv-short-copy strong {font-size:18px;gap:6px;align-items:baseline}
+  .sv-short-copy .ic {width:16px;height:16px;align-self:flex-start;margin-top:2px}
+  .sv-short-copy .sv-short-note {font-size:13px;line-height:1.42}
+  .sv-short-copy .sv-short-action {font-size:13px}
+}
+@media(max-width:360px) {
+  .sv-trip-box .sv-short-copy {padding:9px}
+  .sv-short-copy strong {font-size:16px}
+}

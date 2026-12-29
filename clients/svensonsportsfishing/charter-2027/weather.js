@@ -48,6 +48,12 @@
       <button type="button" class="wx-retry" hidden>Try again</button>
       <p class="wx-sub">Clover Pass shore forecast. Your captain checks conditions on the water before departure.</p>
       <div class="wx-source">NOAA · National Weather Service<span></span></div>
+    </div>
+    <div class="wx-selection" hidden>
+      <div><small>Trip date</small><strong id="wx-trip-date"></strong></div>
+      <button type="button" class="wx-confirm" aria-describedby="wx-trip-date">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg>Confirm date
+      </button>
     </div>`;
   document.body.append(dialog);
   const get = selector => dialog.querySelector(selector);
@@ -61,6 +67,10 @@
   };
   get('.wx-head button').onclick = () => dialog.close();
   dialog.addEventListener('click',e => {if (e.target === dialog) dialog.close()});
+  // The calendar already selected the trip date. Nearby forecasts are for
+  // comparison only and must never override a guest's charter date.
+  const selection=get('.wx-selection');
+  get('.wx-confirm').onclick=()=>dialog.close('confirmed');
   let pending, memory, stationPending, stationMemory;
   const week = get('.wx-week');
   const [centered, upcoming] = dialog.querySelectorAll('.wx-ranges button');
@@ -364,6 +374,8 @@
     const loading = dates[0]<=shift(today,7) && dates[6]>=today;
     const historyLoading = start<today && dates[6]>=shift(today,-7);
     view = {anchor,local,today,dates,selected:dates.includes(selected)?selected:dates[next?0:3],next,loading,historyLoading,inRange:loading || historyLoading};
+    selection.hidden=local;
+    get('#wx-trip-date').textContent=local?'':label(anchor);
     centered.textContent = local ? 'Around today' : 'Trip · '+tripDay.format(Date.parse(anchor));
     centered.setAttribute('aria-pressed',String(!next));
     upcoming.setAttribute('aria-pressed',String(next));

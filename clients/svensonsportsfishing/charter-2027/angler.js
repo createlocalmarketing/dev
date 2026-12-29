@@ -1,7 +1,7 @@
 /* Guest sessions grant access only to the signed-in guest's practice trips. */
 ;(() => {
 'use strict';
-const base='https://svenson-charter-dispatch-lhjr3.sevalla.app/visitor/';
+const base='__PUBLIC_VISITOR_ENDPOINT__';
 const key='sv-guest-v1';
 const $=s=>document.querySelector(s);
 function session(){
@@ -14,19 +14,30 @@ function update(){
 function clear(){try{sessionStorage.removeItem(key)}catch{}update()}
 async function call(op,body={}){
  const a=session(),headers={'Content-Type':'application/json'};
- if(a&&!['form','complete','register','login'].includes(op))headers.Authorization='Bearer '+a.token;
+ if(a&&!['form','complete','register','login','promotion'].includes(op))headers.Authorization='Bearer '+a.token;
  let r;
  try{r=await fetch(base+op,{method:'POST',credentials:'omit',headers,redirect:'error',referrerPolicy:'no-referrer',cache:'no-store',body:JSON.stringify(body),signal:AbortSignal.timeout(14000)})}
  catch{throw Error('Connection unavailable. Check My trips before trying again.')}
  const result=await r.json().catch(()=>({}));
  if(r.ok)return result;
- if(r.status===401&&op!=='login')clear();
+ if(r.status===401&&op!=='login'&&op!=='promotion')clear();
  const m={400:'Check your details and try again.',401:op==='login'?'Check your username and password.':'Your session ended. Log in again.',409:op==='register'?'That username is taken. Choose another.':'The trip has changed. Refresh and try again.',410:'This invitation is no longer available.',429:'The preview limit was reached. Try again later.'};
  const e=Error(result.error||m[r.status]||'Unable to load this request.');
  e.inventory=result.inventory;
  throw e;
 }
 update();window.addEventListener('pageshow',update);
+let inventory;
+window.findCharterOffer=async lookup=>{
+ const {offer}=await call('promotion',lookup);
+ if(offer===undefined)throw Error('The offer could not be checked. Try again.');
+ // A staff change can occur after a signed-in guest first loaded the calendar.
+ if(inventory&&offer){
+  inventory.offers=inventory.offers.filter(o=>o.id!==offer.id);
+  inventory.offers.push(offer);
+ }
+ return offer;
+};
 const pane=$('#guest-panel'),booking=$('#planner');
 if(booking){
  window.prepareCharter=async()=>{
@@ -39,7 +50,7 @@ if(booking){
    return;
   }
   if(!session()||new URLSearchParams(location.search).has('invite'))return;
-  let inventory=await call('inventory');
+  inventory=await call('inventory');
   const requestId=crypto.randomUUID();
   window.SvensonBridge=Object.freeze({read:()=>inventory,write:()=>false});
   window.submitCharter=async trip=>{
@@ -92,11 +103,18 @@ function login(join=false,error=''){
 function trip(t){
  const title=t.hours===3?'Gilligan’s salmon tour':tripName[t.species];
  const n=t.boats.reduce((s,b)=>s+b.anglers,0);
+ const days=t.otherDays?.length+1||1;
+ const later=days>1?t.otherDays.map(({date,boats})=>`<div class="ga-boat">
+  <strong>${dateText(date)}</strong>
+  ${boats.map(b=>`<span>Boat ${b.boat} · ${b.anglers} anglers · ${b.status} · ${b.id}</span>`).join('')}
+ </div>`).join(''):'';
  const rows=t.boats.map(b=>`<div class="ga-boat"><strong>Boat ${b.boat} · ${b.anglers} anglers</strong><span>${b.status} · ${b.id}</span>
- ${b.status==='Cancelled'?'':b.pending.length?b.pending.map(i=>`<div class="ga-invite"><span>Angler ${i} · Form pending</span><button type="button" data-id="${b.id}" data-index="${i-t.boats.slice(0,t.boats.indexOf(b)).reduce((s,x)=>s+x.anglers,0)-1}">Create invite link</button></div>`).join(''):'<span>Forms complete</span>'}</div>`).join('');
- return `<article class="ga-trip"><div><img src="/assets/${{salmon:'salmon-trip',halibut:'catch-halibut',combo:'combo-trip'}[t.species]}.webp" alt=""><div class="ga-label">${dateText(t.date)}</div>
- <h2>${title}</h2><p>${window.Svenson.time(t.start)} Alaska time · ${t.hours} hours · ${n} anglers</p></div>
- <div>${rows}<p>Sample total <b>${money(t.total)}</b> · Balance <b>${money(t.balance)}</b></p></div></article>`;
+ ${b.status==='Cancelled'?'':b.pending.length?b.pending.map(i=>`<div class="ga-invite"><span>Angler ${i} · Form pending</span><button type="button" data-id="${b.id}" data-index="${i-(b.offset??t.boats.slice(0,t.boats.indexOf(b)).reduce((s,x)=>s+x.anglers,0))-1}">Create invite link</button></div>`).join(''):'<span>Forms complete</span>'}</div>`).join('');
+ return `<article class="ga-trip"><div><img src="/assets/${{salmon:'salmon-trip',halibut:'catch-halibut',combo:'combo-trip'}[t.species]}.webp" alt=""><div class="ga-label">${days>1?days+' fishing days · Starts ':''}${dateText(t.date)}</div>
+ <h2>${title}</h2><p>${window.Svenson.time(t.start)} Alaska time · ${t.hours} hours${days>1?' per day':''} · ${n} anglers</p></div>
+ <div>${days>1?`<p>Complete each angler’s form once for all ${days} days.</p><h3>${dateText(t.date)}</h3>`:''}${rows}
+ ${days>7?`<details><summary>See all ${days-1} remaining fishing days</summary>${later}</details>`:later}
+ <p>Sample total <b>${money(t.total)}</b> · Balance <b>${money(t.balance)}</b></p></div></article>`;
 }
 async function trips(){
  if(!session())return login();

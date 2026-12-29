@@ -531,3 +531,93 @@ button:disabled .daypart{color:var(--text)}
 .ship-base svg{width:22px;height:22px}
 .ship-base strong{color:var(--navy)}
 @media(max-width:740px){.arrival .port-fields select{font-size:1rem}}
+
+/* Charter length and multi-day itinerary */
+.trip-types{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:19px 0}
+.trip-types .trip-type{align-items:stretch;justify-content:start;overflow:hidden;text-align:left;gap:0;min-width:0}
+.trip-type img{height:clamp(86px,8.4vw,119px);object-fit:cover;object-position:center 55%}
+.trip-type[data-value=multi] img{object-position:center top}
+.trip-type .tick{top:12px;right:12px;height:23px;width:23px;box-shadow:0 1px 5px #002d3e36;border:2px solid white}
+.trip-type[aria-pressed=true] .tick{border-color:white}
+.trip-type[aria-pressed=true]{outline:1px solid var(--sea);outline-offset:0}
+.trip-type:focus-visible{outline:3px solid #ff9357;outline-offset:3px}
+.type-detail{display:block;padding:13px 16px 15px}
+.type-detail strong{font:650 clamp(18px,1.52vw,23px)/1.18 var(--display);letter-spacing:-.025em;display:block}
+.type-detail small{margin-top:5px;line-height:1.45}
+.trip-qty{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:9px 15px;padding:14px 17px;border-radius:12px;background:var(--mist);border:1px solid var(--line)}
+.trip-qty label{font-weight:800;letter-spacing:-.01em;font-size:1rem;line-height:1.4}
+.trip-qty small{grid-column:1/-1}
+.day-counter{display:flex;align-items:center;gap:6px}
+.day-counter button,.day-row button:last-child{height:44px;width:44px;background:var(--sv-green,#0d746f);color:white;font-size:1.35rem;line-height:1;border-radius:8px;display:grid;place-items:center}
+.day-counter button:disabled{background:var(--line);color:var(--text)}
+.day-counter button:is(:focus-visible,:hover):enabled,.day-row button:last-child:is(:focus-visible,:hover){background:var(--sv-orange,#ff9357);color:white;text-shadow:0 1px 2px #522300b3}
+#day-count{width:61px;height:44px;padding:4px;text-align:center;background:white;border-radius:8px;font:800 1.15rem/1.4 "Plus Jakarta Sans",sans-serif;appearance:textfield;-moz-appearance:textfield}
+#day-count::-webkit-inner-spin-button,#day-count::-webkit-outer-spin-button{appearance:none;margin:0}
+#stage-1 .angler-question{font:650 clamp(22px,1.8vw,28px)/1.16 var(--display);letter-spacing:-.025em;margin:22px 0 0}
+.angler-question+p{margin:6px 0 14px}
+.day-editor{min-width:0}
+.day-editor .small{margin:5px 0 11px}
+.day-list,.day-review ol{display:grid;gap:7px;max-height:285px;overflow:auto;overscroll-behavior:contain;padding:5px}
+.day-row{display:grid;gap:8px;grid-template-columns:minmax(0,1fr) 44px;align-items:center}
+.day-row button:first-child{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:0 6px;text-align:left;border:1px solid var(--line);border-radius:10px;padding:8px 12px;font-size:.89rem}
+.day-row button:first-child svg{grid-column:2;grid-row:1/3;color:var(--green)}
+.day-row button:last-child{font-size:1rem}
+.day-row small{font-weight:750;color:var(--green);font-size:.75rem}
+.day-row button:first-child:hover{border-color:var(--green)}
+.day-row [aria-pressed=true]{background:var(--foam);border-color:var(--sea);box-shadow:inset 0 0 0 1px var(--sea)}
+.days .option.editing{outline:2px solid #ff9357;outline-offset:0}
+.calendar .editing-label{margin:0 0 10px;text-align:center;font-size:.79rem;line-height:1.45;font-weight:750;color:var(--green)}
+.day-review{margin:16px 0;padding:16px;border:1px solid var(--line);border-radius:12px;background:var(--mist);text-align:left;font-size:.9rem}
+.day-review strong svg{color:var(--green);margin-right:4px}
+.day-review small{margin-top:6px}
+.day-review ol{list-style:none;margin:12px 0;padding:0;gap:0}
+.day-review li{display:flex;align-items:center;gap:5px 14px;flex-wrap:wrap;border-top:1px solid var(--line);padding:8px 0}
+.day-review li span{font-size:.8rem;color:var(--text)}
+.day-review li span:last-child{margin-left:auto}
+@media(max-width:720px){
+  .trip-types{gap:9px;margin:15px 0}
+  .trip-type img{height:clamp(77px,22vw,110px)}
+  .trip-type .tick{top:7px;right:7px}
+  .type-detail{padding:11px 10px}
+  .type-detail strong{font-size:clamp(17px,4.6vw,21px);text-wrap:balance}
+  .type-detail small{font-size:.755rem}
+  .trip-qty{grid-template-columns:1fr;padding:14px}
+  .trip-qty label{font-size:.93rem}
+  .day-review{padding:13px}
+  .day-list{max-height:225px}
+}
+@media (max-width:390px){.type-detail{padding:10px 7px}.type-detail strong{font-size:16px}.trip-types{gap:7px}.type-detail small{font-size:.72rem}}
+
+/* One-page checkout and the final promotion review */
+#planner .expressTitle{margin-bottom:9px;font-size:.75rem;text-transform:uppercase;letter-spacing:.105em;font-weight:800;font-family:inherit;color:var(--green)}
+#planner .checkout-page>section{scroll-margin-top:120px}
+#planner .checkout-page>section+section{padding-top:26px;margin-top:24px;border-top:1px solid var(--line)}
+#planner .checkout-page>section>h2{font-size:clamp(25px,2.2vw,33px)}
+#planner .ad-offer{padding:16px 18px;border-radius:11px;background:var(--foam);margin-top:16px;color:var(--navy);font-size:.9rem;border:1px solid var(--line)}
+#planner .ad-offer.inactive{background:#fff5ec}
+#planner .ad-offer>div,.promo-row,.promo-title,.promo-title span{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+#planner .ad-offer svg,.promo-row svg{color:var(--green)}
+#planner .ad-offer button{margin-left:auto;font-size:.8rem}
+#planner .ad-offer p{margin:6px 0;font-size:.87rem}
+#planner .ad-offer strong{font-size:1.1rem;overflow-wrap:anywhere}
+.promo-row{background:var(--mist);border:1px solid var(--line);border-radius:10px;padding:14px 15px;justify-content:space-between;font-size:.9rem;margin:18px 0}
+.promo-row>div{overflow-wrap:anywhere;min-width:0}
+.promo-row small{margin-top:5px}
+#charter-promo{padding:0;width:min(425px,92vw);border:0;margin:auto;max-height:90dvh;overflow:auto;border-radius:17px;background:#fff;color:var(--navy);box-shadow:0 20px 90px #02283766}
+#charter-promo::backdrop{background:#032b38b8;backdrop-filter:blur(4px)}
+.promo-title{background:var(--navy);color:white;justify-content:space-between;padding:12px 21px;font-size:.73rem;font-weight:800;letter-spacing:.09em;text-transform:uppercase}
+.promo-title svg{color:#ff9357;width:21px;height:21px}
+.promo-title button{height:38px;width:38px;border:1px solid #ffffff88;color:white;font-size:24px;line-height:1.1;border-radius:50%;font-weight:500}
+.promo-content{padding:25px;text-align:left}
+.promo-content h2{margin:0;font:650 2rem/1.14 var(--display);letter-spacing:-.03em}
+.promo-content label{display:block;margin-bottom:8px;font-size:.84rem;font-weight:750}
+.promo-content input{width:100%;padding:13px 14px;border-radius:8px;border:1px solid #a3c3bf;background:var(--mist);text-transform:uppercase;font-size:1rem;line-height:1.4}
+.promo-content input::placeholder{text-transform:none}
+#charter-promo .primary,#planner .promo-skip{width:100%;margin:14px 0 0;background:#0d746f;color:white;border:2px solid #0d746f;font-size:.9rem;min-height:48px;line-height:1.3;border-radius:8px}
+#planner .promo-skip{background:white;color:var(--green)}
+#charter-promo :is(.primary,.promo-skip):is(:hover,:focus-visible){background:#ff9357;border-color:#ff9357;color:white;text-shadow:0 1px 2px #522300b3}
+#charter-promo .jump{font-size:.88rem}
+#charter-promo .promo-success{background:var(--foam);color:var(--green);font-weight:750;border-radius:8px;padding:12px}
+#cart-feedback:not(:empty){font-size:.85rem;line-height:1.5;margin-top:12px;color:#833410}
+#charter-promo p{overflow-wrap:anywhere}
+@media(max-width:450px){.promo-content{padding:19px}.promo-title{padding:11px 14px;font-size:.69rem}.promo-title button{height:34px;width:34px}}

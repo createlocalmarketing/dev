@@ -41,22 +41,29 @@ function publish(rel) {
     // Only booking and dispatch need the full cruise calendar.
     if (page.includes('book.js?')||rel==='dashboard.html'){
       page=page.replace(/<script defer src="[^"]*engine\.js[^"]*"><\/script>/,
-        '<script defer src="/cruise-schedule.js?v=20261002"></script><script defer src="/engine.js?v=9"></script>');
+        '<script defer src="/cruise-schedule.js?v=20261002"></script><script defer src="/engine.js?v=10"></script>');
       if(!page.includes('cruise-schedule.js')) throw Error('Missing ship schedule on '+rel);
     }
     fs.writeFileSync(dest,page
       .replace('Try the Ketchikan charter planner with sample dates, group pricing and license options.','Plan a charter from Clover Pass Marina with scheduled Ketchikan cruise calls, group rates and license options.')
       .replace('Fictional details only. No actual payments or bookings.', 'Use fictional guest details. No live bookings or payments.')
-      .replace('src="dashboard.js"','src="dashboard.js?v=2"')
-      .replaceAll('engine.js?v=8','engine.js?v=9')
-      .replaceAll('book.css?v=7','book.css?v=8')
+      .replace('src="dashboard.js"','src="dashboard.js?v=3"')
+      .replaceAll('engine.js?v=8','engine.js?v=10')
+      .replaceAll('book.css?v=7','book.css?v=9')
       .replaceAll('catalog.js?v=9','catalog.js?v=11')
-      .replaceAll('book.js?v=14','book.js?v=16')
-      .replaceAll('weather.js?v=10','weather.js?v=12')
-      .replaceAll('weather.css?v=10','weather.css?v=12'));
+      .replaceAll('book.js?v=14','book.js?v=17')
+      .replaceAll('weather.js?v=10','weather.js?v=13')
+      .replaceAll('weather.css?v=10','weather.css?v=13'));
     pages++;
+  } else if (rel==='showcase.js') {
+    const carousel=require('./deals-pages.cjs').showcase(fs.readFileSync(src,'utf8'));
+    fs.writeFileSync(dest,require('./local-events.cjs').showcase(carousel.replace("function companion(panel){","function companion(panel){\n    if(panel.querySelector('.sv-copy .sv-pair'))return;")));
   } else if (rel==='angler.js') {
-    fs.writeFileSync(dest, require('./cruise-copy.cjs').tripCard(fs.readFileSync(src,'utf8')));
+    // Configure the public, unauthenticated guest API origin at build time.
+    const visitor = new URL(process.env.SVENSON_VISITOR_BASE);
+    if(visitor.protocol!=='https:' || visitor.pathname!=='/visitor/' || visitor.username || visitor.password || visitor.hash || visitor.search)throw Error('Invalid guest API origin');
+    const guestScript=fs.readFileSync(src,'utf8').replace("'__PUBLIC_VISITOR_ENDPOINT__'",JSON.stringify(visitor.href));
+    fs.writeFileSync(dest, require('./cruise-copy.cjs').tripCard(guestScript));
   } else {
     fs.copyFileSync(src,dest);
   }
@@ -118,11 +125,16 @@ function injectGuestUi(html,rel){
     html = html.replace(/<link[^>]*hreflang=[^>]+>/g,'').replace('</head>',alternates+'</head>');
   }
   const css=(directory?'<link rel="stylesheet" href="/places.css?v=3">':'')+'<link rel="stylesheet" href="/mega.css?v=4"><link rel="stylesheet" href="/showcase.css?v=3">'+'<link rel="stylesheet" href="/nav.css?v=3"><link rel="stylesheet" href="/icons.css?v=3"><link rel="stylesheet" href="/actions.css?v=6">';
-  const account='<script defer src="/angler.js?v=4"></script>';
-  const ui='<script defer src="/nav.js?v=3"></script><script defer src="/icons.js?v=3"></script><script defer src="/visual-menu.js?v=3"></script>'+(directory?'<script defer src="/places.js?v=1"></script>':'')+'<script defer src="/showcase.js?v=4"></script>';
+  const account='<script defer src="/angler.js?v=5"></script>';
+  const ui='<script defer src="/nav.js?v=3"></script><script defer src="/icons.js?v=3"></script><script defer src="/visual-menu.js?v=3"></script>'+(directory?'<script defer src="/places.js?v=1"></script>':'')+'<script defer src="/showcase.js?v=5"></script>';
   if (rel==='book.html'){
     html=html.replace(/<script defer src="book\.js[^"]*"><\/script>/,'');
     return html.replace('</head>',css+account+'<script defer src="/book.js?v=14"></script>'+ui+'</head>');
   }
-  return require('./booking-inline.cjs')(html.replace('</head>',css+account+ui+'</head>'),rel);
+  html=html.replace('</head>',css+account+ui+'</head>');
+  html=require('./local-events.cjs')(html,rel);
+  html=require('./deals-home.cjs')(html,rel);
+  html=require('./deals-pages.cjs')(html,rel);
+  html=require('./booking-inline.cjs')(html,rel);
+  return require('./charter-film.cjs')(html,rel,preview);
 }

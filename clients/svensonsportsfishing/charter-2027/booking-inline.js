@@ -8,7 +8,7 @@
   const root=host.attachShadow({mode:'open'});
   const fallback=document.createElement('slot');
   root.append(fallback);
-  const styles=['/book.css?v=8','/booking-inline.css?v=1'].map(url=>{
+  const styles=['/book.css?v=9','/booking-inline.css?v=1'].map(url=>{
     const link=document.createElement('link');
     link.rel='stylesheet';
     link.href=url;

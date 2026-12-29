@@ -48,7 +48,13 @@ const parties=()=>active.filter(b=>b.groupId&&b.id===b.groupId);
 const missing=b=>S.reminders(b).missing;
 const orders=()=>active.filter(b=>!b.groupId||b.id===b.groupId);
 const identityStatus=(b,i)=>b.invites[i]==='minor'?'Under 16 · Name only':b.invites[i]==='payer'?'Payer · Complete':b.detailsReady[i]?'Complete':b.invites[i]==='phone'?'Pending · Text invitation':b.invites[i]==='email'?'Pending · Email invitation':'Missing invitation';
-const orderMissing=b=>S.itinerary(data,b).flatMap(missing);
+// The same guest roster applies to every day. Dispatch and revenue stay per date.
+const dailyParty=b=>S.itinerary(data,b).filter(x=>x.date===b.date);
+const firstParty=b=>{
+  const trip=S.itinerary(data,b);
+  return trip.filter(x=>x.date===trip[0].date);
+};
+const orderMissing=b=>firstParty(b).flatMap(missing);
 const countMissing=()=>active.reduce((sum,b)=>sum+missing(b).length,0);
 const angler=(b,i)=>'Angler '+((b.offset||0)+i+1);
 const departure=b=>b.start<660?'Early charter':b.start<900?'Midday charter':'Afternoon charter';
@@ -151,7 +157,7 @@ function matchCard(m){
 }
 function listTable(arr) {
   return arr.length?table(['Reservation','Trip','Departure','Boat','Anglers','Status','Value'],arr.map(b=>`<tr>
-    <td>${view(b)}${S.active(b)&&missing(b).length?`<br><button class="text danger" data-forms="${esc(b.id)}">${missing(b).length} missing form${missing(b).length>1?'s':''}</button>`:''}${b.groupId?`<div class="sub">Party of ${b.partySize} · ${esc(b.groupId)}</div>`:''}</td><td><b>${trip(b)} · ${b.hours}h</b><div class="sub">${cap(b.privacy)}</div></td><td data-lbl="Departure">${S.time(b.start)}<div class="sub">${departure(b)}</div></td><td data-lbl="Boat">${b.boat} · ${crew[b.boat]}</td><td data-lbl="Anglers">${b.anglers}</td><td>${tag(b.status)}</td><td data-lbl="Before tax"><b>${money(b.quote.net)}</b></td></tr>`).join('')):empty('No reservations here','Choose another date or try a sample reservation.',newLink());
+    <td>${view(b)}${b.tripId?`<div class="sub">Multi-day · ${esc(b.tripId)}</div>`:''}${S.active(b)&&missing(b).length?`<br><button class="text danger" data-forms="${esc(b.id)}">${missing(b).length} missing form${missing(b).length>1?'s':''}</button>`:''}${b.groupId?`<div class="sub">Party of ${b.partySize} · ${esc(b.groupId)}</div>`:''}</td><td><b>${trip(b)} · ${b.hours}h</b><div class="sub">${cap(b.privacy)}</div></td><td data-lbl="Departure">${S.time(b.start)}<div class="sub">${departure(b)}</div></td><td data-lbl="Boat">${b.boat} · ${crew[b.boat]}</td><td data-lbl="Anglers">${b.anglers}</td><td>${tag(b.status)}</td><td data-lbl="Before tax"><b>${money(b.quote.net)}</b></td></tr>`).join('')):empty('No reservations here','Choose another date or try a sample reservation.',newLink());
 }
 function fleet(){
   return stats()+schedule()+(matches.length?matchCard(matches[0]):'')+`<section class="card"><div class="head"><h2>Reservations</h2><a class="text" href="#bookings">View all ${icon('arrow')}</a></div>${listTable(active.slice(0,5))}</section>`;
@@ -160,7 +166,7 @@ function reservations(){
   return `<section class="card"><div class="head"><h2>${timeDate(date)}</h2><select id="filter" aria-label="Filter reservations">${(data.sharing?['All','Confirmed','Matching','Cancelled']:['All','Confirmed','Cancelled']).map(f=>`<option ${f===filter?'selected':''}>${f}</option>`).join('')}</select></div>${listTable(rows.filter(b=>filter==='All'||b.status===filter))}</section>`;
 }
 function partyCard(b){
-  const group=S.itinerary(data,b);
+  const group=dailyParty(b);
   return `<section class="card padded stack">
     <div class="row between wrap"><h2>${b.partySize} anglers · ${group.length} boats</h2><span class="tag">Group ${esc(b.groupId)}</span></div>
     <p>${timeDate(b.date)} · ${departure(b)} · ${span(b)} · ${trip(b)} · ${b.hours}h</p>
@@ -258,12 +264,13 @@ function guestRow(b,i){
   </div>`;
 }
 function formPanel(id){
-  const selected=active.find(x=>x.id===id);
+  const selected=data.bookings.find(x=>x.id===id&&S.active(x));
   if(!selected)return;
-  const group=S.itinerary(data,selected),b=group[0],r=S.reminders(b),left=orderMissing(b).length;
+  const group=firstParty(selected),b=group[0],r=S.reminders(b),left=orderMissing(b).length;
   openPanel('Order '+esc(b.id)+' · Guest forms',`
     <div class="notice">Simulation only. Marking a form complete stops reminders. A completed form does not issue a fishing license.</div>
-    ${row('Trip',timeDate(b.date)+' · '+S.time(b.start)+' AK')}
+    ${b.tripId?'<p>One form covers each angler for all dates. Boat assignments below are for the first day.</p>':''}
+    ${row(b.tripId?'First trip':'Trip',timeDate(b.date)+' · '+S.time(b.start)+' AK')}
     ${row('Passengers',pax(group)+' anglers · '+left+' pending')}
     ${left?`<p>Follow up on ${timeDate(r.first)} and again on ${timeDate(r.last)} at ${S.time(b.start)} AK if still incomplete.</p>`:'<p>All forms are complete. No reminders are needed.</p>'}
     ${group.map(x=>`<section class="passengers">
@@ -297,8 +304,8 @@ function licenses(){
   return `<section class="card"><div class="head"><div><h2>Angler forms · ${countMissing()} pending</h2><div class="sub">${timeDate(date)} · Alaska time</div></div><span class="tag ${incomplete.length?'orange':''}">${pax(active)-countMissing()} of ${pax(active)} ready</span></div>
     <div class="notice inset">Ketchikan may be the last port on a cruise. Remind guests before they sail, while they have reliable internet, then follow up 24 hours before departure if forms are still missing. This preview only tracks completion flags. No identity details are stored and no messages are sent.</div>
     ${incomplete.length?table(['Order','Missing forms','14 days before','24 hours before','Sample message'],incomplete.map(b=>{
-      const r=S.reminders(b);r.missing=orderMissing(b);
-      return `<tr><td>${view(b)}<br><button class="text" data-forms="${b.id}">Review forms</button></td><td data-lbl="Missing forms">${r.missing.length>6?r.missing.length+' pending across '+S.itinerary(data,b).length+' boats':'Angler'+(r.missing.length>1?'s':'')+' '+r.missing.join(', ')}</td>
+      const r=S.reminders(firstParty(b)[0]);r.missing=orderMissing(b);
+      return `<tr><td>${view(b)}<br><button class="text" data-forms="${b.id}">Review forms</button></td><td data-lbl="Missing forms">${r.missing.length>6?r.missing.length+' pending across '+dailyParty(b).length+' boats':'Angler'+(r.missing.length>1?'s':'')+' '+r.missing.join(', ')}</td>
       <td data-lbl="14 days before">${timeDate(r.first)} · ${short(b.start)}</td>
       <td data-lbl="24 hours before">${timeDate(r.last)} · ${short(b.start)}</td>
       <td><button class="text" data-license="${b.id}">Simulate resend</button></td></tr>`;
@@ -317,16 +324,99 @@ function rates(){
       <p class="sub">Svenson books private boats. A separate sample company offers shared and open departures. Switching changes this browser’s booking flow, rate card and fleet. Each keeps its own records.</p>
       <div><button type="button" class="btn" data-operator>${data.sharing?'Return to Svenson':'Preview another operator'}</button></div></section>`;
 }
+const promoSizes=new Map();
+const promoLink=(id,n)=>{
+  const url=new URL('https://svenson.createlocalmarketing.com/book.html');
+  url.searchParams.set('offer',id);
+  url.searchParams.set('anglers',n);
+  if(!window.SvensonBridge)url.searchParams.set('preview','local');
+  return url.href;
+};
+function promoPrice(offer,anglers){
+  // Run the same private rate, group discount and price cap as checkout.
+  const request={species:offer.species,hours:offer.hours,privacy:'private',offer:'example',anglers,date};
+  return S.quote(request,{...data,offers:[{...offer,id:'example',active:true}]});
+}
+function promoBoats(o,n){
+  const groups=S.split(n);
+  const boats=groups.length===1?'One private boat':groups.length+' private boats · '+groups.join(' + ')+' anglers';
+  return boats+(o.freeShuttle&&n>14?' · The shuttle seats 14. Opt out or arrange a separate transfer.':'');
+}
+function promoCart(o){
+  if(!o.active)return '<p class="sub">Activate this promotion to make its cart available.</p>';
+  const n=Math.min(o.max||6,Math.max(o.min,promoSizes.get(o.id)||o.min));
+  const link=esc(promoLink(o.id,n));
+  const choices=Array.from({length:(o.max||6)-o.min+1},(_,i)=>i+o.min);
+  return `<div class="rule"></div>
+    <div class="row between wrap">
+      <label class="field">Anglers in cart<select data-prefill="${esc(o.id)}">${choices.map(v=>`<option value="${v}" ${v===n?'selected':''}>${v} anglers</option>`).join('')}</select></label>
+      <div><p class="sub">Before tax</p><b class="amount" data-cart-price aria-live="polite">${money(promoPrice(o,n).net)}</b></div>
+    </div>
+    <p class="sub" data-cart-boats>${promoBoats(o,n)}</p>
+    <label class="field">Prefilled cart link<input type="url" data-cart-link readonly spellcheck="false" value="${link}"></label>
+    <div class="row wrap"><button type="button" class="btn" data-copy-cart>Copy link</button>
+      <a class="btn solid" data-open-cart href="${link}" target="_blank" rel="noopener noreferrer">Open cart ${icon('external')}</a></div>`;
+}
 function offers(){
-  return `<div class="notice">Private trips only. Each promotion opens its own express checkout. New and edited offers work in this browser only.</div><div class="smallgrid">${data.offers.map(o=>`<section class="card padded stack"><div class="row between"><h2>${cap(o.species)} · ${o.hours}h</h2><span class="tag ${o.active?'':'grey'}">${o.active?'Active':'Paused'}</span></div>
-    ${row('Minimum',o.min+' anglers')}${row('Group discount',money(o.base))}${row('Per extra angler',money(o.extra))}${row('Shuttle',o.freeShuttle?'Included':'Standard')}
-    <div class="row wrap"><button class="btn" data-deal="${esc(o.id)}">Edit offer</button>${o.active?`<a class="btn solid" href="book.html?offer=${encodeURIComponent(o.id)}">Open checkout ${icon('external')}</a>`:''}</div></section>`).join('')}</div>`;
+  return `<div class="notice stack">
+    <div><h2>Private charters · 2–24 anglers · Single day</h2>
+      <p>Each boat takes up to six anglers. The base discount applies once per group, plus the extra discount for each guest above the minimum. Free shuttle service depends on availability.</p>
+    </div>
+    ${window.SvensonBridge?
+      '<p>After the promotion syncs, share its cart link or give guests the code to use in checkout.</p>':
+      '<div class="row between wrap"><b>Demo changes stay in this browser. Create shareable guest offers in the staff dashboard.</b><a class="btn" href="https://svenson.createlocalmarketing.com/dashboard/#offers">Staff promotions '+icon('external')+'</a></div>'}
+  </div>
+  <div class="smallgrid">${data.offers.map(o=>`<section data-promotion="${esc(o.id)}" class="card padded stack" style="overflow-wrap:anywhere">
+    <div class="row between wrap"><span class="tag ${o.active?'':'grey'}"><i></i>${o.active?'Active':'Paused'}</span>
+      <button class="btn" type="button" data-deal="${esc(o.id)}">Edit offer</button></div>
+    <div><h2>${esc(o.title)}</h2><p class="sub">${esc(trip(o))} · ${o.hours} hours · ${o.min===(o.max||6)?o.min:o.min+'–'+(o.max||6)} anglers</p></div>
+    ${row('Promotion code',o.code?esc(o.code):'Link only')}
+    ${row('Group discount',money(o.base))}${row('Per extra angler',money(o.extra))}
+    ${row('Shuttle',o.freeShuttle?'Free if available':'Standard')}
+    ${promoCart(o)}
+  </section>`).join('')}</div>`;
+}
+function updateCart(select){
+  const n=Number(select.value),o=data.offers.find(x=>x.id===select.dataset.prefill);
+  if(!o?.active||!Number.isInteger(n)||n<o.min||n>(o.max||6))return;
+  promoSizes.set(o.id,n);
+  const card=select.closest('[data-promotion]');
+  const link=promoLink(o.id,n);
+  card.querySelector('[data-cart-link]').value=link;
+  card.querySelector('[data-open-cart]').href=link;
+  card.querySelector('[data-cart-price]').textContent=money(promoPrice(o,n).net);
+  card.querySelector('[data-cart-boats]').textContent=promoBoats(o,n);
+}
+async function copyCart(button){
+  const input=button.closest('[data-promotion]').querySelector('[data-cart-link]');
+  try{
+    await navigator.clipboard.writeText(input.value);
+    announce(window.SvensonBridge?'Cart link copied.':'Demo cart link copied. Local edits work only in this browser.');
+  }catch{
+    input.focus();input.select();
+    announce('Cart link selected. Use Copy on your device.');
+  }
+}
+function tripSchedule(b){
+  if(!b.tripId)return '';
+  const all=S.itinerary(data,b);
+  const days=Array.from(new Set(all.map(x=>x.date)));
+  const items=days.map(day=>{
+    const rows=all.filter(x=>x.date===day);
+    const label=day===b.date?timeDate(day):`<button class="text" data-trip-day="${esc(rows[0].id)}">${timeDate(day)}</button>`;
+    return row(label,(rows.length===1?'Boat ':'Boats ')+rows.map(x=>x.boat).join(', '));
+  }).join('');
+  return `<div class="callout stack"><b>${days.length} fishing days · Order ${esc(b.tripId)}</b>
+    ${days.length>7?`<details><summary>All fishing dates and boats</summary>${items}</details>`:items}
+    ${row('All dates and boats',money(value(all,'total')))}
+    ${row('Total charter balance',money(value(all,'balance')))}
+    <p class="sub">Amounts below are for ${timeDate(b.date)}. Review license credits on the first date.</p></div>`;
 }
 function reservation(id){
   refresh();const b=rows.find(x=>x.id===id);if(!b)return;
-  const g=S.group(data,b), q=b.quote, party=S.itinerary(data,b);
+  const g=S.group(data,b), q=b.quote, party=dailyParty(b);
   openPanel(`Reservation ${esc(b.id)}`,`<div class="row between"><h3>${trip(b)} · ${b.hours}h · ${cap(b.privacy)}</h3>${tag(b.status)}</div>
-    ${row(timeDate(b.date),departure(b)+' · '+span(b))}
+    ${row(timeDate(b.date),departure(b)+' · '+span(b))}${tripSchedule(b)}
     ${b.groupId?`<div class="callout stack"><b>Party of ${b.partySize} · ${party.length} boats</b>${party.map(x=>row(view(x)+' · Boat '+x.boat,x.anglers+' × '+money(x.quote.rate))).join('')}${row('Party fare before tax',money(value(party,'net')))}</div>`:''}${row('Boat '+b.boat,'Capt. '+crew[b.boat])}${row('Party',b.anglers+' anglers')}
     ${g.length>1?`<div class="callout">Also aboard · ${g.filter(x=>x.id!==b.id).map(view).join(' ')}<br>${pax(g)} of 6 seats occupied</div>`:''}
     ${row('Charter marina',S.marina)}
@@ -339,7 +429,7 @@ function reservation(id){
     ${q.assisted?`<div class="notice stack">${row('State prepayment',money(q.licenseTotal))}${row('Online booking fee · '+q.items+' × '+money(q.itemFee)+(b.anglers>=2?' (50% off)':''),money(q.serviceFee))}${row('Total due at checkout',money(q.due))}<button class="text" data-ledger>Review angler credits →</button></div>`:''}
     ${row(b.status==='Cancelled'?'Charter refund preview':'Charter balance',money(b.status==='Cancelled'?q.charterDue:q.balance))}
     ${b.adjustment?row('Match refund preview',money(b.adjustment)):''}
-    ${S.active(b)?`<div class="rule"></div><div class="row between"><label class="field">${g.length>1?'Move all parties':'Move trip'}<select id="vessel">${S.boats.filter(n=>n!==b.boat).map(n=>`<option value="${n}">Boat ${n} · ${crew[n]}</option>`).join('')}</select></label><button class="btn" data-move="${b.id}">Reassign</button></div><div id="err" class="danger" role="alert"></div><div class="row wrap"><button class="btn danger" data-cancel="${b.id}">${b.groupId?'Cancel entire party':'Cancel reservation'}</button><button class="btn" data-license="${b.id}">Simulate link resend</button></div>`:''}`);
+    ${S.active(b)?`<div class="rule"></div><div class="row between"><label class="field">${b.tripId?'Move this day only':g.length>1?'Move all parties':'Move trip'}<select id="vessel">${S.boats.filter(n=>n!==b.boat).map(n=>`<option value="${n}">Boat ${n} · ${crew[n]}</option>`).join('')}</select></label><button class="btn" data-move="${b.id}">Reassign</button></div><div id="err" class="danger" role="alert"></div><div class="row wrap"><button class="btn danger" data-cancel="${b.id}">${b.tripId?'Cancel all fishing days':b.groupId?'Cancel entire party':'Cancel reservation'}</button><button class="btn" data-license="${b.id}">Simulate link resend</button></div>`:''}`);
 }
 function confirmMerge(ids){
   const m=matches.find(x=>x.a.id+','+x.b.id===ids);
@@ -351,34 +441,81 @@ function confirmMerge(ids){
     <button class="btn solid" data-combine="${ids}">${icon('match')}Combine on Boat ${a.boat}</button>`);
 }
 function dealForm(id){
-  const o=data.offers.find(x=>x.id===id)||{species:'salmon',hours:4,min:4,base:100,extra:25,active:true,freeShuttle:false};
-  const options=(values,current,unit='')=>values.map(v=>`<option value="${v}" ${v===current?'selected':''}>${cap(String(v))}${unit}</option>`).join('');
+  const o=data.offers.find(x=>x.id===id)||{title:'',species:'salmon',hours:4,min:2,max:24,base:100,extra:0,active:true,freeShuttle:false};
+  const options=(values,current,unit='')=>values.map(v=>`<option value="${v}" ${v===current?'selected':''}>${v==='combo'?'Salmon &amp; halibut':cap(String(v))}${unit}</option>`).join('');
+  const sizes=min=>Array.from({length:25-min},(_,i)=>min+i);
   openPanel(id?'Edit promotion':'New promotion',`<form id="offer" data-id="${esc(id)}" class="stack">
-    <div class="fields"><label>Trip<select name="species">${options(S.species,o.species)}</select></label><label>Length<select name="hours">${options(S.durations(o.species),o.hours,' hours')}</select></label>
-    <label>Minimum party<select name="min">${options([2,3,4,5,6],o.min,' anglers')}</select></label><label>Base discount ($)<input name="base" type="number" min="0" max="9999" required value="${o.base}"></label>
-    <label>Per extra angler ($)<input name="extra" type="number" min="0" max="9999" required value="${o.extra}"></label></div>
-    <label class="field check"><input type="checkbox" name="free" ${o.freeShuttle?'checked':''}>Include free shuttle</label>
-    <label class="field check"><input type="checkbox" name="active" ${o.active?'checked':''}>Active in this browser</label>
-    <div class="notice" id="example"></div><button class="btn solid" type="submit">Save promotion</button></form>`);
-  $('#offer').addEventListener('input',e=>{
-    if(e.target.name==='species'){
-      const hours=$('#offer [name=hours]'),durations=S.durations(e.target.value);
+    <p class="sub">Private charter · Up to six guests per boat · Single day</p>
+    <label class="field">Offer title<input name="title" required maxlength="80" autocomplete="off" value="${esc(o.title)}" placeholder="Full-day halibut special"></label>
+    <label class="field">Promotion code (optional)<input name="code" minlength="3" maxlength="30" autocomplete="off" autocapitalize="characters" spellcheck="false" value="${esc(o.code||'')}" placeholder="HALIBUT250" aria-describedby="code-help"></label>
+    <p id="code-help" class="sub">Use 3–30 letters, numbers, hyphens or underscores. Leave blank to offer a cart link only.</p>
+    <div class="fields">
+      <label>Trip<select name="species">${options(S.species,o.species)}</select></label>
+      <label>Length<select name="hours">${options(S.durations(o.species),o.hours,' hours')}</select></label>
+      <label>Minimum party<select name="min">${options(sizes(2),o.min,' anglers')}</select></label>
+      <label>Maximum party<select name="max">${options(sizes(o.min),o.max||6,' anglers')}</select></label>
+      <label>Base discount ($)<input name="base" type="number" min="0" max="9999" required value="${o.base}"></label>
+      <label>Per extra angler ($)<input name="extra" type="number" min="0" max="9999" required value="${o.extra}"></label>
+    </div>
+    <label class="field check"><input type="checkbox" name="free" ${o.freeShuttle?'checked':''}>Include free shuttle if available</label>
+    <label class="field check"><input type="checkbox" name="active" ${o.active?'checked':''}>${window.SvensonBridge?'Active for guest checkout':'Active in this browser'}</label>
+    <div class="notice" id="example" aria-live="polite"></div>
+    <p id="promo-error" class="danger" role="alert" hidden></p>
+    <button class="btn solid" type="submit">Save promotion</button></form>`);
+  const form=$('#offer');
+  form.addEventListener('input',e=>{
+    const field=e.target;
+    field.setCustomValidity('');
+    $('#promo-error').hidden=true;
+    if(field.name==='species'){
+      const hours=form.elements.hours,durations=S.durations(field.value);
       hours.innerHTML=options(durations,durations.includes(+hours.value)?+hours.value:durations[0],' hours');
     }
+    if(field.name==='min'){
+      const max=form.elements.max,min=Number(field.value);
+      max.innerHTML=options(sizes(min),Math.max(min,Number(max.value)),' anglers');
+    }
+    if(field.name==='code'||field.name==='title')return;
     offerExample();
-  });offerExample();
+  });
+  form.elements.code.addEventListener('change',e=>{e.target.value=e.target.value.trim().toUpperCase()});
+  offerExample();
 }
 function offerData(){
   const el=$('#offer'),f=new FormData(el);
-  return {id:el.dataset.id,species:f.get('species'),hours:+f.get('hours'),min:+f.get('min'),base:+f.get('base'),extra:+f.get('extra'),freeShuttle:f.has('free'),active:f.has('active')};
+  return {id:el.dataset.id,title:f.get('title').trim(),code:f.get('code').trim().toUpperCase(),species:f.get('species'),hours:+f.get('hours'),min:+f.get('min'),max:+f.get('max'),base:+f.get('base'),extra:+f.get('extra'),freeShuttle:f.has('free'),active:f.has('active')};
 }
 function offerExample(){
-  const o=offerData(),row=data.rates[o.species][o.hours],prices=[];
-  for(let n=o.min;n<=6;n++){
-    const total=row[n<4?n-1:3]*n,discount=Math.min(total,o.base+o.extra*(n-o.min));
-    prices.push(n+' anglers · '+money(total-discount)+' before tax ('+money(discount)+' off)');
+  const o=offerData(),prices=[];
+  for(let n=o.min;n<=o.max;n++){
+    const q=promoPrice(o,n);
+    prices.push(row(n+' anglers',money(q.net)+' ('+money(q.discount)+' off)'));
   }
-  $('#example').innerHTML=prices.join('<br>');
+  $('#example').innerHTML='<h3>Group total before tax</h3><div tabindex="0" role="region" aria-label="Discounted charter totals" style="max-height:125px;overflow:auto">'+prices.join('')+'</div>';
+}
+async function saveOffer(form){
+  const o=offerData(),fields=form.elements,error=$('#promo-error');
+  const invalid=(input,message)=>{input.setCustomValidity(message);input.reportValidity()};
+  if(!o.title||o.title.length>80||/[<>@\x00-\x1f\x7f]/.test(o.title))return invalid(fields.title,'Enter a title of up to 80 characters without <, > or @.');
+  if(o.code&&!/^[A-Z0-9_-]{3,30}$/.test(o.code))return invalid(fields.code,'Use 3–30 letters, numbers, hyphens or underscores.');
+  if(o.code&&data.offers.some(other=>other.id!==o.id&&other.code?.toUpperCase()===o.code))return invalid(fields.code,'This code belongs to another promotion. Choose a unique code.');
+  const submit=form.querySelector('[type=submit]');
+  if(submit.disabled)return;
+  submit.disabled=true;
+  const staff=window.SvensonBridge;
+  try{
+    const ok=S.offer(o);
+    if(!ok||staff?.sync&&!await staff.sync())throw new Error('Offer was not saved');
+    if(!form.isConnected)return;
+    promoSizes.delete(o.id);
+    modal.close();render();
+    announce(staff?'Promotion saved to the guest preview.':'Promotion saved in this browser.');
+  }catch{
+    submit.disabled=false;
+    error.textContent=staff?'Check the offer settings and sync status. Reload before sharing a cart link.':'Check the offer settings and browser storage.';
+    error.hidden=false;
+    error.scrollIntoView({block:'nearest'});
+  }
 }
 function crewText(n){
   const text=`Boat ${n} · Capt. ${crew[n]} · ${timeDate(date)} AK<br>${dayByBoat(n).map(b=>`${span(b)} · ${b.id} · ${b.status}<br>${b.anglers} anglers · ${cap(b.species)} · ${money(b.quote.balance)} due · Shuttle ${b.shuttle?'yes':'no'}`).join('<br><br>')}`;
@@ -390,6 +527,7 @@ nav.onclick=()=>drawer(false);
 $('#reset').onclick=()=>openPanel('Reset this preview?',`<p>This restores the sample schedule, rates and promotions and removes any test reservations you added in this browser.</p><div class="row"><button class="btn" data-dismiss>Keep changes</button><button class="btn danger" data-reset>Reset sample data</button></div>`);
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&side.classList.contains('shown')){drawer(false);$('#menu').focus()}});
 document.addEventListener('change',e=>{
+  if(e.target.hasAttribute('data-prefill'))return updateCart(e.target);
   if(e.target.id==='date')setDate(e.target.value);
   if(e.target.id==='filter'){filter=e.target.value;render()}
 });
@@ -399,6 +537,11 @@ document.addEventListener('click',event=>{
   const d=button.dataset;
   if('dismiss' in d)return modal.close();
   if('diff' in d)return setDate(offset(date,Number(d.diff)));
+  if('tripDay' in d){
+    const target=data.bookings.find(b=>b.id===d.tripDay);
+    if(target){setDate(target.date);reservation(target.id)}
+    return;
+  }
   if('view' in d)return reservation(d.view);
   if('merge' in d)return confirmMerge(d.merge);
   if('combine' in d)return result(S.merge(...d.combine.split(',')),'Parties combined. The second boat is free for this departure.');
@@ -409,12 +552,15 @@ document.addEventListener('click',event=>{
   }
   if('cancel' in d){
     const b=rows.find(x=>x.id===d.cancel),party=S.itinerary(data,b);
-    openPanel('Cancel '+esc(b.id)+'?',`<p>Release ${pax(party)} seats${party.length>1?' across all '+party.length+' boats':''} and simulate a ${money(value(party,'charterDue'))} charter refund. ${party.some(x=>x.quote.assisted)?'Unissued state credits require separate review.':''} ${b.privacy!=='private'?'Any parties left below four anglers return to matching.':''}</p><div class="row"><button class="btn" data-view="${b.id}">Go back</button><button class="btn danger" data-confirm="${b.id}">Confirm cancellation</button></div>`);return;
+    const dates=[...new Set(party.map(x=>x.date))];
+    const scope=b.tripId?`${pax(dailyParty(b))} seats per day on all ${dates.length} dates, including all boats`:`${pax(party)} seats${party.length>1?' across all '+party.length+' boats':''}`;
+    openPanel('Cancel '+esc(b.tripId||b.id)+'?',`${b.tripId?`<p>${dates.map(timeDate).join(' · ')}</p>`:''}<p>Release ${scope} and simulate a ${money(value(party,'charterDue'))} charter refund. ${party.some(x=>x.quote.assisted)?'Unissued state credits require separate review.':''} ${b.privacy!=='private'?'Any parties left below four anglers return to matching.':''}</p><div class="row"><button class="btn" data-view="${b.id}">Go back</button><button class="btn danger" data-confirm="${b.id}">Confirm cancellation</button></div>`);return;
   }
   if('confirm' in d)return result(S.update(d.confirm,'cancel'),'Test booking cancelled. No payment was changed.');
   if('ledger' in d){modal.close();location.hash='license';return}
   if('credit' in d)return creditAction(d.credit);
   if('forms' in d)return formPanel(d.forms);
+  if('copyCart' in d)return copyCart(button);
   if('copy' in d)return copyInvite(button);
   if('reminder' in d){
     const [id,i]=d.reminder.split(','),r=S.reminder(id,Number(i));
@@ -450,9 +596,7 @@ document.addEventListener('submit',event=>{
     for(const [k,v] of f){const [s,h,i]=k.split('-');next[s][h][i]=Number(v)}
     const ok=S.rates(next);render();announce(ok?'Rates saved for new test bookings.':'Check rates and browser storage.');
   }
-  if(event.target.id==='offer'){
-    const ok=S.offer(offerData());modal.close();render();announce(ok?'Promotion saved for this browser.':'Check offer settings and browser storage.');
-  }
+  if(event.target.id==='offer')return saveOffer(event.target);
 });
 window.addEventListener('hashchange',()=>{filter='All';render();window.scrollTo(0,0);$('#main').focus({preventScroll:true})});
 window.addEventListener('svenson:refresh',()=>{modal.close();render()});

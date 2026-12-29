@@ -1,0 +1,66 @@
+/* Ketchikan calendar and date-led listings */
+.ke-events{padding:clamp(28px,4vw,60px) 0;border-bottom:1px solid var(--rule)}
+.ke-control,.ke-card,.ke-head{scroll-margin-top:135px}
+.ke-control{border-radius:15px;border:1px solid var(--rule);background:white;margin:0 0 46px}
+#ke-toggle{display:flex;align-items:center;gap:18px;width:100%;padding:21px 26px;text-align:left;background:var(--ocean);color:white;border-radius:14px;line-height:1.25}
+#ke-toggle[aria-expanded=true]{border-radius:14px 14px 0 0}
+#ke-toggle>svg:first-child{color:var(--sv-orange);width:36px;height:36px}
+#ke-toggle span{font:600 clamp(23px,2.4vw,31px)/1.2 var(--serif);letter-spacing:-.025em}
+#ke-toggle small{display:block;font:600 14px/1.45 var(--body);color:#c3e9e6;margin-top:4px;letter-spacing:0}
+#ke-toggle b{margin-left:auto;font-size:15px}
+#ke-toggle svg:last-child{width:26px;height:26px}
+#ke-toggle[aria-expanded=true] svg:last-child{transform:rotate(180deg)}
+#ke-month{display:grid;grid-template-columns:1.15fr 1fr;gap:5%;padding:clamp(16px,3vw,36px)}
+.ke-nav,.ke-head,.ke-filters,.ke-info>div{display:flex;gap:10px;align-items:center}
+.ke-nav,.ke-head{justify-content:space-between}
+.ke-nav strong,.ke-agenda h3{font:600 clamp(22px,2.2vw,30px)/1.15 var(--serif);letter-spacing:-.03em}
+.ke-nav button,.ke-days button,.ke-filters button,.ke-filters select{border:1px solid var(--rule);min-height:44px;border-radius:8px}
+.ke-nav button{width:44px}
+.ke-events button:disabled{opacity:.55;cursor:default}
+.ke-days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px;margin:15px 0 10px}
+.ke-days span,.ke-picker p{color:var(--teal);font-size:13px;text-align:center;font-weight:750}
+.ke-days button{position:relative;border-color:transparent;background:#f6f9f8;font-size:15px;font-weight:600}
+.ke-days button.ke-hit{background:#d9f2ee;color:#044e4b;font-weight:850}
+.ke-days button.ke-hit:after{content:"";position:absolute;width:5px;height:5px;bottom:4px;left:calc(50% - 2.5px);background:var(--teal);border-radius:50%}
+.ke-days button[aria-pressed=true],.ke-days button:hover,.ke-nav button:enabled:hover{background:var(--teal);color:white}
+.ke-days button.ke-hit:is([aria-pressed=true],:hover):after{background:var(--sv-orange)}
+.ke-agenda{background:#f1f8f6;border-radius:12px;padding:24px;min-width:0}
+.ke-agenda>div{margin:16px 0}
+.ke-agenda>div>a{display:block;padding:11px 0;border-top:1px solid var(--rule);font-size:16px;font-weight:800}
+.ke-agenda>div>a:hover{color:var(--teal);text-decoration:underline}
+.ke-agenda small{display:block;font-size:13px;font-weight:600;color:#41616a}
+.ke-head{flex-wrap:wrap;gap:20px}
+.ke-head h2{margin-top:6px}
+.ke-filters{font-size:14px;color:var(--teal);font-weight:750}
+.ke-filters select,.ke-filters button{padding:8px 14px;color:var(--ink);font-weight:700;background:white}
+#ke-status{font-size:15px;margin:14px 0 24px}
+.ke-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2vw,26px)}
+.ke-card{display:flex;flex-direction:column;border-radius:14px;background:white;border:1px solid var(--rule);overflow:hidden}
+.ke-picture{position:relative}
+.ke-picture img{aspect-ratio:2.15;object-fit:cover}
+.ke-picture>span{position:absolute;bottom:14px;left:14px;background:var(--ocean);color:white;display:flex;align-items:center;padding:8px 12px;border-radius:7px;gap:8px;font-size:14px;font-weight:800;line-height:1.4}
+.ke-picture svg{color:var(--sv-orange)}
+.ke-info{flex:1;display:flex;flex-direction:column;padding:clamp(18px,1.7vw,25px)}
+.ke-info h3{margin-bottom:14px;line-height:1.14;font-size:clamp(25px,2.1vw,30px);overflow-wrap:anywhere}
+.ke-info div{color:var(--ink);font-weight:700;font-size:14px;line-height:1.45}
+.ke-info div+div{margin-top:7px}
+.ke-info svg{color:var(--teal)}
+.ke-info p{font-size:15px;margin:14px 0 22px}
+.ke-info .ke-actions{margin-top:auto;display:grid;grid-template-columns:1fr 1fr}
+.ke-actions a,#ke-view,#ke-more{display:flex;align-items:center;justify-content:center;text-align:center;border:2px solid var(--teal);background:var(--teal);font-size:14px;font-weight:800;min-height:48px;line-height:1.3;padding:9px 8px;border-radius:7px;color:white}
+.ke-actions a:first-child{background:white;color:var(--teal)}
+.ke-actions a:is(:hover,:focus-visible),#ke-view:is(:hover,:focus-visible),#ke-more:is(:hover,:focus-visible){background:var(--sv-orange);border-color:var(--sv-orange);color:white;text-shadow:var(--sv-label-shadow)}
+#ke-more{margin:28px auto 0;padding-inline:24px}
+.ke-sources{max-width:790px;text-align:center;font-size:14px;margin:28px auto 0}
+.ed-shelf .info time{font-size:15px;color:var(--teal);font-weight:800}
+@media(max-width:1010px){.ke-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.ke-filters{flex-wrap:wrap}.ke-agenda{padding:18px}#ke-month{gap:20px;grid-template-columns:1.2fr 1fr}}
+@media(max-width:760px){#ke-month{grid-template-columns:1fr}.ke-control{margin-bottom:28px}#ke-toggle{padding:16px;gap:10px}#ke-toggle b{display:none}#ke-toggle span{margin-right:auto}#ke-toggle>svg:first-child{width:27px;height:27px}.ke-days{gap:3px}.ke-info p{font-size:14px}.ke-picture>span{font-size:13px;left:10px;bottom:10px}.ke-actions a{font-size:13px}}
+@media(max-width:655px){.ke-grid{grid-template-columns:1fr}.ke-nav strong{font-size:21px}.ke-filters{gap:7px}.ke-filters select,.ke-filters button{padding:7px 10px}.ke-filters select{font-size:16px}.ke-head h2{font-size:36px}.ke-info h3{font-size:27px}}
+@media(max-width:380px){.ke-filters label{width:100%}.ke-nav button{width:36px}#ke-month{padding:10px}.ke-days button{font-size:14px}.ke-actions a{font-size:12px}.ke-picture>span{font-size:12px}#ke-toggle span{font-size:20px}}
+.ke-picture{overflow:hidden;isolation:isolate}
+.ke-info h3 svg{width:.86em;height:.86em;vertical-align:baseline;margin-right:.36em}
+.ke-picture img[src$="/ketchikan-hillside-neighborhood.webp"],
+:is(.ke-picture,.sv-showcase .sv-still,.ed-shelf .card) img[src$="/ketchikan-blueberry-arts-festival-pie-contest.webp"]{transform:scale(2.06)}
+.ed-shelf .card>div:first-child{overflow:hidden}
+.ke-days button:not([aria-pressed=true]):hover{background:#e4efee;color:var(--ink)}
+.ke-days button.ke-hit[aria-pressed=false]:hover:after{background:var(--teal)}
