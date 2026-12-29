@@ -363,3 +363,44 @@ th a{color:var(--teal);text-decoration:underline;text-underline-offset:4px}
 @media(max-width:730px){#finder label .ic.down{display:none}.main-book{padding-inline:10px;min-width:104px}.main-book .ic{display:none}}
 @media(max-width:370px){.main-book{min-width:82px}.scrolled .nav-inner>.logo{width:110px}}
 @media(prefers-reduced-motion:reduce){.nav-inner,.nav-inner>.logo{transition:none}}
+.localbar{background:#075963;color:white}
+.localbar .max,.localbar a,.townlegal{display:flex;align-items:center}
+.localbar .max{justify-content:space-between;gap:8px}
+.localbar strong{letter-spacing:.13em;text-transform:uppercase;font-size:11px;color:#a3dfd9;margin-right:8px}
+.localbar a{gap:8px;font-weight:700;font-size:13px;line-height:1.2;padding:14px 4px}
+.localbar .ic{color:#b4f0e9}
+.localbar a[aria-current],.localbar a:hover{box-shadow:inset 0 -3px var(--fire);background:#ffffff0c}
+.localbar b{display:none}
+.townlegal{flex-wrap:wrap;gap:8px 24px;padding-bottom:25px;font-size:13px;color:#cce5e2}
+@media(min-width:1001px){.foot-grid{grid-template-columns:1.2fr 1fr 1fr 1fr 1fr;gap:24px}}
+@media(max-width:1080px){.localbar strong{display:none}.localbar a{font-size:12px;padding:14px 0}}
+@media(max-width:870px){.localbar .max{width:95%;gap:0}.localbar span{display:none}.localbar b{display:block}.localbar a{justify-content:center;flex:1}}
+@media(max-width:620px){.localbar a{flex-direction:column;gap:5px;font-size:11px;padding:9px 0}.localbar .ic{width:17px;height:17px}.localbar .max{width:99%}.localbar a:first-child{flex:1.35}.townlegal{font-size:12px}}
+html{scroll-padding-top:84px}
+.chapter-layout{display:grid;grid-template-columns:minmax(240px,30%) minmax(0,1fr);gap:clamp(32px,7vw,120px);align-items:start}
+.chapter-layout aside{padding:24px;background:#e8f4f2;border-radius:14px;position:sticky;top:96px;max-height:calc(100dvh - 130px);overflow:auto}
+.chapter-layout aside h2{font-size:27px;margin-bottom:15px}
+.chapter-layout aside a{display:flex;justify-content:space-between;gap:18px;font-size:14px;font-weight:750;align-items:center;padding:12px 0;border-top:1px solid #cddee0}
+.chapter-layout aside a:hover{color:var(--teal);text-decoration:underline}
+.chapter-layout section{padding-block:40px;border-bottom:1px solid var(--rule)}
+.chapter-layout section:first-child{padding-top:0}
+.chapter-layout section h2{font-size:clamp(30px,3vw,42px);margin:10px 0 14px}
+.chapter-layout section p{margin-bottom:16px;font-size:17px}
+.chapter-layout section:target .kicker{color:#af4013}
+@media(max-width:760px){.chapter-layout{display:block}.chapter-layout aside{position:static;max-height:none;margin-bottom:40px}.chapter-layout section p{font-size:16px}}
+.nav-inner>.logo{top:50%;transform:translate(-50%,-50%);height:96%}.scrolled .nav-inner>.logo{top:50%}.nav-inner>.logo img{height:100%}
+.byline{display:flex;align-items:center;flex-wrap:wrap;gap:6px 12px;padding-block:16px;border-bottom:1px solid var(--rule);color:#3e5a63;font-size:13px;font-weight:600}
+.byline a,.in-text-weather{color:#07645f;font-weight:750;text-decoration:underline;text-underline-offset:4px}
+.byline a:first-of-type{margin-left:auto}
+.decision,.rule-note{padding:clamp(22px,3vw,42px);margin-block:42px;background:#e7f4f2;border-radius:14px}
+.decision{display:grid;grid-template-columns:1.15fr 1fr;gap:clamp(20px,4vw,65px);align-items:center}
+.decision h2{font-size:clamp(26px,2.4vw,34px);margin:6px 0 12px}
+.decision b,.rule-note strong{font-size:19px}
+.decision p,.rule-note p{font-size:15px;margin-top:6px}
+.decision>div>div,.rule-note>div{display:flex;gap:14px 20px;flex-wrap:wrap;margin-top:14px}
+.crumb>.max{flex-wrap:wrap}
+.crumb>.max a{max-width:100%;overflow-wrap:anywhere}
+.crumb span{min-width:0}
+@media(max-width:750px){.decision{grid-template-columns:1fr}.byline a:first-of-type{margin-left:0}.byline>span{display:none}.byline time{width:100%}.crumb .ic{width:10px}.crumb>.max{font-size:11px;gap:5px}}
+.picture img,.frame img,.card img{height:auto}
+.follow-links{display:flex;flex-wrap:wrap;gap:18px 27px;padding-block:26px 40px;border-top:1px solid var(--rule)}.follow-links h2{font-size:23px;width:100%}.follow-links a{justify-content:start;text-align:left}.decision>div>div a,.rule-note a{font-size:14px}.ed-story button.text-link{display:flex;text-align:left;margin-block:14px}

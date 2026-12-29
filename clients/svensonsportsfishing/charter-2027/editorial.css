@@ -1,0 +1,28 @@
+.ed-story .text-link,.ed-back .text-link{white-space:normal;overflow-wrap:anywhere}
+.ed-story .text-link svg{flex:none}
+.ed-story aside a+h3{margin-top:36px}
+.ed-shelf{scroll-margin-top:105px}
+.ed-shelf [hidden],.ed-check [hidden]{display:none!important}
+.ed-top,.ed-back,.ed-foot{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+.ed-top{margin-bottom:28px}
+.ed-top h2{margin:0}
+.ed-top label{color:var(--teal);font-size:14px;font-weight:700;max-width:100%}
+.ed-top input{display:block;margin-top:6px;width:290px;max-width:100%;background:var(--off);border:1px solid #8faaa9;padding:12px 15px;border-radius:8px;font:500 16px/1.4 var(--body);color:var(--ink)}
+.ed-shelf output:not(:empty){display:block;margin:16px 0 24px}
+.ed-shelf .card h3{overflow-wrap:anywhere}
+.ed-back{margin-bottom:50px;justify-content:flex-start;column-gap:42px}
+.ed-check{padding:clamp(18px,3vw,32px);background:var(--off);border-radius:14px;border:1px solid var(--rule)}
+.ed-check label{display:flex;gap:13px;align-items:center;font-weight:600;padding:14px 0;cursor:pointer;border-bottom:1px solid var(--rule)}
+.ed-check input{width:22px;height:22px;flex:none;accent-color:var(--teal);cursor:pointer}
+.ed-foot{margin-top:18px;font-size:14px;font-weight:700;color:var(--teal)}
+.ed-foot button{padding:12px 18px;border-radius:8px;color:white;background:var(--teal);font:inherit;border:none;cursor:pointer}
+.ed-foot button:hover{background:var(--ink)}
+@media(max-width:600px){.ed-top label,.ed-top input{width:100%}}
+@media print{
+  body:has(.ed-story) :is(header,.crumb,.ending,footer,.band .frame,.ed-foot button,.skip,.town-nav){display:none!important}
+  body:has(.ed-story) :is(.band,.band .max,.ed-story,.ed-story aside){display:block;color:black;background:white;padding:0}
+  body:has(.ed-story) :is(.band *,.ed-story *){color:black!important;font-size:11pt;line-height:1.45}
+  body:has(.ed-story) :is(h1,h2,h3){font-size:16pt}
+  .ed-story section,.ed-story aside{break-inside:avoid}
+  .ed-story a[href^="http"]::after{content:" (" attr(href) ")";overflow-wrap:anywhere}
+}

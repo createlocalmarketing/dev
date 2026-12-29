@@ -55,7 +55,7 @@
  }
  const d=$('#finder input');if(d){d.min='2027-05-01';d.max='2027-09-30';d.addEventListener('click',()=>{try{d.showPicker()}catch{}})}
  const search=$('#search'),filter=$('#category');
- if(search){
+ if(search&&!$('#directory-results')){
    const items=all('[data-cat]');
    function draw(){const q=search.value.trim().toLowerCase();let count=0;items.forEach(item=>{item.hidden=!!(filter.value&&item.dataset.cat!==filter.value)||!item.textContent.toLowerCase().includes(q);if(!item.hidden)count++});$('#results').textContent=count?count+' of '+items.length+' places':'No matches. Try a different category or spelling.'}
    search.oninput=draw;filter.onchange=draw;$('#clear').onclick=()=>{search.value='';filter.value='';draw();search.focus()};draw()
@@ -109,7 +109,7 @@
  const norm=str=>str.toLowerCase().normalize('NFD').replace(/[^a-z0-9]+/g,' ').trim();
  function results(){
   const queryWords=norm(query.value).split(' ').filter(Boolean);
-  const featured=['gilligan-salmon-tour/','salmon-halibut-combo-charter/','rates/','cruise-ship-fishing/','fishing-license/','captains/'];
+  const featured=['gilligan-salmon-tour/','salmon-halibut-combo-charter/','rates/','cruise-ship-fishing/','fishing-license/','directory/','deals/','travel-guides/','shop/','blog/'];
   const results=window.SV_CATALOG.map(page=>{
    const head=norm(page.title),hint=norm(page.terms+' '+page.section),body=norm(page.description);
    const scores=queryWords.map(word=>head.includes(word)?7:hint.includes(word)?4:body.includes(word)?1:0);
