@@ -1,0 +1,53 @@
+{
+ "routes": 238,
+ "views": 476,
+ "clmScript": "fbbc5b183b608446053c6d5599b6e06c4eaa40d2b3fb3dea24498fb3c536ddde",
+ "sourceSetHash": "d99f9048e760befcd5c59703f718917d432f7919cd05ee7fb9ae6d7f858620b1",
+ "originalSet": "d5b2b991a3f4e3d1423ca86d9090d3f1779334a84e4a8ffc8bd1ada4d210433a",
+ "method": "Full visit at each viewport, followed by a repeat of the seven changed pages at both sizes. HTML SHA-256 checked for each final record. No off-site requests or real transactions.",
+ "retested": [
+  "/alaska-fishing-guide/",
+  "/fr/",
+  "/ja/",
+  "/ketchikan-fishing-charters/",
+  "/ketchikan-halibut-fishing/",
+  "/parks-public-lands/",
+  "/trip-planning/"
+ ],
+ "d": {
+  "overflow": 0,
+  "errors": 0,
+  "viewport": 0,
+  "small": 0,
+  "taps": 0,
+  "duplicates": 0,
+  "broken": 0,
+  "missingAlt": 0,
+  "missingDimensions": 0,
+  "oversized": 0,
+  "failure": 0,
+  "routes": 238,
+  "width": 1440,
+  "sections": 974,
+  "notOneH1": 0,
+  "reusedAcrossRoutes": 0
+ },
+ "m": {
+  "overflow": 0,
+  "errors": 0,
+  "viewport": 0,
+  "small": 0,
+  "taps": 0,
+  "duplicates": 0,
+  "broken": 0,
+  "missingAlt": 0,
+  "missingDimensions": 0,
+  "oversized": 0,
+  "failure": 0,
+  "routes": 238,
+  "width": 390,
+  "sections": 969,
+  "notOneH1": 0,
+  "reusedAcrossRoutes": 0
+ }
+}

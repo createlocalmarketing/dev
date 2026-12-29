@@ -1,0 +1,88 @@
+{
+  "dated_sample": "2026-12-29",
+  "routes": 238,
+  "observations_in_prior_web_sample": 2364,
+  "keyword_basis": {
+    "Historical mapping": 51,
+    "Proposed phrase": 185,
+    "Sample only": 2
+  },
+  "historical_metrics_flagged_as_conflicting": 39,
+  "fit": {
+    "Selected sample": 173,
+    "Context or narrower question": 60,
+    "Related queries only": 5
+  },
+  "related_queries_only": [
+    "/directory/game-care/",
+    "/directory/hunting/",
+    "/directory/local-services/",
+    "/shop/",
+    "/sitemap/"
+  ],
+  "selected_observations_before_merging_duplicate_references": {
+    "Sampled title": 441,
+    "Opened page": 18,
+    "Search excerpt": 92,
+    "Page opened and excerpts inspected": 8,
+    "Related query title": 17
+  },
+  "distinct_page_url_pairs": 538,
+  "unique_external_urls": 439,
+  "distinct_hosts": 231,
+  "single_host_only": [
+    "/blog/last-port-fishing/",
+    "/blog/seven-anglers-two-boats/",
+    "/contact/",
+    "/deals/submit-offer/",
+    "/directory/business/alaska-air-cargo/",
+    "/directory/business/alaska-legends-cider-wine/",
+    "/directory/business/baleen-brewing-co/",
+    "/directory/business/budget-car-rental-ketchikan-airport/",
+    "/directory/business/cape-fox-lodge/",
+    "/directory/business/clover-pass-resort/",
+    "/directory/business/highlander-laundromat/",
+    "/directory/business/inter-island-ferry-authority/",
+    "/directory/business/peacehealth-medical-center/",
+    "/directory/business/sourdough-cab-company/",
+    "/directory/business/temsco-helicopters-ketchikan/",
+    "/directory/business/the-landing-hotel/",
+    "/directory/business/the-tipsy-crab/",
+    "/directory/culture/tlingit-culture/",
+    "/directory/game-care/trophy-freight/",
+    "/directory/outdoors/",
+    "/directory/shop/sporting-goods/",
+    "/directory/stay/glamping/",
+    "/hiking-trails/ward-lake/",
+    "/inside-ketchikan/history/canneries/",
+    "/news/",
+    "/news/business-community/",
+    "/news/corrections/",
+    "/news/fishing-hunting/",
+    "/privacy/",
+    "/safety-survival/"
+  ],
+  "routes_with_2_or_more_hosts": 208,
+  "routes_with_5_or_more_hosts": 20,
+  "unique_editorial_checks": 238,
+  "static_text_sha256": "55a8b6d1891e44ea1abf66317e9c40f16bcb7334e1699d837770d13169cb8321",
+  "source": {
+    "sample": "uiupdate/base/audit/2026-12-29/organic-results.jsonl",
+    "historic_measurement": "preflight/ingest/package/Keyword-map.csv",
+    "unmapped_proposals": "preflight/page-review.csv",
+    "questions_and_editorial_checks": "preflight/ingest/package/Page-briefs.csv for 236 prior routes. French and Japanese editorial checks added here.",
+    "charter_inspections": "uiupdate/base/audit/2026-12-29/charter-competitors.json",
+    "comparison_register": "protocol/report/competitor-evidence.csv",
+    "site": "Dec 29 static build at uiupdate/base/dist"
+  },
+  "interpretation": [
+    "Private working comparison of the 238 visitor routes. Five transactional routes and 86 redirects are outside the sample. The preview is excluded from indexing.",
+    "Query order and result index refer to archived file offsets, starting at 1. Google rank, ads, local placement, current keyword demand and engagement were not measured.",
+    "Prior result titles and URLs are observations only. No new live fetch was used for this register. Earlier source inspections and search excerpts are separated in evidence.csv. If sources are combined for one URL, the notes follow method order.",
+    "Each page has a practical editorial check. Revalidate against the preview before treating an earlier brief as a current omission. A proposed keyword has no measured demand attached. Blank volumes are unknown. Conflicting historical metrics are unsuitable for forecasting.",
+    "Search copy means title, H1 and meta description together. Phrase diagnostics ignore punctuation, accents, common function words and broad place names. They are literal diagnostics, without stemming, and should never be used to force extra words into a page.",
+    "A repeated comparison word appeared in a selected title and across at least two external hostnames in that route’s original sample. Host counts describe wording, including potentially off-topic results. Check names, plurals and intent before applying.",
+    "The primary references distinguish direct samples from wider contexts and explicitly labeled related searches. A comparison may be a public source, publisher, marketplace or business listing. A title does not verify a service, date, credential or price.",
+    "Full comparison links are in evidence.csv under the same Path. Unique host counts normalize www and selected borough aliases. Several independently listed subdomains can belong to one organization."
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-29T19:29:19.001006+00:00",
+  "code": "https://github.com/createlocalmarketing/clm-platform/blob/918dd9ce5b9c0e55c62fc4097006ea9bd2210bfd/mcp-server/abilities/serp_optimizer.py",
+  "definitions": "https://github.com/createlocalmarketing/clm-platform/blob/918dd9ce5b9c0e55c62fc4097006ea9bd2210bfd/quality-data/serp-panels/data/serp-features.v1.json",
+  "method": "Official CLM repository Python ability, run offline with its versioned data. Proposed site role and language assigned by route. Fishing charter is the project reference category, never an assertion about a listed business or a verified GBP selection. Feature lists are conditional research guidance. Static source counts are collected independently and do not prove eligibility, compliance, or current Google visibility. No search positions were measured in this step. Exclude authenticated, transactional and redirect routes from editorial opportunity counts.",
+  "stats": {
+    "roles": {
+      "operator": 35,
+      "application": 5,
+      "publisher": 63,
+      "directory": 137,
+      "commerce": 3
+    },
+    "routes": 243,
+    "preview_noindex": 243,
+    "reference_mappings": 238,
+    "mapped_historical_queries": 51,
+    "historical_query_count": 51,
+    "category": {
+      "gcid": "gcid:fishing_charter",
+      "name": "Fishing charter",
+      "industry": "Agriculture, Farming & Natural Resources",
+      "in_us_source": true
+    },
+    "operator_features": {
+      "WEBSITE_CONDITIONAL": 14,
+      "GBP_PROFILE_CONDITIONAL": 7,
+      "CATEGORY_RESEARCH_CANDIDATE": 1,
+      "NO_CATEGORY_ASSOCIATION_ESTABLISHED": 22,
+      "GOOGLE_POLICY_RESTRICTED": 1
+    },
+    "canonical_module_unit_tests_passed": 9,
+    "saved_queries": 997,
+    "saved_queries_matching_ketchikan_svenson_or_fishing_charter": 0,
+    "verified_live_appearances": null,
+    "verification": {
+      "own_collector_captures": 0,
+      "paid_api_calls": 0,
+      "catalog": "THIRD_PARTY_SEPTEMBER_2026",
+      "matrix": "RULE_DERIVED_V2",
+      "google_category_attributes": "NOT_IMPORTED",
+      "google_service_types": "NOT_IMPORTED",
+      "google_more_hours": "NOT_IMPORTED",
+      "serp_visibility": "NOT_OBSERVED",
+      "source": "createlocalmarketing/clm-platform/quality-data/serp-panels"
+    }
+  }
+}
