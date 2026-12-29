@@ -45,6 +45,9 @@ function publish(rel) {
       throw Error('Check preview metadata for ' + rel);
     }
     let page=require('./search-copy.cjs')(require('./banner-photos.cjs')(injectGuestUi(html,rel),rel),rel);
+    if(!page.includes('http-equiv="refresh"')){
+      for (const step of ['guide-depth','directory-depth','visitor-edits','natural-copy','two-guides','media-seo']) page=require('./'+step+'.cjs')(page,rel);
+    }
     // Only booking and dispatch need the full cruise calendar.
     if (page.includes('book.js?')||rel==='dashboard.html'){
       page=page.replace(/<script defer src="[^"]*engine\.js[^"]*"><\/script>/,
@@ -57,7 +60,7 @@ function publish(rel) {
       .replace('src="dashboard.js"','src="dashboard.js?v=3"')
       .replaceAll('engine.js?v=8','engine.js?v=11')
       .replaceAll('book.css?v=7','book.css?v=9')
-      .replaceAll('catalog.js?v=9','catalog.js?v=12')
+      .replaceAll('catalog.js?v=9','catalog.js?v=13')
       .replaceAll('book.js?v=14','book.js?v=18')
       .replaceAll('weather.js?v=10','weather.js?v=13')
       .replaceAll('weather.css?v=10','weather.css?v=14'));
@@ -82,6 +85,7 @@ for (const required of ['index.html','book.html','dashboard.html','directory/ind
 }
 if (!fs.readFileSync(path.join(__dirname,'robots.txt'),'utf8').includes('Disallow: /')) throw Error('Missing preview exclusion');
 fs.mkdirSync(out, {recursive:true});
+Object.assign(require('./contacts.cjs'),require('./directory-depth.cjs').contacts);
 const places=require('./places.cjs'), harbor=require('./harbor.cjs'), waterfront=require('./waterfront.cjs');
 let menu;
 const build=async()=>{
@@ -96,6 +100,11 @@ for (const file of fs.readdirSync(__dirname)) {
   if (/\.(html|css|js)$/.test(file) || file === 'robots.txt') publish(file);
 }
 waterfront.prepare(out);
+require('./guide-depth.cjs').catalog(out);
+require('./media-seo.cjs').prepare(out);
+require('./share-cards.cjs').prepare(out);
+require('./one-use.cjs').prepare(out);
+require('./two-guides.cjs').prepare(out);
 console.log('Prepared',pages,'preview pages for',preview);
 };
 build().catch(err=>{console.error(err);process.exitCode=1});

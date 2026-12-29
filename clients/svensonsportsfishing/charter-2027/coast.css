@@ -1,0 +1,64 @@
+/* Reading and navigation when a photograph belongs elsewhere. */
+.coast-notes,.coast-languages{width:min(90%,780px);margin-inline:auto;overflow-wrap:anywhere}
+.coast-notes{padding:clamp(30px,4vw,65px) 0 55px;line-height:1.76;color:#24404c}
+.coast-notes h2{font:620 clamp(27px,3vw,38px)/1.13 var(--serif,Georgia);color:#072e3b;letter-spacing:-.025em;text-wrap:balance;margin:1.35em 0 .62em}
+.coast-notes h2:first-child{margin-top:0}
+.coast-notes p{margin:0 0 1em;font-size:clamp(16px,1.3vw,18px)}
+.coast-notes a,.coast-languages a,.coast-album a{color:#005d65;font-weight:700;text-decoration:underline;text-decoration-color:#549497;text-underline-offset:.18em}
+.coast-languages{display:flex;gap:15px 28px;flex-wrap:wrap;border-top:1px solid #cee3dd;padding-top:24px}
+.coast-languages a{padding:10px 2px}
+.coast-album{padding:24px 0;font-size:18px}
+.coast-anchor,[id^=coast-part]{scroll-margin-top:140px}
+main .frame.coast-index,main .sv-panel .sv-still.coast-index{background:#0b3945;border:1px solid #48727a;aspect-ratio:auto;min-height:0;box-shadow:none;padding:clamp(18px,3vw,40px);border-radius:16px;margin:0;order:2;isolation:isolate}
+main .frame.coast-index:before,main .frame.coast-index:after{display:none}
+main .coast-index nav{width:100%;display:block}
+.coast-index strong{display:block;font-size:12px;text-transform:uppercase;letter-spacing:.13em;color:#ffae80;margin-bottom:16px}
+main .coast-index a{display:flex;align-items:center;justify-content:space-between;gap:18px;color:white;font-size:clamp(15px,1.5vw,18px);font-weight:600;line-height:1.45;text-decoration:none;padding:14px 0;border-top:1px solid #48727a}
+main .coast-index a span{font-size:20px;color:#ff9357}
+main .coast-index a:hover,main .coast-index a:focus-visible{color:#ffb386}
+main .coast-empty{display:none}
+main .sv-panel:not(:has(.sv-still)),main .sv-panel:has(.coast-empty),main .feature .row:not(:has(.frame)),main .wf-feature:not(:has(figure)),main .wf-faq:not(:has(figure)),main .dp-feature:not(:has(.dp-picture)),main .dp-offers>.dp-card:only-child:not(:has(.dp-picture)),main .sv-fit-grid[data-count="1"] .sv-fit-card:not(:has(img)){grid-template-columns:minmax(0,1fr)}
+main .sv-panel:not(:has(.sv-still)) .sv-copy,main .sv-panel:has(.coast-empty) .sv-copy{max-width:860px}
+main .feature .row:not(:has(.frame)),main .wf-faq:not(:has(figure)){max-width:920px}
+main .feature .row:not(:has(.frame))>*{grid-column:auto;max-width:none}
+main :is(.coast-notes,.wf-feature,.wf-faq) p{max-width:80ch}
+main .wf-feature>div,main .wf-faq>div{width:100%;min-width:0}
+main :is(.sv-trip-box,.sv-fit-card,.card,.wf-feature,.sv-benefit,.dp-card):not(:has(img)){border-top:4px solid #ff9357}
+main .coast-step{margin:22px 24px 0;display:block;font:600 31px/1 var(--serif,Georgia);color:#11686b}
+main .wf-frame:not(:has(img)){border-top:4px solid #ff9357}
+main .wf-gallery .wf-frame>div{width:100%}
+main .dr-main .dr-groups .kp-category{padding-top:16px;border-top:4px solid #ff9357}
+main .kp-view{display:flex;justify-content:space-between;align-items:center;gap:10px;aspect-ratio:auto;min-height:64px;background:#0d424c;padding:10px 15px}
+main .kp-view figcaption{position:static;background:none;padding:0;text-shadow:none;color:#fff;font-size:13px;line-height:1.45;min-width:0}
+main .dr-main .kp-view button[data-kp-save]{position:static;flex-shrink:0;min-height:44px}
+main .dr-main .kp-n1 .kp-place,main .kp-routes article{grid-template-columns:1fr}
+main .dr-main .kp-n1 .kp-view{min-height:64px}
+main .kp-photo{background:#0d424c;padding:14px 20px}
+main .kp-photo strong{position:static;padding:0;background:none}
+main .ke-picture,main .dh-image{background:#0d424c;padding:15px 20px;aspect-ratio:auto;height:auto;min-height:0}
+main .ke-picture>span,main .dh-image .dh-saving{position:static;display:inline-flex;background:none;padding:0;color:white;font-size:15px}
+main .card>div:empty{display:none}
+main :is(.sv-fit-card,.dp-card,.card) :is(h2,h3){text-wrap:balance}
+main .sv-panel:has(.coast-index){row-gap:26px}
+@media(max-width:760px){main .sv-panel:has(.coast-index){display:flex;flex-direction:column;align-items:stretch}main .coast-index a{min-height:48px;padding:11px 0}main .coast-index strong{margin-bottom:10px}main .sv-panel .sv-still.coast-index{padding:16px 20px 10px}}
+
+main .dr-main figure.kp-view{justify-content:flex-end;background:#e7f3f0;padding-block:8px;min-height:58px}
+main .coast-rate{padding:18px 0;border-bottom:1px solid #bad5ce}
+main .coast-rate summary{cursor:pointer;color:#092f40;font:600 clamp(23px,2.3vw,32px)/1.28 var(--serif,Georgia)}
+main .coast-rate p{padding-top:12px}
+main .dp-showcase .sv-panel:not(:has(.sv-still)) .sv-copy{max-width:760px;margin:auto;text-align:center}
+main .dp-showcase .sv-panel:not(:has(.sv-still)) :is(.sv-rubric,.sv-pair,.sv-story-actions){justify-content:center}
+main .dp-showcase .sv-panel:not(:has(.sv-still)) p{margin-inline:auto}
+/* Small links in the byline, utilities and site index must still be easy to hit. */
+body header .utility :is(a,button),body footer :is(a,button),body .townlegal a,body main :is(.crumb,.ed-back,.byline,.follow-links,.wf-checked,.ke-sources,.ed-related) a,body main a.text-link,body .localbar .svm-pair a{min-height:28px;display:inline-flex;align-items:center}
+body .svm-pair .svm-expand,body header .site-look{min-width:24px}
+body .svm-pair .svm-expand{flex-shrink:0}
+body :is(main,header,footer,.localbar) :is(.kicker,.sv-label-mark,.sv-member,.sv-member span,.eyeline,.hb-kicker,.sv-rubric,.sv-count){font-size:max(12px,.75rem)}
+body .utility .max>span,body main .quicklinks>a{font-size:12px}
+body main .coast-notes a{padding-block:3px;box-decoration-break:clone}
+body main :is(.ed-story,.story) p a{padding-block:3px}
+body .sv-pair a:focus-visible,body a:focus-visible,body button:focus-visible,body summary:focus-visible{outline:3px solid #ff9357;outline-offset:3px}
+body header .svm-pair>a,body main :is(th a,button.text-link,.coast-album a){min-height:28px;display:inline-flex;align-items:center}
+body main :is(.listing,.kp-tip,.dr-main) p a{padding-block:5px}
+body main .sv-showcase .sv-copy .kicker,body .crumb .max :is(span,a),body .utility .max>a,body .utility .max>span:first-child,body .utility .max .site-look{font-size:12px}
+@media(max-width:580px){body .utility .max>span:first-child::after{display:none}.coast-state{display:none}body main th a{font-size:12px}}
