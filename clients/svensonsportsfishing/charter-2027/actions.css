@@ -51,7 +51,7 @@ main .sv-compact svg.sv-story-icon{width:17px;height:17px}
   body main .sv-pair.sv-compact>a,main .sv-compact .sv-book-label b{font-size:14px}
 }
 /* Where there is a single destination, use a full card action with an open chevron. */
-body header .svm-tray .svm-tile .svm-action,
+body>.svm-tray .svm-tile .svm-action,
 body main :is(.card .info a.text-link,.wf-zone .wf-btn,.wf-port .wf-btn,.sv-arrival .sv-story-link,.title-row .text-link,.kp-category b){
   background:var(--sv-green);color:white;border:0;border-radius:6px;
   min-height:46px;padding:12px 16px;font-size:14px;font-weight:800;line-height:1.32;
@@ -59,8 +59,8 @@ body main :is(.card .info a.text-link,.wf-zone .wf-btn,.wf-port .wf-btn,.sv-arri
 }
 body main :is(.card .info a.text-link,.wf-guest .wf-btn,.wf-news .wf-btn,.sv-arrival .sv-story-link){width:100%;margin-top:auto}
 body main .sv-arrival .sv-story-link{margin-top:12px}
-body header .svm-tray :is(.svm-intro,.svm-tile) .svm-action svg{color:inherit}
-body header .svm-tray .svm-tile:is(:hover,:focus-visible) .svm-action,
+body>.svm-tray :is(.svm-intro,.svm-tile) .svm-action svg{color:inherit}
+body>.svm-tray .svm-tile:is(:hover,:focus-visible) .svm-action,
 body main :is(.card .info a.text-link,.wf-zone .wf-btn,.wf-port .wf-btn,.sv-arrival .sv-story-link,.title-row .text-link):is(:hover,:focus-visible),
 body main .kp-category:is(:hover,:focus-visible) b{background:var(--sv-orange);text-shadow:var(--sv-label-shadow);color:white;text-decoration:none}
 body main :is(.card .info a.text-link,.wf-btn,.title-row .text-link,.story aside a.text-link,.dr-profile aside a.text-link,.kp-category b,.kp-shortcuts a:first-child)>svg:last-child,
@@ -82,15 +82,12 @@ main .card .info .sv-pair>a:last-child{position:relative}
 body main :is(.story aside a.text-link,.dr-profile aside a.text-link,.kp-shortcuts a:first-child,.wf-jump a):is(:hover,:focus-visible){
   background:var(--sv-orange);text-shadow:var(--sv-label-shadow);border-color:var(--sv-orange);color:#fff;text-decoration:none
 }
-body .svm-pair.svm-book,body .svm-pair.svm-book>:is(.main-book,.svm-expand),
-body header .svm-tray .svm-intro .svm-action,
+body>.svm-tray .svm-intro .svm-action,
 body main .btn:is(.orange,.teal):not(.sv-pair a),body main :is(.primary,.toCheckout):not(:disabled),
 body #guest-panel .ga-main:not(:disabled){
   background:var(--sv-green);color:white
 }
-body .svm-pair.svm-book:is(:hover,:focus-within,.svm-on),
-body .svm-pair.svm-book:is(:hover,:focus-within,.svm-on)>:is(.main-book,.svm-expand),
-body header .svm-tray .svm-intro .svm-action:is(:hover,:focus-visible),
+body>.svm-tray .svm-intro .svm-action:is(:hover,:focus-visible),
 body main .btn:is(.orange,.teal):not(.sv-pair a):is(:hover,:focus-visible),
 body main :is(.primary,.toCheckout):not(:disabled):is(:hover,:focus-visible),
 body #guest-panel .ga-main:not(:disabled):is(:hover,:focus-visible){

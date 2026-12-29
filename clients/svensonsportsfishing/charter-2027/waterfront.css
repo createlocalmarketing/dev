@@ -49,3 +49,65 @@
 img[src$="sv-ktn-floatplane.webp"]{object-position:50% 78%}
 img[src$="sv-ktn-port.webp"]{object-position:50% 54%}
 img[src$="sv-ktn-harbor.webp"]{object-position:50% 60%}
+
+/* Editorial trip and visitor guides */
+.wf-pane[hidden],.ed-shelf .card[hidden]{display:none!important}
+.wf-top{align-items:flex-end}
+.wf-top>div:first-child{flex:1 1 425px}
+.wf-top h2{font-size:clamp(31px,3.2vw,47px);line-height:1.12;text-wrap:balance}
+.wf-options{padding-bottom:3px}
+.wf-frame>button{padding:0;border:0;display:block;overflow:hidden;cursor:zoom-in}
+.wf-frame button span{z-index:1;display:grid;place-items:center}
+.wf-frame>div{min-width:0}
+.wf-frame h3,.wf-feature h3{font-size:clamp(23px,2.1vw,31px);line-height:1.14;text-wrap:balance;margin:0}
+.wf-frame>div p{line-height:1.65}
+.wf-feature{border:1px solid #cee3dd;background:#fff;display:grid;grid-template-columns:minmax(0,44%) minmax(0,1fr);overflow:hidden;border-radius:16px}
+.wf-feature>div{display:grid;gap:17px;align-content:center;padding:clamp(22px,3vw,45px)}
+.wf-feature h3{font-size:clamp(28px,2.6vw,40px)}
+.wf-feature p{margin:0}
+.wf-feature figure{position:relative;margin:0;min-height:300px;overflow:hidden}
+.wf-feature figure img{position:absolute;width:100%;height:100%;object-fit:cover}
+.wf-feature figcaption{position:absolute;bottom:0;left:0;right:0;padding:45px 18px 15px;font-size:13px;font-weight:650;line-height:1.38;color:#fff;background:linear-gradient(transparent,#021e2cea)}
+.wf-zone .wf-source,.wf-zone .wf-checked{font-size:13px;line-height:1.45;color:#46615f}
+.wf-checked{margin:15px 0 0}
+.wf-checked a{text-decoration:underline;text-underline-offset:3px}
+.wf-player video{height:auto}
+.wf-player>div{min-width:0}
+.wf-player{grid-template-columns:minmax(0,1.35fr) minmax(320px,1fr)}
+.wf-player .wf-caption h3{margin-top:10px}
+.wf-caption ol{font-size:15px;line-height:1.55;margin:0;padding:0 0 0 22px;color:#f1fffc}
+.wf-caption li{margin-bottom:7px;padding-left:3px}
+.wf-caption li::marker{color:#ffad80;font-weight:800}
+.wf-player aside .sv-pair.sv-compact{margin-top:5px}
+.wf-zone .sv-pair svg{flex:none;width:17px;height:17px;color:inherit}
+.wf-player .wf-choices button:first-child{grid-column:1/-1}
+.wf-zone :is(.wf-frame,.wf-feature) [data-scene="ketchikan-blueberry-festival"],.wf-zone :is(.wf-frame,.wf-feature) [data-scene="ketchikan-hillside-homes"]{transform:scale(2.1)}
+.wf-zone :is(.wf-frame,.wf-feature) [data-scene="ketchikan-alaska-fish-house"]{transform:scale(1.18)}
+.wf-zone :is(.wf-frame,.wf-feature) [data-scene="ketchikan-downtown-shuttle"]{transform:scale(1.16)}
+.wf-zone [data-scene="sv-ktn-floatplane"]{object-position:50% 78%}
+.wf-zone [data-scene="sv-ktn-port"]{object-position:50% 54%}
+.wf-zone [data-scene="sv-ktn-harbor"]{object-position:50% 60%}
+.wf-zone .wf-lightbox img{width:100%}
+.wf-zone :is(button,a):focus-visible,.wf-port a:focus-visible{outline:3px solid #e97029;outline-offset:3px}
+.wf-zone .wf-frame>button:focus-visible{outline-offset:-5px}
+.wf-port .wf-btn:is(:hover,:focus-visible),.wf-options button:is(:hover,:focus-visible){background:var(--sv-orange);border-color:var(--sv-orange);color:white;text-shadow:var(--sv-label-shadow)}
+#wf-event-filter{border:1px solid #7ea6a4;border-radius:8px;background:white;padding:12px;color:#074945;font-weight:700;max-width:100%}
+@media(max-width:980px){.wf-player{grid-template-columns:1fr}}
+@media(max-width:740px){.wf-feature{grid-template-columns:1fr}.wf-feature figure{min-height:0;aspect-ratio:1.7}.wf-top>div:first-child{flex-basis:100%}.wf-options{width:100%}}
+@supports (object-view-box:inset(10%)){
+ .wf-zone :is(.wf-frame,.wf-feature) [data-scene="ketchikan-blueberry-festival"],.wf-zone :is(.wf-frame,.wf-feature) [data-scene="ketchikan-hillside-homes"]{transform:none;object-view-box:inset(26%)}
+ .wf-zone :is(.wf-frame,.wf-feature) [data-scene="ketchikan-alaska-fish-house"]{transform:none;object-view-box:inset(8%)}
+ .wf-zone :is(.wf-frame,.wf-feature) [data-scene="ketchikan-downtown-shuttle"]{transform:none;object-view-box:inset(7%)}
+}
+.wf-faq{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.9fr);gap:clamp(22px,4vw,60px);align-items:start;margin-block:45px 70px;border-top:1px solid #cce2dd;padding-top:38px}
+.wf-faq h2{font-size:clamp(29px,3vw,43px);text-wrap:balance;line-height:1.14}
+.wf-faq details{background:white;border:1px solid #c4dad6;border-radius:9px;margin:0 0 10px;overflow:hidden}
+.wf-faq summary{display:flex;align-items:center;justify-content:space-between;padding:16px 20px;gap:16px;cursor:pointer;font-weight:750;line-height:1.5;color:#073544}
+.wf-faq summary::-webkit-details-marker{display:none}
+.wf-faq summary:after{content:"+";color:#0d746f;font-size:25px;line-height:1}
+.wf-faq details[open] summary:after{content:"−"}
+.wf-faq summary:is(:hover,:focus-visible),.wf-faq details[open] summary{background:#e8f5f2}
+.wf-faq summary:focus-visible{outline:3px solid #0d746f;outline-offset:-4px}
+.wf-faq details p{font-size:16px;margin:0;padding:16px 20px 21px}
+.wf-zone .wf-caption svg{color:#8cdcd4}
+@media(max-width:820px){.wf-faq{grid-template-columns:minmax(0,1fr);margin-block:34px;padding-top:25px}}

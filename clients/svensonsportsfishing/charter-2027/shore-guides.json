@@ -1,0 +1,3582 @@
+{
+  "photos": {
+    "all-day": {
+      "slug": "clover-pass-family-fishing-day",
+      "alt": "A family beside the fish rack under the Clover Pass sign",
+      "width": 1067,
+      "height": 800
+    },
+    "boat-crew": {
+      "slug": "ketchikan-anglers-by-charter-boat",
+      "alt": "Four anglers on the dock beside a white cabin boat",
+      "width": 1100,
+      "height": 618
+    },
+    "boat-gear": {
+      "slug": "salmon-trolling-rods-downrigger-ketchikan",
+      "alt": "Crew member by trolling rods and a downrigger at the rail",
+      "width": 600,
+      "height": 800
+    },
+    "boat-halibut": {
+      "slug": "inside-passage-fishing-boat-aerial",
+      "alt": "Fishing boat crossing open water between forested islands",
+      "width": 607,
+      "height": 456
+    },
+    "boat-salmon": {
+      "slug": "ketchikan-charter-boat-turning-wake",
+      "alt": "A white wake curves behind a charter boat off a wooded shore",
+      "width": 574,
+      "height": 431
+    },
+    "catch-halibut": {
+      "slug": "pacific-halibut-at-charter-rail",
+      "alt": "An angler holds a halibut upright by the rail",
+      "width": 1100,
+      "height": 618
+    },
+    "charter": {
+      "slug": "clover-pass-charter-guests-catch",
+      "alt": "Charter guests beside their catch on the dock at Clover Pass",
+      "width": 1100,
+      "height": 733
+    },
+    "combo-trip": {
+      "slug": "salmon-halibut-combo-clover-pass-marina",
+      "alt": "Salmon and bottom fish at the Clover Pass Marina rack",
+      "width": 1067,
+      "height": 800
+    },
+    "crew-photo": {
+      "slug": "alaska-orange-rockfish-dock",
+      "alt": "A bright orange rockfish held at the waterfront",
+      "width": 250,
+      "height": 444
+    },
+    "fishing-line": {
+      "slug": "lingcod-ketchikan-sport-fishing",
+      "alt": "An angler on deck holding a long, mottled lingcod",
+      "width": 322,
+      "height": 182
+    },
+    "fishing-report": {
+      "slug": "family-fishing-dock-archive",
+      "alt": "A child and an adult at the dock in a family fishing photograph",
+      "width": 750,
+      "height": 740
+    },
+    "guest-catch": {
+      "slug": "ketchikan-salmon-sunset-charter",
+      "alt": "An angler holding a salmon over the stern at sunset",
+      "width": 1067,
+      "height": 800
+    },
+    "guest-trip": {
+      "slug": "downtown-ketchikan-cruise-berths-aerial",
+      "alt": "Aerial view of cruise ships at the downtown Ketchikan berths",
+      "width": 1066,
+      "height": 800
+    },
+    "hero-poster": {
+      "slug": "svenson-sportfishing-boat-wake",
+      "alt": "A fishing boat leaves a long wake in the Inside Passage",
+      "width": 1280,
+      "height": 720
+    },
+    "ketchikan-alaska-fish-house": {
+      "slug": "alaska-fish-house-salmon-landing",
+      "alt": "Diners outside Alaska Fish House at Salmon Landing",
+      "width": 640,
+      "height": 427
+    },
+    "ketchikan-blueberry-festival": {
+      "slug": "ketchikan-blueberry-arts-festival-pie-contest",
+      "alt": "Crowds gather around a festival pie-eating contest",
+      "width": 640,
+      "height": 427
+    },
+    "ketchikan-creek-street": {
+      "slug": "colorful-creek-street-boardwalk-ketchikan",
+      "alt": "Colorful storefronts on pilings along Creek Street",
+      "width": 640,
+      "height": 427
+    },
+    "ketchikan-downtown-shuttle": {
+      "slug": "ketchikan-downtown-shuttle-bus",
+      "alt": "A downtown shuttle bus between storefronts in Ketchikan",
+      "width": 640,
+      "height": 427
+    },
+    "ketchikan-hillside-homes": {
+      "slug": "ketchikan-hillside-neighborhood",
+      "alt": "Houses clustered on a forested hillside in Ketchikan",
+      "width": 640,
+      "height": 427
+    },
+    "ketchikan-historical-museum": {
+      "slug": "tongass-historical-museum-dock-street",
+      "alt": "The museum sign at the entrance to the Tongass Historical Museum",
+      "width": 640,
+      "height": 427
+    },
+    "ketchikan-ketch-inn": {
+      "slug": "waterfront-lodging-ketchikan-ketch-inn",
+      "alt": "The Ketch Inn buildings on the Ketchikan waterfront",
+      "width": 640,
+      "height": 427
+    },
+    "ketchikan-local-jewelry": {
+      "slug": "ketchikan-local-jewelry-shop",
+      "alt": "Two people behind the counter in a local jewelry shop",
+      "width": 640,
+      "height": 427
+    },
+    "ketchikan-tongass-trail": {
+      "slug": "tongass-rainforest-wooden-trail",
+      "alt": "A narrow boardwalk beneath the Tongass rainforest canopy",
+      "width": 640,
+      "height": 427
+    },
+    "license-guide": {
+      "slug": "mixed-catch-clover-pass-anglers",
+      "alt": "Anglers with a mixed catch at Clover Pass Marina",
+      "width": 1100,
+      "height": 619
+    },
+    "salmon": {
+      "slug": "ketchikan-salmon-catch-on-deck",
+      "alt": "An angler holding a salmon near the stern of a fishing boat",
+      "width": 322,
+      "height": 182
+    },
+    "salmon-action": {
+      "slug": "salmon-catch-ketchikan-marina",
+      "alt": "A young angler holds a salmon on the dock",
+      "width": 960,
+      "height": 786
+    },
+    "salmon-trip": {
+      "slug": "three-anglers-salmon-charter-alaska",
+      "alt": "Three guests with their salmon beside the boat cabin",
+      "width": 1067,
+      "height": 800
+    },
+    "shuttle": {
+      "slug": "clover-pass-charter-shuttle-van",
+      "alt": "White passenger van used for charter transfers",
+      "width": 921,
+      "height": 610
+    },
+    "sv-ktn-binoculars": {
+      "slug": "alaska-cruise-passenger-binoculars",
+      "alt": "A passenger scanning the Alaska coast with binoculars",
+      "width": 1280,
+      "height": 853
+    },
+    "sv-ktn-creek": {
+      "slug": "ketchikan-creek-water-and-moss",
+      "alt": "Water running over mossy rocks in Ketchikan Creek",
+      "width": 700,
+      "height": 1050
+    },
+    "sv-ktn-eagle": {
+      "slug": "alaska-bald-eagle-in-tall-grass",
+      "alt": "An Alaska bald eagle perched among tall grasses",
+      "width": 1280,
+      "height": 853
+    },
+    "sv-ktn-floatplane": {
+      "slug": "ketchikan-harbor-floatplane",
+      "alt": "A floatplane crossing the harbor below Ketchikan’s hillside homes",
+      "width": 1280,
+      "height": 841
+    },
+    "sv-ktn-harbor": {
+      "slug": "ketchikan-harbor-fishing-fleet",
+      "alt": "Moored fishing boats beneath snow-tipped peaks in Ketchikan",
+      "width": 1280,
+      "height": 960
+    },
+    "sv-ktn-port": {
+      "slug": "ketchikan-cruise-port-shoreline",
+      "alt": "The downtown shoreline seen over a cruise ship’s rail",
+      "width": 750,
+      "height": 1050
+    },
+    "sv-ktn-valley": {
+      "slug": "alaska-forested-valley-aerial",
+      "alt": "Sunlight on the floor of a forested Alaska valley",
+      "width": 700,
+      "height": 1050
+    },
+    "trip-captain": {
+      "slug": "halibut-white-underside-close-up",
+      "alt": "Close view of the white underside of a Pacific halibut",
+      "width": 614,
+      "height": 1034
+    },
+    "trip-gear": {
+      "slug": "clover-pass-halibut-fishing-group",
+      "alt": "Anglers beside a line of halibut at Clover Pass",
+      "width": 1066,
+      "height": 800
+    }
+  },
+  "pages": {
+    "directory": {
+      "h1": "Ketchikan business directory",
+      "title": "Ketchikan Business Directory & Map for Visitors | Svenson",
+      "description": "Search 55 Ketchikan businesses by neighborhood or category. Map a meal near the cruise docks, call a shop and save your stops for a day in town.",
+      "eyebrow": "Downtown and the docks",
+      "heading": "Where can you stop near the waterfront?",
+      "gallery": [
+        {
+          "photo": "ketchikan-alaska-fish-house",
+          "heading": "Lunch at Salmon Landing",
+          "body": "At 3 Salmon Landing, Alaska Fish House is a waterfront stop for seafood. If you have a ship to catch, ask about the kitchen wait first.",
+          "actions": [
+            [
+              "Fish House details",
+              "/directory/business/alaska-fish-house/"
+            ],
+            [
+              "More seafood",
+              "/directory/food/seafood/"
+            ]
+          ],
+          "tip": "Find lunch at 3 Salmon Landing."
+        },
+        {
+          "photo": "ketchikan-historical-museum",
+          "heading": "Dock Street history",
+          "body": "The Tongass Historical Museum is at 629 Dock Street. Check opening hours before you build a rainy afternoon around its exhibits.",
+          "actions": [
+            [
+              "Museum profile",
+              "/directory/business/tongass-historical-museum/"
+            ],
+            [
+              "Other museums",
+              "/directory/culture/museums/"
+            ]
+          ],
+          "tip": "Check museum hours on Dock Street."
+        },
+        {
+          "photo": "ketchikan-creek-street",
+          "heading": "The Creek Street boardwalk",
+          "body": "Use the numbers on the buildings to find Alaska Eagle Arts at 5 Creek Street and Fish Creek Company at 13. Save both for the same walk.",
+          "actions": [
+            [
+              "Eagle Arts",
+              "/directory/business/alaska-eagle-arts/"
+            ],
+            [
+              "Fish Creek shop",
+              "/directory/business/fish-creek-company/"
+            ]
+          ],
+          "tip": "Look for numbers 5 and 13 on Creek Street."
+        }
+      ],
+      "film": {
+        "title": "Three Ketchikan stops, street by street",
+        "description": "Use the street numbers to find lunch, a museum and two boardwalk shops.",
+        "file": "/assets/guides/ketchikan-directory-walk.mp4",
+        "actions": [
+          [
+            "Fish House details",
+            "/directory/business/alaska-fish-house/"
+          ],
+          [
+            "Fish Creek shop",
+            "/directory/business/fish-creek-company/"
+          ]
+        ]
+      },
+      "review": {
+        "author": "Scott M",
+        "date": "May 26, 2025",
+        "body": "Scott thought the fried fish sampler was worth the line. His tip was to order at the counter, then find a table.",
+        "subject": "Alaska Fish House",
+        "source": "Tripadvisor",
+        "photo": "ketchikan-alaska-fish-house",
+        "heading": "Lunch at Alaska Fish House",
+        "actions": [
+          [
+            "Find the restaurant",
+            "/directory/business/alaska-fish-house/"
+          ],
+          [
+            "Read the source",
+            "https://www.tripadvisor.com/Restaurant_Review-g31030-d2185359-Reviews-or15-Alaska_Fish_House-Ketchikan_Alaska.html"
+          ]
+        ]
+      },
+      "news": {
+        "photo": "ketchikan-downtown-shuttle",
+        "heading": "Finding a downtown shuttle stop",
+        "body": "The borough lists stops for its downtown route. Match your shop’s street to a stop before heading back to the pier. Arrange the ride to Clover Pass separately.",
+        "actions": [
+          [
+            "Shuttle listing",
+            "/directory/business/downtown-shuttle/"
+          ],
+          [
+            "Borough routes",
+            "https://www.kgbak.us/145/Transit"
+          ]
+        ],
+        "credit": "Transit · Checked Dec 29, 2026"
+      },
+      "deal": {
+        "photo": "sv-ktn-harbor",
+        "heading": "Save $100 on a two-night stay",
+        "body": "A paid 2027 Alaska TourSaver coupon is required. Call the hotel for a new stay of two nights or longer and mention it on the first call. Limited space, no online bookings or combined discounts. Expires Dec 31, 2027.",
+        "actions": [
+          [
+            "Hotel listing",
+            "/directory/business/the-landing-hotel/"
+          ],
+          [
+            "Coupon terms",
+            "https://toursaver.com/the-landing-hotel/"
+          ]
+        ],
+        "credit": "The Landing Hotel · 2027"
+      }
+    },
+    "": {
+      "h1": "Ketchikan Fishing Charters",
+      "title": "Ketchikan Alaska Fishing Charters | Svenson Sportfishing",
+      "description": "Join the Svenson family at Clover Pass Marina for a private Ketchikan fishing charter. Choose salmon, halibut or both and plan for two to six guests per boat.",
+      "eyebrow": "Svenson Sportfishing",
+      "heading": "What’s a day out of Clover Pass like?",
+      "gallery": [
+        {
+          "photo": "boat-salmon",
+          "heading": "Out through the islands",
+          "body": "Meet your captain at Clover Pass Marina. A private boat takes two to six guests, so a family of seven needs a second boat and a coordinated departure.",
+          "actions": [
+            [
+              "Meet the crew",
+              "/captains/"
+            ],
+            [
+              "Plan for seven",
+              "/blog/seven-anglers-two-boats/"
+            ]
+          ],
+          "tip": "Meet at Clover Pass Marina."
+        },
+        {
+          "photo": "guest-catch",
+          "heading": "Follow the salmon",
+          "body": "On a troll the boat keeps moving. Watch the tip of the rod for a change in its steady rhythm as the lure passes along the shoreline.",
+          "actions": [
+            [
+              "Trolling basics",
+              "/blog/first-time-trolling/"
+            ],
+            [
+              "Plan salmon",
+              "/book.html?species=salmon&length=4"
+            ]
+          ],
+          "tip": "Watch the rod tip as the boat moves."
+        },
+        {
+          "photo": "catch-halibut",
+          "heading": "Take a turn at the rail",
+          "body": "For a more hands-on trip, try a deep drop for halibut. If you want time for both methods, allow at least six hours. The crew recommends eight.",
+          "actions": [
+            [
+              "Compare methods",
+              "/ketchikan-fishing-charters/"
+            ],
+            [
+              "Try eight hours",
+              "/book.html?species=combo&length=8"
+            ]
+          ],
+          "tip": "Allow eight hours to try both methods."
+        }
+      ],
+      "film": {
+        "title": "From the marina to your first fish",
+        "description": "See how the crew splits a group and chooses a fishing method at Clover Pass.",
+        "file": "/assets/guides/clover-pass-charter.mp4",
+        "actions": [
+          [
+            "Meet the crew",
+            "/captains/"
+          ],
+          [
+            "Try eight hours",
+            "/book.html?species=combo&length=8"
+          ]
+        ]
+      },
+      "review": {
+        "author": "Katrina H",
+        "date": "August 13, 2025",
+        "body": "Katrina appreciated how Captain Gibby helped two young anglers, ages nine and eleven, on a family salmon trip.",
+        "subject": "Svenson Sportfishing",
+        "source": "Tripadvisor",
+        "photo": "fishing-report",
+        "heading": "Salmon fishing with the kids",
+        "actions": [
+          [
+            "Family guide",
+            "/travel-guides/family/"
+          ],
+          [
+            "Read the source",
+            "https://www.tripadvisor.com/Attraction_Review-g31030-d11671182-Reviews-Svenson_Sportfishing-Ketchikan_Alaska.html"
+          ]
+        ]
+      },
+      "news": {
+        "photo": "sv-ktn-port",
+        "heading": "Coming by ship in 2027?",
+        "body": "The city still marked the 2027 berth calendar as forthcoming when we checked. Keep the ship name handy and confirm your dock before settling on a fishing time.",
+        "actions": [
+          [
+            "Cruise options",
+            "/cruise-ship-fishing/"
+          ],
+          [
+            "City calendar",
+            "https://www.ketchikan.gov/port"
+          ]
+        ],
+        "credit": "Port of Ketchikan · Dec 29, 2026"
+      },
+      "deal": {
+        "photo": "combo-trip",
+        "heading": "Fish three days at Clover Pass",
+        "body": "Staying in Ketchikan? Ask the crew for the four-night package with three fishing days, meals and processing. Confirm dates, lodging and the full group quote with Svenson.",
+        "actions": [
+          [
+            "Full-day options",
+            "/all-day-fishing-charters/"
+          ],
+          [
+            "Package details",
+            "https://www.svensonsportfishing.com/all-day-charters.html"
+          ]
+        ],
+        "credit": "Svenson · Package by request"
+      }
+    },
+    "cruise-ship-fishing": {
+      "h1": "Ketchikan cruise ship fishing",
+      "title": "Ketchikan Cruise Ship Fishing & Port Pickup | Svenson",
+      "description": "Compare fishing trips for your Ketchikan cruise stop. Check your berth, transfer time and all-aboard deadline before choosing a three- or four-hour charter.",
+      "eyebrow": "Shore excursions",
+      "heading": "How much time do you have to fish?",
+      "gallery": [
+        {
+          "photo": "sv-ktn-port",
+          "heading": "Start with your berth",
+          "body": "A downtown berth, Ward Cove and a tender arrival can give three passengers very different pickup times. Send your ship name and the time you can leave it.",
+          "actions": [
+            [
+              "Cruise port guide",
+              "/plan/#cruise-port"
+            ],
+            [
+              "Locate the dock",
+              "#harbor-map"
+            ]
+          ],
+          "tip": "Identify your berth or tender landing."
+        },
+        {
+          "photo": "shuttle",
+          "heading": "Count both rides",
+          "body": "Allow roughly 20 minutes each way between downtown and Clover Pass, plus time to meet the van. Ask about the return pickup and the seat count for your group.",
+          "actions": [
+            [
+              "Pickup questions",
+              "/contact/"
+            ],
+            [
+              "Test my times",
+              "/book.html?cruise=1"
+            ]
+          ],
+          "tip": "Include both rides to and from the marina."
+        },
+        {
+          "photo": "boat-gear",
+          "heading": "Keep the fishing time intact",
+          "body": "After transfers and boarding, a short window might leave three hours for salmon. A fourth hour opens up the standard half-day choices.",
+          "actions": [
+            [
+              "Three-hour troll",
+              "/gilligan-salmon-tour/"
+            ],
+            [
+              "Check four hours",
+              "/book.html?cruise=1&length=4"
+            ]
+          ],
+          "tip": "Leave room to board before the ship cutoff."
+        }
+      ],
+      "film": {
+        "title": "Work backward from all-aboard",
+        "description": "Work out how much of a port call you can spend aboard the fishing boat.",
+        "file": "/assets/guides/cruise-ship-timing.mp4",
+        "actions": [
+          [
+            "Cruise port guide",
+            "/plan/#cruise-port"
+          ],
+          [
+            "Check four hours",
+            "/book.html?cruise=1&length=4"
+          ]
+        ]
+      },
+      "review": {
+        "author": "ddseacat",
+        "date": "September 10, 2024",
+        "body": "Dave and Tami described two punctual shuttle rides and four calm hours on the water with Captain Conner.",
+        "subject": "Svenson Sportfishing",
+        "source": "Tripadvisor",
+        "photo": "catch-halibut",
+        "heading": "From ship to halibut grounds",
+        "actions": [
+          [
+            "Port time check",
+            "/book.html?cruise=1&species=halibut"
+          ],
+          [
+            "Read the source",
+            "https://www.tripadvisor.in/Attraction_Review-g31030-d11671182-Reviews-or10-Svenson_Sportfishing-Ketchikan_Alaska.html"
+          ]
+        ]
+      },
+      "news": {
+        "photo": "guest-trip",
+        "heading": "Your itinerary may omit the berth",
+        "body": "The city had yet to publish the 2027 berth calendar when checked. Once it appears, compare the pier assignment with your cruise line’s latest all-aboard time.",
+        "actions": [
+          [
+            "Port updates",
+            "/news/visitor-notices/"
+          ],
+          [
+            "Berth schedule",
+            "https://www.ketchikan.gov/port"
+          ]
+        ],
+        "credit": "City port desk · Dec 29, 2026"
+      },
+      "deal": {
+        "photo": "sv-ktn-binoculars",
+        "heading": "Ask for a round-trip shuttle quote",
+        "body": "Svenson lists cruise packages with an optional group transfer. Request the ride price for your actual berth and party, then compare it with arranging your own transport.",
+        "actions": [
+          [
+            "Check my window",
+            "/book.html?cruise=1"
+          ],
+          [
+            "Cruise specials",
+            "https://www.svensonsportfishing.com/cruise-ship-specials.html"
+          ]
+        ],
+        "credit": "Svenson cruise specials"
+      },
+      "faq": {
+        "heading": "Cruise pickup questions",
+        "entries": [
+          [
+            "Do I use the time the ship sails?",
+            "Enter the earlier all-aboard time published by your ship. If the ship and port use different clocks, tell the crew which one your itinerary uses so you can agree on the pickup in Ketchikan time."
+          ],
+          [
+            "What should I send if we’re tendering?",
+            "Include the time you expect to step off the tender and when you must be in line for the return. A ship’s arrival in the harbor can be well before passengers reach the dock."
+          ]
+        ]
+      }
+    },
+    "ketchikan-fishing-charters": {
+      "h1": "Compare Ketchikan fishing charters",
+      "title": "Compare Ketchikan Fishing Charters & Trip Lengths | Svenson",
+      "description": "Compare private salmon, halibut and combination charters from Clover Pass. Match three to ten hours of fishing to your party size, gear and time in Ketchikan.",
+      "eyebrow": "Private boats",
+      "heading": "Which charter fits your time and group?",
+      "gallery": [
+        {
+          "photo": "salmon-action",
+          "heading": "Trolling for salmon",
+          "body": "A three-hour trip puts the whole outing into trolling. Choose four hours for more passes along the shoreline, or six for a longer search.",
+          "actions": [
+            [
+              "Salmon lengths",
+              "/ketchikan-salmon-fishing/"
+            ],
+            [
+              "Plan a troll",
+              "/book.html?species=salmon&length=4"
+            ]
+          ],
+          "tip": "Three hours is a salmon-only trip."
+        },
+        {
+          "photo": "trip-captain",
+          "heading": "Bottom fishing for halibut",
+          "body": "Dropping a weighted line and reeling it back from depth takes more work. Ask the captain about help with the retrieve before choosing a full day.",
+          "actions": [
+            [
+              "Halibut tackle",
+              "/boats-and-gear/"
+            ],
+            [
+              "Plan a deep drop",
+              "/book.html?species=halibut&length=4"
+            ]
+          ],
+          "tip": "Allow four hours or more for halibut."
+        },
+        {
+          "photo": "charter",
+          "heading": "Switching between species",
+          "body": "Start with six hours for both fisheries. Eight gives the captain room to move the boat, change rigs and make another pass if one bite is short.",
+          "actions": [
+            [
+              "Six versus eight",
+              "/blog/six-or-eight-hours/"
+            ],
+            [
+              "Plan both",
+              "/book.html?species=combo&length=8"
+            ]
+          ],
+          "tip": "Book six hours minimum for both."
+        }
+      ],
+      "film": {
+        "title": "Three ways to fish from Ketchikan",
+        "description": "Compare the shortest trip for each target before settling on a departure.",
+        "file": "/assets/guides/compare-ketchikan-trips.mp4",
+        "actions": [
+          [
+            "Salmon lengths",
+            "/ketchikan-salmon-fishing/"
+          ],
+          [
+            "Plan both",
+            "/book.html?species=combo&length=8"
+          ]
+        ]
+      },
+      "review": {
+        "author": "Derrell C",
+        "date": "August 13, 2024",
+        "body": "Derrell’s party fished for halibut, pink salmon and cod with Sammy. They spotted humpbacks and eagles along the way.",
+        "subject": "Svenson Sportfishing",
+        "source": "Tripadvisor",
+        "photo": "all-day",
+        "heading": "Four anglers on a private boat",
+        "actions": [
+          [
+            "Private boat rates",
+            "/rates/"
+          ],
+          [
+            "Read the source",
+            "https://www.tripadvisor.in/Attraction_Review-g31030-d11671182-Reviews-or10-Svenson_Sportfishing-Ketchikan_Alaska.html"
+          ]
+        ]
+      },
+      "news": {
+        "photo": "sv-ktn-harbor",
+        "heading": "Before you settle on bottom fishing",
+        "body": "The Pacific halibut commission has charter measures on its January agenda. Check the final Area 2C rules for your date before building a trip around taking halibut home.",
+        "actions": [
+          [
+            "Season guide",
+            "/fishing-seasons/ketchikan/"
+          ],
+          [
+            "Meeting agenda",
+            "https://www.iphc.int/meetings/103rd-session-of-the-iphc-annual-meeting-am103/"
+          ]
+        ],
+        "credit": "Season planning · Jan 25–28, 2027"
+      },
+      "deal": {
+        "photo": "boat-crew",
+        "heading": "Compare three guests with four",
+        "body": "The private rates use separate columns for two, three and four to six anglers. Compare the total for your boat as well as each person’s share. Confirm the quote with Svenson.",
+        "actions": [
+          [
+            "See price tiers",
+            "/rates/"
+          ],
+          [
+            "Try four guests",
+            "/book.html?anglers=4&privacy=private"
+          ]
+        ],
+        "credit": "Private boat pricing"
+      },
+      "faq": {
+        "heading": "Choosing a private charter",
+        "entries": [
+          [
+            "Can my group book three hours for halibut?",
+            "The three-hour option is a salmon troll. Choose four hours or more for halibut alone. If you want both, the shortest combination trip runs six hours."
+          ],
+          [
+            "How will I see both boats in my estimate?",
+            "Choose “7 or more” in the group step. For a party of seven, the estimate lists four anglers on the first boat and three on the second, with a separate price for each group."
+          ]
+        ]
+      }
+    },
+    "ketchikan-salmon-fishing": {
+      "h1": "Ketchikan salmon fishing",
+      "title": "Ketchikan Salmon Fishing & Trolling Trips | Svenson",
+      "description": "Fish for salmon from Clover Pass Marina in Ketchikan. Learn what to watch on a trolling rod, compare three to ten hours and check the season for your visit.",
+      "eyebrow": "Inside Passage trolling",
+      "heading": "How does a salmon troll work?",
+      "gallery": [
+        {
+          "photo": "boat-gear",
+          "heading": "Watch the loaded rod",
+          "body": "A downrigger carries the line to depth. Watch the bend in the rod while the boat moves. When the line releases, the tip can spring up before it bows again.",
+          "actions": [
+            [
+              "First troll",
+              "/blog/first-time-trolling/"
+            ],
+            [
+              "See the rig",
+              "/boats-and-gear/"
+            ]
+          ],
+          "tip": "Watch for the rod tip to spring up."
+        },
+        {
+          "photo": "salmon-trip",
+          "heading": "Choose a salmon window",
+          "body": "The three-hour tour stays with salmon. Four hours gives the captain another stretch of shoreline to work, and six leaves more time to search.",
+          "actions": [
+            [
+              "Short tour",
+              "/gilligan-salmon-tour/"
+            ],
+            [
+              "Try four hours",
+              "/book.html?species=salmon&length=4"
+            ]
+          ],
+          "tip": "A fourth hour leaves time for more passes."
+        },
+        {
+          "photo": "guest-catch",
+          "heading": "Ask what’s running",
+          "body": "A September coho report tells a different story from a June king report. Check the date and water in the local report, then ask which salmon the crew expects to find.",
+          "actions": [
+            [
+              "Read reports",
+              "/fishing-reports/"
+            ],
+            [
+              "Plan a troll",
+              "/book.html?species=salmon"
+            ]
+          ],
+          "tip": "Match the report to your month."
+        }
+      ],
+      "film": {
+        "title": "Reading the rods on a salmon troll",
+        "description": "See what happens to a trolling rod when a salmon takes the lure.",
+        "file": "/assets/guides/salmon-trolling.mp4",
+        "actions": [
+          [
+            "First troll",
+            "/blog/first-time-trolling/"
+          ],
+          [
+            "Plan a troll",
+            "/book.html?species=salmon"
+          ]
+        ]
+      },
+      "review": {
+        "author": "Kim S",
+        "date": "August 7, 2023",
+        "body": "Kim remembers the effort it took to bring in two king salmon on a four-hour outing with Axel.",
+        "subject": "Svenson Sportfishing",
+        "source": "Tripadvisor",
+        "photo": "salmon",
+        "heading": "Two kings put up a fight",
+        "actions": [
+          [
+            "King stamp guide",
+            "/blog/king-salmon-stamp/"
+          ],
+          [
+            "Read the source",
+            "https://www.tripadvisor.ie/Attraction_Review-g31030-d11671182-Reviews-or20-Svenson_Sportfishing-Ketchikan_Alaska.html"
+          ]
+        ]
+      },
+      "news": {
+        "photo": "salmon-action",
+        "heading": "Coho moved through Clover Pass",
+        "body": "The September report described deeper fish and stronger action early and late in the day. That was a snapshot of the fall run. Check for a new report before choosing your departure.",
+        "actions": [
+          [
+            "Salmon seasons",
+            "/fishing-seasons/ketchikan/"
+          ],
+          [
+            "Read ADF&G",
+            "https://www.adfg.alaska.gov/sf/FishingReports/index.cfm?ADFG=R1.ReportDetail&area_key=6"
+          ]
+        ],
+        "credit": "ADF&G · Sept 16, 2026"
+      },
+      "deal": {
+        "photo": "boat-salmon",
+        "heading": "What changes with a fourth angler?",
+        "body": "For a private four-hour troll the planner shows $450 each for three anglers and $295 each for four, before extras. These are sample prices. Confirm the total with Svenson.",
+        "actions": [
+          [
+            "Price three",
+            "/book.html?species=salmon&length=4&anglers=3"
+          ],
+          [
+            "Price four",
+            "/book.html?species=salmon&length=4&anglers=4"
+          ]
+        ],
+        "credit": "Four-hour salmon · Sample rates"
+      },
+      "faq": {
+        "heading": "Salmon trip questions",
+        "entries": [
+          [
+            "Will I hold the rod the whole time?",
+            "On a troll the rods usually sit in holders while the boat moves. Once a fish strikes, the crew can help you take the rod and keep tension on the line."
+          ],
+          [
+            "When should I ask about a king stamp?",
+            "Tell Svenson before your trip if you hope to target kings. Check whether your license and any required stamp cover the date you plan to fish, and reconfirm local openings with the captain."
+          ]
+        ]
+      }
+    },
+    "ketchikan-halibut-fishing": {
+      "h1": "Ketchikan halibut fishing",
+      "title": "Ketchikan Halibut Fishing & Private Charters | Svenson",
+      "description": "Learn how a Ketchikan halibut charter works, from dropping bait to reeling from depth. Compare private trips of four to ten hours and review Area 2C notices.",
+      "eyebrow": "Bottom fishing",
+      "heading": "What does a halibut bite feel like?",
+      "gallery": [
+        {
+          "photo": "boat-halibut",
+          "heading": "Finding a drift",
+          "body": "Your captain chooses a stretch of bottom and sets up the boat for the current. Ask how much line to let out before you make that first drop.",
+          "actions": [
+            [
+              "Fishing grounds",
+              "/fishing-seasons/ketchikan/"
+            ],
+            [
+              "Try a half day",
+              "/book.html?species=halibut&length=4"
+            ]
+          ],
+          "tip": "Ask where the bait should settle."
+        },
+        {
+          "photo": "trip-captain",
+          "heading": "Feel for the change",
+          "body": "The weight rises and falls with the boat. A bite can start as an extra tap or a steady pull. Let the captain talk you through the difference.",
+          "actions": [
+            [
+              "Bottom gear",
+              "/boats-and-gear/"
+            ],
+            [
+              "Meet the crew",
+              "/captains/"
+            ]
+          ],
+          "tip": "Feel for a pull outside the boat’s rhythm."
+        },
+        {
+          "photo": "catch-halibut",
+          "heading": "Reeling from depth",
+          "body": "Winding up a heavy rig is part of the work, even on an empty hook. Tell the crew early if someone in your party needs help with the retrieve.",
+          "actions": [
+            [
+              "Ask about reels",
+              "/contact/"
+            ],
+            [
+              "Plan six hours",
+              "/book.html?species=halibut&length=6"
+            ]
+          ],
+          "tip": "Tell the crew if you need reel assistance."
+        }
+      ],
+      "film": {
+        "title": "From the first drop to the retrieve",
+        "description": "Follow a weighted rig from the bottom back to the rail.",
+        "file": "/assets/guides/halibut-deep-drop.mp4",
+        "actions": [
+          [
+            "Fishing grounds",
+            "/fishing-seasons/ketchikan/"
+          ],
+          [
+            "Plan six hours",
+            "/book.html?species=halibut&length=6"
+          ]
+        ]
+      },
+      "review": {
+        "author": "George P",
+        "date": "June 6, 2025",
+        "body": "George described Gibby calmly guiding two family members through simultaneous hookups until both landed their fish.",
+        "subject": "Svenson Sportfishing",
+        "source": "Tripadvisor",
+        "photo": "trip-gear",
+        "heading": "Two halibut on at once",
+        "actions": [
+          [
+            "Compare gear",
+            "/boats-and-gear/"
+          ],
+          [
+            "Read the source",
+            "https://www.tripadvisor.com/Attraction_Review-g31030-d11671182-Reviews-Svenson_Sportfishing-Ketchikan_Alaska.html"
+          ]
+        ]
+      },
+      "news": {
+        "photo": "sv-ktn-harbor",
+        "heading": "Area 2C is on the January agenda",
+        "body": "The commission scheduled discussion of guided halibut measures for Southeast Alaska. A proposal can change. Look up the final restrictions that apply to your fishing date.",
+        "actions": [
+          [
+            "IPHC agenda",
+            "https://www.iphc.int/meetings/103rd-session-of-the-iphc-annual-meeting-am103/"
+          ],
+          [
+            "NOAA guidance",
+            "https://www.fisheries.noaa.gov/alaska/resources-fishing/sport-halibut-fishing-alaska"
+          ]
+        ],
+        "credit": "IPHC · Jan 25–28, 2027"
+      },
+      "deal": {
+        "photo": "boat-crew",
+        "heading": "Test the half-day halibut special",
+        "body": "Select four to six guests to see the example savings on a private four-hour trip. Check the shuttle line separately and confirm the offer with the crew before committing.",
+        "actions": [
+          [
+            "Standard quote",
+            "/book.html?anglers=4&length=4&species=halibut"
+          ],
+          [
+            "Preview special",
+            "/book.html?offer=halibut&anglers=4&species=halibut&length=4"
+          ]
+        ],
+        "credit": "Four to six anglers · Preview only"
+      },
+      "faq": {
+        "heading": "Before your first deep drop",
+        "entries": [
+          [
+            "How much reeling should I expect?",
+            "You may retrieve the line several times just to check the bait or move to the next drift. Ask about reel choices when you book if lifting a sinker repeatedly will be difficult."
+          ],
+          [
+            "Can the captain confirm a halibut date now?",
+            "Ask whether your proposed date is available and when the applicable charter rules will be final. Boat availability alone does not establish whether you can retain a halibut that day."
+          ]
+        ]
+      }
+    },
+    "salmon-halibut-combo-charter": {
+      "h1": "Ketchikan salmon and halibut combo charters",
+      "title": "Ketchikan Salmon & Halibut Combo Charters | Svenson",
+      "description": "A Ketchikan salmon and halibut combo charter takes at least six hours. Compare six, eight and ten hours and see where the change of fishing gear fits in.",
+      "eyebrow": "Two fishing methods",
+      "heading": "Six or eight hours for a combo trip?",
+      "gallery": [
+        {
+          "photo": "salmon-trip",
+          "heading": "Six hours for both",
+          "body": "The shortest combo gives you a chance to troll and bottom fish in one outing. The balance depends on the bite and how far the captain needs to move.",
+          "actions": [
+            [
+              "Read the tradeoffs",
+              "/blog/six-or-eight-hours/"
+            ],
+            [
+              "Plan six hours",
+              "/book.html?species=combo&length=6"
+            ]
+          ],
+          "tip": "Six hours is the shortest combo."
+        },
+        {
+          "photo": "boat-gear",
+          "heading": "Why we recommend eight",
+          "body": "Changing methods means bringing lines in, traveling and setting a different rig. Two extra hours let the captain stay on a productive troll before the switch.",
+          "actions": [
+            [
+              "Full-day guide",
+              "/all-day-fishing-charters/"
+            ],
+            [
+              "Plan eight hours",
+              "/book.html?species=combo&length=8"
+            ]
+          ],
+          "tip": "Leave time to run and change tackle."
+        },
+        {
+          "photo": "combo-trip",
+          "heading": "Ten hours with a flexible return",
+          "body": "Choose the longest option if the group wants more time to try another stretch of water. Check the finish against dinner, flights or the last ride back.",
+          "actions": [
+            [
+              "Compare rates",
+              "/rates/"
+            ],
+            [
+              "Plan ten hours",
+              "/book.html?species=combo&length=10"
+            ]
+          ],
+          "tip": "Check the return time before adding hours."
+        }
+      ],
+      "film": {
+        "title": "Making time for two kinds of fishing",
+        "description": "See where a change of tackle fits into a mixed charter.",
+        "file": "/assets/guides/combo-trip-length.mp4",
+        "actions": [
+          [
+            "Read the tradeoffs",
+            "/blog/six-or-eight-hours/"
+          ],
+          [
+            "Plan ten hours",
+            "/book.html?species=combo&length=10"
+          ]
+        ]
+      },
+      "review": {
+        "author": "Anthony T",
+        "date": "July 6, 2023",
+        "body": "After a king salmon trip, Anthony and his wife returned for six hours with Sammy and brought home halibut and salmon.",
+        "subject": "Svenson Sportfishing",
+        "source": "Tripadvisor",
+        "photo": "all-day",
+        "heading": "From a half day to a combo",
+        "actions": [
+          [
+            "Try six hours",
+            "/book.html?species=combo&length=6"
+          ],
+          [
+            "Read the source",
+            "https://www.tripadvisor.ie/Attraction_Review-g31030-d11671182-Reviews-or20-Svenson_Sportfishing-Ketchikan_Alaska.html"
+          ]
+        ]
+      },
+      "news": {
+        "photo": "crew-photo",
+        "heading": "Is a combo the Saltwater Slam?",
+        "body": "The Alaska challenge names halibut, lingcod and rockfish. A salmon and halibut day alone does not complete it. Read the state’s species list before putting it on your wish list.",
+        "actions": [
+          [
+            "Choose a target",
+            "/ketchikan-fishing-charters/"
+          ],
+          [
+            "Challenge rules",
+            "https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=region.NR&NRID=4035&Year=2026"
+          ]
+        ],
+        "credit": "ADF&G · May 27, 2026"
+      },
+      "deal": {
+        "photo": "charter",
+        "heading": "What do two extra hours cost?",
+        "body": "For four anglers, the six-hour example is $475 each and eight hours is $550 each. That adds $300 to the boat subtotal before extras. Ask Svenson for the current quote.",
+        "actions": [
+          [
+            "Six-hour price",
+            "/book.html?species=combo&length=6&anglers=4"
+          ],
+          [
+            "Eight-hour price",
+            "/book.html?species=combo&length=8&anglers=4"
+          ]
+        ],
+        "credit": "Private combo · Sample rates"
+      },
+      "faq": {
+        "heading": "Planning a two-species day",
+        "entries": [
+          [
+            "Why is four hours unavailable?",
+            "Trolling uses moving gear. Bottom fishing requires a new setup and often a move to different grounds. The six-hour minimum gives the crew time for both, with eight hours recommended for a more flexible day."
+          ],
+          [
+            "Can we start with halibut?",
+            "Tell the crew which fish matters most. Ask the captain about the order at departure so the plan can account for weather, the tide and the time you need to be back."
+          ]
+        ]
+      }
+    },
+    "gilligan-salmon-tour": {
+      "h1": "Gilligan’s three-hour salmon tour",
+      "title": "Gilligan’s Three-Hour Salmon Tour in Ketchikan | Svenson",
+      "description": "Plan a three-hour private salmon troll from Clover Pass in Ketchikan. Check pickup and return time against your ship schedule and preview the $250 fare.",
+      "eyebrow": "A short stop in Ketchikan",
+      "heading": "Can you fit a three-hour troll into port day?",
+      "gallery": [
+        {
+          "photo": "sv-ktn-binoculars",
+          "heading": "Start with the ship’s clock",
+          "body": "Three hours covers the fishing portion. Leave time to get off the ship, meet the driver and return to the gangway before all-aboard.",
+          "actions": [
+            [
+              "Check transfer",
+              "/plan/#cruise-port"
+            ],
+            [
+              "Test port times",
+              "/book.html?cruise=1&species=salmon&length=3"
+            ]
+          ],
+          "tip": "Set your return deadline first."
+        },
+        {
+          "photo": "boat-salmon",
+          "heading": "One target for the trip",
+          "body": "Keep the rods set for salmon instead of spending part of a short outing switching to heavy bottom tackle. A salmon and halibut combo needs six hours.",
+          "actions": [
+            [
+              "Tour overview",
+              "/blog/three-hour-salmon-trip/"
+            ],
+            [
+              "Compare combos",
+              "/salmon-halibut-combo-charter/"
+            ]
+          ],
+          "tip": "Keep all three hours for salmon."
+        },
+        {
+          "photo": "salmon",
+          "heading": "Choose your checkout",
+          "body": "Already know your fishing date and group size? Open the express planner. Use the guided steps if you want to compare departure times first.",
+          "actions": [
+            [
+              "Guided steps",
+              "/book.html?species=salmon&length=3"
+            ],
+            [
+              "Express planner",
+              "/book.html?species=salmon&length=3&mode=express"
+            ]
+          ],
+          "tip": "Choose a departure that fits both rides."
+        }
+      ],
+      "film": {
+        "title": "Three hours for salmon, plus the ride",
+        "description": "Plan the ride, the troll and the return to your ship.",
+        "file": "/assets/guides/three-hour-salmon.mp4",
+        "actions": [
+          [
+            "Check transfer",
+            "/plan/#cruise-port"
+          ],
+          [
+            "Express planner",
+            "/book.html?species=salmon&length=3&mode=express"
+          ]
+        ]
+      },
+      "review": {
+        "author": "Hayden R",
+        "date": "July 1, 2025",
+        "body": "Hayden remembered the scenery and the way Gibby kept everyone laughing between salmon bites.",
+        "subject": "Svenson Sportfishing",
+        "source": "Tripadvisor",
+        "photo": "salmon-action",
+        "heading": "Three hours of salmon fishing",
+        "actions": [
+          [
+            "Plan three hours",
+            "/book.html?species=salmon&length=3"
+          ],
+          [
+            "Read the source",
+            "https://www.tripadvisor.com/Attraction_Review-g31030-d11671182-Reviews-Svenson_Sportfishing-Ketchikan_Alaska.html"
+          ]
+        ]
+      },
+      "news": {
+        "photo": "shuttle",
+        "heading": "Waiting for a 2027 dock assignment?",
+        "body": "The city’s berth list for 2027 was still forthcoming. For a tight three-hour trip, give the crew the ship name now and confirm the pickup point when the berth is posted.",
+        "actions": [
+          [
+            "Call the crew",
+            "tel:+19076177465"
+          ],
+          [
+            "Port schedule",
+            "https://www.ketchikan.gov/port"
+          ]
+        ],
+        "credit": "Pickup update · Dec 29, 2026"
+      },
+      "deal": {
+        "photo": "guest-catch",
+        "heading": "Two anglers for $500 before extras",
+        "body": "The sample fare is $250 per angler at every party size. For two guests that’s $500 for fishing. Ask separately about transport, licenses and any taxes.",
+        "actions": [
+          [
+            "Meet the captains",
+            "/captains/"
+          ],
+          [
+            "Price two guests",
+            "/book.html?species=salmon&length=3&anglers=2"
+          ]
+        ],
+        "credit": "Three-hour preview · Salmon only"
+      },
+      "faq": {
+        "heading": "Questions about the three-hour troll",
+        "entries": [
+          [
+            "Does the three-hour tour include the shuttle time?",
+            "Plan on three hours for the salmon trip itself. Work out both transfers, disembarkation and the return to the ship separately before picking an early or midday start."
+          ],
+          [
+            "How much would a family of five pay?",
+            "At the sample price of $250 per angler, five guests come to $1,250 before taxes and any additional services. Include children in the group count even if they do not need a fishing license."
+          ]
+        ]
+      }
+    },
+    "all-day-fishing-charters": {
+      "h1": "Full-day fishing charters in Ketchikan",
+      "title": "Full-Day Ketchikan Fishing Charters, 8 or 10 Hours | Svenson",
+      "description": "Choose an eight- or ten-hour private fishing charter from Clover Pass Marina. Compare fishing time, lunch plans, a second drift and your return to Ketchikan.",
+      "eyebrow": "A full day from Clover Pass",
+      "heading": "What do two more hours buy you?",
+      "gallery": [
+        {
+          "photo": "all-day",
+          "heading": "Eight hours for a mixed catch",
+          "body": "An early start gives the crew time to work the troll and change to a deep drop. With a 6 a.m. departure, eight hours puts the planned finish at 2 p.m.",
+          "actions": [
+            [
+              "Combo guide",
+              "/salmon-halibut-combo-charter/"
+            ],
+            [
+              "Try eight hours",
+              "/book.html?length=8&species=combo"
+            ]
+          ],
+          "tip": "Six in the morning to two in the afternoon."
+        },
+        {
+          "photo": "hero-poster",
+          "heading": "Ten hours for another move",
+          "body": "With the same start, ten hours runs to 4 p.m. The extra time can go into a second drift or a run to another sheltered channel.",
+          "actions": [
+            [
+              "Choose a boat",
+              "/boats-and-gear/"
+            ],
+            [
+              "Try ten hours",
+              "/book.html?length=10&species=halibut"
+            ]
+          ],
+          "tip": "Ten hours takes that start to four."
+        },
+        {
+          "photo": "boat-crew",
+          "heading": "Plan for the ride home",
+          "body": "Ask who supplies lunch and where to stow it. If you plan to take fish home, check the processor’s last drop-off before choosing the later finish.",
+          "actions": [
+            [
+              "Lunch and layers",
+              "/trip-planning/"
+            ],
+            [
+              "Plan processing",
+              "/fish-processing-and-shipping/"
+            ]
+          ],
+          "tip": "Check the processor’s closing time."
+        }
+      ],
+      "film": {
+        "title": "Eight hours or ten on the water",
+        "description": "Compare an early finish with extra time to explore a second spot.",
+        "file": "/assets/guides/full-day-fishing.mp4",
+        "actions": [
+          [
+            "Combo guide",
+            "/salmon-halibut-combo-charter/"
+          ],
+          [
+            "Plan processing",
+            "/fish-processing-and-shipping/"
+          ]
+        ]
+      },
+      "review": {
+        "author": "Jeri M",
+        "date": "September 7, 2023",
+        "body": "Jeri’s family fished with Axel one day and Sammy the next. They moved from silver salmon to halibut.",
+        "subject": "Svenson Sportfishing",
+        "source": "Tripadvisor",
+        "photo": "combo-trip",
+        "heading": "Two full days, three generations",
+        "actions": [
+          [
+            "Plan two mornings",
+            "/blog/two-mornings-or-one-full-day/"
+          ],
+          [
+            "Read the source",
+            "https://www.tripadvisor.in/Attraction_Review-g31030-d11671182-Reviews-or20-Svenson_Sportfishing-Ketchikan_Alaska.html"
+          ]
+        ]
+      },
+      "news": {
+        "photo": "guest-trip",
+        "heading": "Staying for more than one tide",
+        "body": "Svenson lists a 2027 option with three days of fishing and four nights at Clover Pass. Ask for the daily fishing hours and the exact lodging arrangement in writing.",
+        "actions": [
+          [
+            "One day or two?",
+            "/blog/two-mornings-or-one-full-day/"
+          ],
+          [
+            "See trip options",
+            "https://www.svensonsportfishing.com/all-day-charters.html"
+          ]
+        ],
+        "credit": "Svenson · 2027 season"
+      },
+      "deal": {
+        "photo": "license-guide",
+        "heading": "What’s in the Clover Pass quote?",
+        "body": "Compare the cost of separate full days with a package that includes lodging, meals, airport transfers and processing. Ask which shipping costs remain with the angler.",
+        "actions": [
+          [
+            "Ask for a quote",
+            "/contact/"
+          ],
+          [
+            "Package inclusions",
+            "https://www.svensonsportfishing.com/all-day-charters.html"
+          ]
+        ],
+        "credit": "Multi-day package · By request"
+      },
+      "faq": {
+        "heading": "Before a full day on the boat",
+        "entries": [
+          [
+            "Is ten hours a separate overnight package?",
+            "Both the eight- and ten-hour choices are single-day trips. Ask for a separate package quote if you also need lodging or want to fish several days in a row."
+          ],
+          [
+            "What should I confirm about lunch?",
+            "Ask what your specific reservation includes. Tell the crew about food allergies and find out how much space is available for a lunch bag before you arrive at the marina."
+          ]
+        ]
+      }
+    },
+    "ketchikan": {
+      "h1": "Explore Ketchikan from the cruise port",
+      "title": "Ketchikan Cruise Port to Creek Street on Foot | Svenson",
+      "description": "Start at Ketchikan’s downtown cruise port and follow the waterfront toward Creek Street. Find the boardwalk, a lunch stop and your way back to the ship.",
+      "eyebrow": "A walk from the pier",
+      "heading": "What can you see from the cruise docks?",
+      "gallery": [
+        {
+          "photo": "sv-ktn-port",
+          "heading": "Start with your berth number",
+          "body": "Photograph the berth sign when you step ashore. If your ship docks at Ward Cove, mark the shuttle pickup location before you start this downtown walk.",
+          "actions": [
+            [
+              "Port guide",
+              "/plan/#cruise-port"
+            ],
+            [
+              "Downtown maps",
+              "/plan/#maps"
+            ]
+          ],
+          "tip": "Photograph your berth or shuttle stop."
+        },
+        {
+          "photo": "ketchikan-creek-street",
+          "heading": "Find the houses on pilings",
+          "body": "Follow Creek Street along the water. Look beneath the storefronts to see how the boardwalk and houses stand above the creek.",
+          "actions": [
+            [
+              "Historic walk",
+              "/things-to-do/historic-downtown/"
+            ],
+            [
+              "Local history",
+              "/inside-ketchikan/history/"
+            ]
+          ],
+          "tip": "Look under the boardwalk for pilings."
+        },
+        {
+          "photo": "sv-ktn-creek",
+          "heading": "Pause at a bridge",
+          "body": "Watch the current between the rocks. During a run, a flash under the surface may be a salmon working upstream. Leave room for people crossing.",
+          "actions": [
+            [
+              "Salmon seasons",
+              "/fishing-seasons/ketchikan/"
+            ],
+            [
+              "Wildlife etiquette",
+              "/travel-guides/wildlife-ethics/"
+            ]
+          ],
+          "tip": "Watch the creek from the bridge."
+        }
+      ],
+      "film": {
+        "title": "From the waterfront to Ketchikan Creek",
+        "description": "Trace a short walk from the pier to a bridge over the creek.",
+        "file": "/assets/guides/creek-street-walk.mp4",
+        "actions": [
+          [
+            "Port guide",
+            "/plan/#cruise-port"
+          ],
+          [
+            "Wildlife etiquette",
+            "/travel-guides/wildlife-ethics/"
+          ]
+        ]
+      },
+      "review": {
+        "author": "Christopher M",
+        "date": "July 2026",
+        "body": "Christopher walked to the fish ladder and found a fabric shop across the creek. The salmon had yet to arrive.",
+        "subject": "Creek Street",
+        "source": "Tripadvisor",
+        "photo": "ketchikan-creek-street",
+        "heading": "Beyond the Creek Street shops",
+        "actions": [
+          [
+            "Creek Street walk",
+            "/things-to-do/historic-downtown/"
+          ],
+          [
+            "Read the source",
+            "https://www.tripadvisor.com/Attraction_Review-g31030-d106663-Reviews-Creek_Street-Ketchikan_Alaska.html"
+          ]
+        ]
+      },
+      "news": {
+        "photo": "ketchikan-blueberry-festival",
+        "heading": "A festival weekend downtown",
+        "body": "The Blueberry Arts Festival falls on the first weekend of August. Check the event schedule if you want to see the Sunday boat race before your ship leaves.",
+        "actions": [
+          [
+            "Weekend guide",
+            "/events/blueberry-arts-festival-2027/"
+          ],
+          [
+            "Council calendar",
+            "https://www.ketchikanarts.org/events/annual-blueberry-arts-festival.html"
+          ]
+        ],
+        "credit": "Arts Council · Aug 6–8, 2027"
+      },
+      "deal": {
+        "photo": "ketchikan-downtown-shuttle",
+        "heading": "When does a bus pass save money?",
+        "body": "Three paid fixed-route rides cost $6 for a rider aged 19–59. The digital day pass costs $5. Count only the rides you’ll pay for and check the route first.",
+        "actions": [
+          [
+            "Car-free guide",
+            "/travel-guides/transport-without-car/"
+          ],
+          [
+            "Check fares",
+            "https://www.kgbak.us/287/Fares"
+          ]
+        ],
+        "credit": "Borough transit · Dec 2026"
+      },
+      "faq": {
+        "heading": "A first visit to Ketchikan",
+        "entries": [
+          [
+            "Can I walk straight into town from every ship?",
+            "Downtown berths put you on the waterfront. From Ward Cove, plan a ride into town first. Check where the return shuttle loads before leaving the drop-off point."
+          ],
+          [
+            "Where should I turn around on a short walk?",
+            "Choose a return time before you set off. If Creek Street is busy, stop at the first bridge for a look at the water and head back along your original route."
+          ]
+        ]
+      }
+    },
+    "trip-planning": {
+      "h1": "What to bring fishing in Ketchikan",
+      "title": "What to Bring Fishing in Ketchikan, Alaska | Svenson",
+      "description": "Pack a waterproof layer, shoes with grip and a dry bag for a Ketchikan fishing charter. Check your license and arrange fish processing before leaving port.",
+      "eyebrow": "Packing for the boat",
+      "heading": "What belongs in your boat bag?",
+      "gallery": [
+        {
+          "photo": "boat-gear",
+          "heading": "Keep both hands free",
+          "body": "Try bending your elbows in your rain jacket over a warm layer. You’ll need enough room to turn the reel and reach for the rail.",
+          "actions": [
+            [
+              "What to wear",
+              "/travel-guides/what-to-wear/"
+            ],
+            [
+              "Boat equipment",
+              "/boats-and-gear/"
+            ]
+          ],
+          "tip": "Test your reach in your rain jacket."
+        },
+        {
+          "photo": "shuttle",
+          "heading": "Pack for the ride out",
+          "body": "Put your license and pickup directions somewhere you can reach without emptying the bag. Save copies before leaving the ship’s Wi-Fi.",
+          "actions": [
+            [
+              "License checklist",
+              "/fishing-license/"
+            ],
+            [
+              "Pickup guide",
+              "/cruise-ship-fishing/"
+            ]
+          ],
+          "tip": "Save your pickup details offline."
+        },
+        {
+          "photo": "license-guide",
+          "heading": "Plan for the trip home",
+          "body": "Decide who will take the catch to the processor. If Ketchikan is your last port, check the cutoff for packing or delivery before you sail.",
+          "actions": [
+            [
+              "Shipping checklist",
+              "/travel-guides/catch-shipping-checklist/"
+            ],
+            [
+              "Find a processor",
+              "/fish-processing-and-shipping/"
+            ]
+          ],
+          "tip": "Ask about packing before sailing day."
+        }
+      ],
+      "film": {
+        "title": "Three checks before leaving your room",
+        "description": "Check your rain gear, pickup notes and plans for the catch.",
+        "file": "/assets/guides/fishing-packing-list.mp4",
+        "actions": [
+          [
+            "What to wear",
+            "/travel-guides/what-to-wear/"
+          ],
+          [
+            "Find a processor",
+            "/fish-processing-and-shipping/"
+          ]
+        ]
+      },
+      "review": {
+        "author": "KrisJacobs",
+        "date": "May 22, 2024",
+        "body": "After four hours on the water, this group arranged to have their fish processed and shipped before taking the shuttle back to the ship.",
+        "subject": "Svenson Sportfishing",
+        "source": "Tripadvisor",
+        "photo": "shuttle",
+        "heading": "From the dock to the shuttle",
+        "actions": [
+          [
+            "Arrange a pickup",
+            "/cruise-ship-fishing/"
+          ],
+          [
+            "Read the source",
+            "https://www.tripadvisor.in/Attraction_Review-g31030-d11671182-Reviews-or10-Svenson_Sportfishing-Ketchikan_Alaska.html"
+          ]
+        ]
+      },
+      "news": {
+        "photo": "guest-catch",
+        "heading": "Check the year on your king salmon notes",
+        "body": "The Southeast king salmon notice runs through April 30, 2027. For a summer trip, check new orders when you pack and again at the dock.",
+        "actions": [
+          [
+            "Stamp guide",
+            "/blog/king-salmon-stamp/"
+          ],
+          [
+            "Read the notice",
+            "https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=region.NR&NRID=4013&Year=2026"
+          ]
+        ],
+        "credit": "ADF&G · Mar 31, 2026"
+      },
+      "deal": {
+        "photo": "fishing-report",
+        "heading": "Borrow rods for a separate shore day",
+        "body": "For private, noncommercial fishing, the state office lends up to three rods for up to three days at no cost, subject to supply. Bring tackle and any required license. Return rods to the same office during business hours.",
+        "actions": [
+          [
+            "Packing list",
+            "/travel-guides/fishing-packing-list/"
+          ],
+          [
+            "Loan rules",
+            "https://www.adfg.alaska.gov/index.cfm?adfg=FishingSportFishAK.rodLoaner"
+          ]
+        ],
+        "credit": "Ketchikan ADF&G office · Personal use"
+      },
+      "faq": {
+        "heading": "Last checks before you leave",
+        "entries": [
+          [
+            "What belongs in a small waterproof pouch?",
+            "Keep your phone, pickup instructions and fishing documents together. Download the information you’ll need before you leave a reliable connection, and keep the pouch accessible under your rain shell."
+          ],
+          [
+            "How far ahead should my group collect the details?",
+            "Two weeks out, check the guest list and see who still needs to respond. Recheck it a day before fishing. If Ketchikan is your last port, that second check may fall on a sea day with limited connectivity."
+          ]
+        ]
+      }
+    },
+    "travel-guides": {
+      "h1": "Ketchikan travel guides",
+      "title": "Ketchikan Travel Guides for Cruise & Fly-In Trips | Svenson",
+      "description": "Plan a Ketchikan visit around your all-aboard time, mobility needs and the weather. Choose a downtown walk, a dry indoor stop or a route without a car.",
+      "eyebrow": "Before you set out",
+      "heading": "Which guide fits your day in Ketchikan?",
+      "gallery": [
+        {
+          "photo": "guest-trip",
+          "heading": "Set the return time first",
+          "body": "Take the time you must be aboard and subtract the ride and boarding buffer. What’s left tells you how far from downtown you can go.",
+          "actions": [
+            [
+              "One-day itinerary",
+              "/travel-guides/cruise-one-day/"
+            ],
+            [
+              "Check port times",
+              "/cruise-ship-fishing/"
+            ]
+          ],
+          "tip": "Work back from the all-aboard time."
+        },
+        {
+          "photo": "ketchikan-historical-museum",
+          "heading": "Save a dry stop for later",
+          "body": "Keep the museum’s opening hours handy. A spell of heavy rain can turn an outdoor afternoon into a chance to see the collection on Dock Street.",
+          "actions": [
+            [
+              "Rainy-day stops",
+              "/travel-guides/rainy-day/"
+            ],
+            [
+              "Browse museums",
+              "/things-to-do/museums/"
+            ]
+          ],
+          "tip": "Keep an indoor stop in reserve."
+        },
+        {
+          "photo": "ketchikan-downtown-shuttle",
+          "heading": "Check the whole route",
+          "body": "Ask about the ramp, the walk from the stop and seating at your destination. A short line on a map can still include a steep climb.",
+          "actions": [
+            [
+              "Accessible day",
+              "/travel-guides/accessible-cruise-day/"
+            ],
+            [
+              "Senior visitors",
+              "/travel-guides/senior-visitors/"
+            ]
+          ],
+          "tip": "Check slopes and seating before you set off."
+        }
+      ],
+      "film": {
+        "title": "A flexible itinerary for a port day",
+        "description": "Build a downtown itinerary that still works if it rains.",
+        "file": "/assets/guides/port-day-itinerary.mp4",
+        "actions": [
+          [
+            "One-day itinerary",
+            "/travel-guides/cruise-one-day/"
+          ],
+          [
+            "Senior visitors",
+            "/travel-guides/senior-visitors/"
+          ]
+        ]
+      },
+      "review": {
+        "author": "lithlith",
+        "date": "July 2026",
+        "body": "This visitor suggests heading straight to Creek Street after docking for quieter photos. Some shops may still be closed.",
+        "subject": "Creek Street",
+        "source": "Tripadvisor",
+        "photo": "ketchikan-creek-street",
+        "heading": "A quiet window for photos",
+        "actions": [
+          [
+            "Explore by foot",
+            "/ketchikan/"
+          ],
+          [
+            "Read the source",
+            "https://www.tripadvisor.com/Attraction_Review-g31030-d106663-Reviews-Creek_Street-Ketchikan_Alaska.html"
+          ]
+        ]
+      },
+      "news": {
+        "photo": "sv-ktn-port",
+        "heading": "Leave the first ride flexible",
+        "body": "The city still lists the 2027 berthing calendar as forthcoming. Wait for your assigned dock before committing to an early pickup across town.",
+        "actions": [
+          [
+            "Arrival options",
+            "/plan/#getting-here"
+          ],
+          [
+            "City port desk",
+            "https://www.ketchikan.gov/port"
+          ]
+        ],
+        "credit": "Cruise planning · Dec 29, 2026"
+      },
+      "deal": {
+        "photo": "sv-ktn-floatplane",
+        "heading": "Compare a midweek flight into Alaska",
+        "body": "The paid 2027 statewide TourSaver app or print book offers 20% off eligible Alaska Airlines coach fares for 1–4 people traveling Tue, Wed or Sat between Alaska and the Lower 48 or Hawaii. Exclusions apply. Request a code before booking. Local floatplanes are excluded.",
+        "actions": [
+          [
+            "Airport guide",
+            "/plan/#airport"
+          ],
+          [
+            "Fare restrictions",
+            "https://toursaver.com/alaska-airlines-discount-coupon/"
+          ]
+        ],
+        "credit": "Alaska Airlines · May–September 2027"
+      }
+    },
+    "inside-ketchikan": {
+      "h1": "Inside Ketchikan, Alaska",
+      "title": "Inside Ketchikan, Alaska’s Waterfront History | Svenson",
+      "description": "Explore Ketchikan’s Tlingit history, the canneries that drew workers to the waterfront and the maritime routes that still connect Southeast Alaska.",
+      "eyebrow": "Stories from Southeast Alaska",
+      "heading": "How did the waterfront take shape?",
+      "gallery": [
+        {
+          "photo": "sv-ktn-valley",
+          "heading": "Begin with Tlingit history",
+          "body": "Long before the cannery era, Indigenous communities knew these waterways as routes between homes and fishing grounds. Start with the Tlingit history guide.",
+          "actions": [
+            [
+              "Tlingit history",
+              "/alaska-history/#tlingit"
+            ],
+            [
+              "History timeline",
+              "/alaska-history/"
+            ]
+          ],
+          "tip": "Begin before the cannery era."
+        },
+        {
+          "photo": "ketchikan-hillside-homes",
+          "heading": "Look uphill from the docks",
+          "body": "Stand at the harbor and trace the narrow space between the water and the hillside. That strip had to accommodate shops, workers and the fishing industry.",
+          "actions": [
+            [
+              "Cannery history",
+              "/alaska-history/#fishing-canneries"
+            ],
+            [
+              "Walk downtown",
+              "/things-to-do/historic-downtown/"
+            ]
+          ],
+          "tip": "Trace the strip between docks and hill."
+        },
+        {
+          "photo": "sv-ktn-harbor",
+          "heading": "Follow the routes between islands",
+          "body": "Watch a working boat cross the harbor. Mail, passengers and freight still depend on the water here. Follow the maritime timeline into the present.",
+          "actions": [
+            [
+              "Maritime routes",
+              "/alaska-history/#maritime"
+            ],
+            [
+              "Today’s ferries",
+              "/plan/#getting-here"
+            ]
+          ],
+          "tip": "Watch the crossing from the harbor."
+        }
+      ],
+      "film": {
+        "title": "Three ways to read the waterfront",
+        "description": "Read the harbor’s history in the shoreline, hills and boat traffic.",
+        "file": "/assets/guides/waterfront-history.mp4",
+        "actions": [
+          [
+            "Tlingit history",
+            "/alaska-history/#tlingit"
+          ],
+          [
+            "Today’s ferries",
+            "/plan/#getting-here"
+          ]
+        ]
+      },
+      "review": {
+        "author": "Kathy V",
+        "date": "September 2026",
+        "body": "Kathy went beyond the gift shop to explore the exhibits and saw a child become a Junior Ranger.",
+        "subject": "Southeast Alaska Discovery Center",
+        "source": "Tripadvisor",
+        "photo": "ketchikan-hillside-homes",
+        "heading": "Upstairs at the Discovery Center",
+        "actions": [
+          [
+            "Museum visits",
+            "/things-to-do/museums/"
+          ],
+          [
+            "Read the source",
+            "https://www.tripadvisor.com/Attraction_Review-g31030-d2293010-Reviews-Southeast_Alaska_Discovery_Center-Ketchikan_Alaska.html"
+          ]
+        ]
+      },
+      "news": {
+        "photo": "ketchikan-local-jewelry",
+        "heading": "Local art takes the stage",
+        "body": "The Wearable Art Show is scheduled for February 4–6, including a Saturday matinee. Check the council’s listings for tickets before planning an evening downtown.",
+        "actions": [
+          [
+            "Arts coverage",
+            "/news/arts-culture/"
+          ],
+          [
+            "Show dates",
+            "https://www.ketchikanarts.org/events/wearable-art-ketchikan/wearable-art-show/wearable-artists-info.html"
+          ]
+        ],
+        "credit": "Ketchikan Area Arts Council · February 2027"
+      },
+      "deal": {
+        "photo": "ketchikan-creek-street",
+        "heading": "See the old town at your own pace",
+        "body": "Use the downtown guide to connect the waterfront and Creek Street on foot. The walk is free. Budget separately for museums, rides and purchases along the way.",
+        "actions": [
+          [
+            "Street-by-street guide",
+            "/inside-ketchikan/history/"
+          ],
+          [
+            "Find the route",
+            "/plan/#maps"
+          ]
+        ],
+        "credit": "Self-guided walk · No tour fee"
+      },
+      "faq": {
+        "heading": "Exploring the town’s history",
+        "entries": [
+          [
+            "Where can I start learning about Ketchikan beyond the cruise docks?",
+            "Begin with the Tlingit history guide, then follow the cannery timeline to see how commercial fishing reshaped the shoreline. Leave time for local interpretation at a museum or cultural center."
+          ],
+          [
+            "Can I combine the history walk with a fishing day?",
+            "Ask where the charter transfer drops you back in town. If you have enough time, choose one landmark near that point and check the museum’s closing time before extending the walk."
+          ]
+        ]
+      }
+    },
+    "contact": {
+      "h1": "Contact Svenson Sportfishing in Ketchikan",
+      "title": "Contact Svenson Sportfishing in Ketchikan | Call or Text",
+      "description": "Call or text Svenson Sportfishing at (907) 617-7465. Include the date, number of anglers, fishing preference and any cruise or pickup details for Ketchikan.",
+      "eyebrow": "Talk to the crew",
+      "heading": "What should you include in a charter request?",
+      "gallery": [
+        {
+          "photo": "boat-crew",
+          "heading": "Count everyone coming aboard",
+          "body": "Send the date and full headcount, including children. Mention anyone who wants help boarding so the crew can discuss the boat and dock with you.",
+          "actions": [
+            [
+              "Text the crew",
+              "sms:+19076177465"
+            ],
+            [
+              "Accessibility",
+              "/plan/#accessibility"
+            ]
+          ],
+          "tip": "Include children in the headcount."
+        },
+        {
+          "photo": "guest-trip",
+          "heading": "Send the ship’s local times",
+          "body": "Give your ship name, scheduled arrival, berth if known and all-aboard time. Call if a delay changes the plan after you leave the ship.",
+          "actions": [
+            [
+              "Call Svenson",
+              "tel:+19076177465"
+            ],
+            [
+              "Cruise pickup",
+              "/cruise-ship-fishing/"
+            ]
+          ],
+          "tip": "Send the ship name and both port times."
+        },
+        {
+          "photo": "combo-trip",
+          "heading": "Ask about a specific trip",
+          "body": "Say whether you want to troll for salmon, drop for halibut or do both. For a combo, include whether you have six hours or can stay out for eight.",
+          "actions": [
+            [
+              "Compare targets",
+              "/ketchikan-fishing-charters/"
+            ],
+            [
+              "Combo options",
+              "/salmon-halibut-combo-charter/"
+            ]
+          ],
+          "tip": "Name your target and hours available."
+        }
+      ],
+      "film": {
+        "title": "Three details to send the crew",
+        "description": "Gather the details that help the crew give you a useful answer.",
+        "file": "/assets/guides/charter-request.mp4",
+        "actions": [
+          [
+            "Text the crew",
+            "sms:+19076177465"
+          ],
+          [
+            "Combo options",
+            "/salmon-halibut-combo-charter/"
+          ]
+        ]
+      },
+      "review": {
+        "author": "Jeffrey W",
+        "date": "June 15, 2024",
+        "body": "Jeffrey appreciated the updates from Svenson and the crew’s answers to his questions before he reached the marina.",
+        "subject": "Svenson Sportfishing",
+        "source": "Tripadvisor",
+        "photo": "boat-gear",
+        "heading": "Questions before departure",
+        "actions": [
+          [
+            "Call with questions",
+            "tel:+19076177465"
+          ],
+          [
+            "Read the source",
+            "https://www.tripadvisor.in/Attraction_Review-g31030-d11671182-Reviews-or20-Svenson_Sportfishing-Ketchikan_Alaska.html"
+          ]
+        ]
+      },
+      "news": {
+        "photo": "sv-ktn-port",
+        "heading": "No berth on the itinerary yet?",
+        "body": "The city’s 2027 berth calendar is still pending. Send the ship name with your first message and follow up with the berth once the line confirms it.",
+        "actions": [
+          [
+            "Message Svenson",
+            "sms:+19076177465"
+          ],
+          [
+            "Port information",
+            "https://www.ketchikan.gov/port"
+          ]
+        ],
+        "credit": "Port update · Dec 29, 2026"
+      },
+      "deal": {
+        "photo": "charter",
+        "heading": "Get a price for each boat",
+        "body": "For seven people, request a four-person quote and a three-person quote for the same departure. Ask the crew to include any shuttle or processing costs in writing.",
+        "actions": [
+          [
+            "See rate tiers",
+            "/rates/"
+          ],
+          [
+            "Request a quote",
+            "tel:+19076177465"
+          ]
+        ],
+        "credit": "Direct quotes · Groups over six"
+      },
+      "faq": {
+        "heading": "What the crew needs to know",
+        "entries": [
+          [
+            "What should my first text look like?",
+            "Try a short message such as “We’re four anglers arriving by ship on July 12. We can leave the pier at 8 and must be back by 4. Could a six-hour combo fit with both rides?” Include your ship name and berth if available."
+          ],
+          [
+            "Should I text ID or payment details?",
+            "Keep your first message to travel plans and a callback number. Leave out card numbers, license numbers and photos of identity documents. Ask the crew how to complete any remaining check-in steps."
+          ]
+        ]
+      }
+    },
+    "plan": {
+      "h1": "Getting around Ketchikan, Alaska",
+      "title": "Getting Around Ketchikan by Ferry, Bus or Shuttle | Svenson",
+      "description": "Get from Ketchikan’s airport, downtown cruise berths or Ward Cove to your next stop. Compare the ferry, bus and charter pickup before picking a departure.",
+      "eyebrow": "Arrival and transfers",
+      "heading": "Which side of the water will you arrive on?",
+      "gallery": [
+        {
+          "photo": "sv-ktn-harbor",
+          "heading": "Flying in across the channel",
+          "body": "Allow time for the airport ferry and collecting luggage. Arrange the next ride from the town side once you know where the driver will meet you.",
+          "actions": [
+            [
+              "Airport crossing",
+              "/plan/#airport"
+            ],
+            [
+              "Local transport",
+              "/travel-guides/transport-without-car/"
+            ]
+          ],
+          "tip": "Leave time for the airport ferry."
+        },
+        {
+          "photo": "ketchikan-downtown-shuttle",
+          "heading": "Boarding a downtown bus",
+          "body": "Match your destination to the correct direction of travel. Check the return timetable too, especially if you want to stop for a meal on the way back.",
+          "actions": [
+            [
+              "Borough routes",
+              "https://www.kgbak.us/145/Transit"
+            ],
+            [
+              "Street maps",
+              "/plan/#maps"
+            ]
+          ],
+          "tip": "Check the direction and last return."
+        },
+        {
+          "photo": "guest-trip",
+          "heading": "Know which dock you’re using",
+          "body": "These are the downtown berths. If your ship calls at Ward Cove, confirm where your driver meets you. A downtown shuttle adds a transfer and the line for the return trip can eat into your boarding buffer.",
+          "actions": [
+            [
+              "Berth options",
+              "/plan/#cruise-port"
+            ],
+            [
+              "Shore excursions",
+              "/cruise-ship-fishing/"
+            ]
+          ],
+          "tip": "Allow for the Ward Cove return line."
+        }
+      ],
+      "film": {
+        "title": "Airport ferry, downtown or Ward Cove",
+        "description": "Match a ferry or shuttle connection to your arrival point.",
+        "file": "/assets/guides/ketchikan-transfers.mp4",
+        "actions": [
+          [
+            "Airport crossing",
+            "/plan/#airport"
+          ],
+          [
+            "Shore excursions",
+            "/cruise-ship-fishing/"
+          ]
+        ]
+      },
+      "review": {
+        "author": "Pbbbbr",
+        "date": "Visited June 29, 2025",
+        "body": "This visitor spent at least an hour of a short port call waiting for the return shuttle.",
+        "subject": "Ward Cove",
+        "source": "Cruiseline.com",
+        "photo": "sv-ktn-binoculars",
+        "heading": "The line back to Ward Cove",
+        "actions": [
+          [
+            "Port transfer tips",
+            "/cruise-ship-fishing/"
+          ],
+          [
+            "Read the source",
+            "https://cruiseline.com/port/alaska-inside-passage/ketchikan-ward-cove-alaska/reviews?direction=desc&page=5&sort=updated"
+          ]
+        ]
+      },
+      "news": {
+        "photo": "sv-ktn-floatplane",
+        "heading": "Weather and transfer connections",
+        "body": "For a flight or ferry connection, compare the Ketchikan forecast with the carrier’s update before leaving. Reconfirm your ground pickup when the arrival time moves.",
+        "actions": [
+          [
+            "Local forecast",
+            "/plan/#weather"
+          ],
+          [
+            "Getting here",
+            "/plan/#getting-here"
+          ]
+        ],
+        "credit": "Arrival desk · Dec 29, 2026"
+      },
+      "deal": {
+        "photo": "sv-ktn-port",
+        "heading": "Two passengers between Ketchikan and Hollis",
+        "body": "With the paid 2027 TourSaver coupon, a second round-trip passenger travels free up to the first fare, saving up to $104. Travel together on every leg. Reserve ahead, mention the coupon and show it at check-in. Vehicles and the airport ferry are excluded.",
+        "actions": [
+          [
+            "Ferry planning",
+            "/travel-guides/transport-without-car/"
+          ],
+          [
+            "Coupon details",
+            "https://toursaver.com/inter-island-ferry-authority-ifa-ketchikan/"
+          ]
+        ],
+        "credit": "Inter-Island Ferry · Through Dec 31, 2027"
+      }
+    },
+    "deals": {
+      "h1": "Ketchikan deals and special offers",
+      "title": "Ketchikan Deals, Tour Coupons and Hotel Offers | Svenson",
+      "description": "Compare Ketchikan charter prices, lodging offers and tour coupons. Check required purchases, eligible dates and how to claim an offer before booking.",
+      "eyebrow": "Before you reserve",
+      "heading": "Which discounts work on your dates?",
+      "gallery": [
+        {
+          "photo": "ketchikan-ketch-inn",
+          "heading": "Match the room and dates",
+          "body": "Compare the same room, cancellation terms and number of nights. A hotel’s direct rate can beat a coupon once you include the book or app cost.",
+          "actions": [
+            [
+              "Lodging offers",
+              "/deals/lodging/"
+            ],
+            [
+              "Browse hotels",
+              "/directory/"
+            ]
+          ],
+          "tip": "Match the dates and room category."
+        },
+        {
+          "photo": "boat-halibut",
+          "heading": "Check both seats on a tour",
+          "body": "A half-price second ticket means you still pay the full fare for the first guest. Check whether the lower fare gets the discount before counting your savings.",
+          "actions": [
+            [
+              "Tour terms",
+              "/deals/how-to-use/"
+            ],
+            [
+              "Find outings",
+              "/things-to-do/"
+            ]
+          ],
+          "tip": "Price both tickets together."
+        },
+        {
+          "photo": "charter",
+          "heading": "Compare the entire boat",
+          "body": "Look at the total for your actual group. A lower rate per angler can come with a higher boat total when you add a guest.",
+          "actions": [
+            [
+              "Compare prices",
+              "/rates/"
+            ],
+            [
+              "Try group sizes",
+              "/book.html?anglers=4"
+            ]
+          ],
+          "tip": "Compare boat totals, too."
+        }
+      ],
+      "film": {
+        "title": "Check a local offer before you pay",
+        "description": "Find the total cost of a room, an excursion and a private boat.",
+        "file": "/assets/guides/local-offer-tips.mp4",
+        "actions": [
+          [
+            "Lodging offers",
+            "/deals/lodging/"
+          ],
+          [
+            "Try group sizes",
+            "/book.html?anglers=4"
+          ]
+        ]
+      },
+      "review": {
+        "author": "Trek61134041717",
+        "date": "June 18, 2026",
+        "body": "A visiting couple enjoyed comparing several beers in one flight and talking with the brewer.",
+        "subject": "Baleen Brewing Co.",
+        "source": "Tripadvisor",
+        "photo": "ketchikan-downtown-shuttle",
+        "heading": "Sampling a flight at Baleen",
+        "actions": [
+          [
+            "Mill Street stop",
+            "/directory/business/baleen-brewing-co/"
+          ],
+          [
+            "Read the source",
+            "https://www.tripadvisor.com/Attraction_Review-g31030-d27827751-Reviews-Baleen_Brewing_Co-Ketchikan_Alaska.html"
+          ]
+        ]
+      },
+      "news": {
+        "photo": "sv-ktn-harbor",
+        "heading": "The 2027 coupon edition is out",
+        "body": "TourSaver announced its new edition in December. Confirm the specific Ketchikan offer is included in the edition you buy and check whether you need to mention it on the first call.",
+        "actions": [
+          [
+            "How to redeem",
+            "/deals/how-to-use/"
+          ],
+          [
+            "Publisher update",
+            "https://toursaver.com/in-the-news/"
+          ]
+        ],
+        "credit": "TourSaver · Dec 9, 2026"
+      },
+      "deal": {
+        "photo": "ketchikan-hillside-homes",
+        "heading": "Two tasting flights on Mill Street",
+        "body": "Show the paid 2027 Alaska TourSaver coupon on arrival. Buy a qualifying flight and get a second of equal or lower value free, saving up to $17 through Dec 31, 2027.",
+        "actions": [
+          [
+            "Baleen listing",
+            "/directory/business/baleen-brewing-co/"
+          ],
+          [
+            "Offer rules",
+            "https://toursaver.com/baleen-brewing-company/"
+          ]
+        ],
+        "credit": "Baleen Brewing · Ages 21+"
+      }
+    },
+    "news": {
+      "h1": "Ketchikan news and visitor notices",
+      "title": "Ketchikan News, Port Notices and Fishing Updates | Svenson",
+      "description": "Find dated Ketchikan port notices, fishing updates and arts announcements. Check the city, Alaska Fish and Game or an event organizer before changing plans.",
+      "eyebrow": "Local sources",
+      "heading": "Who can confirm a last-minute change?",
+      "gallery": [
+        {
+          "photo": "sv-ktn-port",
+          "heading": "A change of berth",
+          "body": "Compare the port calendar with the message from your ship. Tell the driver if your meeting point changes and get a new pickup location in writing.",
+          "actions": [
+            [
+              "Port notices",
+              "/news/visitor-notices/"
+            ],
+            [
+              "City schedule",
+              "https://www.ketchikan.gov/port"
+            ]
+          ],
+          "tip": "Ask the ship to confirm a berth change."
+        },
+        {
+          "photo": "fishing-line",
+          "heading": "A fishing order",
+          "body": "Check the date, species and area of the notice before changing your target. A restriction on one fish may leave other options open on the same day.",
+          "actions": [
+            [
+              "Fishing news",
+              "/news/fishing-hunting/"
+            ],
+            [
+              "Area notices",
+              "https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=area.list&AreaID=6"
+            ]
+          ],
+          "tip": "Read the species, area and effective date."
+        },
+        {
+          "photo": "ketchikan-blueberry-festival",
+          "heading": "An event moves indoors",
+          "body": "Check the organizer’s calendar for a venue change before you leave the waterfront. Use the corrections page to flag an old location on this site.",
+          "actions": [
+            [
+              "Arts notices",
+              "/news/arts-culture/"
+            ],
+            [
+              "Send a correction",
+              "/news/corrections/"
+            ]
+          ],
+          "tip": "Confirm the venue with the organizer."
+        }
+      ],
+      "film": {
+        "title": "Three sources for a change of plans",
+        "description": "Check a dock change, a fishing notice and a new venue with the right source.",
+        "file": "/assets/guides/ketchikan-notices.mp4",
+        "actions": [
+          [
+            "Port notices",
+            "/news/visitor-notices/"
+          ],
+          [
+            "Send a correction",
+            "/news/corrections/"
+          ]
+        ]
+      },
+      "review": {
+        "author": "amyglassford10",
+        "date": "Visited September 6, 2026",
+        "body": "On this sailing, the last shuttle left nearly two hours before all-aboard. Check both times for your own visit.",
+        "subject": "Ward Cove",
+        "source": "Cruiseline.com",
+        "photo": "guest-trip",
+        "heading": "Two different return deadlines",
+        "actions": [
+          [
+            "Check connections",
+            "/plan/#cruise-port"
+          ],
+          [
+            "Read the source",
+            "https://cruiseline.com/port/alaska-inside-passage/ketchikan-ward-cove-alaska/reviews?direction=desc&page=5&sort=updated"
+          ]
+        ]
+      },
+      "news": {
+        "photo": "crew-photo",
+        "heading": "A shorter 2027 season for some rockfish",
+        "body": "The Southeast notice narrows the nonresident season for demersal shelf rockfish. Check the species list and effective dates before planning to keep a fish.",
+        "actions": [
+          [
+            "Ketchikan reports",
+            "/fishing-reports/"
+          ],
+          [
+            "Read the order",
+            "https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=region.NR&NRID=4124&Year=2026"
+          ]
+        ],
+        "credit": "ADF&G · Dec 28, 2026"
+      },
+      "deal": {
+        "photo": "ketchikan-tongass-trail",
+        "heading": "A new season of rainforest paddles",
+        "body": "With the paid 2027 coupon, Alaska Travel Adventures offers a second Rainforest Canoe Adventure at half price, up to $74.50 off. Book directly in advance, mention the coupon and use it on its own.",
+        "actions": [
+          [
+            "Outdoor updates",
+            "/news/outdoors/"
+          ],
+          [
+            "Check eligibility",
+            "https://toursaver.com/alaska-travel-adventures-rainforest-canoe-adventure/"
+          ]
+        ],
+        "credit": "2027 TourSaver · May 1–Sept 30"
+      },
+      "faq": {
+        "heading": "Checking a notice before acting on it",
+        "entries": [
+          [
+            "What if two sources show different sailing times?",
+            "Look at the time zone and date on both notices. The port lists the vessel call, while your ship gives the deadline for passengers to be back on board. Ask the ship to confirm that deadline before you change a pickup."
+          ],
+          [
+            "How can I tell whether a fishing notice still applies?",
+            "Read the effective period in the notice. A recent news item can describe a change that takes effect next season. Look for a newer order for the same species and water before using it to plan a trip."
+          ],
+          [
+            "How do I report a change to a listing?",
+            "Send the page address, the exact item that needs correction and a public link to the updated information. For an event change, add the organizer’s notice so the date, venue and time can be checked together."
+          ]
+        ]
+      }
+    },
+    "reviews": {
+      "h1": "Svenson Sportfishing reviews",
+      "title": "Svenson Sportfishing Reviews from Ketchikan Guests | Alaska",
+      "description": "Read Svenson Sportfishing reviews from Ketchikan guests. Compare first trips, family groups and time on board before deciding which charter fits your party.",
+      "eyebrow": "Guest experiences",
+      "heading": "Which guest story sounds like your group?",
+      "gallery": [
+        {
+          "photo": "boat-gear",
+          "heading": "Look for a first trip",
+          "body": "If you’ve never used a trolling rod, look for a guest who describes what the captain did after the first strike. Ask how the crew helps you handle the reel.",
+          "actions": [
+            [
+              "Trolling basics",
+              "/blog/first-time-trolling/"
+            ],
+            [
+              "Meet the crew",
+              "/captains/"
+            ]
+          ],
+          "tip": "Look for another first-time angler."
+        },
+        {
+          "photo": "all-day",
+          "heading": "Match the length of the trip",
+          "body": "A whole day leaves more time to try different spots. Compare the hours a guest actually fished with the time your party has available.",
+          "actions": [
+            [
+              "Full-day choices",
+              "/all-day-fishing-charters/"
+            ],
+            [
+              "Short salmon tour",
+              "/gilligan-salmon-tour/"
+            ]
+          ],
+          "tip": "Compare hours on the water."
+        },
+        {
+          "photo": "boat-crew",
+          "heading": "Find a group your size",
+          "body": "Look for how a larger family split between boats and whether everyone left together. Ask about coordinating departures before you reserve.",
+          "actions": [
+            [
+              "Two-boat story",
+              "/blog/seven-anglers-two-boats/"
+            ],
+            [
+              "Ask about boats",
+              "/contact/"
+            ]
+          ],
+          "tip": "Match the guest’s group size to yours."
+        }
+      ],
+      "film": {
+        "title": "How to compare fishing trip reviews",
+        "description": "Look for an account from someone with a similar group and schedule.",
+        "file": "/assets/guides/reading-guest-reviews.mp4",
+        "actions": [
+          [
+            "Trolling basics",
+            "/blog/first-time-trolling/"
+          ],
+          [
+            "Ask about boats",
+            "/contact/"
+          ]
+        ]
+      },
+      "review": {
+        "author": "ss81881run",
+        "date": "June 16, 2024",
+        "body": "The whole group was new to fishing. They remembered spotting wildlife, catching fish with Sammy and getting clear pickup instructions.",
+        "subject": "Svenson Sportfishing",
+        "source": "Tripadvisor",
+        "photo": "fishing-report",
+        "heading": "A boat full of first-timers",
+        "actions": [
+          [
+            "Plan a first trip",
+            "/trip-planning/"
+          ],
+          [
+            "Read the source",
+            "https://www.tripadvisor.in/Attraction_Review-g31030-d11671182-Reviews-or20-Svenson_Sportfishing-Ketchikan_Alaska.html"
+          ]
+        ]
+      },
+      "news": {
+        "photo": "catch-halibut",
+        "heading": "Why a catch story can’t predict your trip",
+        "body": "Alaska sent its sport fishing survey to randomly selected households. Their reports of trips and catch help estimate activity across many outings. A guest review covers one experience.",
+        "actions": [
+          [
+            "Read catch reports",
+            "/fishing-reports/"
+          ],
+          [
+            "Survey method",
+            "https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=region.NR&NRID=4117&Year=2026"
+          ]
+        ],
+        "credit": "State survey · Oct 21, 2026"
+      },
+      "deal": {
+        "photo": "salmon-trip",
+        "heading": "A half day for four friends",
+        "body": "Four anglers at the sample four-hour salmon rate of $295 each total $1,180 before extras. Compare that with $1,350 for three at $450 each. Ask for a current quote before settling on a date.",
+        "actions": [
+          [
+            "See rate table",
+            "/rates/"
+          ],
+          [
+            "Price four guests",
+            "/book.html?species=salmon&length=4&anglers=4"
+          ]
+        ],
+        "credit": "First-time group · Preview rates"
+      },
+      "faq": {
+        "heading": "Reading a charter review",
+        "entries": [
+          [
+            "What should I look for if I’m bringing children?",
+            "Find the part of the story about waiting for a bite. A family may describe how the captain explained the gear, who took the next rod or where a child rested between turns. Use those details to ask the crew what would work for your children."
+          ],
+          [
+            "How do I compare two very different catch reports?",
+            "Look for the month, target species and hours aboard. A three-hour salmon troll and an eight-hour combination trip give the crew different amounts of time to change locations. An account that includes a slow stretch can tell you how the captain responded when conditions changed."
+          ],
+          [
+            "Does asking for the reviewer’s captain reserve that person?",
+            "Send the captain’s name when you contact Svenson and ask for confirmation for your date. If the crew needs two boats, find out who will be on each one and whether the captains can coordinate the departure."
+          ],
+          [
+            "Where can I see the full story behind this summary?",
+            "Use the source button above. Look for the displayed reviewer name and date on the original listing. The photo illustrates the topic and does not identify the reviewer."
+          ]
+        ]
+      }
+    },
+    "photos-videos": {
+      "h1": "Ketchikan fishing photos and videos",
+      "title": "Ketchikan Fishing Photos and Wildlife Videos | Svenson",
+      "description": "See Ketchikan fishing photos and Svenson’s wildlife videos. Follow a boat along the Inside Passage, watch a feeding whale and browse catches at Clover Pass.",
+      "eyebrow": "Behind the camera",
+      "heading": "Where can you take a good charter photo?",
+      "gallery": [
+        {
+          "photo": "boat-salmon",
+          "heading": "Start with the boat’s wake",
+          "body": "Shoot a wide frame on the way out to show the islands and the scale of the water. Keep the horizon clear and stay where the captain directs you.",
+          "actions": [
+            [
+              "Watch the boat",
+              "#wf-videos"
+            ],
+            [
+              "Explore the fleet",
+              "/boats-and-gear/"
+            ]
+          ],
+          "tip": "Frame the islands beyond the wake."
+        },
+        {
+          "photo": "sv-ktn-eagle",
+          "heading": "Leave room around a wild bird",
+          "body": "A wider view keeps the habitat in the frame and makes it easier to follow a bird taking off. Use a longer lens from a distance.",
+          "actions": [
+            [
+              "Wildlife tips",
+              "/travel-guides/wildlife-ethics/"
+            ],
+            [
+              "Wildlife tours",
+              "/things-to-do/wildlife-tours/"
+            ]
+          ],
+          "tip": "Leave space for a bird to take flight."
+        },
+        {
+          "photo": "combo-trip",
+          "heading": "Get the whole crew in",
+          "body": "At the dock, take a step back and include the people at both ends of the rack. Ask before sharing another guest’s photo.",
+          "actions": [
+            [
+              "Combo charters",
+              "/salmon-halibut-combo-charter/"
+            ],
+            [
+              "Original gallery",
+              "https://www.svensonsportfishing.com/photosvideos.html"
+            ]
+          ],
+          "tip": "Include both ends of the catch rack."
+        }
+      ],
+      "film": {
+        "title": "Three frames to bring back from the boat",
+        "description": "Fill a photo album with a wide shot, a wildlife detail and a group portrait.",
+        "file": "/assets/guides/wildlife-photography.mp4",
+        "actions": [
+          [
+            "Photo stories",
+            "#wf-gallery"
+          ],
+          [
+            "Original gallery",
+            "https://www.svensonsportfishing.com/photosvideos.html"
+          ]
+        ]
+      },
+      "review": {
+        "author": "Lisa Salabsky",
+        "date": "Undated",
+        "body": "Lisa recognized a whale in a video clip that she had also seen during her charter.",
+        "subject": "Svenson Sportfishing",
+        "source": "Svenson review archive",
+        "photo": "sv-ktn-binoculars",
+        "heading": "Recognizing a whale on film",
+        "actions": [
+          [
+            "Wildlife films",
+            "#wf-videos"
+          ],
+          [
+            "Read the source",
+            "https://www.svensonsportfishing.com/uploads/7/3/4/9/73499407/screen-shot-2017-01-15-at-3-17-21-pm_orig.png"
+          ]
+        ]
+      },
+      "news": {
+        "photo": "fishing-line",
+        "heading": "A photo record for the Saltwater Slam",
+        "body": "The new Alaska challenge covers a halibut, a lingcod and a rockfish caught by rod and reel within 24 hours. Read the state’s entry instructions before planning your record of the day.",
+        "actions": [
+          [
+            "Species guide",
+            "/fishing-seasons/ketchikan/"
+          ],
+          [
+            "Challenge rules",
+            "https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=region.NR&NRID=4035&Year=2026"
+          ]
+        ],
+        "credit": "ADF&G · May 27, 2026"
+      },
+      "deal": {
+        "photo": "sv-ktn-valley",
+        "heading": "A second seat for a photography partner",
+        "body": "True Alaskan Tours offers half off a second Misty Fjords cruise of equal or lower value with the paid 2027 TourSaver coupon. Save up to $109. Limited seats, advance code or phone redemption required. Show the coupon on arrival. No stacking.",
+        "actions": [
+          [
+            "Trip ideas",
+            "/things-to-do/wildlife-tours/"
+          ],
+          [
+            "Coupon conditions",
+            "https://toursaver.com/true-alaskan-tours-misty-fjords-wilderness-experience/"
+          ]
+        ],
+        "credit": "Misty Fjords · May 17–Oct 2, 2027"
+      },
+      "faq": {
+        "heading": "Using the Svenson film and photo archive",
+        "entries": [
+          [
+            "Where are the original wildlife films?",
+            "Choose Videos above and select Feeding whale, Sleeper shark or Sea lions. The player loads the selected film from YouTube. If the embedded player is unavailable, use the link beneath its description to open that film directly."
+          ],
+          [
+            "What will I see in the boat clip?",
+            "Choose Boat ride for a short aerial view of a Svenson boat crossing the Inside Passage. Follow the wake back toward the wooded islands for a sense of the distance between shorelines. The clip loops, so you can pause it and look at a single frame."
+          ],
+          [
+            "How do I see the entire catch photo?",
+            "Select Gallery and open the photograph. The viewer fits the original frame inside the window, including the edges cropped out of the card. Use the previous and next controls to compare photos or use the arrow keys on a keyboard. Escape closes the viewer."
+          ],
+          [
+            "Will I see the same wildlife on my trip?",
+            "The archive collects moments from separate outings. Sightings depend on where animals are feeding and where the boat can travel. Let your captain know if wildlife interests you, keep your camera ready and stay clear of other anglers working a line."
+          ],
+          [
+            "Can I use one of these pictures in a trip announcement?",
+            "Contact Svenson with a link to the page and the photo title. Describe where you want to publish it and whether you need a larger copy. Get permission from the rights holder and the people pictured before reposting a guest photo."
+          ],
+          [
+            "What does the photo guide show?",
+            "The three short chapters suggest a wide view from the boat, a wildlife detail and a dock portrait. You can read the three tips beside the player without starting the video."
+          ]
+        ]
+      }
+    },
+    "boats-and-gear": {
+      "h1": "Ketchikan charter boats and fishing gear",
+      "title": "Ketchikan Charter Boats, Rods and Fishing Gear | Svenson",
+      "description": "Compare salmon trolling rods and halibut tackle on a private Ketchikan charter. Ask about rail height, reel options and boarding for up to six guests per boat.",
+      "eyebrow": "Outfitting your crew",
+      "heading": "Which rod will you use on board?",
+      "gallery": [
+        {
+          "photo": "boat-crew",
+          "heading": "Start at the rail",
+          "body": "Each private boat takes up to six guests. Tell the crew about anyone who wants a seat near the action or help stepping aboard so they can discuss the fit.",
+          "actions": [
+            [
+              "Ask about access",
+              "/plan/#accessibility"
+            ],
+            [
+              "Call the crew",
+              "tel:+19076177465"
+            ]
+          ],
+          "tip": "Discuss rail access before boarding."
+        },
+        {
+          "photo": "boat-gear",
+          "heading": "When the line releases",
+          "body": "A downrigger holds the lure at depth while the boat trolls. Ask the captain to show you what changes at the rod tip when the line comes free.",
+          "actions": [
+            [
+              "First troll",
+              "/blog/first-time-trolling/"
+            ],
+            [
+              "Salmon tackle",
+              "/ketchikan-salmon-fishing/"
+            ]
+          ],
+          "tip": "Watch the rod tip as the line releases."
+        },
+        {
+          "photo": "trip-captain",
+          "heading": "Reeling up from depth",
+          "body": "Halibut gear has to lift a weight as well as the fish. If that long retrieve is a concern, ask which reel options are available on your assigned boat.",
+          "actions": [
+            [
+              "Halibut technique",
+              "/ketchikan-halibut-fishing/"
+            ],
+            [
+              "Request a reel",
+              "/contact/"
+            ]
+          ],
+          "tip": "Ask about reels for a long retrieve."
+        }
+      ],
+      "film": {
+        "title": "How a charter boat changes setups",
+        "description": "See what to ask about the rail, downriggers and deepwater reels.",
+        "file": "/assets/guides/charter-tackle.mp4",
+        "actions": [
+          [
+            "Ask about access",
+            "/plan/#accessibility"
+          ],
+          [
+            "Request a reel",
+            "/contact/"
+          ]
+        ]
+      },
+      "review": {
+        "author": "Elliott K",
+        "date": "June 23, 2025",
+        "body": "Elliott credited the automatic reels on Gibby’s boat with helping his 77-year-old father land bottom fish.",
+        "subject": "Svenson Sportfishing",
+        "source": "Tripadvisor",
+        "photo": "boat-halibut",
+        "heading": "A reel that made a difference",
+        "actions": [
+          [
+            "Ask about reels",
+            "tel:+19076177465"
+          ],
+          [
+            "Read the source",
+            "https://www.tripadvisor.com/Attraction_Review-g31030-d11671182-Reviews-Svenson_Sportfishing-Ketchikan_Alaska.html"
+          ]
+        ]
+      },
+      "news": {
+        "photo": "crew-photo",
+        "heading": "What’s on board for rockfish?",
+        "body": "The state’s Southeast rockfish notice covers functional deepwater release equipment on saltwater sport fishing vessels. Ask the captain to point it out before the first drop.",
+        "actions": [
+          [
+            "Fishing updates",
+            "/news/fishing-hunting/"
+          ],
+          [
+            "State guidance",
+            "https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=region.NR&NRID=4124&Year=2026"
+          ]
+        ],
+        "credit": "Release equipment · Dec 28, 2026"
+      },
+      "deal": {
+        "photo": "catch-halibut",
+        "heading": "Try the group rate for a deep drop",
+        "body": "The preview includes a halibut option for four to six anglers with a shuttle. Compare it to standard boat pricing and verify the tackle, transfer and final cost with Svenson.",
+        "actions": [
+          [
+            "Standard rates",
+            "/rates/"
+          ],
+          [
+            "Test this special",
+            "/book.html?offer=halibut&anglers=4&species=halibut&length=4"
+          ]
+        ],
+        "credit": "Four-hour halibut · Preview only"
+      },
+      "faq": {
+        "heading": "Fitting the boat to your group",
+        "entries": [
+          [
+            "What if one guest prefers to watch?",
+            "Count that person when you request the boat. Ask about a place to sit, the view from the cabin and how the captain would rotate the group at the rail. Confirm pricing for everyone aboard before booking."
+          ],
+          [
+            "Can I bring a favorite rod?",
+            "Give the crew the rod length, reel type and line weight first. A setup that works well on a river may be awkward around downriggers, heavier saltwater weights or several other people fishing from the same deck."
+          ]
+        ]
+      }
+    },
+    "captains": {
+      "h1": "Meet the Svenson Sportfishing captains",
+      "title": "Meet the Ketchikan Fishing Captains | Svenson Sportfishing",
+      "description": "Meet Axel and Leif Svenson, Conner and Sammy Vacca. Learn where they started fishing and how to request a captain for your private Ketchikan charter.",
+      "eyebrow": "Family and crew",
+      "heading": "Who will be at the helm?",
+      "gallery": [
+        {
+          "photo": "boat-halibut",
+          "heading": "Axel’s start at Clover Pass",
+          "body": "Axel grew up around Knudson Cove and Clover Pass. Ask him about the day he and his friends landed a halibut weighing over 160 pounds off a dock at age twelve.",
+          "actions": [
+            [
+              "Halibut trips",
+              "/ketchikan-halibut-fishing/"
+            ],
+            [
+              "Request Axel",
+              "/contact/"
+            ]
+          ],
+          "tip": "Ask Axel about his first big halibut."
+        },
+        {
+          "photo": "boat-gear",
+          "heading": "Leif’s first king",
+          "body": "Leif brought in a 39-pound king at Knudson Cove when he was four. Ask how he helps a young angler get ready for a strike today.",
+          "actions": [
+            [
+              "Family planning",
+              "/travel-guides/family/"
+            ],
+            [
+              "Salmon fishing",
+              "/ketchikan-salmon-fishing/"
+            ]
+          ],
+          "tip": "Ask Leif about growing up at Knudson Cove."
+        },
+        {
+          "photo": "hero-poster",
+          "heading": "Fishing with the Vaccas",
+          "body": "Conner grew up crabbing and fishing around Hood Canal and began guiding in 2020. He and Sammy are part of the captain roster. Call to check their dates.",
+          "actions": [
+            [
+              "Check a date",
+              "tel:+19076177465"
+            ],
+            [
+              "Boats and gear",
+              "/boats-and-gear/"
+            ]
+          ],
+          "tip": "Confirm who’s available on your date."
+        }
+      ],
+      "film": {
+        "title": "Getting to know your charter crew",
+        "description": "Get to know the skippers before requesting one for a specific day.",
+        "file": "/assets/guides/meet-the-crew.mp4",
+        "actions": [
+          [
+            "Halibut trips",
+            "/ketchikan-halibut-fishing/"
+          ],
+          [
+            "Boats and gear",
+            "/boats-and-gear/"
+          ]
+        ]
+      },
+      "review": {
+        "author": "Morgan B",
+        "date": "July 31, 2025",
+        "body": "Morgan recalled Gibby’s stories and help on the first two days, then Axel’s quick work on the third.",
+        "subject": "Svenson Sportfishing",
+        "source": "Tripadvisor",
+        "photo": "boat-crew",
+        "heading": "Two captains in three days",
+        "actions": [
+          [
+            "Request a captain",
+            "/contact/"
+          ],
+          [
+            "Read the source",
+            "https://www.tripadvisor.com/Attraction_Review-g31030-d11671182-Reviews-Svenson_Sportfishing-Ketchikan_Alaska.html"
+          ]
+        ]
+      },
+      "news": {
+        "photo": "salmon-action",
+        "heading": "A question for the captain this summer",
+        "body": "The Southeast order issued March 31, 2026 runs through April 30, 2027. Ask which new orders cover your boat’s fishing area before planning a summer king trip.",
+        "actions": [
+          [
+            "Season notes",
+            "/fishing-reports/"
+          ],
+          [
+            "Read the dates",
+            "https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=region.NR&NRID=4013&Year=2026"
+          ]
+        ],
+        "credit": "King salmon · Spring 2027"
+      },
+      "deal": {
+        "photo": "all-day",
+        "heading": "Coordinate two crews for one departure",
+        "body": "Request a captain for each boat and ask for a single written plan with each boat’s cost. Assignments depend on availability. Confirm the meeting time for both groups.",
+        "actions": [
+          [
+            "Group pricing",
+            "/rates/"
+          ],
+          [
+            "Request captains",
+            "/contact/"
+          ]
+        ],
+        "credit": "Multi-boat groups · Quote required"
+      },
+      "faq": {
+        "heading": "Working with your captain",
+        "entries": [
+          [
+            "What can I tell a captain before our first trip?",
+            "Say who has fished before, who might need a hand with the reel and whether any guest wants to try a specific technique. If you have a hard return time, make sure the captain knows the reason before leaving the dock."
+          ],
+          [
+            "Can we fish with the same person on consecutive days?",
+            "Ask about both dates together. If the same skipper is unavailable, tell the second captain what you tried on day one, which fish interested the group and whether you’d like to change techniques."
+          ]
+        ]
+      }
+    },
+    "blog": {
+      "h1": "The Svenson fishing blog",
+      "title": "Ketchikan Fishing Blog and Charter Stories | Svenson",
+      "description": "Read the Svenson fishing blog for Ketchikan charter stories about splitting a group across boats, adding a second morning and handling a first salmon strike.",
+      "eyebrow": "From the crew’s notebook",
+      "heading": "What would you change about your fishing day?",
+      "gallery": [
+        {
+          "photo": "boat-crew",
+          "heading": "The seventh person on the list",
+          "body": "Once your group reaches seven, it’s time to split the party. Start with four and three so each boat has company and a clear price.",
+          "actions": [
+            [
+              "Read the split",
+              "/blog/seven-anglers-two-boats/"
+            ],
+            [
+              "Compare boats",
+              "/boats-and-gear/"
+            ]
+          ],
+          "tip": "Split seven into four and three."
+        },
+        {
+          "photo": "boat-salmon",
+          "heading": "Another morning or a longer day?",
+          "body": "Two mornings give you a fresh start after the first trip. A full day saves you a second set of transfers. Compare both against your hotel and flight times.",
+          "actions": [
+            [
+              "Two mornings",
+              "/blog/two-mornings-or-one-full-day/"
+            ],
+            [
+              "Full-day fishing",
+              "/all-day-fishing-charters/"
+            ]
+          ],
+          "tip": "Count transfers for both mornings."
+        },
+        {
+          "photo": "salmon-action",
+          "heading": "Your first turn on the rod",
+          "body": "Decide who goes first before the line releases. Let the captain talk you through taking the rod while the rest of the family gives you room.",
+          "actions": [
+            [
+              "First-time story",
+              "/blog/first-time-trolling/"
+            ],
+            [
+              "Salmon trips",
+              "/ketchikan-salmon-fishing/"
+            ]
+          ],
+          "tip": "Take turns and give the angler room."
+        }
+      ],
+      "film": {
+        "title": "Planning a family fishing trip",
+        "description": "Plan the boat split, the number of outings and the first turn on the rod.",
+        "file": "/assets/guides/group-fishing-plans.mp4",
+        "actions": [
+          [
+            "Read the split",
+            "/blog/seven-anglers-two-boats/"
+          ],
+          [
+            "Salmon trips",
+            "/ketchikan-salmon-fishing/"
+          ]
+        ]
+      },
+      "review": {
+        "author": "Lee M",
+        "date": "July 30, 2024",
+        "body": "Lee’s party switched from halibut to deeper water for sablefish. In his reply, Conner recalled friendly competition between boats.",
+        "subject": "Svenson Sportfishing",
+        "source": "Tripadvisor",
+        "photo": "trip-gear",
+        "heading": "Nine anglers, two boats",
+        "actions": [
+          [
+            "Plan for nine",
+            "/book.html?anglers=9"
+          ],
+          [
+            "Read the source",
+            "https://www.tripadvisor.in/Attraction_Review-g31030-d11671182-Reviews-or10-Svenson_Sportfishing-Ketchikan_Alaska.html"
+          ]
+        ]
+      },
+      "news": {
+        "photo": "fishing-report",
+        "heading": "What to jot down on the way home",
+        "body": "The state’s household survey asks about trips, locations and fish caught or kept. If you receive a booklet, a few notes from the ride back can help you recall separate days.",
+        "actions": [
+          [
+            "Catch updates",
+            "/news/fishing-hunting/"
+          ],
+          [
+            "Survey notice",
+            "https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=region.NR&NRID=4117&Year=2026"
+          ]
+        ],
+        "credit": "Sport fishing survey · Oct 21, 2026"
+      },
+      "deal": {
+        "photo": "charter",
+        "heading": "What a four-plus-three split costs",
+        "body": "For four hours of salmon fishing, one boat at 4 × $295 and another at 3 × $450 come to $2,530 before extras. Check both crews are available for the same time.",
+        "actions": [
+          [
+            "Check price tiers",
+            "/rates/"
+          ],
+          [
+            "Plan for seven",
+            "/book.html?species=salmon&length=4&anglers=7"
+          ]
+        ],
+        "credit": "Seven anglers · Sample calculation"
+      },
+      "faq": {
+        "heading": "Finding the right fishing story",
+        "entries": [
+          [
+            "Which article should a first-time cruise guest start with?",
+            "Read the last-port fishing guide to work out a return deadline. Then compare the three-hour trip with a longer troll, leaving time for the van and the walk back to the gangway."
+          ],
+          [
+            "What should I read if we already have two days in town?",
+            "Compare two mornings with one full day. Look at the time each option leaves for a second outing, packing your catch and getting to the airport."
+          ]
+        ]
+      }
+    },
+    "things-to-do": {
+      "h1": "Things to do in Ketchikan",
+      "title": "Things to Do in Ketchikan on a Cruise Stop | Svenson",
+      "description": "Pick things to do in Ketchikan by time ashore. Walk Creek Street, explore a rainforest trail or compare flightseeing and paddling before your return to port.",
+      "eyebrow": "From town to the Tongass",
+      "heading": "How far can you go in a day ashore?",
+      "gallery": [
+        {
+          "photo": "ketchikan-creek-street",
+          "heading": "A short window downtown",
+          "body": "Start on Creek Street and pick a turnaround time. If there’s room in the schedule, add a museum before you head back to the pier.",
+          "actions": [
+            [
+              "Downtown walk",
+              "/things-to-do/historic-downtown/"
+            ],
+            [
+              "Museum guide",
+              "/things-to-do/museums/"
+            ]
+          ],
+          "tip": "Set a turnaround time on Creek Street."
+        },
+        {
+          "photo": "ketchikan-tongass-trail",
+          "heading": "Rainforest and water",
+          "body": "If you have a longer window, price the ride to a trailhead or a guided paddle. Include the return drive and the time needed to fit equipment.",
+          "actions": [
+            [
+              "Find a trail",
+              "/hiking-trails/"
+            ],
+            [
+              "Plan a paddle",
+              "/things-to-do/kayaking/"
+            ]
+          ],
+          "tip": "Add the drive and time to fit your gear."
+        },
+        {
+          "photo": "sv-ktn-floatplane",
+          "heading": "A flight beyond the harbor",
+          "body": "Ask the operator about the check-in point, route and cancellation policy. Keep a downtown plan handy in case cloud cover changes the flight.",
+          "actions": [
+            [
+              "Flightseeing",
+              "/things-to-do/flightseeing/"
+            ],
+            [
+              "Weather backup",
+              "/travel-guides/rainy-day/"
+            ]
+          ],
+          "tip": "Keep a backup plan for low clouds."
+        }
+      ],
+      "film": {
+        "title": "Choose a walk, a paddle or a flight",
+        "description": "Compare three ways to spend your time between arrival and departure.",
+        "file": "/assets/guides/ketchikan-outings.mp4",
+        "actions": [
+          [
+            "Downtown walk",
+            "/things-to-do/historic-downtown/"
+          ],
+          [
+            "Weather backup",
+            "/travel-guides/rainy-day/"
+          ]
+        ]
+      },
+      "review": {
+        "author": "46oceangirl",
+        "date": "July 19, 2025",
+        "body": "After a delayed departure, this passenger photographed waterfalls from a floatplane with a phone.",
+        "subject": "Misty Fjords seaplane tour",
+        "source": "Tripadvisor",
+        "photo": "sv-ktn-valley",
+        "heading": "Photographing Misty Fjords",
+        "actions": [
+          [
+            "Flight planning",
+            "/things-to-do/flightseeing/"
+          ],
+          [
+            "Read the source",
+            "https://www.tripadvisor.com/AttractionProductReview-g31030-d12609993-or60-Misty_Fjords_Exclusive_Seaplane_Tour_from_Ketchikan-Ketchikan_Alaska.html"
+          ]
+        ]
+      },
+      "news": {
+        "photo": "ketchikan-blueberry-festival",
+        "heading": "Watch the human-powered boat race",
+        "body": "The Blueberry Arts Festival includes a Sunday race. Before you choose a viewing spot, check the organizer’s final start time against the ride back to port.",
+        "actions": [
+          [
+            "More events",
+            "/events/"
+          ],
+          [
+            "Race schedule",
+            "https://www.ketchikanarts.org/events/annual-blueberry-arts-festival.html"
+          ]
+        ],
+        "credit": "Arts Council · Aug 6–8, 2027"
+      },
+      "deal": {
+        "photo": "sv-ktn-valley",
+        "heading": "Pair a backcountry drive with a canoe trip",
+        "body": "The paid 2027 TourSaver coupon takes 50% off a second Jeep and Canoe Safari of equal or lower value, up to $102.50. Reserve directly in advance and mention the coupon. Cannot be combined.",
+        "actions": [
+          [
+            "Family outings",
+            "/travel-guides/family/"
+          ],
+          [
+            "Read the offer",
+            "https://toursaver.com/alaska-travel-adventures-jeep-and-canoe-safari/"
+          ]
+        ],
+        "credit": "Alaska Travel Adventures · May 1–Sept 30, 2027"
+      },
+      "faq": {
+        "heading": "Fitting an outing into port day",
+        "entries": [
+          [
+            "Should I book a flight and a charter on the same day?",
+            "Ask both operators for door-to-door times, including transfers and check-in. If a small delay on the first outing would make you miss the second, choose one and keep the remaining time flexible."
+          ],
+          [
+            "What works if the weather changes at the last minute?",
+            "Keep a downtown option near the pier. Check museum hours and choose a nearby lunch spot before leaving the ship so you can switch plans without another long ride."
+          ]
+        ]
+      }
+    },
+    "fishing-reports": {
+      "h1": "Ketchikan fishing reports",
+      "title": "Ketchikan Fishing Reports and Local Orders | Svenson",
+      "description": "Read the September 16 Ketchikan fishing report for fall coho activity, then check current Alaska orders for your trip date, target species and fishing area.",
+      "eyebrow": "Reading the state report",
+      "heading": "What did the last Ketchikan report actually say?",
+      "gallery": [
+        {
+          "photo": "guest-catch",
+          "heading": "Check the publication date",
+          "body": "The state report available at our December check describes September 16, 2026. Use it to understand a fall salmon run. It can’t tell you what’s biting today.",
+          "actions": [
+            [
+              "State report",
+              "https://www.adfg.alaska.gov/sf/FishingReports/index.cfm?ADFG=R1.ReportDetail&area_key=6"
+            ],
+            [
+              "Season calendar",
+              "/fishing-seasons/ketchikan/"
+            ]
+          ],
+          "tip": "Read the report date before the catch."
+        },
+        {
+          "photo": "boat-halibut",
+          "heading": "Locate Pup and Tatoosh islands",
+          "body": "The report described coho moving through Clover Pass and productive trolling between the islands. Ask the crew how far your trip can range in the conditions that day.",
+          "actions": [
+            [
+              "Salmon charters",
+              "/ketchikan-salmon-fishing/"
+            ],
+            [
+              "Ask the crew",
+              "/contact/"
+            ]
+          ],
+          "tip": "Match the grounds to your departure."
+        },
+        {
+          "photo": "fishing-line",
+          "heading": "Read the order separately",
+          "body": "A catch report describes the fishing. To find what applies on your date, open the Ketchikan orders and check the species, area and effective period.",
+          "actions": [
+            [
+              "Area orders",
+              "https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=area.list&AreaID=6"
+            ],
+            [
+              "Local coverage",
+              "/news/fishing-hunting/"
+            ]
+          ],
+          "tip": "Check the species and area in the order."
+        }
+      ],
+      "film": {
+        "title": "Read the date, the grounds and the order",
+        "description": "Find the place and date behind a report before choosing your target.",
+        "file": "/assets/guides/fishing-report-dates.mp4",
+        "actions": [
+          [
+            "State report",
+            "https://www.adfg.alaska.gov/sf/FishingReports/index.cfm?ADFG=R1.ReportDetail&area_key=6"
+          ],
+          [
+            "Local coverage",
+            "/news/fishing-hunting/"
+          ]
+        ]
+      },
+      "review": {
+        "author": "Alexandra M",
+        "date": "June 21, 2024",
+        "body": "Alexandra’s family found the fishing slow, learned about local species with Sammy and took home halibut.",
+        "subject": "Svenson Sportfishing",
+        "source": "Tripadvisor",
+        "photo": "boat-gear",
+        "heading": "What a slow bite felt like",
+        "actions": [
+          [
+            "How trolling works",
+            "/blog/first-time-trolling/"
+          ],
+          [
+            "Read the source",
+            "https://www.tripadvisor.in/Attraction_Review-g31030-d11671182-Reviews-or40-Svenson_Sportfishing-Ketchikan_Alaska.html"
+          ]
+        ]
+      },
+      "news": {
+        "photo": "crew-photo",
+        "heading": "Check the rockfish group by name",
+        "body": "The new nonresident notice covers demersal shelf rockfish in 2027. Read the affected species and dates separately from any salmon or charter halibut notices.",
+        "actions": [
+          [
+            "All local notices",
+            "/news/"
+          ],
+          [
+            "Rockfish bulletin",
+            "https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=region.NR&NRID=4124&Year=2026"
+          ]
+        ],
+        "credit": "Southeast Alaska · Dec 28, 2026"
+      },
+      "deal": {
+        "photo": "salmon-trip",
+        "heading": "Compare two half-day budgets",
+        "body": "At four anglers the standard four-hour preview is $295 each for salmon and $350 for halibut, a $220 difference for the group before extras. Confirm the target and availability before switching.",
+        "actions": [
+          [
+            "Compare the rates",
+            "/rates/"
+          ],
+          [
+            "Price halibut",
+            "/book.html?species=halibut&length=4&anglers=4"
+          ]
+        ],
+        "credit": "Switching targets · Sample pricing"
+      }
+    },
+    "events": {
+      "h1": "Ketchikan events and festival dates",
+      "title": "Ketchikan Events and 2027 Arts Festival Dates | Svenson",
+      "description": "Check Ketchikan’s 2027 Wearable Art Show and Blueberry Arts Festival dates. Match a performance or race to your port hours and confirm with the organizer.",
+      "eyebrow": "Ketchikan calendar",
+      "heading": "Which events line up with your visit?",
+      "gallery": [
+        {
+          "photo": "ketchikan-local-jewelry",
+          "heading": "February 4–6 · Wearable Art Show",
+          "body": "The Arts Council lists a February 6 matinee. Compare that daytime performance with the evening shows before booking a ride back to your lodging.",
+          "actions": [
+            [
+              "Show information",
+              "https://www.ketchikanarts.org/events/wearable-art-ketchikan/wearable-art-show/wearable-artists-info.html"
+            ],
+            [
+              "Box office",
+              "https://www.ketchikanarts.org/tickets/vbo.html"
+            ]
+          ],
+          "tip": "Check the Saturday matinee in February."
+        },
+        {
+          "photo": "ketchikan-blueberry-festival",
+          "heading": "August 6–8 · Blueberry Arts Festival",
+          "body": "Allow time to explore the booths. For the human-powered boat race, check the Sunday program before you commit to another excursion.",
+          "actions": [
+            [
+              "Festival guide",
+              "/events/blueberry-arts-festival-2027/"
+            ],
+            [
+              "Organizer’s site",
+              "https://www.ketchikanarts.org/events/annual-blueberry-arts-festival.html"
+            ]
+          ],
+          "tip": "Check Sunday’s race time in August."
+        },
+        {
+          "photo": "sv-ktn-port",
+          "heading": "Protect the trip back",
+          "body": "Mark your last ride before you pick a start time. If a performance runs long, decide where you can leave early without missing your ship.",
+          "actions": [
+            [
+              "Port transport",
+              "/plan/#cruise-port"
+            ],
+            [
+              "One-day guide",
+              "/travel-guides/cruise-one-day/"
+            ]
+          ],
+          "tip": "Pin your last ride before the show."
+        }
+      ],
+      "film": {
+        "title": "Plan around a Ketchikan festival",
+        "description": "Fit a matinee or boat race into the time you have downtown.",
+        "file": "/assets/guides/arts-festival-plans.mp4",
+        "actions": [
+          [
+            "Show information",
+            "https://www.ketchikanarts.org/events/wearable-art-ketchikan/wearable-art-show/wearable-artists-info.html"
+          ],
+          [
+            "One-day guide",
+            "/travel-guides/cruise-one-day/"
+          ]
+        ]
+      },
+      "review": {
+        "author": "Karen & Fran",
+        "date": "August 6, 2011",
+        "body": "The pair browsed handmade jewelry and tried fry bread before taking a quieter walk toward Ketchikan Creek.",
+        "subject": "Blueberry Arts Festival",
+        "source": "Karen & Fran’s Alaska and Yukon Adventures",
+        "photo": "ketchikan-blueberry-festival",
+        "heading": "A walk through the Blueberry Arts Festival",
+        "actions": [
+          [
+            "Next festival",
+            "/events/blueberry-arts-festival-2027/"
+          ],
+          [
+            "Read the source",
+            "https://karenfranalaska.blogspot.com/2011/08/ketchikan-blueberry-festival-etc.html"
+          ]
+        ]
+      },
+      "news": {
+        "photo": "ketchikan-creek-street",
+        "heading": "The festival returns for a 52nd year",
+        "body": "The council has posted August 6–8 for the 52nd Blueberry Arts Festival. Use the organizer’s page for schedule updates before rounding out your weekend downtown.",
+        "actions": [
+          [
+            "Annual calendar",
+            "/events/annual-calendar/"
+          ],
+          [
+            "Council updates",
+            "https://www.ketchikanarts.org/events/annual-blueberry-arts-festival.html"
+          ]
+        ],
+        "credit": "Arts Council · 2027 dates"
+      },
+      "deal": {
+        "photo": "sv-ktn-harbor",
+        "heading": "Compare overnight rates near the events",
+        "body": "The Landing Hotel invites direct guests to ask about matching a lower published rate for the same room and dates. Confirm the offer with the hotel before reserving. Photo shows the local waterfront.",
+        "actions": [
+          [
+            "Hotel contact",
+            "/directory/business/the-landing-hotel/"
+          ],
+          [
+            "Direct rate terms",
+            "https://www.landinghotel.com/"
+          ]
+        ],
+        "credit": "Visiting for a weekend · Direct booking"
+      },
+      "faq": {
+        "heading": "Before going to a local event",
+        "entries": [
+          [
+            "Can I fit the festival boat race around a morning charter?",
+            "Confirm when the boat returns to Clover Pass, then add time to unload and travel downtown. Compare that arrival with the organizer’s race start and your last ride back. Wait for the final race schedule before counting on seeing the whole event."
+          ],
+          [
+            "What should I check for a February performance?",
+            "Match the show date and ticket time, especially if there is both a matinee and an evening performance. Confirm where the doors open, how early to arrive and where your driver can collect you afterward."
+          ],
+          [
+            "How do I send a schedule correction?",
+            "Use the organizer guide to send the event name, revised date and local time, venue and public announcement. Include the previous listing so readers can tell which performance or activity has changed."
+          ]
+        ]
+      }
+    }
+  }
+}

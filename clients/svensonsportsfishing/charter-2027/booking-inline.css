@@ -1,0 +1,78 @@
+/* The heading and shortcuts stay in the page. The planner's own book.css and
+   the rules under :host render inside the same-page booking component. */
+.sv-book{scroll-margin-top:116px;margin-block:clamp(28px,4.2vw,60px) clamp(32px,4vw,58px)}
+.sv-book-intro{display:flex;align-items:center;justify-content:space-between;gap:15px 25px;margin-bottom:22px}
+.sv-book-intro h2{margin:7px 0 10px;font-size:clamp(35px,3.85vw,54px)}
+.sv-book-intro p{font-size:clamp(15px,1.2vw,17px);max-width:74ch;line-height:1.6}
+.sv-book-open{display:inline-flex;align-items:center;justify-content:center;min-height:48px;white-space:nowrap;flex:none;padding:12px 19px;background:var(--sv-green,#0d746f);color:white;border-radius:7px;font-weight:800;font-size:14px}
+.sv-book-open[hidden]{display:none}
+.sv-book-open:is(:hover,:focus-visible){background:var(--sv-orange,#ff9357);text-shadow:var(--sv-label-shadow);color:white}
+.sv-book-alt{font-size:16px}.sv-book-alt a{font-weight:750;text-decoration:underline;color:var(--teal)}
+:host{
+  display:block;--navy:#083647;--deep:#052b39;--sea:#0d746f;--green:#096963;--foam:#e3f5f3;
+  --mist:#f3f8f7;--line:#cfdfdd;--text:#46616b;--accent:#ff9357;--shadow:0 9px 24px #0a3d4b08;
+  --display:"Fraunces",Georgia,serif;font:500 16px/1.5 "Plus Jakarta Sans",Arial,sans-serif;color:var(--navy)
+}
+:host .sv-book-app{background:#eaf5f3;border-radius:19px;padding:clamp(16px,2vw,30px);border:1px solid var(--line)}
+:host .topline{margin:0 0 17px}
+:host .preview{background:#fff;border:1px solid #c5e0da;color:var(--green)}
+:host :is(#progress,#planner,#stage-5,#roster,.person){scroll-margin-top:118px}
+:host #planner,:host .slip{border-radius:14px}
+:host .layout{gap:clamp(15px,1.8vw,26px)}
+:host #summary{position:static;max-height:none;overflow:visible}
+:host .sv-book-step{margin:0;font:650 clamp(26px,2.4vw,36px)/1.16 var(--display);letter-spacing:-.035em}
+:host .progress i{background:var(--sea)}
+:host .track [aria-current] b{background:var(--sea);color:white;box-shadow:0 0 0 4px #c5e8e4;border-color:var(--sea)}
+:host .cover{height:145px}
+:host .cover>div{background:linear-gradient(0deg,#042833f5,#0428337d 53%,#04283307)}
+:host .sv-trip-info{position:absolute;top:10px;right:10px;font-size:.77rem;line-height:1.25;border-radius:5px;padding:10px 13px;text-decoration:none;font-weight:800}
+:host .pick{padding-block:7px}
+:host .numbers{padding:15px 21px}
+:host .primary,:host .sv-trip-info,:host .roster-cta button{background:var(--sea);color:#fff;box-shadow:none;border-radius:7px;font-weight:800}
+:host .primary:is(:hover,:focus-visible),:host .sv-trip-info:is(:hover,:focus-visible),:host .roster-cta button:is(:hover,:focus-visible){background:var(--accent);color:white;text-shadow:0 1px 2px #522300b3}
+:host .primary svg{display:none}
+:host .count-grid .option[aria-pressed=true]{background:var(--sea);color:white}
+:host .count-grid .option[aria-pressed=true] span{color:white}
+:host .count-grid .option:is(:focus-visible,:hover):not(:disabled){background:var(--accent);border-color:var(--accent);color:white;box-shadow:none;text-shadow:0 1px 2px #522300b3}
+:host .count-grid .option:is(:focus-visible,:hover) span{color:white}
+:host .boatline{flex-wrap:wrap}
+:host .sv-book-app :is(.plan-top,.pick,.numbers>div){overflow-wrap:anywhere}
+@media(max-width:1120px) and (min-width:901px){
+  :host .layout{grid-template-columns:minmax(0,1fr) 260px}
+  :host .dategrid{grid-template-columns:minmax(0,1fr)}
+  :host .count-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+  :host .person-grid{grid-template-columns:minmax(0,1fr)}
+  :host .payments strong{font-size:1.2rem}
+}
+@media(max-width:900px){
+  :host .slip{overflow:hidden}
+  :host .cover{height:100%}
+}
+@media(max-width:780px){
+  .sv-book-intro{flex-direction:column;align-items:start;margin-bottom:18px}
+  .sv-book-open{min-height:43px;padding:10px 17px}
+  :host .dategrid{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:660px){
+  :host .sv-book-app{border-radius:13px;padding:15px 9px 10px}
+  :host .topline{margin:0 5px 15px}
+  :host .track button{padding:1px;min-width:0}
+  :host .cover{height:158px}
+  :host #planner .license#licensing{margin-inline:0}
+  :host .actions{flex-wrap:wrap;gap:8px}
+  :host .actions .primary{font-size:.86rem;padding:12px 15px}
+  :host .boatplan{padding:14px}
+  :host .boatline .seats{display:none}
+  :host .boatline span:nth-of-type(2){margin-left:auto}
+  :host .plan-top{flex-wrap:wrap;gap:5px}
+  :host .numbers{padding:15px}
+  :host .person-grid{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:410px){
+  .sv-book.max{width:95%}
+  .sv-book-intro{padding-inline:3%}
+  :host #planner{padding:18px 12px}
+  :host .track button{font-size:.63rem}
+  :host .payments .option{flex-direction:column;align-items:start;gap:3px}
+  :host .person input,:host .person select{max-width:100%}
+}

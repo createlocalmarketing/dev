@@ -1,5 +1,6 @@
 // Render the trip selector at build time. All four trips and links also work
 // before the duration filter is initialized.
+const {photos}=require('./shore-guides.json');
 const trips = [
   {
     slug:'gilligan-salmon-tour', name:'Gilligan’s Three‑Hour Tour',
@@ -36,7 +37,7 @@ function renderTrip(t,rel){
     (rel==='cruise-ship-fishing/index.html'?'&amp;cruise=1':'');
   const label='Book now';
   return `<article class="sv-fit-card" data-times="${t.hours.join(' ')}">
-    <img loading="lazy" decoding="async" src="/assets/${t.photo}.webp" alt="${t.alt}">
+    <img width="${photos[t.photo].width}" height="${photos[t.photo].height}" loading="lazy" decoding="async" src="/assets/${t.photo}.webp" alt="${t.alt}">
     <div class="sv-fit-copy">
       <span class="kicker">${times}</span>
       <h3>${t.name}</h3>

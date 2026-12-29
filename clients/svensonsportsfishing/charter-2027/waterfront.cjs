@@ -2,8 +2,6 @@
 // Never derive an aggregate rating or a video upload date from a page timestamp.
 const fs=require('node:fs'),path=require('node:path');
 const base='https://svenson.createlocalmarketing.com';
-const archive='https://www.svensonsportfishing.com/photosvideos.html';
-const reviews='https://www.svensonsportfishing.com/charter-reviews.html';
 // Titles verified against the three embedded Svenson players on Dec 29, 2026.
 const clips=[
  {id:'',label:'Boat ride',title:'Across the Inside Passage',description:'Follow the wake of a Svenson charter boat between the forested islands outside Ketchikan.'},
@@ -11,54 +9,90 @@ const clips=[
  {id:'ZcHF5Z8MLMA',label:'Sleeper shark',title:'An unexpected catch',description:'The crew films a sleeper shark on the line. Svenson estimated its weight at 700 pounds.'},
  {id:'JXqQLnGMHEM',label:'Sea lions',title:'Sea lions from above',description:'See Alaska’s sea lions from the air in this close-up drone footage from the crew.'}
 ];
-const pictures=[
- ['salmon-trip','Salmon on deck','Three guests holding salmon by the cabin after a day of trolling.','/ketchikan-salmon-fishing/','Explore salmon fishing'],
- ['catch-halibut','A Pacific halibut','A guest shows the flat profile of a halibut beside the rail.','/ketchikan-halibut-fishing/','See halibut trips'],
- ['combo-trip','Back at Clover Pass','Salmon and bottom fish on the rack at the end of a charter.','/salmon-halibut-combo-charter/','Plan a combo trip'],
- ['boat-gear','Ready for a strike','A rod bends over the rail as an angler works the line.','/boats-and-gear/','See the gear'],
- ['ketchikan-creek-street','On the boardwalk','Brightly painted shops line the boardwalk on Creek Street.','/ketchikan/','Walk through town'],
- ['ketchikan-tongass-trail','Under the canopy','A wooden trail cuts through the green understory of the Tongass.','/hiking-trails/','Pick a trail'],
- ['sv-ktn-floatplane','Above the waterfront','A floatplane crosses the harbor below Ketchikan’s hillside homes.','/directory/tours/floatplane/','Find flightseeing tours'],
- ['sv-ktn-eagle','A lookout in the grass','A bald eagle perches among tall grasses in Alaska. Bring binoculars to look for birds from the boat.','/directory/tours/wildlife/','Find wildlife tours'],
- ['sv-ktn-creek','Ketchikan Creek','Water rushes between mossy rocks upstream of the boardwalk.','/things-to-do/historic-downtown/','Explore downtown']
-];
 const more='<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>';
-const a=(url,label)=>'<a class="wf-btn" href="'+url+'"'+(url.startsWith('https:')?' target="_blank" rel="noopener noreferrer"':'')+'>'+label+more+'</a>';
-const img=(file,alt)=>'<img loading="lazy" decoding="async" width="640" height="425" src="/assets/'+file+'.webp" alt="'+alt+'">';
-const photoCard=([file,title,caption,url,call],i)=>'<article class="wf-frame"><button type="button" data-wf-photo="'+i+'" aria-label="Enlarge '+title+'">'+img(file,caption)+'<span aria-hidden="true">⤢</span></button><div><h3>'+title+'</h3><p>'+caption+'</p>'+a(url,call)+'</div></article>';
-const topics=['At the dock','On the water','Explore town'];
 const icon=(d)=>'<svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" fill="none" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="'+d+'"/></svg>';
 const tools=[['Gallery','M3 4h18v16H3zM3 16l5-5 5 5 3-3 5 5M16 8h.1'],['Videos','M2 5h13v14H2zM15 10l7-4v12l-7-4z'],['Reviews','M3 4h18v13H8l-5 4zM7 9h10M7 13h6'],['News','M3 4h14v16H3zM17 7h4v11a2 2 0 0 1-2 2h-2M7 9h6M7 13h6M7 17h4'],['Deals','M3 13 13 3h8v8L11 21zM16 8h.1']];
-function media(first){
- const gallery='<div class="wf-gallery">'+pictures.map(photoCard).join('')+'</div>'+a('/photos-videos/','Browse the full catch gallery');
- const choices=clips.map(({id,label,title,description},i)=>
-   '<button type="button" data-film="'+id+'" data-title="'+title+'" data-caption="'+description+'" aria-pressed="'+(!i)+'">'+icon('M7 4l12 8-12 8z')+label+'</button>'
- ).join('');
- const films='<div class="wf-player"><div><video preload="none" muted playsinline loop controls poster="/assets/hero-poster.webp" aria-label="A Svenson charter boat on the Inside Passage"><source src="/assets/svenson-hero-background.mp4" type="video/mp4"></video></div>'+
-   '<aside><small>From the Svenson archive</small><div class="wf-caption" aria-live="polite" aria-atomic="true"><h3>'+clips[0].title+'</h3><p>'+clips[0].description+'</p></div>'+
-   '<div class="wf-choices" role="group" aria-label="Choose a film">'+choices+'</div><p class="wf-service">Selecting a wildlife film loads the YouTube player.</p>'+
-   '<a id="wf-original" href="'+archive+'" target="_blank" rel="noopener">Visit Svenson’s original gallery ↗</a><a href="https://www.facebook.com/svensonsportfishing/posts/1618533585105596/" target="_blank" rel="noopener">See the crew’s Facebook post ↗</a></aside></div>';
- const guest='<div class="wf-guest"><div><small>Cruise guest · June 5, 2016</small><h3>A smaller boat for a port day</h3><blockquote>“We were in town on a cruise and I wanted something different from the crowds”</blockquote><p>Marcus C. also recalled seeing whales, bald eagles and deer that day.</p>'+a(reviews,'Read the original reviews')+'</div><div><small>Salmon charter · July 20, 2016</small><h3>One day on the salmon grounds</h3><blockquote>“AWESOME DAY.... salmon fishing can’t wait to go again....”</blockquote><p>Cindy B. shared this after her trip. These archive excerpts describe individual days on the water.</p>'+a('/ketchikan-salmon-fishing/','Compare salmon trips')+'</div></div>';
- const dated='<div class="wf-news">'+[
- ['guest-trip','Cruise calendar','The 2027 port schedule','The city still listed the 2027 berthing calendar as forthcoming on December 29. Recheck your ship’s berth before arranging a pickup.','https://www.ketchikan.gov/port','Check port notices'],
- ['ketchikan-creek-street','Getting around','Downtown shuttle stops','The downtown route serves designated stops. Use the borough schedule for your visit date and arrange the trip to Clover Pass separately.','https://www.kgbak.us/145/Transit','See transit updates'],
- ['sv-ktn-harbor','Fishing updates','Before choosing a species','Check the dated Ketchikan notices and emergency orders. Ask your captain how a change affects the fishing grounds on your date.','/news/fishing-hunting/','Follow fishing updates']
- ].map(([file,rubric,title,desc,url,label])=>'<article>'+img(file,{'sv-ktn-harbor':'Ketchikan’s fishing boats under snowy peaks','guest-trip':'Ketchikan’s waterfront with cruise ships alongside the docks','ketchikan-creek-street':'The Creek Street boardwalk in downtown Ketchikan','fishing-report':'A fishing day in Ketchikan'}[file])+'<div><small>'+rubric+'</small><h3>'+title+'</h3><p>'+desc+'</p>'+a(url,label)+'</div></article>').join('')+'</div>'+a('/news/','Browse local news &amp; notices');
- const deals='<div class="wf-guest"><div><small>2027 TourSaver · Lodging</small><h3>$100 off at The Landing Hotel</h3><p>Book at least two nights. Call the hotel directly for a new reservation and mention the coupon on your first call. Online reservations do not qualify. Subject to availability.</p>'+a('https://toursaver.com/the-landing-hotel/','Check the hotel terms')+'</div><div><small>2027 TourSaver · Mill Street</small><h3>Two beer flights for the price of one</h3><p>At Baleen Brewing, buy one flight and present the applicable coupon on arrival for a second. The provider lists savings up to $17. For guests of legal drinking age.</p>'+a('https://toursaver.com/baleen-brewing-company/','Check the brewery terms')+'</div></div><p>Both offers require a purchased 2027 Alaska TourSaver book or app and expire December 31, 2027. Leave print coupons attached. Confirm availability with each provider.</p>'+a('/deals/','Check more local offers');
- const views=[gallery,films,guest,dated,deals];
- const start=tools.findIndex(([k])=>k===first);
- return '<section class="wf-zone max" id="on-shore" aria-label="Fishing and Ketchikan highlights"><div class="wf-top"><div><small>Ketchikan, Alaska</small><h2>On the water &amp; ashore</h2></div><div class="wf-options" role="group" aria-label="Explore Ketchikan">'+tools.map(([k,d],i)=>'<button type="button" aria-controls="wf-'+k.toLowerCase()+'" aria-pressed="'+(i===start)+'">'+icon(d)+k+'</button>').join('')+'</div></div>'+views.map((v,i)=>'<div class="wf-pane" id="wf-'+tools[i][0].toLowerCase()+'"'+(i===start?'':' hidden')+'>'+v+'</div>').join('')+'<dialog class="wf-lightbox" aria-label="Photo viewer"><form method="dialog"><button aria-label="Close photo" value="close">×</button></form><div></div><div class="wf-step"><button type="button" aria-label="Previous photo">←</button><span aria-live="polite"></span><button type="button" aria-label="Next photo">→</button></div></dialog></section>';
-}
-const targets=['','directory','cruise-ship-fishing','ketchikan-fishing-charters','ketchikan-salmon-fishing','ketchikan-halibut-fishing','salmon-halibut-combo-charter','gilligan-salmon-tour','all-day-fishing-charters','ketchikan','trip-planning','travel-guides','inside-ketchikan','contact','plan','deals','news','reviews','photos-videos','boats-and-gear','captains','blog','things-to-do','about-svenson','fishing-reports','events'];
 const names={reviews:'Reviews','photos-videos':'Videos',news:'News',blog:'News',deals:'Deals'};
+const {photos,pages}=require('./shore-guides.json');
+const escape=v=>String(v).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const file=id=>'/assets/field/'+photos[id].slug+'.webp';
+function poster(p){return file(p.gallery.find(c=>!['ketchikan-blueberry-festival','ketchikan-alaska-fish-house','ketchikan-downtown-shuttle','ketchikan-hillside-homes'].includes(c.photo)).photo);}
+function img(id,alt){
+ const p=photos[id];
+ return '<img loading="lazy" decoding="async" width="'+p.width+'" height="'+p.height+'" data-scene="'+id+'" src="'+file(id)+'" alt="'+escape(alt||p.alt)+'">';
+}
+function link(url,label,cls){
+ const external=url.startsWith('https://');
+ const symbol=url.includes('/book.html')?icon('M3 5h18v16H3zM3 10h18M8 3v4m8-4v4M9 15l2 2 4-4'):'';
+ return '<a class="'+cls+'" href="'+escape(url)+'"'+(external?' target="_blank" rel="noopener noreferrer"':'')+'>'+symbol+escape(label)+'</a>';
+}
+const a=(url,label)=>link(url,label,'wf-btn');
+const pair=actions=>'<div class="sv-pair sv-compact">'+actions.map(([label,url])=>link(url,label,'sv-choice')).join('')+'</div>';
+function card(story,i){
+ return '<article class="wf-frame"><button type="button" data-wf-photo="'+i+'" aria-label="Enlarge photo for '+escape(story.heading)+'">'+img(story.photo)+'<span aria-hidden="true">⤢</span></button><div><h3>'+escape(story.heading)+'</h3><p>'+escape(story.body)+'</p>'+pair(story.actions)+'</div></article>';
+}
+function feature(story,review=false){
+ const mark=review?'Visitor review · '+story.subject:story.credit;
+ const credit=review?'<p class="wf-source">Summary of '+escape(story.author)+'’s account · '+escape(story.source)+' · '+escape(story.date)+'</p>':'';
+ return '<article class="wf-feature"><figure>'+img(story.photo)+(review?'<figcaption>'+escape(photos[story.photo].alt)+'</figcaption>':'')+'</figure><div><small>'+escape(mark)+'</small><h3>'+escape(story.heading)+'</h3><p>'+escape(story.body)+'</p>'+credit+pair(story.actions)+'</div></article>';
+}
+function media(page,key){
+ const gallery='<div class="wf-gallery">'+page.gallery.map(card).join('')+'</div>';
+ const guide=page.film;
+ const choices=key!=='photos-videos'?'':'<div class="wf-choices" role="group" aria-label="Choose a film"><button type="button" data-film="guide" aria-pressed="true">Photo guide</button>'+clips.map(({id,label,title,description})=>'<button type="button" data-film="'+(id||'boat')+'" data-title="'+escape(title)+'" data-caption="'+escape(description)+'" aria-pressed="false">'+icon('M7 4l12 8-12 8z')+escape(label)+'</button>').join('')+'</div><p class="wf-service">Wildlife films play on YouTube when selected.</p>';
+ const films='<div class="wf-player"><div><video preload="none" muted playsinline controls width="960" height="540" poster="'+poster(page)+'" aria-label="'+escape(guide.title)+'" aria-describedby="wf-tips"><source src="'+guide.file+'" type="video/mp4"></video></div><aside><div class="wf-caption" aria-live="polite"><small>Silent photo guide · 21 seconds</small><h3>'+escape(guide.title)+'</h3><p>'+escape(guide.description)+'</p><ol id="wf-tips">'+page.gallery.map(c=>'<li>'+escape(c.tip)+'</li>').join('')+'</ol></div>'+choices+pair(guide.actions)+'</aside></div>';
+ const views=[gallery,films,feature(page.review,true),feature(page.news),feature(page.deal)];
+ const start=tools.findIndex(([k])=>k===(names[key]||'Gallery'));
+ return '<section class="wf-zone max" id="on-shore" aria-labelledby="wf-title"><div class="wf-top"><div><small>'+escape(page.eyebrow)+'</small><h2 id="wf-title">'+escape(page.heading)+'</h2></div><div class="wf-options" role="group" aria-label="Choose a section">'+tools.map(([k,d],i)=>'<button type="button" aria-controls="wf-'+k.toLowerCase()+'" aria-pressed="'+(i===start)+'">'+icon(d)+k+'</button>').join('')+'</div></div>'+views.map((v,i)=>'<div class="wf-pane" id="wf-'+tools[i][0].toLowerCase()+'"'+(i===start?'':' hidden')+'>'+v+'</div>').join('')+'<dialog class="wf-lightbox" aria-label="Photo viewer"><form method="dialog"><button aria-label="Close photo" value="close">×</button></form><div></div><div class="wf-step"><button type="button" aria-label="Previous photo">←</button><span aria-live="polite"></span><button type="button" aria-label="Next photo">→</button></div></dialog><p class="wf-checked">Content checked <time datetime="2026-12-29">December 29, 2026</time> · <a href="/editorial-policy/">Editorial policy</a></p></section>';
+}
+function questions(p,root,html) {
+ if(!p.faq)return '';
+ const {heading,entries}=p.faq;
+ const text=s=>s.replace(/<[^>]*>/g,'').replaceAll('&amp;','&').trim();
+ const prior=[...html.matchAll(/<details><summary>(.*?)<\/summary><p>(.*?)<\/p>/gs)].map(m=>[text(m[1]),text(m[2])]);
+ const schema={'@context':'https://schema.org','@type':'FAQPage','@id':root+'#visitor-questions',name:p.h1,url:root,headline:heading,isPartOf:{'@id':root+'#page'},mainEntity:[...prior,...entries].map(([name,text])=>({'@type':'Question',name,acceptedAnswer:{'@type':'Answer',text}}))};
+ const rows=entries.map(([q,a])=>'<details><summary>'+escape(q)+'</summary><p>'+escape(a)+'</p></details>').join('');
+ return '<section class="wf-faq max" id="visitor-questions"><h2>'+escape(heading)+'</h2><div>'+rows+'</div></section><script type="application/ld+json">'+JSON.stringify(schema).replaceAll('<','\\u003c')+'</script>';
+}
+function describe(html,p,key,root){
+ const home=key==='';
+ const text=escape(p.title);
+ const desc=escape(p.description);
+ const pic=key==='gilligan-salmon-tour'?'guest-catch':'salmon';
+ const correct=photos[pic];
+ html=html.replace(/<title>.*?<\/title>/,'<title>'+text+'</title>')
+   .replace(/<h1([^>]*)>[\s\S]*?<\/h1>/,(_,attrs)=>'<h1'+attrs+'>'+(home?'Ketchikan <br><em>Fishing Charters</em>':escape(p.h1))+'</h1>')
+   .replace(/<meta (name|property)="(description|og:title|og:description|twitter:title|twitter:description)" content="[^"]*"/g,(_,n,tag)=>'<meta '+n+'="'+tag+'" content="'+(tag.endsWith('title')?text:desc)+'"')
+   .replace(/<img [^>]*trip-island\.webp[^>]*>/g,tag=>tag.replace('trip-island.webp',pic+'.webp').replace(/alt="[^"]*"/,'alt="'+correct.alt+'"').replace(/width="\d+"/,'width="'+correct.width+'"').replace(/height="\d+"/,'height="'+correct.height+'"'));
+ if(key==='gilligan-salmon-tour')html=html.replaceAll('trip-island.webp','guest-catch.webp')
+   .replaceAll('"width":262,"height":349','"width":1067,"height":800')
+   .replaceAll('image:width" content="262"','image:width" content="1067"').replaceAll('image:height" content="349"','image:height" content="800"').replaceAll('Salmon on the deck',correct.alt);
+ const ref={'@id':root+'#page'};
+ const gallery={'@type':'ImageGallery','@id':root+'#wf-gallery',name:p.heading,url:root+'#wf-gallery',isPartOf:ref,image:p.gallery.map(c=>({
+   '@type':'ImageObject',name:c.heading,caption:c.body,description:photos[c.photo].alt,contentUrl:base+file(c.photo),width:photos[c.photo].width,height:photos[c.photo].height
+ }))};
+ const transcript=p.gallery.map(c=>c.tip).join(' ');
+ const video={'@type':'VideoObject','@id':root+'#wf-videos',name:p.film.title,description:p.film.description,transcript,contentUrl:base+p.film.file,
+  thumbnailUrl:base+poster(p),duration:'PT21S',uploadDate:'2026-12-29',inLanguage:'en',publisher:{'@id':base+'/#operator'},isPartOf:ref};
+ html=html.replace(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g,(tag,body)=>{
+   const doc=JSON.parse(body),page=(doc['@graph']||[doc]).find(n=>n['@id']===ref['@id']);
+   if(!page)return tag;
+   for(const entity of doc['@graph']||[]){
+     if(entity['@type']==='Service')entity.name=p.h1;
+     if(entity['@type']==='Article')entity.headline=p.h1;
+   }
+   Object.assign(page,{name:p.h1,description:p.description,hasPart:[...(page.hasPart?[page.hasPart].flat():[]),{'@id':gallery['@id']},{'@id':video['@id']}]});
+   return '<script type="application/ld+json">'+JSON.stringify(doc).replaceAll('<','\\u003c')+'</script>';
+ });
+ return html.replace('</head>',[gallery,video].map(data=>'<script type="application/ld+json">'+JSON.stringify({'@context':'https://schema.org',...data}).replaceAll('<','\\u003c')+'</script>').join('')+'</head>');
+}
 module.exports=(html,rel)=>{
  const key=rel.replace(/\/?index\.html$/,'');
- if(!targets.includes(key))return html;
- const root=base+'/'+(key?key+'/':'');
- const section=media(names[key]||'Gallery');
- // The same hosted clip appears in each visible video picker. Give it one identity.
- const clip={'@context':'https://schema.org','@type':'VideoObject','@id':base+'/photos-videos/#boat-video',name:'Svenson Sportfishing on the Inside Passage',description:'A short look at a charter boat on the water near Ketchikan, Alaska.',contentUrl:base+'/assets/svenson-hero-background.mp4',thumbnailUrl:base+'/assets/hero-poster.webp',duration:'PT4S',publisher:{'@id':base+'/#operator'},isPartOf:{'@id':root+'#page'}};
- html=html.replace('</head>','<script type="application/ld+json">'+JSON.stringify(clip)+'</script></head>');
+ if(!Object.hasOwn(pages,key))return html;
+ const page=pages[key],root=base+'/'+(key?key+'/':'');
+ html=describe(html,page,key,root);
+ const section=media(page,key)+questions(page,root,html);
+ if(key==='events')html=html.replace('<h2>Local events</h2>','<h2>Local events</h2><label>Show <select id="wf-event-filter"><option value="">All topics</option><option value="annual-calendar">Calendar planning</option><option value="blueberry-arts-festival-2027">Blueberry Arts Festival</option><option value="organizer-guide">For organizers</option></select></label>');
  let insert=html.includes('<section class="ending">')?'<section class="ending">':'</main>';
  if(key==='reviews')insert='<div class="max story section">';
  if(key==='news')insert='<section class="max section ed-shelf">';
@@ -76,9 +110,36 @@ module.exports=(html,rel)=>{
  }
  if(!html.includes(insert))insert='</main>';
  html=html.replace(insert,section+insert);
- if(key==='photos-videos'){
-   const gallery={'@context':'https://schema.org','@type':'ImageGallery','@id':root+'#catch-gallery',url:root,name:'Ketchikan fishing photos',isPartOf:{'@id':root+'#page'},image:pictures.map(([file,name,caption])=>({'@type':'ImageObject',name,caption,contentUrl:base+'/assets/'+file+'.webp'})),video:clips.slice(1).map(({id:v,title:name,description})=>({'@type':'VideoObject',name,description,publisher:{'@type':'Organization',name:'Svenson Sportfishing'},embedUrl:'https://www.youtube-nocookie.com/embed/'+v,url:'https://www.youtube.com/watch?v='+v,thumbnailUrl:'https://i.ytimg.com/vi/'+v+'/hqdefault.jpg'}))};
-   html=html.replace('</head>','<script type="application/ld+json">'+JSON.stringify(gallery)+'</script></head>');
+ return html.replace('</head>','<link rel="stylesheet" href="/waterfront.css?v=5"><script defer src="/waterfront.js?v=3"></script></head>');
+};
+module.exports.prepare=out=>{
+ const dir=path.join(out,'assets','field');
+ fs.mkdirSync(dir,{recursive:true});
+ for(const [id,p] of Object.entries(photos))fs.copyFileSync(path.join(out,'assets',id+'.webp'),path.join(dir,p.slug+'.webp'));
+ // The search dialog should show the same trip and photo as the destination.
+ const catalog=path.join(out,'catalog.js');
+ const rows=JSON.parse(fs.readFileSync(catalog,'utf8').replace(/^window\.SV_CATALOG=/,'').replace(/;\s*$/,''));
+ for(const row of rows){
+   const key=row.route.replace(/\/$/,'');
+   if(!Object.hasOwn(pages,key))continue;
+   const p=pages[key];
+   row.title=p.h1;
+   row.description=p.description;
+   if(key==='gilligan-salmon-tour')row.cover='guest-catch';
+   row.terms+=' '+p.heading+' '+p.gallery.map(x=>x.heading).join(' ');
  }
- return html.replace('</head>','<link rel="stylesheet" href="/waterfront.css?v=4"><script defer src="/waterfront.js?v=2"></script></head>');
+ fs.writeFileSync(catalog,'window.SV_CATALOG='+JSON.stringify(rows)+';\n');
+ const values=Object.values(pages);
+ if(values.length!==25)throw Error('Incomplete field guide catalog');
+ for(const selector of [p=>p.title,p=>p.heading,p=>p.film.file,p=>p.description,p=>p.review.heading,p=>p.news.heading,p=>p.deal.heading]){
+   if(new Set(values.map(selector)).size!==values.length)throw Error('Repeated field guide content');
+ }
+ for(const p of values){
+   fs.accessSync(path.join(out,p.film.file));
+   if(p.gallery.length!==3||new Set(p.gallery.map(c=>c.photo)).size!==3)throw Error('Check photos for '+p.title);
+   for(const item of [...p.gallery,p.film,p.news,p.review,p.deal]){
+     if(item.actions.length!==2)throw Error('Missing actions on '+p.title);
+     for(const [label,url] of item.actions)if(url.startsWith('/'))fs.accessSync(path.join(out,new URL(url,base).pathname));
+   }
+ }
 };

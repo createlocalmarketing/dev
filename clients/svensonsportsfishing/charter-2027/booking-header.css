@@ -1,0 +1,25 @@
+/* The shared homepage header on the standalone planner. Keep book.css's
+   general link, image and control rules confined to the planner. */
+body.sv-book-page{background:var(--mist);font:500 16px/1.5 var(--body);color:var(--navy)}
+.sv-book-page :is(header,.localbar,#discover){line-height:1.65}
+:where(.sv-book-page header,.sv-book-page .localbar) a{color:inherit;text-decoration:none}
+:where(.sv-book-page) .utility a:hover{color:var(--glass)}
+.sv-book-page .utility>a,.sv-book-page .utility .max>a:not(.sv-member){font-weight:600}
+.sv-book-page .svm-tray a{text-decoration:none}
+.sv-book-page .svm-tray .svm-tile{color:var(--ink)}
+.sv-book-page .svm-tray small{display:inline}
+.sv-book-page #discover a{color:var(--ink)}
+.sv-book-page #discover .close .ic{position:static;color:var(--ink);height:21px;width:21px}
+.sv-book-page .skip:focus{z-index:55}
+.sv-book-page main.frame img{aspect-ratio:auto}
+.sv-book-page main.frame .actions{flex-wrap:wrap}
+.sv-book-page main.frame footer{background:none}
+.sv-book-page footer .foot-end{width:100%;color:var(--text);font-size:inherit;flex-wrap:wrap;gap:12px;padding:0;border:0}
+.sv-book-page footer .foot-end a:is(:hover,:focus-visible){color:var(--navy)}
+.sv-book-page #planner :is(input,select){cursor:auto}
+.sv-book-page #planner :is(select,input[type=checkbox]){cursor:pointer}
+.sv-book-page #planner .primary{background:var(--sv-green,#0d746f);color:white;box-shadow:none}
+.sv-book-page #planner .primary:is(:hover,:focus-visible){background:var(--sv-orange,#ff9357);color:white;text-shadow:var(--sv-label-shadow)}
+@media(min-width:901px){
+  .sv-book-page #summary{top:84px;max-height:calc(100dvh - 102px)}
+}

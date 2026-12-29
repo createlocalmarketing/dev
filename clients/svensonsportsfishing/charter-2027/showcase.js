@@ -77,7 +77,7 @@
     salmon:['salmon-trip','Salmon fishing','Follow the shoreline','Watch the rods as you troll past forested islands. Choose a short trip or spend a full day working the shoreline.','Compare salmon trips','/ketchikan-salmon-fishing/','Three anglers display salmon on the back deck'],
     halibut:['catch-halibut','Halibut fishing','Try a deeper line','A baited rig takes you down to the seafloor. Learn how bottom fishing works and how much time to allow.','Explore halibut trips','/ketchikan-halibut-fishing/','An angler holds up a halibut beside the rail'],
     combo:['combo-trip','Salmon and halibut','Fish both ways','Plan at least six hours to troll and bottom fish. Eight hours gives the crew more time to change grounds.','See combination trips','/salmon-halibut-combo-charter/','A group with salmon and halibut at Clover Pass Marina'],
-    short:['trip-island','Gilligan’s Three-Hour Tour','Short on port time?','Try three hours of salmon fishing. Check your pickup and return times separately before choosing a departure.','See the three-hour tour','/gilligan-salmon-tour/','An angler shows a salmon at the stern'],
+    short:['guest-catch','Gilligan’s Three-Hour Tour','Short on port time?','Try three hours of salmon fishing. Check your pickup and return times separately before choosing a departure.','See the three-hour tour','/gilligan-salmon-tour/','An angler shows a salmon at the stern'],
     port:['guest-trip','Cruise guests','Leave room for the ride','Find your berth and all-aboard time. Allow for both transfers to Clover Pass before you pick a charter.','Check cruise timing','/cruise-ship-fishing/','Cruise ships docked beside downtown Ketchikan'],
     van:['shuttle','Clover Pass Marina','Meet the crew','Confirm your pickup point before leaving the ship, or find the marina if you’re heading there on your own.','Get meeting details','/contact/','The Svenson shuttle van parked in Ketchikan'],
     fishing:['boat-salmon','Private charters','Plan a day on the water','Compare species, fishing methods and trip lengths before choosing a boat for your party.','Compare charters','/ketchikan-fishing-charters/','A fishing boat turns in a wooded inlet'],
@@ -366,7 +366,7 @@
   });
   const subjects={
     'salmon-action':['Salmon','Back at the marina','salmon'],'trip-captain':['Halibut','A catch worth lifting','halibut'],
-    'trip-island':['Salmon','On the stern','salmon'],'fishing-report':['Family trip','Together at the dock','group'],
+    'salmon':['Salmon','On the stern','salmon'],'fishing-report':['Family trip','Together at the dock','group'],
     'crew-photo':['Rockfish','A flash of orange','guide'],'charter':['Group outing','The crew at Clover Pass','crew'],
     'boat-halibut':['Inside Passage','Between the islands','day'],'fishing-line':['Boat fishing','At the rail','fleet'],
     'license-guide':['Clover Pass','At the weigh station','shipping'],'guest-catch':['Salmon','Last light on the water','salmon'],

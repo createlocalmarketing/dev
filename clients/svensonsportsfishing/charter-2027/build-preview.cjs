@@ -34,7 +34,7 @@ function publish(rel) {
     if (!html.includes('noindex') || !html.includes(preview + '/')) {
       throw Error('Check preview metadata for ' + rel);
     }
-    fs.writeFileSync(dest,injectGuestUi(html,rel));
+    fs.writeFileSync(dest,injectGuestUi(html,rel).replaceAll('catalog.js?v=9','catalog.js?v=10'));
     pages++;
   } else {
     fs.copyFileSync(src,dest);
@@ -57,6 +57,7 @@ for (const rel of roots) publish(rel);
 for (const file of fs.readdirSync(__dirname)) {
   if (/\.(html|css|js)$/.test(file) || file === 'robots.txt') publish(file);
 }
+waterfront.prepare(out);
 console.log('Prepared',pages,'preview pages for',preview);
 };
 build().catch(err=>{console.error(err);process.exitCode=1});
@@ -72,7 +73,7 @@ function injectGuestUi(html,rel){
     if(!file||!descriptions[file[1]])return tag;
     return tag.replace('alt=""','alt="'+descriptions[file[1]]+'"');
   });
-  html=menu(html,rel).replace('site.js?v=9','site.js?v=11');
+  html=(rel==='book.html'?require('./booking-header.cjs')(html,menu):menu(html,rel)).replace('site.js?v=9','site.js?v=11');
   // Keep the gallery deep link available before the carousel initializes.
   html=html.replace('<div class="gallery">','<div class="gallery" id="sv-read">');
   const directory=rel.startsWith('directory/');
@@ -85,12 +86,12 @@ function injectGuestUi(html,rel){
       '<link rel="alternate" hreflang="'+language+'" href="'+preview+'/'+dir+'/">').join('');
     html = html.replace(/<link[^>]*hreflang=[^>]+>/g,'').replace('</head>',alternates+'</head>');
   }
-  const css=(directory?'<link rel="stylesheet" href="/places.css?v=3">':'')+'<link rel="stylesheet" href="/mega.css?v=2"><link rel="stylesheet" href="/showcase.css?v=3">'+'<link rel="stylesheet" href="/nav.css?v=3"><link rel="stylesheet" href="/icons.css?v=3"><link rel="stylesheet" href="/actions.css?v=4">';
+  const css=(directory?'<link rel="stylesheet" href="/places.css?v=3">':'')+'<link rel="stylesheet" href="/mega.css?v=3"><link rel="stylesheet" href="/showcase.css?v=3">'+'<link rel="stylesheet" href="/nav.css?v=3"><link rel="stylesheet" href="/icons.css?v=3"><link rel="stylesheet" href="/actions.css?v=5">';
   const account='<script defer src="/angler.js?v=3"></script>';
-  const ui='<script defer src="/nav.js?v=3"></script><script defer src="/icons.js?v=3"></script><script defer src="/visual-menu.js?v=2"></script>'+(directory?'<script defer src="/places.js?v=1"></script>':'')+'<script defer src="/showcase.js?v=3"></script>';
+  const ui='<script defer src="/nav.js?v=3"></script><script defer src="/icons.js?v=3"></script><script defer src="/visual-menu.js?v=2"></script>'+(directory?'<script defer src="/places.js?v=1"></script>':'')+'<script defer src="/showcase.js?v=4"></script>';
   if (rel==='book.html'){
     html=html.replace(/<script defer src="book\.js[^"]*"><\/script>/,'');
-    return html.replace('</head>',css+account+'<script defer src="/book.js?v=12"></script>'+ui+'</head>');
+    return html.replace('</head>',css+account+'<script defer src="/book.js?v=13"></script>'+ui+'</head>');
   }
-  return html.replace('</head>',css+account+ui+'</head>');
+  return require('./booking-inline.cjs')(html.replace('</head>',css+account+ui+'</head>'),rel);
 }
