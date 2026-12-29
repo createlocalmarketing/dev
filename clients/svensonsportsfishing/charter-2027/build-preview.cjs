@@ -72,19 +72,20 @@ function injectGuestUi(html,rel){
     if(!file||!descriptions[file[1]])return tag;
     return tag.replace('alt=""','alt="'+descriptions[file[1]]+'"');
   });
-  html=menu(html,rel).replace('site.js?v=9','site.js?v=10');
+  html=menu(html,rel).replace('site.js?v=9','site.js?v=11');
   // Keep the gallery deep link available before the carousel initializes.
   html=html.replace('<div class="gallery">','<div class="gallery" id="sv-read">');
   const directory=rel.startsWith('directory/');
   if (directory)html=places(html,rel);
   html=waterfront(harbor(html,rel),rel);
+  html=require('./charter-finder.cjs')(html,rel);
   const guides = {en:'trip-planning',es:'es',fr:'fr',de:'de',ja:'ja'};
   if (Object.values(guides).some(dir=>rel===dir+'/index.html')){
     const alternates = Object.entries({...guides,'x-default':guides.en}).map(([language,dir])=>
       '<link rel="alternate" hreflang="'+language+'" href="'+preview+'/'+dir+'/">').join('');
     html = html.replace(/<link[^>]*hreflang=[^>]+>/g,'').replace('</head>',alternates+'</head>');
   }
-  const css=(directory?'<link rel="stylesheet" href="/places.css?v=2">':'')+'<link rel="stylesheet" href="/mega.css?v=1"><link rel="stylesheet" href="/showcase.css?v=2">'+'<link rel="stylesheet" href="/nav.css?v=3"><link rel="stylesheet" href="/icons.css?v=3"><link rel="stylesheet" href="/actions.css?v=1">';
+  const css=(directory?'<link rel="stylesheet" href="/places.css?v=2">':'')+'<link rel="stylesheet" href="/mega.css?v=1"><link rel="stylesheet" href="/showcase.css?v=2">'+'<link rel="stylesheet" href="/nav.css?v=3"><link rel="stylesheet" href="/icons.css?v=3"><link rel="stylesheet" href="/actions.css?v=2">';
   const account='<script defer src="/angler.js?v=3"></script>';
   const ui='<script defer src="/nav.js?v=3"></script><script defer src="/icons.js?v=3"></script><script defer src="/visual-menu.js?v=2"></script>'+(directory?'<script defer src="/places.js?v=1"></script>':'')+'<script defer src="/showcase.js?v=3"></script>';
   if (rel==='book.html'){

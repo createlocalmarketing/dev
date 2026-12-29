@@ -130,7 +130,23 @@
  document.addEventListener('keydown',e=>{if(e.key==='/'&&!document.querySelector('dialog[open]')&&!e.target.closest('input,select,textarea')){e.preventDefault();$('[data-open=discover]').click()}});
  list('[data-duration]').forEach(b=>b.onclick=()=>{
    list('[data-duration]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));
-   list('[data-times]').forEach(x=>x.hidden=b.dataset.duration!=='0'&&!x.dataset.times.split(' ').includes(b.dataset.duration))
+   const selected=b.dataset.duration,grid=$('#fit-cards');
+   if(!grid)return;
+   let count=0;
+   for(const card of grid.querySelectorAll('[data-times]')){
+     card.hidden=selected!=='0'&&!card.dataset.times.split(' ').includes(selected);
+     if(card.hidden)continue;
+     count++;
+     const link=card.querySelector('[data-fit-book]');
+     const hours=selected==='0'?link.dataset.defaultHours:selected;
+     const url=new URL(link.href);
+     url.searchParams.set('length',hours);
+     link.href=url.href;
+     const action=link.textContent.trim();
+     link.setAttribute('aria-label',action+' · '+card.querySelector('h3').textContent+' · '+hours+' hours');
+   }
+   grid.dataset.count=count;
+   $('.sv-fit-status').textContent=count+(count===1?' charter':' charters')+(selected==='0'?' shown':' for '+selected+' hours');
  });
  const form=$('#boatcalc');
  if(form&&S){

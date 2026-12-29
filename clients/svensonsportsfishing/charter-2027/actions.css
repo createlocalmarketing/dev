@@ -1,5 +1,5 @@
 /* Guest actions. The same pair is used in feature panels, slides and photo cards. */
-:root{--sv-coral:#ff814b;--sv-navy:#062e3d;--sv-outline:#086b66}
+:root{--sv-green:#0d746f;--sv-orange:#cb4609;--sv-outline:#086b66}
 main .gallery#sv-read{scroll-margin-top:115px}
 main .sv-pair{
   display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:1fr;
@@ -14,7 +14,7 @@ main .sv-caption,main .wf-frame>div,main .card:has(.sv-pair){container-type:inli
 body main .sv-pair>a.sv-choice{
   display:flex;align-items:center;justify-content:center;gap:10px;
   height:100%;min-height:66px;min-width:0;max-width:100%;margin:0;padding:10px 14px;
-  background:var(--sv-coral);color:var(--sv-navy);border:1.5px solid transparent;
+  background:var(--sv-green);color:white;border:1.5px solid transparent;
   border-radius:6px;box-shadow:none;text-decoration:none;transform:none;
   font:800 15px/1.28 var(--body,"Plus Jakarta Sans",Arial,sans-serif);
   text-align:center;letter-spacing:0;white-space:normal;text-wrap:balance;
@@ -22,10 +22,7 @@ body main .sv-pair>a.sv-choice{
 }
 body main .sv-pair>a.sv-choice:first-child{background:var(--wash);border-color:var(--edge);color:var(--edge)}
 body main .sv-pair>a.sv-choice:is(:hover,:focus-visible){
-  background:var(--sv-navy);border-color:var(--edge);color:white;text-decoration:none;box-shadow:none;transform:none
-}
-body main :is(.sv-showcase,.hero,.feature:not(.reverse)) .sv-pair>a:is(:hover,:focus-visible){
-  color:var(--sv-navy);border-color:white;background:white
+  background:var(--sv-orange);border-color:var(--sv-orange);color:white;text-decoration:none;box-shadow:none;transform:none
 }
 body main .sv-pair>a.sv-choice:focus-visible{outline:3px solid var(--on-focus);outline-offset:3px}
 main .sv-pair .sv-book-label{display:flex;flex-direction:column;align-items:center;gap:2px;min-width:0;color:inherit}
@@ -56,16 +53,16 @@ main .sv-compact svg.sv-story-icon{width:17px;height:17px}
 /* Where there is a single destination, use a full card action with an open chevron. */
 body header .svm-tray .svm-tile .svm-action,
 body main :is(.card .info a.text-link,.wf-zone .wf-btn,.wf-port .wf-btn,.sv-arrival .sv-story-link,.title-row .text-link,.kp-category b){
-  background:var(--sv-coral);color:var(--sv-navy);border:0;border-radius:6px;
+  background:var(--sv-green);color:white;border:0;border-radius:6px;
   min-height:46px;padding:12px 16px;font-size:14px;font-weight:800;line-height:1.32;
   display:flex;align-items:center;flex-wrap:nowrap;justify-content:space-between;gap:12px;text-align:left;text-decoration:none
 }
 body main :is(.card .info a.text-link,.wf-guest .wf-btn,.wf-news .wf-btn,.sv-arrival .sv-story-link){width:100%;margin-top:auto}
 body main .sv-arrival .sv-story-link{margin-top:12px}
-body header .svm-tray .svm-tile .svm-action svg{color:inherit}
+body header .svm-tray :is(.svm-intro,.svm-tile) .svm-action svg{color:inherit}
 body header .svm-tray .svm-tile:is(:hover,:focus-visible) .svm-action,
 body main :is(.card .info a.text-link,.wf-zone .wf-btn,.wf-port .wf-btn,.sv-arrival .sv-story-link,.title-row .text-link):is(:hover,:focus-visible),
-body main .kp-category:is(:hover,:focus-visible) b{background:var(--sv-navy);color:white;text-decoration:none}
+body main .kp-category:is(:hover,:focus-visible) b{background:var(--sv-orange);color:white;text-decoration:none}
 body main :is(.card .info a.text-link,.wf-btn,.title-row .text-link,.story aside a.text-link,.dr-profile aside a.text-link,.kp-actions a:last-child,.kp-category b,.kp-shortcuts a:first-child)>svg:last-child,
 body main a.text-link>svg.next,body main a.btn>svg.next,body main .finder .btn>svg.next,body main .wf-jump a>svg:last-child{display:none}
 body main :is(.card .info a.text-link,.title-row .text-link,.story aside a.text-link,.dr-profile aside a.text-link,.kp-actions a:last-child,.kp-category b,.sv-arrival .sv-story-link,.wf-btn:not(.sv-pair a))::before{
@@ -84,13 +81,73 @@ body main .kp-actions{display:grid;grid-template-columns:1fr auto;gap:5px 8px;pa
 body main .kp-actions a:last-child{grid-column:1/-1;width:100%}
 main .card .info .sv-pair>a:first-child::after{content:"";position:absolute;inset:0}
 main .card .info .sv-pair>a:last-child{position:relative}
-body main .kp-actions a:last-child{background:var(--sv-coral);color:var(--sv-navy);border-color:transparent}
+body main .kp-actions a:last-child{background:var(--sv-green);color:white;border-color:transparent}
 body main :is(.story aside a.text-link,.dr-profile aside a.text-link,.kp-actions a:last-child,.kp-shortcuts a:first-child,.wf-jump a):is(:hover,:focus-visible){
-  background:var(--sv-navy);color:#fff;text-decoration:none
+  background:var(--sv-orange);border-color:var(--sv-orange);color:#fff;text-decoration:none
 }
-body .svm-pair.svm-book>:is(.main-book,.svm-expand),body main a.btn.orange:not(.sv-pair a){
-  background:var(--sv-coral);color:var(--sv-navy)
+body .svm-pair.svm-book,body .svm-pair.svm-book>:is(.main-book,.svm-expand),
+body header .svm-tray .svm-intro .svm-action,
+body main .btn:is(.orange,.teal):not(.sv-pair a),body main :is(.primary,.toCheckout):not(:disabled),
+body #guest-panel .ga-main:not(:disabled){
+  background:var(--sv-green);color:white
 }
-body .svm-pair.svm-book:is(:hover,.svm-on)>:is(.main-book,.svm-expand){background:white;color:var(--sv-navy)}
-body main a.btn.orange:not(.sv-pair a):is(:hover,:focus-visible){color:white;background:var(--sv-navy);box-shadow:inset 0 0 0 1px #fff}
+body .svm-pair.svm-book:is(:hover,:focus-within,.svm-on),
+body .svm-pair.svm-book:is(:hover,:focus-within,.svm-on)>:is(.main-book,.svm-expand),
+body header .svm-tray .svm-intro .svm-action:is(:hover,:focus-visible),
+body main .btn:is(.orange,.teal):not(.sv-pair a):is(:hover,:focus-visible),
+body main :is(.primary,.toCheckout):not(:disabled):is(:hover,:focus-visible),
+body #guest-panel .ga-main:not(:disabled):is(:hover,:focus-visible){
+  background:var(--sv-orange);color:white
+}
 @media(prefers-reduced-motion:reduce){body main .sv-pair>a.sv-choice{transition:none}}
+
+/* A consistent charter comparison, from four results down to one. */
+#trip-fit,#charter-details{scroll-margin-top:94px}
+.sv-fits{border-top:1px solid var(--rule)}
+.sv-fit-intro{display:flex;align-items:flex-end;justify-content:space-between;gap:18px 32px;flex-wrap:wrap;margin-bottom:30px}
+.sv-fit-intro h2{font-size:clamp(34px,3.3vw,50px)}
+.sv-fit-intro p{font-size:16px;line-height:1.6;margin-top:14px}
+.sv-fits .hour-tabs{margin:0;gap:6px}
+.sv-fits .hour-tabs button{min-width:50px;min-height:44px;padding:10px 13px}
+.sv-fits .hour-tabs button[aria-pressed=true]{background:var(--sv-green);color:#fff}
+.sv-fits .hour-tabs button:is(:hover,:focus-visible){background:var(--sv-orange);border-color:var(--sv-orange);color:#fff}
+.sv-fit-grid{display:grid;gap:18px;grid-template-columns:repeat(4,minmax(0,1fr))}
+.sv-fit-grid[data-count="3"]{grid-template-columns:repeat(3,minmax(0,1fr))}
+.sv-fit-grid[data-count="2"]{grid-template-columns:repeat(2,minmax(0,1fr))}
+.sv-fit-card{min-width:0;display:flex;flex-direction:column;overflow:hidden;border-radius:14px;background:white;border:1px solid var(--rule)}
+.sv-fit-card img{width:100%;aspect-ratio:1.33;height:auto;flex:none;object-fit:cover}
+.sv-fit-card[data-times="3"] img{object-position:60% center}
+.sv-fit-card img[src$="/trip-captain.webp"]{object-position:center 5%}
+.sv-fit-copy{display:flex;flex-direction:column;flex:1;min-width:0;padding:clamp(15px,1.35vw,21px)}
+.sv-fit-copy .kicker{font-size:10.5px;letter-spacing:.055em;gap:7px;margin-bottom:12px}
+.sv-fit-copy .kicker .sv-glyph{width:18px;height:18px}
+.sv-fit-copy h3{font-size:clamp(24px,1.94vw,29px);line-height:1.12}
+.sv-fit-copy p{margin:12px 0 23px;font-size:15px;line-height:1.6}
+.sv-fit-grid[data-count="2"] img{aspect-ratio:2}
+.sv-fit-grid[data-count="1"]{grid-template-columns:1fr}
+.sv-fit-grid[data-count="1"] .sv-fit-card{display:grid;grid-template-columns:42% 1fr}
+.sv-fit-grid[data-count="1"] img{height:100%;max-height:350px;aspect-ratio:1.65}
+.sv-fit-grid[data-count="1"] .sv-fit-copy{padding:clamp(20px,3.2vw,46px);justify-content:center}
+.sv-fit-grid[data-count="1"] .sv-fit-copy h3{font-size:clamp(27px,2.5vw,38px)}
+.sv-fit-grid[data-count="1"] .sv-pair{margin-top:0;max-width:450px}
+.sv-fit-status{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+@media(min-width:1151px) and (max-width:1260px), (min-width:801px) and (max-width:879px){
+  .sv-fit-grid .sv-pair.sv-compact{grid-template-columns:1fr}
+}
+@media(max-width:1150px){
+  .sv-fit-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .sv-fit-card img{aspect-ratio:1.68}
+  .sv-fit-intro{align-items:start;flex-direction:column}
+}
+@media(max-width:800px){
+  .sv-fit-grid[data-count="3"]{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:630px){
+  .sv-fit-grid,.sv-fit-grid[data-count],.sv-fit-grid[data-count="1"] .sv-fit-card{grid-template-columns:1fr}
+  .sv-fit-grid[data-count] img,.sv-fit-grid[data-count="1"] img{height:auto;aspect-ratio:1.55}
+  .sv-fit-copy{padding:20px}
+  .sv-fit-copy h3{font-size:27px}
+  .sv-fit-intro{gap:16px;margin-bottom:20px}
+  .sv-fits .hour-tabs{display:grid;grid-template-columns:repeat(3,1fr);width:100%}
+  .sv-fit-intro p{font-size:15px}
+}
