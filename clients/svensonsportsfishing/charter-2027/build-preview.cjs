@@ -34,7 +34,10 @@ function publish(rel) {
     if (!html.includes('noindex') || !html.includes(preview + '/')) {
       throw Error('Check preview metadata for ' + rel);
     }
-    fs.writeFileSync(dest,injectGuestUi(html,rel).replaceAll('catalog.js?v=9','catalog.js?v=10'));
+    fs.writeFileSync(dest,injectGuestUi(html,rel)
+      .replaceAll('catalog.js?v=9','catalog.js?v=10')
+      .replaceAll('weather.js?v=10','weather.js?v=11')
+      .replaceAll('weather.css?v=10','weather.css?v=11'));
     pages++;
   } else {
     fs.copyFileSync(src,dest);

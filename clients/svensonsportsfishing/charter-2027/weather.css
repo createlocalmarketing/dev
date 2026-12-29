@@ -1,7 +1,7 @@
 .sv-wx {
   --wx-ink:#083647;
-  --wx-teal:#086d67;
-  width:min(440px,94vw);
+  --wx-teal:var(--sv-green,#0d746f);
+  width:min(650px,95vw);
   max-width:none;
   max-height:92vh;
   max-height:92dvh;
@@ -20,32 +20,32 @@
 body:has(.sv-wx[open]){overflow:hidden}
 .sv-wx svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .sv-wx small{display:block;font-size:11px;line-height:1.5;text-transform:uppercase;font-weight:800;letter-spacing:.085em}
-.sv-wx .wx-head{position:sticky;z-index:1;top:0;display:flex;justify-content:space-between;gap:10px;align-items:center;background:linear-gradient(120deg,#073647,#065c5a);color:white;padding:18px 6%}
+.sv-wx .wx-head{position:sticky;z-index:1;top:0;display:flex;justify-content:space-between;gap:10px;align-items:center;background:linear-gradient(120deg,#073647,#065c5a);color:white;padding:18px 4.4%}
 .sv-wx .wx-head small{color:#b5eee4}
 .sv-wx .wx-head h2{color:white;font:630 30px/1.16 Fraunces,Georgia,serif;letter-spacing:-.035em;margin:5px 0 0}
 .sv-wx .wx-head button{display:grid;place-items:center;cursor:pointer;flex:0 0 42px;border:1px solid #fff8;background:none;color:white;height:42px;border-radius:50%;padding:0}
 .sv-wx .wx-head button:hover{background:#ffffff20}
-.sv-wx .wx-body{padding:5% 6%}
-.sv-wx .wx-body h3{font:650 24px/1.2 Fraunces,Georgia,serif;color:var(--wx-ink);letter-spacing:-.03em;margin:0}
+.sv-wx .wx-body{padding:20px 4.4%}
+.sv-wx .wx-body h3{font:650 23px/1.2 Fraunces,Georgia,serif;color:var(--wx-ink);letter-spacing:-.03em;margin:0}
 .sv-wx .wx-body p{font-size:14px;color:#375761;line-height:1.58;margin:8px 0 0}
 .sv-wx #wx-note:empty{display:none}
-.sv-wx #wx-data{background:linear-gradient(135deg,#e3f5f4,#f0f8f7);padding:15px 18px;margin:15px 0;border-radius:13px;font-size:14px;color:var(--wx-teal)}
-.sv-wx .wx-sky{display:flex;gap:12px;align-items:center;margin:11px 0 6px;color:var(--wx-ink)}
+.sv-wx #wx-data{background:linear-gradient(135deg,#e3f5f4,#f0f8f7);padding:17px 20px;margin:13px 0;border-radius:13px;font-size:14px;color:var(--wx-teal)}
+.sv-wx .wx-sky{display:flex;gap:12px;align-items:center;margin:10px 0 0;color:var(--wx-ink)}
 .sv-wx .wx-sky svg{height:48px;width:48px;color:var(--wx-teal);stroke-width:1.55}
 .sv-wx .wx-sun,.sv-wx .wx-moon{stroke:#ce531a}
 .sv-wx .wx-cloud{fill:white}
 .sv-wx .wx-snow{stroke-width:2.8}
 .sv-wx .wx-sky strong{display:block;font:650 43px/1.1 Fraunces,Georgia,serif;letter-spacing:-.045em}
-.sv-wx .wx-condition{color:var(--wx-ink)!important;font-weight:750;font-size:16px!important;line-height:1.4!important}
-.sv-wx .wx-switch{display:flex;gap:6px;margin:12px 0}
-.sv-wx .wx-switch button{flex:1 1 0;border-radius:9px;font-size:13px;font-weight:750;min-height:40px;background:white;color:var(--wx-teal);border:1px solid #b4d7d4}
-.sv-wx .wx-switch [aria-pressed=true],.sv-wx .wx-retry{background:var(--wx-teal);color:white;border-color:var(--wx-teal)}
+.sv-wx .wx-body .wx-condition{margin:0 0 0 3px;color:var(--wx-ink);font-weight:750;font-size:16px;line-height:1.4}
+.sv-wx .wx-switch,.sv-wx .wx-ranges{display:flex;gap:5px}
+.sv-wx :is(.wx-switch,.wx-ranges) button{flex:1 1 auto;white-space:nowrap;padding:6px 13px;border-radius:9px;font-size:13px;font-weight:750;min-height:40px;background:white;color:var(--wx-teal);border:1px solid #b4d7d4}
+.sv-wx :is(.wx-switch,.wx-ranges) [aria-pressed=true],.sv-wx .wx-retry{background:var(--wx-teal);color:white;border-color:var(--wx-teal)}
 .sv-wx .wx-retry{min-height:42px;padding:8px 16px;border-radius:10px;font-size:14px}
 .sv-wx .wx-stats{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:12px;border-top:1px solid #bddad6;margin-top:13px;padding-top:12px}
 .sv-wx .wx-stats span{font-size:12px;font-weight:700}
 .sv-wx .wx-stats svg{vertical-align:middle;margin-right:4px;width:18px;height:18px}
 .sv-wx .wx-stats b{display:block;font-size:14px;color:var(--wx-ink);margin-top:2px}
-.sv-wx .wx-body .wx-period{font-size:12px;font-weight:750;margin-top:11px}
+
 .sv-wx .wx-body .wx-sub{font-size:13px}
 .sv-wx .wx-source{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 5px;border-top:1px solid #d9e6e3;margin-top:14px;padding-top:12px;color:#40616a;font-weight:650;font-size:11px}
 button[data-weather]{cursor:pointer}
@@ -58,4 +58,74 @@ p button[data-weather]{color:#096660;text-decoration:underline;text-underline-of
  .sv-wx .wx-stats{gap:6px}
  .sv-wx .wx-stats b{font-size:13px}
  .sv-wx .wx-stats span{font-size:11px}
+}
+.sv-wx button{font-family:inherit;cursor:pointer}
+.sv-wx :is(.wx-controls,.wx-detail-head){display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:12px}
+.sv-wx .wx-detail-head{margin-bottom:6px}
+.sv-wx .wx-range{font-size:15px;font-weight:750}
+.sv-wx .wx-week{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px}
+.sv-wx .wx-week button{display:flex;flex-direction:column;align-items:center;justify-content:center;min-width:0;gap:3px;line-height:1.2;background:white;border:1px solid #c1dad8;color:var(--wx-ink);border-radius:11px;padding:10px 0;font-weight:700;font-size:13px}
+.sv-wx .wx-weekday{font-size:12px;color:var(--wx-teal)}
+.sv-wx .wx-number{font-size:19px;font-weight:800}
+.sv-wx .wx-week svg{width:25px;height:25px;stroke-width:1.65;margin:3px 0 5px;color:var(--wx-teal)}
+.sv-wx :is(.wx-temps,.wx-status){display:flex;align-items:center;gap:5px;justify-content:center;font-size:12px}
+.sv-wx :is(.wx-temps span,.wx-status){color:#496673;font-weight:600}
+.sv-wx .wx-week button[aria-pressed=true]{color:white;background:var(--wx-teal);border-color:var(--wx-teal)}
+.sv-wx .wx-week button[aria-pressed=true] :is(span,svg){color:inherit}
+.sv-wx .wx-week button[aria-pressed=true] .wx-cloud{fill:none}
+.sv-wx .wx-week button[aria-pressed=true] :is(.wx-sun,.wx-moon){stroke:#ffcd9e}
+.sv-wx .wx-sky strong.wx-observed{font-size:30px;margin-right:15px}
+.sv-wx .wx-body #wx-note{font-size:12px;line-height:1.5}
+.sv-wx .wx-body .wx-sub{margin-top:10px}
+.sv-wx #wx-data>small{color:#126864}
+.sv-wx button:focus-visible{outline:2px solid var(--wx-ink);outline-offset:2px}
+.sv-wx .wx-head button:focus-visible{outline-color:white}
+@media (hover:hover){
+  .sv-wx :is(.wx-week,.wx-switch,.wx-ranges) button:hover,.sv-wx .wx-retry:hover{background:var(--sv-orange,#ff9357);border-color:var(--sv-orange,#ff9357);color:white;text-shadow:var(--sv-label-shadow)}
+  .sv-wx .wx-week button:hover :is(span,svg){color:white}
+  .sv-wx .wx-week button:hover :is(.wx-sun,.wx-moon){stroke:currentColor}
+  .sv-wx .wx-week button:hover .wx-cloud{fill:none}
+}
+@media(max-width:595px){
+  .sv-wx .wx-body{padding:14px}
+  .sv-wx .wx-head{padding:14px 17px}
+  .sv-wx .wx-head h2{font-size:25px}
+  .sv-wx .wx-controls{gap:8px;margin-bottom:10px;justify-content:center}
+  .sv-wx .wx-ranges{width:100%}
+  .sv-wx .wx-week{gap:4px}
+  .sv-wx .wx-week button{gap:3px;padding:9px 0;border-radius:8px}
+  .sv-wx .wx-weekday{font-size:11px}
+  .sv-wx .wx-week svg{width:22px;height:22px;margin:2px 0 4px}
+  .sv-wx .wx-number{font-size:16px}
+  .sv-wx .wx-temps{flex-direction:column;gap:2px}
+  .sv-wx .wx-status{min-height:31px;font-size:11px}
+  .sv-wx #wx-data{padding:14px}
+  .sv-wx .wx-detail-head{gap:9px}
+  .sv-wx .wx-switch{width:100%}
+  .sv-wx .wx-switch button{flex:1 1 0}
+  .sv-wx .wx-body h3{font-size:21px}
+  .sv-wx .wx-sky{gap:8px;flex-wrap:wrap}
+  .sv-wx .wx-sky svg{width:36px;height:36px}
+  .sv-wx .wx-sky strong{font-size:36px}
+  .sv-wx .wx-body .wx-condition{font-size:15px;flex:1 0 145px;margin-left:0}
+  .sv-wx .wx-sky strong.wx-observed{font-size:26px;margin-right:8px}
+  .sv-wx .wx-source{margin-top:10px;padding-top:8px}
+}
+@media(max-width:370px){
+  .sv-wx .wx-body{padding:12px 9px}
+  .sv-wx .wx-week{gap:2px}
+  .sv-wx .wx-weekday,.sv-wx .wx-status{font-size:10px}
+  .sv-wx .wx-body .wx-condition{flex-basis:100%}
+  .sv-wx :is(.wx-switch,.wx-ranges) button{padding:5px 8px}
+  .sv-wx .wx-head small{font-size:10px}
+}
+.sv-wx .wx-body .wx-sample{font-weight:750;color:var(--wx-ink)}
+@media(max-width:595px) and (max-height:800px){
+  .sv-wx .wx-head{padding-block:10px}
+  .sv-wx .wx-week button{padding-block:7px}
+  .sv-wx .wx-body{padding-block:10px}
+  .sv-wx .wx-controls,.sv-wx .wx-detail-head{gap:6px;margin-bottom:7px}
+  .sv-wx #wx-data{margin:9px 0;padding-block:10px}
+  .sv-wx .wx-stats{margin-top:9px;padding-top:8px}
+  .sv-wx .wx-source{margin-top:6px;padding-top:6px}
 }
