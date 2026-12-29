@@ -603,6 +603,18 @@
             "What should I send if we’re tendering?",
             "Include the time you expect to step off the tender and when you must be in line for the return. A ship’s arrival in the harbor can be well before passengers reach the dock."
           ]
+        ],
+        "photo": "sv-ktn-floatplane",
+        "body": "Allow time for the ride to Clover Pass and the return to your ship. The berth and the boarding deadline both matter.",
+        "actions": [
+          [
+            "Pickup questions",
+            "/contact/"
+          ],
+          [
+            "Check port times",
+            "#booking-easy"
+          ]
         ]
       }
     },
@@ -738,6 +750,18 @@
           [
             "How will I see both boats in my estimate?",
             "Choose “7 or more” in the group step. For a party of seven, the estimate lists four anglers on the first boat and three on the second, with a separate price for each group."
+          ]
+        ],
+        "photo": "boat-salmon",
+        "body": "Choose a trip length and count everyone coming aboard. You can compare the price for each boat before picking a date.",
+        "actions": [
+          [
+            "Call the crew",
+            "tel:+19076177465"
+          ],
+          [
+            "Plan my charter",
+            "#booking-easy"
           ]
         ]
       }
@@ -875,6 +899,18 @@
             "When should I ask about a king stamp?",
             "Tell Svenson before your trip if you hope to target kings. Check whether your license and any required stamp cover the date you plan to fish, and reconfirm local openings with the captain."
           ]
+        ],
+        "photo": "salmon-action",
+        "body": "Ask the crew which salmon are passing through and how you’ll take turns at the rods.",
+        "actions": [
+          [
+            "Check seasons",
+            "/fishing-seasons/ketchikan/"
+          ],
+          [
+            "Plan a salmon trip",
+            "#booking-easy"
+          ]
         ]
       }
     },
@@ -1010,6 +1046,18 @@
           [
             "Can the captain confirm a halibut date now?",
             "Ask whether your proposed date is available and when the applicable charter rules will be final. Boat availability alone does not establish whether you can retain a halibut that day."
+          ]
+        ],
+        "photo": "trip-gear",
+        "body": "Plan your first drop around the time you have, the equipment you prefer and the rules for your date.",
+        "actions": [
+          [
+            "Ask about gear",
+            "/boats-and-gear/"
+          ],
+          [
+            "Plan a halibut trip",
+            "#booking-easy"
           ]
         ]
       }
@@ -1147,6 +1195,18 @@
             "Can we start with halibut?",
             "Tell the crew which fish matters most. Ask the captain about the order at departure so the plan can account for weather, the tide and the time you need to be back."
           ]
+        ],
+        "photo": "license-guide",
+        "body": "Pick the species you’d most like to catch and leave enough time to move between fishing grounds.",
+        "actions": [
+          [
+            "Compare trip lengths",
+            "/blog/six-or-eight-hours/"
+          ],
+          [
+            "Plan a combo",
+            "#booking-easy"
+          ]
         ]
       }
     },
@@ -1282,6 +1342,18 @@
           [
             "How much would a family of five pay?",
             "At the sample price of $250 per angler, five guests come to $1,250 before taxes and any additional services. Include children in the group count even if they do not need a fishing license."
+          ]
+        ],
+        "photo": "salmon-trip",
+        "body": "A three-hour salmon trip leaves room for a walk downtown. Check the transfer time before you set a departure.",
+        "actions": [
+          [
+            "Cruise timing",
+            "/cruise-ship-fishing/"
+          ],
+          [
+            "Plan three hours",
+            "#booking-easy"
           ]
         ]
       }
@@ -1419,6 +1491,18 @@
             "What should I confirm about lunch?",
             "Ask what your specific reservation includes. Tell the crew about food allergies and find out how much space is available for a lunch bag before you arrive at the marina."
           ]
+        ],
+        "photo": "boat-halibut",
+        "body": "Decide how late you want to stay out and whether you want to return to the water the following morning.",
+        "actions": [
+          [
+            "Package inquiry",
+            "/contact/"
+          ],
+          [
+            "Plan a full day",
+            "#booking-easy"
+          ]
         ]
       }
     },
@@ -1555,6 +1639,18 @@
             "Where should I turn around on a short walk?",
             "Choose a return time before you set off. If Creek Street is busy, stop at the first bridge for a look at the water and head back along your original route."
           ]
+        ],
+        "photo": "sv-ktn-floatplane",
+        "body": "Make your first stop easy to find from the pier and keep a familiar landmark in sight on the walk back.",
+        "actions": [
+          [
+            "Find a local stop",
+            "/directory/"
+          ],
+          [
+            "See the port map",
+            "/plan/#maps"
+          ]
         ]
       }
     },
@@ -1690,6 +1786,18 @@
           [
             "How far ahead should my group collect the details?",
             "Two weeks out, check the guest list and see who still needs to respond. Recheck it a day before fishing. If Ketchikan is your last port, that second check may fall on a sea day with limited connectivity."
+          ]
+        ],
+        "photo": "boat-crew",
+        "body": "Set out what you’ll wear, pack your documents and check the pickup message before turning in.",
+        "actions": [
+          [
+            "Packing checklist",
+            "/travel-guides/fishing-packing-list/"
+          ],
+          [
+            "Prepare licenses",
+            "/fishing-license/"
           ]
         ]
       }
@@ -1950,6 +2058,18 @@
             "Can I combine the history walk with a fishing day?",
             "Ask where the charter transfer drops you back in town. If you have enough time, choose one landmark near that point and check the museum’s closing time before extending the walk."
           ]
+        ],
+        "photo": "sv-ktn-port",
+        "body": "A stroll along the docks connects the working harbor with some of Ketchikan’s earliest streets.",
+        "actions": [
+          [
+            "Historic streets",
+            "/things-to-do/historic-downtown/"
+          ],
+          [
+            "Explore the timeline",
+            "/alaska-history/"
+          ]
         ]
       }
     },
@@ -2085,6 +2205,18 @@
           [
             "Should I text ID or payment details?",
             "Keep your first message to travel plans and a callback number. Leave out card numbers, license numbers and photos of identity documents. Ask the crew how to complete any remaining check-in steps."
+          ]
+        ],
+        "photo": "shuttle",
+        "body": "Give the crew a date and a callback number so they can match your message to the right departure.",
+        "actions": [
+          [
+            "Text Svenson",
+            "sms:+19076177465"
+          ],
+          [
+            "Call Svenson",
+            "tel:+19076177465"
           ]
         ]
       }
@@ -2472,6 +2604,18 @@
             "How do I report a change to a listing?",
             "Send the page address, the exact item that needs correction and a public link to the updated information. For an event change, add the organizer’s notice so the date, venue and time can be checked together."
           ]
+        ],
+        "photo": "sv-ktn-harbor",
+        "body": "Start with the source that controls the schedule. Look for a newer update before acting on an older notice.",
+        "actions": [
+          [
+            "Visitor notices",
+            "/news/visitor-notices/"
+          ],
+          [
+            "Report a change",
+            "/news/corrections/"
+          ]
         ]
       }
     },
@@ -2615,6 +2759,18 @@
           [
             "Where can I see the full story behind this summary?",
             "Use the source button above. Look for the displayed reviewer name and date on the original listing. The photo illustrates the topic and does not identify the reviewer."
+          ]
+        ],
+        "photo": "charter",
+        "body": "A guest’s experience is most useful when you know how many people came along, what they tried and how long they fished.",
+        "actions": [
+          [
+            "Guest archive",
+            "https://www.svensonsportfishing.com/charter-reviews.html"
+          ],
+          [
+            "Compare charters",
+            "/ketchikan-fishing-charters/"
           ]
         ]
       }
@@ -2768,6 +2924,18 @@
             "What does the photo guide show?",
             "The three short chapters suggest a wide view from the boat, a wildlife detail and a dock portrait. You can read the three tips beside the player without starting the video."
           ]
+        ],
+        "photo": "hero-poster",
+        "body": "Open a full photo or switch to the original boat and wildlife clips from the crew.",
+        "actions": [
+          [
+            "View photos",
+            "#wf-gallery"
+          ],
+          [
+            "Watch the films",
+            "#wf-videos"
+          ]
         ]
       }
     },
@@ -2903,6 +3071,18 @@
           [
             "Can I bring a favorite rod?",
             "Give the crew the rod length, reel type and line weight first. A setup that works well on a river may be awkward around downriggers, heavier saltwater weights or several other people fishing from the same deck."
+          ]
+        ],
+        "photo": "boat-salmon",
+        "body": "Match your group to a boat before choosing gear. Talk through boarding, storage and space at the rail.",
+        "actions": [
+          [
+            "Meet the captains",
+            "/captains/"
+          ],
+          [
+            "Discuss the boat",
+            "/contact/"
           ]
         ]
       }
@@ -3040,6 +3220,18 @@
             "Can we fish with the same person on consecutive days?",
             "Ask about both dates together. If the same skipper is unavailable, tell the second captain what you tried on day one, which fish interested the group and whether you’d like to change techniques."
           ]
+        ],
+        "photo": "boat-crew",
+        "body": "Tell the crew who is new to fishing and how you want to spend the day. Request a skipper when you check dates.",
+        "actions": [
+          [
+            "Boat options",
+            "/boats-and-gear/"
+          ],
+          [
+            "Contact the crew",
+            "/contact/"
+          ]
         ]
       }
     },
@@ -3176,6 +3368,18 @@
             "What should I read if we already have two days in town?",
             "Compare two mornings with one full day. Look at the time each option leaves for a second outing, packing your catch and getting to the airport."
           ]
+        ],
+        "photo": "guest-catch",
+        "body": "Start with the choice your family is weighing, from a short port call to a second morning on the water.",
+        "actions": [
+          [
+            "Last-port tips",
+            "/blog/last-port-fishing/"
+          ],
+          [
+            "Compare mornings",
+            "/blog/two-mornings-or-one-full-day/"
+          ]
         ]
       }
     },
@@ -3311,6 +3515,18 @@
           [
             "What works if the weather changes at the last minute?",
             "Keep a downtown option near the pier. Check museum hours and choose a nearby lunch spot before leaving the ship so you can switch plans without another long ride."
+          ]
+        ],
+        "photo": "sv-ktn-eagle",
+        "body": "Choose one activity to anchor the day and leave your other plans flexible if conditions change.",
+        "actions": [
+          [
+            "Wildlife tours",
+            "/things-to-do/wildlife-tours/"
+          ],
+          [
+            "Rainy-day ideas",
+            "/travel-guides/rainy-day/"
           ]
         ]
       }
@@ -3574,6 +3790,18 @@
           [
             "How do I send a schedule correction?",
             "Use the organizer guide to send the event name, revised date and local time, venue and public announcement. Include the previous listing so readers can tell which performance or activity has changed."
+          ]
+        ],
+        "photo": "sv-ktn-floatplane",
+        "body": "Allow for the ride from your arrival point and check the organizer’s latest schedule before heading out.",
+        "actions": [
+          [
+            "Yearly calendar",
+            "/events/annual-calendar/"
+          ],
+          [
+            "Organizer guide",
+            "/events/organizer-guide/"
           ]
         ]
       }

@@ -80,13 +80,22 @@ function injectGuestUi(html,rel){
   if (directory)html=places(html,rel).replace('directory-ui.js?v=1','directory-ui.js?v=2');
   html=waterfront(harbor(html,rel),rel);
   html=require('./charter-finder.cjs')(html,rel);
+  // Keep the localized booking link with the marina contact details.
+  const end=html.match(/<section class="ending">[\s\S]*?<\/section>/)?.[0];
+  if(end){
+    const booking=end.match(/<a [^>]*class="btn orange"[^>]*>[\s\S]*?<\/a>/)?.[0];
+    const phone=/(<footer[^>]*><div class="max foot-grid"><div>[\s\S]*?<a [^>]*class="phone"[^>]*>[\s\S]*?<\/a>)/;
+    if(!booking||!phone.test(html))throw Error('Missing footer contact on '+rel);
+    const link=booking.replace('class="btn orange"','class="sv-foot-plan"').replace(/<svg[\s\S]*?<\/svg>/,'');
+    html=html.replace(end,'').replace(phone,(_,contact)=>contact+link);
+  }
   const guides = {en:'trip-planning',es:'es',fr:'fr',de:'de',ja:'ja'};
   if (Object.values(guides).some(dir=>rel===dir+'/index.html')){
     const alternates = Object.entries({...guides,'x-default':guides.en}).map(([language,dir])=>
       '<link rel="alternate" hreflang="'+language+'" href="'+preview+'/'+dir+'/">').join('');
     html = html.replace(/<link[^>]*hreflang=[^>]+>/g,'').replace('</head>',alternates+'</head>');
   }
-  const css=(directory?'<link rel="stylesheet" href="/places.css?v=3">':'')+'<link rel="stylesheet" href="/mega.css?v=3"><link rel="stylesheet" href="/showcase.css?v=3">'+'<link rel="stylesheet" href="/nav.css?v=3"><link rel="stylesheet" href="/icons.css?v=3"><link rel="stylesheet" href="/actions.css?v=5">';
+  const css=(directory?'<link rel="stylesheet" href="/places.css?v=3">':'')+'<link rel="stylesheet" href="/mega.css?v=3"><link rel="stylesheet" href="/showcase.css?v=3">'+'<link rel="stylesheet" href="/nav.css?v=3"><link rel="stylesheet" href="/icons.css?v=3"><link rel="stylesheet" href="/actions.css?v=6">';
   const account='<script defer src="/angler.js?v=3"></script>';
   const ui='<script defer src="/nav.js?v=3"></script><script defer src="/icons.js?v=3"></script><script defer src="/visual-menu.js?v=2"></script>'+(directory?'<script defer src="/places.js?v=1"></script>':'')+'<script defer src="/showcase.js?v=4"></script>';
   if (rel==='book.html'){

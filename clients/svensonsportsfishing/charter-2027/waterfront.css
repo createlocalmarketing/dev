@@ -99,15 +99,21 @@ img[src$="sv-ktn-harbor.webp"]{object-position:50% 60%}
  .wf-zone :is(.wf-frame,.wf-feature) [data-scene="ketchikan-alaska-fish-house"]{transform:none;object-view-box:inset(8%)}
  .wf-zone :is(.wf-frame,.wf-feature) [data-scene="ketchikan-downtown-shuttle"]{transform:none;object-view-box:inset(7%)}
 }
-.wf-faq{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.9fr);gap:clamp(22px,4vw,60px);align-items:start;margin-block:45px 70px;border-top:1px solid #cce2dd;padding-top:38px}
-.wf-faq h2{font-size:clamp(29px,3vw,43px);text-wrap:balance;line-height:1.14}
-.wf-faq details{background:white;border:1px solid #c4dad6;border-radius:9px;margin:0 0 10px;overflow:hidden}
-.wf-faq summary{display:flex;align-items:center;justify-content:space-between;padding:16px 20px;gap:16px;cursor:pointer;font-weight:750;line-height:1.5;color:#073544}
-.wf-faq summary::-webkit-details-marker{display:none}
-.wf-faq summary:after{content:"+";color:#0d746f;font-size:25px;line-height:1}
-.wf-faq details[open] summary:after{content:"−"}
-.wf-faq summary:is(:hover,:focus-visible),.wf-faq details[open] summary{background:#e8f5f2}
-.wf-faq summary:focus-visible{outline:3px solid #0d746f;outline-offset:-4px}
-.wf-faq details p{font-size:16px;margin:0;padding:16px 20px 21px}
+.wf-faq{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);align-items:start;gap:clamp(26px,4.4vw,69px);padding-top:clamp(30px,4vw,60px);border-top:1px solid #cde0da;margin-block:clamp(40px,5vw,72px);scroll-margin-top:100px}
+.wf-faq figure{position:sticky;top:110px;margin:0}
+.wf-faq img{width:100%;aspect-ratio:1.16;max-height:460px;height:auto;object-fit:cover;border-radius:16px}
+.wf-faq img[data-scene="sv-ktn-floatplane"]{object-position:50% 76%}
+.wf-faq h2{font-size:clamp(31px,3vw,44px);line-height:1.1;text-wrap:balance;margin-bottom:13px}
+.wf-faq p{font-size:16px;line-height:1.65}
+.wf-answers{margin:22px 0 25px;border-top:1px solid #bcd9d4}
+.wf-answers details,.wf-answers details[open]{background:transparent;margin:0;padding:0;border:0;border-bottom:1px solid #bcd9d4;border-radius:0}
+.wf-answers summary{font-size:17px;display:flex;align-items:center;justify-content:space-between;gap:16px;font-weight:750;padding:17px 2px;color:#073544}
+.wf-answers summary::after{content:"";width:9px;height:9px;flex:none;border-right:2px solid #0d746f;border-bottom:2px solid #0d746f;transform:rotate(45deg);margin:-4px 8px 0}
+.wf-answers details[open] summary::after{transform:rotate(225deg);margin-top:5px}
+.wf-answers details[open] summary,.wf-answers summary:hover{color:#07665e}
+.wf-answers summary:focus-visible{outline:2px solid #08736b;outline-offset:2px;border-radius:5px}
+.wf-answers details p{padding:0 24px 17px 2px;margin:0}
+.wf-answers details .text-link{margin:0 0 16px;font-size:14px;display:inline-flex}
+.wf-faq .sv-pair svg{width:18px;height:18px;flex:none}
 .wf-zone .wf-caption svg{color:#8cdcd4}
-@media(max-width:820px){.wf-faq{grid-template-columns:minmax(0,1fr);margin-block:34px;padding-top:25px}}
+@media(max-width:820px){.wf-faq{grid-template-columns:minmax(0,1fr);gap:22px}.wf-faq figure{position:static}.wf-faq img{aspect-ratio:1.9}.wf-answers summary{font-size:16px}.wf-answers details p{padding-right:4px}}

@@ -145,3 +145,5 @@ body #guest-panel .ga-main:not(:disabled):is(:hover,:focus-visible){
   .sv-fits .hour-tabs{display:grid;grid-template-columns:repeat(3,1fr);width:100%}
   .sv-fit-intro p{font-size:15px}
 }
+footer .foot-grid a.sv-foot-plan:not(.phone){display:inline-flex;align-items:center;justify-content:center;color:#fff;background:var(--sv-green);margin-top:16px;min-height:46px;padding:10px 17px;border-radius:7px;font-weight:750;line-height:1.4;text-align:center}
+footer .foot-grid a.sv-foot-plan:not(.phone):is(:hover,:focus-visible){color:white;background:var(--sv-orange);text-shadow:var(--sv-label-shadow)}

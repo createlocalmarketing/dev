@@ -47,12 +47,14 @@ function media(page,key){
 }
 function questions(p,root,html) {
  if(!p.faq)return '';
- const {heading,entries}=p.faq;
+ const {heading,entries,body,photo,actions}=p.faq;
+ const previous=html.match(/<section class="max section questions">[\s\S]*?<\/section>/)?.[0]||'';
+ const existing=(previous.match(/<details>[\s\S]*?<\/details>/g)||[]).join('').replace(/<svg class="ic plus"[\s\S]*?<\/svg>/g,'');
  const text=s=>s.replace(/<[^>]*>/g,'').replaceAll('&amp;','&').trim();
  const prior=[...html.matchAll(/<details><summary>(.*?)<\/summary><p>(.*?)<\/p>/gs)].map(m=>[text(m[1]),text(m[2])]);
  const schema={'@context':'https://schema.org','@type':'FAQPage','@id':root+'#visitor-questions',name:p.h1,url:root,headline:heading,isPartOf:{'@id':root+'#page'},mainEntity:[...prior,...entries].map(([name,text])=>({'@type':'Question',name,acceptedAnswer:{'@type':'Answer',text}}))};
  const rows=entries.map(([q,a])=>'<details><summary>'+escape(q)+'</summary><p>'+escape(a)+'</p></details>').join('');
- return '<section class="wf-faq max" id="visitor-questions"><h2>'+escape(heading)+'</h2><div>'+rows+'</div></section><script type="application/ld+json">'+JSON.stringify(schema).replaceAll('<','\\u003c')+'</script>';
+ return '<section class="wf-faq max" id="visitor-questions"><figure>'+img(photo)+'</figure><div><h2>'+escape(heading)+'</h2><p>'+escape(body)+'</p><div class="wf-answers">'+existing+rows+'</div>'+pair(actions)+'</div></section><script type="application/ld+json">'+JSON.stringify(schema).replaceAll('<','\\u003c')+'</script>';
 }
 function describe(html,p,key,root){
  const home=key==='';
@@ -91,7 +93,9 @@ module.exports=(html,rel)=>{
  if(!Object.hasOwn(pages,key))return html;
  const page=pages[key],root=base+'/'+(key?key+'/':'');
  html=describe(html,page,key,root);
- const section=media(page,key)+questions(page,root,html);
+ const section=media(page,key);
+ const answers=questions(page,root,html);
+ if(key==='ketchikan-fishing-charters')html=html.replace(/<section class="max section questions">[\s\S]*?<\/section>/,'');
  if(key==='events')html=html.replace('<h2>Local events</h2>','<h2>Local events</h2><label>Show <select id="wf-event-filter"><option value="">All topics</option><option value="annual-calendar">Calendar planning</option><option value="blueberry-arts-festival-2027">Blueberry Arts Festival</option><option value="organizer-guide">For organizers</option></select></label>');
  let insert=html.includes('<section class="ending">')?'<section class="ending">':'</main>';
  if(key==='reviews')insert='<div class="max story section">';
@@ -109,8 +113,8 @@ module.exports=(html,rel)=>{
    })+'</article>');
  }
  if(!html.includes(insert))insert='</main>';
- html=html.replace(insert,section+insert);
- return html.replace('</head>','<link rel="stylesheet" href="/waterfront.css?v=5"><script defer src="/waterfront.js?v=3"></script></head>');
+ html=html.replace(insert,section+insert).replace('</main>',answers+'</main>');
+ return html.replace('</head>','<link rel="stylesheet" href="/waterfront.css?v=6"><script defer src="/waterfront.js?v=3"></script></head>');
 };
 module.exports.prepare=out=>{
  const dir=path.join(out,'assets','field');
