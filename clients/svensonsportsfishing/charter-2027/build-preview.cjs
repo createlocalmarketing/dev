@@ -1,7 +1,10 @@
 // Sevalla preview. Keep preview metadata on the selected host, including redirect pages.
 const fs = require('node:fs');
 const path = require('node:path');
-const previous = 'https://svenson-sportfishing-previe-e606j.kinsta.page';
+// Read the source site's canonical origin so legacy preview domains stay out of this build config.
+const canonical = fs.readFileSync(path.join(__dirname,'index.html'),'utf8').match(/<link rel="canonical" href="(https:\/\/[^"]+)"/);
+if (!canonical) throw Error('A source canonical URL is required');
+const previous = new URL(canonical[1]).origin;
 const preview = 'https://svenson.createlocalmarketing.com';
 const roots = `dashboard account fr ja about-svenson accessibility accessibility-statement advertise
 alaska-fishing-guide alaska-history alaska-hunting-guide
@@ -34,11 +37,25 @@ function publish(rel) {
     if (!html.includes('noindex') || !html.includes(preview + '/')) {
       throw Error('Check preview metadata for ' + rel);
     }
-    fs.writeFileSync(dest,injectGuestUi(html,rel)
-      .replaceAll('catalog.js?v=9','catalog.js?v=10')
+    let page=injectGuestUi(html,rel);
+    // Only booking and dispatch need the full cruise calendar.
+    if (page.includes('book.js?')||rel==='dashboard.html'){
+      page=page.replace(/<script defer src="[^"]*engine\.js[^"]*"><\/script>/,
+        '<script defer src="/cruise-schedule.js?v=20261002"></script><script defer src="/engine.js?v=9"></script>');
+      if(!page.includes('cruise-schedule.js')) throw Error('Missing ship schedule on '+rel);
+    }
+    fs.writeFileSync(dest,page
+      .replace('Try the Ketchikan charter planner with sample dates, group pricing and license options.','Plan a charter from Clover Pass Marina with scheduled Ketchikan cruise calls, group rates and license options.')
+      .replace('Fictional details only. No actual payments or bookings.', 'Use fictional guest details. No live bookings or payments.')
+      .replace('src="dashboard.js"','src="dashboard.js?v=2"')
+      .replaceAll('engine.js?v=8','engine.js?v=9')
+      .replaceAll('book.css?v=7','book.css?v=8')
+      .replaceAll('catalog.js?v=9','catalog.js?v=11')
       .replaceAll('weather.js?v=10','weather.js?v=11')
       .replaceAll('weather.css?v=10','weather.css?v=11'));
     pages++;
+  } else if (rel==='angler.js') {
+    fs.writeFileSync(dest, require('./cruise-copy.cjs').tripCard(fs.readFileSync(src,'utf8')));
   } else {
     fs.copyFileSync(src,dest);
   }
@@ -70,6 +87,7 @@ build().catch(err=>{console.error(err);process.exitCode=1});
 // Redirects and the isolated staff application have no visitor navigation.
 function injectGuestUi(html,rel){
   if (!/<script[^>]+src="[^"]*\b(?:site|book)\.js(?:\?|")/.test(html))return html;
+  html=require('./cruise-copy.cjs')(html,rel);
   const descriptions={'combo-trip':'A mixed catch on the rack at Clover Pass Marina','salmon-action':'An angler holding a salmon at the dock','ketchikan-creek-street':'Colorful storefronts on the Creek Street boardwalk','ketchikan-tongass-trail':'Wooden trail through the Tongass rainforest'};
   html=html.replace(/<img [^>]*alt=""[^>]*>/g,tag=>{
     const file=tag.match(/assets\/([a-z-]+)\.webp/);
@@ -99,11 +117,11 @@ function injectGuestUi(html,rel){
     html = html.replace(/<link[^>]*hreflang=[^>]+>/g,'').replace('</head>',alternates+'</head>');
   }
   const css=(directory?'<link rel="stylesheet" href="/places.css?v=3">':'')+'<link rel="stylesheet" href="/mega.css?v=3"><link rel="stylesheet" href="/showcase.css?v=3">'+'<link rel="stylesheet" href="/nav.css?v=3"><link rel="stylesheet" href="/icons.css?v=3"><link rel="stylesheet" href="/actions.css?v=6">';
-  const account='<script defer src="/angler.js?v=3"></script>';
-  const ui='<script defer src="/nav.js?v=3"></script><script defer src="/icons.js?v=3"></script><script defer src="/visual-menu.js?v=2"></script>'+(directory?'<script defer src="/places.js?v=1"></script>':'')+'<script defer src="/showcase.js?v=4"></script>';
+  const account='<script defer src="/angler.js?v=4"></script>';
+  const ui='<script defer src="/nav.js?v=3"></script><script defer src="/icons.js?v=3"></script><script defer src="/visual-menu.js?v=3"></script>'+(directory?'<script defer src="/places.js?v=1"></script>':'')+'<script defer src="/showcase.js?v=4"></script>';
   if (rel==='book.html'){
     html=html.replace(/<script defer src="book\.js[^"]*"><\/script>/,'');
-    return html.replace('</head>',css+account+'<script defer src="/book.js?v=13"></script>'+ui+'</head>');
+    return html.replace('</head>',css+account+'<script defer src="/book.js?v=14"></script>'+ui+'</head>');
   }
   return require('./booking-inline.cjs')(html.replace('</head>',css+account+ui+'</head>'),rel);
 }

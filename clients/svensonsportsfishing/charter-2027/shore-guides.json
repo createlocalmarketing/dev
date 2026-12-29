@@ -440,18 +440,18 @@
       "news": {
         "photo": "sv-ktn-port",
         "heading": "Coming by ship in 2027?",
-        "body": "The city still marked the 2027 berth calendar as forthcoming when we checked. Keep the ship name handy and confirm your dock before settling on a fishing time.",
+        "body": "The May–September 2027 planner uses the Ketchikan schedule from Cruise Line Agencies of Alaska. Choose your visit date and ship to check trips from Clover Pass Marina.",
         "actions": [
           [
-            "Cruise options",
-            "/cruise-ship-fishing/"
+            "Find my cruise",
+            "/cruise-ship-fishing/#booking-easy"
           ],
           [
-            "City calendar",
-            "https://www.ketchikan.gov/port"
+            "2027 schedule (PDF)",
+            "https://claalaska.com/wp-content/uploads/2026/10/KTN-Ketchikan-2027.pdf"
           ]
         ],
-        "credit": "Port of Ketchikan · Dec 29, 2026"
+        "credit": "Cruise Line Agencies of Alaska · Revised Oct 2, 2026"
       },
       "deal": {
         "photo": "combo-trip",
@@ -473,22 +473,22 @@
     "cruise-ship-fishing": {
       "h1": "Ketchikan cruise ship fishing",
       "title": "Ketchikan Cruise Ship Fishing & Port Pickup | Svenson",
-      "description": "Compare fishing trips for your Ketchikan cruise stop. Check your berth, transfer time and all-aboard deadline before choosing a three- or four-hour charter.",
+      "description": "Select your cruise ship and date in Ketchikan. Check port times, transfers and your all-aboard deadline for a fishing charter from Clover Pass Marina.",
       "eyebrow": "Shore excursions",
       "heading": "How much time do you have to fish?",
       "gallery": [
         {
           "photo": "sv-ktn-port",
-          "heading": "Start with your berth",
-          "body": "A downtown berth, Ward Cove and a tender arrival can give three passengers very different pickup times. Send your ship name and the time you can leave it.",
+          "heading": "Start with your ship",
+          "body": "Pick your Ketchikan date to find your ship’s scheduled arrival and departure. Confirm the shuttle meeting point once your cruise line assigns a berth.",
           "actions": [
             [
               "Cruise port guide",
               "/plan/#cruise-port"
             ],
             [
-              "Locate the dock",
-              "#harbor-map"
+              "Check my ship",
+              "#booking-easy"
             ]
           ],
           "tip": "Identify your berth or tender landing."
@@ -562,19 +562,19 @@
       },
       "news": {
         "photo": "guest-trip",
-        "heading": "Your itinerary may omit the berth",
-        "body": "The city had yet to publish the 2027 berth calendar when checked. Once it appears, compare the pier assignment with your cruise line’s latest all-aboard time.",
+        "heading": "What the 2027 ship calendar shows",
+        "body": "The Ketchikan calendar lists ships and scheduled port times. Check your cruise line’s latest all-aboard time and confirm your pickup separately once you know your berth.",
         "actions": [
           [
             "Port updates",
             "/news/visitor-notices/"
           ],
           [
-            "Berth schedule",
-            "https://www.ketchikan.gov/port"
+            "Ship calendar (PDF)",
+            "https://claalaska.com/wp-content/uploads/2026/10/KTN-Ketchikan-2027.pdf"
           ]
         ],
-        "credit": "City port desk · Dec 29, 2026"
+        "credit": "Cruise Line Agencies of Alaska · Revised Oct 2, 2026"
       },
       "deal": {
         "photo": "sv-ktn-binoculars",
@@ -596,8 +596,12 @@
         "heading": "Cruise pickup questions",
         "entries": [
           [
-            "Do I use the time the ship sails?",
-            "Enter the earlier all-aboard time published by your ship. If the ship and port use different clocks, tell the crew which one your itinerary uses so you can agree on the pickup in Ketchikan time."
+            "Where do I board the fishing boat?",
+            "All Svenson charters depart from Clover Pass Marina. If you request a shuttle, the crew will confirm where to meet your driver near the ship."
+          ],
+          [
+            "Should I enter my all-aboard time?",
+            "If the cruise line gives you an earlier all-aboard deadline, add it in Ketchikan time. The planner already uses your ship’s scheduled departure and checks both limits."
           ],
           [
             "What should I send if we’re tendering?",
@@ -605,7 +609,7 @@
           ]
         ],
         "photo": "sv-ktn-floatplane",
-        "body": "Allow time for the ride to Clover Pass and the return to your ship. The berth and the boarding deadline both matter.",
+        "body": "Check your ship’s schedule, then confirm the ride to the marina and your return to the gangway.",
         "actions": [
           [
             "Pickup questions",
@@ -1302,19 +1306,19 @@
       },
       "news": {
         "photo": "shuttle",
-        "heading": "Waiting for a 2027 dock assignment?",
-        "body": "The city’s berth list for 2027 was still forthcoming. For a tight three-hour trip, give the crew the ship name now and confirm the pickup point when the berth is posted.",
+        "heading": "Does a three-hour trip fit your sailing?",
+        "body": "Check your 2027 port call against the three-hour salmon tour. Leave time to get ashore, ride to Clover Pass Marina and return before all-aboard.",
         "actions": [
           [
             "Call the crew",
             "tel:+19076177465"
           ],
           [
-            "Port schedule",
-            "https://www.ketchikan.gov/port"
+            "Ship times (PDF)",
+            "https://claalaska.com/wp-content/uploads/2026/10/KTN-Ketchikan-2027.pdf"
           ]
         ],
-        "credit": "Pickup update · Dec 29, 2026"
+        "credit": "Cruise Line Agencies of Alaska · Revised Oct 2, 2026"
       },
       "deal": {
         "photo": "guest-catch",
@@ -1895,10 +1899,10 @@
       "news": {
         "photo": "sv-ktn-port",
         "heading": "Leave the first ride flexible",
-        "body": "The city still lists the 2027 berthing calendar as forthcoming. Wait for your assigned dock before committing to an early pickup across town.",
+        "body": "Use the 2027 ship schedule to plan your day ashore. Wait for your cruise line to confirm the berth before arranging an early pickup across town.",
         "actions": [
           [
-            "Arrival options",
+            "Plan the ride",
             "/plan/#getting-here"
           ],
           [
@@ -2166,7 +2170,7 @@
       "news": {
         "photo": "sv-ktn-port",
         "heading": "No berth on the itinerary yet?",
-        "body": "The city’s 2027 berth calendar is still pending. Send the ship name with your first message and follow up with the berth once the line confirms it.",
+        "body": "Send your ship name and Ketchikan date so the crew can check the 2027 schedule. Follow up with the berth and all-aboard time once your cruise line confirms them.",
         "actions": [
           [
             "Message Svenson",
@@ -2224,7 +2228,7 @@
     "plan": {
       "h1": "Getting around Ketchikan, Alaska",
       "title": "Getting Around Ketchikan by Ferry, Bus or Shuttle | Svenson",
-      "description": "Get from Ketchikan’s airport, downtown cruise berths or Ward Cove to your next stop. Compare the ferry, bus and charter pickup before picking a departure.",
+      "description": "All Svenson charters leave from Clover Pass Marina. Plan your ride from Ketchikan’s airport ferry, downtown cruise berths or Ward Cove and back.",
       "eyebrow": "Arrival and transfers",
       "heading": "Which side of the water will you arrive on?",
       "gallery": [
@@ -2266,7 +2270,7 @@
           "body": "These are the downtown berths. If your ship calls at Ward Cove, confirm where your driver meets you. A downtown shuttle adds a transfer and the line for the return trip can eat into your boarding buffer.",
           "actions": [
             [
-              "Berth options",
+              "Cruise transfers",
               "/plan/#cruise-port"
             ],
             [
@@ -2279,7 +2283,7 @@
       ],
       "film": {
         "title": "Airport ferry, downtown or Ward Cove",
-        "description": "Match a ferry or shuttle connection to your arrival point.",
+        "description": "Plan the ride from your ship or the airport ferry to Clover Pass Marina.",
         "file": "/assets/guides/ketchikan-transfers.mp4",
         "actions": [
           [

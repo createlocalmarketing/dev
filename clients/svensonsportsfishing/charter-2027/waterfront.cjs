@@ -104,7 +104,7 @@ module.exports=(html,rel)=>{
  if(key==='cruise-ship-fishing'){
    const jumps='<div class="wf-jump max">'+[['harbor-map','Map &amp; pickup'],['wf-gallery','Photo gallery'],['wf-videos','Watch videos'],['wf-reviews','Guest reviews'],['wf-news','Port news'],['wf-deals','Local offers']].map(([id,t])=>'<a href="#'+id+'">'+t+more+'</a>').join('')+'</div>';
    html=html.replace('<section class="max decision">',jumps+'<section class="max decision">');
-   const steps=[['sv-ktn-port','Downtown Ketchikan seen from a cruise ship’s rail','#harbor-map','Find your stop'],['shuttle','The van used for transfers to Clover Pass','/contact/','Confirm a pickup'],['boat-gear','Trolling aboard a charter boat','#trip-fit','Try the port planner'],['sv-ktn-binoculars','A cruise passenger scanning the coast through binoculars','tel:+19076177465','Call the crew']];
+   const steps=[['sv-ktn-port','Downtown Ketchikan seen from a cruise ship’s rail','#harbor-map','View the map'],['shuttle','The van used for transfers to Clover Pass','/contact/','Confirm a pickup'],['boat-gear','Trolling aboard a charter boat','#booking-easy','Find my ship'],['sv-ktn-binoculars','A cruise passenger scanning the coast through binoculars','tel:+19076177465','Call the crew']];
    let n=0;
    html=html.replace(/<div class="max story section"><article>([\s\S]*?)<\/article>/,(_,body)=>'<div class="max story section wf-port"><article>'+body.replace(/<section>([\s\S]*?)<\/section>/g,(match,text)=>{
     if(n>=steps.length)return match;

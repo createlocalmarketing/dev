@@ -55,7 +55,7 @@ const q={
   date:valid(link.get('date'))?link.get('date'):sample,
   species,hours:deal?.hours||(durations.includes(duration)?duration:species==='combo'?8:4),
   privacy,anglers:guests,start:null,
-  travel:cruise?'cruise':'land',ship:'Aurora',port:'downtown',arrival:'07:00',departure:'17:00',
+  travel:cruise?'cruise':'land',ship:'',arrival:'',departure:'',allAboard:'',
   shuttle:cruise,processing:false,payment:'deposit',...(deal?{offer:deal.id}:{})
 };
 if(q.anglers<policies[q.privacy][1]||q.anglers>policies[q.privacy][2])q.privacy=q.anglers===1?'shared':'private';
@@ -73,6 +73,31 @@ const shortDate=d=>fmt(d,{month:'short',day:'numeric'});
 const changeNote=link.has('anglers')&&count!==q.anglers;
 
 const cr = () => q.travel==='cruise';
+function chooseShip(name) {
+  const call=S.sailing(q.date,name);
+  q.ship=call?.ship||'';
+  q.arrival=call?.arrival||'';
+  q.departure=call?.departure||'';
+  q.allAboard='';
+}
+if(cruise && valid(link.get('date')))chooseShip(link.get('ship'));
+// Carry only the ship deadline across a switch to the full or express planner.
+const cutoffKey='sv-ship-cutoff';
+if(q.ship)try{
+  const cutoff=JSON.parse(sessionStorage.getItem(cutoffKey));
+  sessionStorage.removeItem(cutoffKey);
+  if(cutoff?.date===q.date&&cutoff.ship===q.ship&&cutoff.expires>Date.now()&&Number.isFinite(S.minutes(cutoff.time)))
+    q.allAboard=cutoff.time;
+}catch{}
+function rememberCutoff(){
+  try {
+    if(!cr()||!q.ship||!q.allAboard)return sessionStorage.removeItem(cutoffKey);
+    sessionStorage.setItem(cutoffKey,JSON.stringify({date:q.date,ship:q.ship,time:q.allAboard,expires:Date.now()+60000}));
+  }catch{}
+}
+$('#switch')?.addEventListener('click',rememberCutoff);
+inline?.closest('#booking-easy')?.querySelector('.sv-book-open')?.addEventListener('click',rememberCutoff);
+const compactClock=t=>S.time(S.minutes(t)).replace(' ','&nbsp;');
 const nAnglers = n => n===1?'1 angler':`${n} anglers`;
 const chip = label => `<span class="chip">${label}</span>`;
 const paths={
@@ -144,22 +169,41 @@ function calendar() {
   </div>`;
 }
 function timing() {
+  const calls=S.calls(q.date);
+  const call=S.sailing(q.date,q.ship);
+  const help='<a href="tel:+19076177465">Call the crew</a>';
+  const source='<a href="https://claalaska.com/wp-content/uploads/2026/10/KTN-Ketchikan-2027.pdf" target="_blank" rel="noopener noreferrer">CLAA schedule</a> · Oct 2, 2026';
   return `<div class="port-fields">
-    ${select('ship','Sample ship',[['Aurora'],['Northern Star'],['Pacific Sky'],['Other']])}
-    ${select('port','Arrival point',[['downtown','Downtown'],['ward','Ward Cove'],['tender','Tender']])}
-    ${['arrival','departure'].map((field,i)=>`<label>Ship ${field}<input type="time" data-field="${field}" required value="${q[field]}"></label>`).join('')}
-    <p class="muted small">Use local port times. Allow extra time for the transfer and boarding.</p>
+    ${calls.length?`<label>Your cruise ship · ${fmt(q.date)}
+      <select data-field="ship" required>
+        <option value="" disabled ${!call?'selected':''}>Choose your ship</option>
+        ${calls.map(c=>`<option value="${escapeHTML(c.ship)}" ${c.ship===q.ship?'selected':''}>${escapeHTML(c.ship)}</option>`).join('')}
+      </select></label>
+    ${call?`<div class="ship-call" role="status">
+      <strong>${escapeHTML(call.line)}</strong>
+      <span>Ketchikan · Alaska time</span>
+      <div class="ship-clock">
+        <div>Ship arrives<b>${S.time(S.minutes(call.arrival))}</b></div>
+        <div>Ship departs<b>${S.time(S.minutes(call.departure))}</b></div>
+      </div>
+    </div>
+    <label class="boarding-time">All aboard <span>(if known)</span>
+      <input type="time" data-field="allAboard" min="${call.arrival}" max="${call.departure}" value="${escapeHTML(q.allAboard)}" aria-describedby="boarding-note">
+    </label>
+    <p id="boarding-note">Check your ship’s boarding deadline. It can be earlier than departure.</p>`:
+    `<p>Choose a ship to see its scheduled times in Ketchikan.</p>`}
+    <p>Ship missing or times changed? ${help}.</p>`:
+    `<p class="ship-call" role="status">No cruise ships are listed for ${fmt(q.date)}. Check your date or ${help} to confirm your itinerary.</p>`}
+    <p class="ship-source">${source}</p>
   </div>`;
-}
-function select(name,label,options){
-  return `<label>${label}<select data-field="${name}">${options.map(([value,text])=>`<option ${q[name]===value?'selected':''} value="${value}">${text||value}</option>`).join('')}</select></label>`;
 }
 function dateStep(){
   return panel(2,`<div class="when"><span>May – September 2027 · Alaska time</span><button type="button" data-weather="${q.date}">Weather forecast ${icon("next")}</button></div>
     ${overrideDate ? notice('That date falls outside the preview season. We selected June 14 so you can explore the calendar.','warning'):''}
+    <div class="ship-base">${icon('boat')}<span>Every charter leaves from <strong>Clover Pass Marina</strong> in Ketchikan.</span></div>
     <div class="dategrid">${calendar()}
       <div class="arrival">
-        <h3>How are you arriving?</h3>
+        <h3>How are you visiting?</h3>
         <div class="travel">${opt('travel','land',`${icon('mountain')}Staying locally`,'')}
         ${opt('travel','cruise',`${icon('boat')}Cruise ship`)}</div>
         ${cr()?timing():`<div class="arrival-image"><img src="${base}assets/boat-salmon.webp" alt="Charter boat circling in a forested inlet"></div><p class="small">Meet the crew at Clover Pass Marina. ${inline?'<a href="/contact/" target="_blank" rel="noopener">See marina directions</a>':''}</p>`}
@@ -226,7 +270,7 @@ function tripStep(){
 }
 
 function matches(){
-  if(q.privacy==='private'||deal) return '';
+  if(q.privacy==='private'||deal||cr()) return '';
   const candidates=[0,-1,1,-2,2].flatMap(i=>{
     const d=offset(q.date,i);
     return inRange(d)?S.slots({...q,date:d}).filter(s=>s.available&&s.join>0).map(s=>({...s,date:d})):[];
@@ -237,12 +281,12 @@ function matches(){
 }
 function timeStep(){
   const s=slots(), chosen=selected();
-  const [before,after]={downtown:[30,60],ward:[50,80],tender:[60,90]}[q.port];
-  return panel(4,`<p>${fmt(q.date,{month:'long',weekday:'long',day:'numeric'})} · ${q.hours} hours · Alaska time</p>
+  const window=cr()?S.cruiseWindow(q):null;
+  return panel(4,`<p>${fmt(q.date,{month:'long',weekday:'long',day:'numeric'})} · ${q.hours} hours · Clover Pass Marina · Alaska time</p>
     ${cr()?`<label class="check"><input data-field="shuttle" type="checkbox" ${q.shuttle?'checked':''}>Request round-trip shuttle service</label>
-    <p class="small">For your ${q.arrival}–${q.departure} port call, we allow ${before} minutes after arrival and ${after} before departure, including transfers. Check the all-aboard time with your ship. ${jump(2,'Edit port times')}</p>`:''}
+    <p class="small">${window.error?escapeHTML(window.error):`${escapeHTML(q.ship)} · ${S.time(S.minutes(q.arrival))} to ${S.time(S.minutes(q.departure))} in Ketchikan. We allow ${S.transfer.inbound} minutes after arrival and ${S.transfer.outbound} minutes before departure for transfers and boarding.${q.allAboard?' We also allow at least '+S.transfer.boarding+' minutes before your '+S.time(S.minutes(q.allAboard))+' all-aboard deadline.':''}`} ${jump(2,'Review ship details')}</p>`:''}
     <div class="times">${s.map(x=>opt('start',x.start,`${icon('clock')}<span><b class="daypart">${shortDate(q.date)} · ${charterLabel(x.start)}</b><strong>${timeText(x)}</strong><small>${x.available?`${x.join?`${nAnglers(x.join)} on board`:`${x.boats} ${x.boats===1?'boat':'boats'} available`}`:escapeHTML(x.reason||'Unavailable')}</small></span>${tick}`,'',!x.available)).join('')}</div>
-    ${!s.some(x=>x.available)?notice(`No departure fits these selections. ${jump(2,'Change date or arrival')}${deal?'':` or ${jump(3,'try a different trip')}`}.`,'warning'):''}
+    ${!s.some(x=>x.available)?notice(`No departure fits these selections. ${cr()?'<a href="tel:+19076177465">Ask the crew about timing</a>. ':''}${jump(2,cr()?'Change date or ship':'Change date')}${deal?'':` or ${jump(3,'try a different trip')}`}.`,'warning'):''}
     ${chosen&&q.privacy!=='private'?notice(chosen.join+q.anglers>=4?'Your party meets the minimum for this departure.':`${q.hold?'Departure guaranteed. Shared pricing needs':'Your group still needs'} ${nAnglers(4-q.anglers-(chosen.join||0))} ${q.hold?'more.':'for confirmation.'}`):''}
     ${matches()}`);
 }
@@ -607,7 +651,8 @@ function estimate() {
       ${selectionRow(2,'Date',`${fmt(q.date)}, 2027`,'calendar')}
       ${selectionRow(3,'Trip',tripLabel(),'fish')}
       ${show(4)?selectionRow(4,departure?shortDate(q.date)+' · '+charterLabel(departure.start):'Time',time,'clock'):''}
-      ${selectionRow(2,'Arrival',cr()?`${escapeHTML(q.ship)} · ${q.arrival}–${q.departure}`:'Meet at the marina','boat')}
+      ${selectionRow(2,'Charter departure',S.marina,'boat')}
+      ${cr()?selectionRow(2,'Cruise ship',q.ship?`${escapeHTML(q.ship)} · ${compactClock(q.arrival)} – ${compactClock(q.departure)}${q.allAboard?' · All aboard '+compactClock(q.allAboard):''}`:'Choose your ship','clock'):''}
     </div>${rates}
   </div>
   ${express&&!r&&!roster?`<button data-go="${selected()?5:4}" class="toCheckout">${selected()?"Review checkout":"Choose a departure"} ${icon('next')}</button>`:''}`;
@@ -640,6 +685,7 @@ function render(){
   mode.hidden=!!receipt||roster;
   mode.textContent=express?'Step-by-step planner':'Express checkout';
   const params=new URLSearchParams({date:q.date,species:q.species,length:q.hours,anglers:q.anglers,privacy:q.privacy,cruise:Number(cr())});
+  if(cr()&&q.ship)params.set('ship',q.ship);
   if(inline){
     const full=inline.closest('#booking-easy').querySelector('.sv-book-open');
     full.href='/book.html?'+params;
@@ -709,6 +755,8 @@ function change(name,value,trigger){
     people.forEach(p=>p.held=false);
   }
   if(name==='travel')q.shuttle=cr();
+  if(name==='ship')chooseShip(value);
+  if(name==='travel'||name==='date')chooseShip('');
   if(name==='date'){
     overrideDate=false;
     viewed=q.date.slice(0,7)+'-01';
@@ -724,8 +772,9 @@ function change(name,value,trigger){
   if(fullDay())q.licenses=q.licenses.map(code=>code.endsWith('1')?'self':code);
   if(q.privacy!=='open')q.hold=false;
   if(!['start','payment','processing','hold','king','licenseConsent'].includes(name))q.start=null;
-  if(['date','start','hours','anglers','privacy','travel','shuttle'].includes(name))q.licenseConsent=false;
+  if(['date','start','hours','anglers','privacy','travel','ship','shuttle'].includes(name))q.licenseConsent=false;
   refresh(trigger);
+  if(name==='ship' && q.ship)$('#announce').textContent=q.ship+' in Ketchikan, '+S.time(S.minutes(q.arrival))+' to '+S.time(S.minutes(q.departure))+', Alaska time.';
   if(name==='date')window.SvensonWeather?.(q.date);
 }
 function updateEntry(el) {
@@ -775,7 +824,16 @@ function fail(msg){
 async function advance(){
   if(receipt||saving)return;
   if((step>=2||express)&&calendarLock(q.date)) return fail('Choose a different day on the calendar for this species.');
-  if((step>=2||express)&&cr()&&(!q.arrival||!q.departure||q.arrival>=q.departure))return fail('Enter a ship arrival time before your departure time.');
+  if((step>=2||express)&&cr()){
+    const issue=S.cruiseWindow(q).error;
+    if(issue) {
+      if(express)go(2);
+      fail(issue);
+      const field=$(q.ship?'[data-field=allAboard]':'[data-field=ship]')||$('.arrival');
+      if(field){field.focus({preventScroll:true});field.scrollIntoView({block:'center'});}
+      return;
+    }
+  }
   if((step>=4||express)&&!selected()){
     fail('Select an available departure time before continuing.');
     if(express)go(4);
@@ -835,6 +893,7 @@ root.addEventListener('click',event=>{
   if(el.id==='advance')return advance();
   if(d.month){viewed=d.month;return refresh(el);}
   if(d.match){
+    if(cr())return;
     if(q.date!==d.match)q.licenseConsent=false;
     q.date=d.match; viewed=q.date.slice(0,7)+'-01';
     change('start',d.start,el);
@@ -852,8 +911,9 @@ root.addEventListener('change',event=>{
 root.addEventListener('input',event=>{
   const el=event.target;
   if(!receipt&&el.dataset.entry&&el.tagName==='INPUT'&&el.type!=='checkbox')return updateEntry(el);
-  if(receipt||el.type!=='time')return;
-  q[el.dataset.field]=el.value;
+  if(receipt||el.type!=='time'||el.dataset.field!=='allAboard')return;
+  q.allAboard=el.value;
+  el.setCustomValidity(S.cruiseWindow(q).error||'');
   q.licenseConsent=false;
   q.start=null;
   $('#summary').innerHTML=estimate();

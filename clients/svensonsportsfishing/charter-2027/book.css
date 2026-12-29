@@ -511,3 +511,23 @@ button:disabled .daypart{color:var(--text)}
  .roster-cta{padding:12px}
  .roster-cta button,.demo-row button,.copy-coverage{width:100%;flex:1 1 100%}
 }
+
+/* The ship's scheduled call is distinct from the charter's fixed marina. */
+.dategrid > .arrival,.dategrid > .calendar{min-width:0}
+.arrival .port-fields{display:grid;grid-template-columns:minmax(0,1fr);gap:10px;color:var(--deep)}
+.arrival .port-fields p{margin:0;font-size:.79rem;color:var(--text);line-height:1.55}
+.arrival .port-fields select{padding-inline:10px;max-width:100%;text-overflow:ellipsis;font-weight:650;font-size:.92rem}
+.arrival .port-fields label{font-weight:750;font-size:.85rem}
+.arrival .ship-call{padding:14px;border-radius:12px;background:var(--mist);border:1px solid var(--line)}
+.arrival .ship-call strong{display:block;font-size:.94rem;line-height:1.4;color:var(--deep)}
+.arrival .ship-call>span,.arrival .boarding-time span{color:var(--text);font-size:.79rem;font-weight:500}
+.ship-clock{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));margin-top:10px;gap:6px;border-top:1px solid var(--line);padding-top:9px;font-size:.78rem;color:var(--text)}
+.ship-clock b{display:block;white-space:nowrap;font-size:1rem;color:var(--deep);font-weight:800}
+.arrival .boarding-time{display:block}
+.arrival .boarding-time input{display:block;appearance:none;min-width:0;max-width:100%;font-size:1rem;text-align:left;padding-inline:10px}
+.arrival .port-fields a{color:var(--green);font-weight:750;text-decoration:underline;text-underline-offset:3px}
+.arrival .port-fields .ship-source{font-size:.73rem}
+.ship-base{display:flex;align-items:center;gap:10px;font-size:.85rem;line-height:1.45;margin:0 0 17px;padding:12px 14px;color:var(--green);background:var(--foam);border-radius:9px}
+.ship-base svg{width:22px;height:22px}
+.ship-base strong{color:var(--navy)}
+@media(max-width:740px){.arrival .port-fields select{font-size:1rem}}

@@ -13,7 +13,22 @@
     const count=Math.ceil(n/6);
     return Array.from({length:count},(_,i)=>Math.floor(n/count)+Number(i<n%count));
   }
-  const ports = {downtown:[30,60],ward:[50,80],tender:[60,90]};
+  const marina = 'Clover Pass Marina';
+  const schedule = typeof module!=='undefined' && module.exports ? require('./cruise-schedule.js') : root.SvensonCruises;
+  const calls = date => schedule && Object.hasOwn(schedule,date) ? schedule[date] : [];
+  const sailing = (date,ship) => calls(date).find(call=>call.ship===ship);
+  // With no confirmed berth, use the existing longest transfer allowances.
+  // The published departure and the ship's earlier boarding cutoff are distinct.
+  const transfer = Object.freeze({inbound:60,outbound:90,boarding:60});
+  function cruiseWindow(q) {
+    const call=sailing(q.date,q.ship);
+    if(!call) return {error:'Choose your cruise ship for this date.'};
+    const arrival=minutes(call.arrival),departure=minutes(call.departure);
+    const aboard=q.allAboard?minutes(q.allAboard):departure;
+    if(!Number.isFinite(aboard)||aboard<=arrival||aboard>departure)
+      return {error:'All-aboard must be after ship arrival and no later than ship departure.'};
+    return {call,earliest:arrival+transfer.inbound,latest:Math.min(departure-transfer.outbound,aboard-transfer.boarding)};
+  }
   // Preview of the published ADF&G nonresident price schedule. These are
   // separate credits for later assistance, never an issued state credential.
   const products = {
@@ -39,7 +54,7 @@
   const round = n => Math.round((n + Number.EPSILON)*100)/100;
   const time = m => ((Math.floor(m/60) % 12)||12) + ':' + String(m%60).padStart(2,'0') + (m>=720?' PM':' AM');
   function minutes(s) {
-    if(!/^([01]\d|2[0-3]):[0-5]\d$/.test(s)) return NaN;
+    if(typeof s!=='string'||!/^([01]\d|2[0-3]):[0-5]\d$/.test(s)) return NaN;
     return Number(s.slice(0,2))*60 + Number(s.slice(3));
   }
   const seed = (sharing=false) => {
@@ -55,8 +70,9 @@
       offers:[{id:'halibut',title:'Halibut group special',species:'halibut',hours:4,active:true,min:4,base:200,extra:50,freeShuttle:true}],
       blocked:[2],turnaround:60
     };
-    const add = (date,boat,start,fish,hours,privacy,anglers,travel='land',ship='Other') => {
-      const q={date,boat,start:start*60,species:fish,hours,privacy,anglers,travel,ship,arrival:'08:00',departure:'18:00',port:'downtown',shuttle:travel==='cruise',payment:boat===1?'full':'deposit',processing:boat===1};
+    const add = (date,boat,start,fish,hours,privacy,anglers,ship) => {
+      const call=sailing(date,ship);
+      const q={date,boat,start:start*60,species:fish,hours,privacy,anglers,travel:call?'cruise':'land',...call,shuttle:!!call,payment:boat===1?'full':'deposit',processing:boat===1};
       q.detailsReady=Array.from({length:anglers},(_,i)=>i===0||i===2);
       q.invites=q.detailsReady.map((ready,i)=>!i?'payer':ready?'complete':i===1?'email':i===3?'phone':'missing');
       if(date===today && boat===1 && start===6)Object.assign(q,{king:true,licenses:['both1','stamp1','covered','exempt'],detailsReady:[true,false,true,true],invites:['payer','email','complete','minor'],licenseConsent:true});
@@ -67,19 +83,19 @@
     add(today,1,6,'salmon',4,'private',4);
     if(sharing){
       add(today,3,6,'halibut',4,'shared',3);
-      add(today,2,11,'salmon',4,'open',2,'cruise','Aurora');
-      add(today,3,11,'salmon',4,'shared',2,'cruise','Northern Star');
-      add(today,1,11,'salmon',4,'private',2,'cruise','Pacific Sky');
+      add(today,2,11,'salmon',4,'open',2,'Coral Princess');
+      add(today,3,11,'salmon',4,'shared',2,'Coral Princess');
+      add(today,1,11,'salmon',4,'private',2,'Coral Princess');
     }else{
       add(today,2,6,'combo',8,'private',5);
-      add(today,1,11,'salmon',4,'private',3,'cruise','Northern Star');
+      add(today,1,11,'salmon',4,'private',3,'Coral Princess');
       add(today,3,17,'salmon',3,'private',2);
     }
     add(today,2,16,'halibut',4,'private',5);
     add('2027-06-13',3,6,'combo',8,'private',4);
     add('2027-06-13',2,11,'halibut',4,'private',3);
     add('2027-06-15',1,6,'salmon',8,'private',2);
-    add('2027-06-15',2,11,'salmon',4,'private',4,'cruise','Aurora');
+    add('2027-06-15',2,11,'salmon',4,'private',4,'Disney Magic');
     add('2027-06-16',2,6,'combo',6,'private',2);
     add('2027-06-16',4,6,'halibut',6,'private',3);
     for(const b of data.bookings) refresh(data,b);
@@ -151,9 +167,9 @@
     if(!range || !Number.isInteger(q.anglers) || q.anglers<range[0] || q.anglers>range[1]) return 'Check party size for this trip.';
     if(q.species!=='salmon' && d.blocked.includes(new Date(q.date).getUTCDay())) return 'Halibut closed in preview. Try salmon.';
     if(q.travel==='cruise') {
-      const arr=minutes(q.arrival), dep=minutes(q.departure), guard=ports[q.port];
-      if(!guard || !Number.isFinite(arr+dep) || arr>=dep) return 'Check your port times.';
-      if(q.start<arr+guard[0] || q.start+q.hours*60>dep-guard[1]) return 'Outside your port window.';
+      const window=cruiseWindow(q);
+      if(window.error)return window.error;
+      if(q.start<window.earliest || q.start+q.hours*60>window.latest) return 'Outside your ship’s time in Ketchikan.';
     }
     if(q.shuttle && sum(d.bookings.filter(x=>active(x)&&x.date===q.date&&x.shuttle&&Math.abs(x.start-q.start)<60))+q.anglers>14) return 'Shuttle full for this pickup.';
     return '';
@@ -186,7 +202,8 @@
     const b={id,date:q.date,species:q.species,hours:Number(q.hours),privacy:q.privacy,anglers:Number(q.anglers),start:Number(q.start),boat,
       travel:cruise?'cruise':'land',shuttle:!!q.shuttle,processing:!!q.processing,hold:q.privacy==='open'&&q.hold===true,
       payment:q.payment==='full'?'full':'deposit',status:'Matching',license:1};
-    if(cruise) Object.assign(b,{ship:['Aurora','Northern Star','Pacific Sky'].includes(q.ship)?q.ship:'Other',arrival:q.arrival,departure:q.departure,port:q.port});
+    b.marina=marina;
+    if(cruise) Object.assign(b,sailing(q.date,q.ship),{allAboard:q.allAboard||''});
     if(q.offer&&d.offers.some(o=>o.id===q.offer))b.offer=q.offer;
     b.licenses=choices(q);
     b.detailsReady=b.licenses.map((_,i)=>q.detailsReady?.[i]===true);
@@ -382,7 +399,7 @@
     const {other,...previous}=current;
     return save({...(other||seed(!!enabled)),other:previous});
   }
-  const api={KEY,seed,guest,completeGuest,reminder,sharing,split,durations,itinerary,reminders,formStatus,today,boats,starts,species,time,state,quote,slots,book,group,active,matches,merge,update,rates,offer,products,fee,fulfill,reset:()=>save(seed())};
+  const api={KEY,marina,calls,sailing,cruiseWindow,transfer,minutes,seed,guest,completeGuest,reminder,sharing,split,durations,itinerary,reminders,formStatus,today,boats,starts,species,time,state,quote,slots,book,group,active,matches,merge,update,rates,offer,products,fee,fulfill,reset:()=>save(seed())};
   root.Svenson=api;
   if(typeof module!=='undefined'&&module.exports)module.exports=api;
 })(globalThis);

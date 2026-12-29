@@ -14,8 +14,8 @@ module.exports = {
   ],
   cruise: [
     ["Cruise ship fishing","Work back from all-aboard to fit a charter between your rides to the dock.","Plan a port day","/cruise-ship-fishing/","/assets/sv-ktn-binoculars.webp","Port timing","A passenger looking out from a ship’s deck through binoculars"],
-    ["Which berth?","Check whether your ship calls downtown or at Ward Cove before planning a ride.","Compare arrival points","/plan/#cruise-port","/assets/sv-ktn-port.webp","Getting ashore","Downtown Ketchikan as seen from a ship’s rail"],
-    ["Check your ship times","Enter arrival, berth and all-aboard time to see which charter windows fit.","Try my itinerary","/book.html?cruise=1","/assets/boat-salmon.webp","Booking preview","A charter boat tracing a turn between forested shores"],
+    ["Ride to the marina","Plan both rides between your cruise ship and Clover Pass Marina.","Plan my transfer","/plan/#cruise-port","/assets/sv-ktn-port.webp","Getting ashore","Downtown Ketchikan as seen from a ship’s rail"],
+    ["2027 ship schedule","Choose your date and ship to see the scheduled times in Ketchikan.","Find my ship","/book.html?cruise=1","/assets/boat-salmon.webp","Booking preview","A charter boat tracing a turn between forested shores"],
     ["Three hours for salmon","Make room for a short morning on the water and lunch in town.","See the short tour","/gilligan-salmon-tour/","/assets/salmon-trip.webp","Gilligan’s tour","Three anglers showing their salmon beside the boat cabin"],
     ["Last port of call","Plan for wet gear and a box of fish before you pack for the journey home.","Read the last-port guide","/blog/last-port-fishing/","/assets/trip-gear.webp","Going home","A fishing party with their catch lined up on the dock"],
     ["Accessible shore days","Check each transfer from the gangway to your seat on the boat.","Plan each transfer","/travel-guides/accessible-cruise-day/","/assets/hero-poster.webp","Boarding access","A boat cutting through the channel between wooded islands"]
@@ -49,7 +49,7 @@ module.exports = {
   booking: [
     ["Plan my charter","Start with your angler count and build your trip one step at a time.","Start planning","/book.html","/assets/charter.webp","Guided booking","Two groups flanking a catch of flatfish and salmon at Clover Pass"],
     ["Express checkout","Go straight to the quick planner if you know your trip and date.","Open express checkout","/book.html?mode=express","/assets/hero-poster.webp","Quick booking","A boat cutting through the channel between wooded islands"],
-    ["Cruise arrivals","Use your ship times and berth to narrow down departure options.","Enter ship times","/book.html?cruise=1","/assets/sv-ktn-port.webp","Schedule check","Downtown Ketchikan as seen from a ship’s rail"],
+    ["Cruise guests","Match your ship’s port hours to fishing trips from Clover Pass Marina.","Check my ship","/book.html?cruise=1","/assets/sv-ktn-port.webp","Schedule check","Downtown Ketchikan as seen from a ship’s rail"],
     ["Gilligan’s salmon tour","Jump straight to the three-hour salmon trip at $250 per angler.","Try the three-hour tour","/book.html?species=salmon&length=3&mode=express","/assets/salmon-trip.webp","Express option","Three anglers showing their salmon beside the boat cabin"],
     ["My trips","Sign in to check your booking and see which angler details are still due.","Open my account","/account/","/assets/boat-crew.webp","Angler login","Four anglers standing by a boat with fish laid along the dock"]
   ],

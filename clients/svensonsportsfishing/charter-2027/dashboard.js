@@ -184,7 +184,7 @@ function matching(){
 function manifests(){
   const vans=active.filter(b=>b.shuttle);
   const pickups=[...new Set(vans.map(b=>b.start))];
-  return `<section class="card"><div class="head"><h2>Shuttle pickups</h2><span class="sub">14 seats · 20-minute transfer</span></div>${pickups.length?table(['Pickup','Sample ship','Anglers','Boat'],vans.map(b=>`<tr><td data-lbl="Pickup">${S.time(b.start-20)}</td><td>${esc(b.ship||'Lodge')} · ${view(b)}</td><td data-lbl="Seats on run">${pax(vans.filter(x=>x.start===b.start))} / 14</td><td data-lbl="Boat">${b.boat}</td></tr>`).join('')):empty('No pickups scheduled','Guests for this day are meeting at the marina.')}</section>
+  return `<section class="card"><div class="head"><h2>Shuttle pickups</h2><span class="sub">14 seats · To Clover Pass Marina · Confirm pickup time with the crew</span></div>${pickups.length?table(['Charter start','Cruise ship','Seats on run','Boat'],vans.map(b=>`<tr><td data-lbl="Charter start">${S.time(b.start)}</td><td>${esc(S.sailing(b.date,b.ship)?.ship||'Confirm ship')} · ${view(b)}</td><td data-lbl="Seats on run">${pax(vans.filter(x=>x.start===b.start))} / 14</td><td data-lbl="Boat">${b.boat}</td></tr>`).join('')):empty('No pickups scheduled','Guests for this day are meeting at the marina.')}</section>
     <div class="smallgrid">${S.boats.map(i=>`<article class="card padded stack"><div class="row between"><h2>Boat ${i} · Capt. ${crew[i]}</h2>${icon('boat')}</div>${dayByBoat(i).map(b=>`<div class="rule"></div><div class="row between">${view(b)} ${tag(b.status)}</div>${row(span(b),cap(b.species)+' · '+b.anglers+' anglers')}${row('Processing',b.processing?'Requested':'No')}${row('Balance',money(b.quote.balance))}`).join('')||'<p class="sub">No trips assigned.</p>'}${dayByBoat(i).length?`<button class="btn" data-crew="${i}">${icon('license')}Preview captain text</button>`:''}</article>`).join('')}</div>`;
 }
 const licenseName=code=>code==='self'?'Guest handles':code==='exempt'?'Exemption claimed':code==='covered'?'Existing coverage':S.products[code].label;
@@ -329,7 +329,8 @@ function reservation(id){
     ${row(timeDate(b.date),departure(b)+' · '+span(b))}
     ${b.groupId?`<div class="callout stack"><b>Party of ${b.partySize} · ${party.length} boats</b>${party.map(x=>row(view(x)+' · Boat '+x.boat,x.anglers+' × '+money(x.quote.rate))).join('')}${row('Party fare before tax',money(value(party,'net')))}</div>`:''}${row('Boat '+b.boat,'Capt. '+crew[b.boat])}${row('Party',b.anglers+' anglers')}
     ${g.length>1?`<div class="callout">Also aboard · ${g.filter(x=>x.id!==b.id).map(view).join(' ')}<br>${pax(g)} of 6 seats occupied</div>`:''}
-    ${row('Arrival',b.travel==='cruise'?esc(b.ship)+' · '+esc(b.arrival)+' – '+esc(b.departure):'Land / lodge')}
+    ${row('Charter marina',S.marina)}
+    ${b.travel==='cruise'?(S.sailing(b.date,b.ship)?row('Cruise ship',esc(b.ship))+row('In Ketchikan',esc(b.arrival)+' – '+esc(b.departure)+' AK')+row('All aboard',b.allAboard?esc(b.allAboard):'Confirm with ship'):row('Cruise ship','Confirm ship and times')):row('Meeting point',S.marina)}
     ${S.active(b)?`<button class="text" data-forms="${esc(b.id)}">Review order forms · ${pax(party)-orderMissing(b).length} of ${pax(party)} complete ${icon('right')}</button>`:''}
     ${row('Shuttle',b.shuttle?'Requested':'No')}${row('Fish processing',b.processing?'Requested':'No')}
     <div class="rule"></div>${row(q.estimated?'Estimated fare':'Fare',money(q.subtotal))}

@@ -8,7 +8,7 @@ const presets = {
   'ketchikan-halibut-fishing': ['species=halibut', 'Halibut fishing', 'See how much a private halibut trip costs for your group, then choose your day and departure.'],
   'salmon-halibut-combo-charter': ['species=combo&length=8', 'Salmon and halibut', 'Allow at least six hours to fish both ways. We suggest eight so you have time to change grounds.'],
   'all-day-fishing-charters': ['length=8', 'Full-day charters', 'Compare eight and ten hours on the water. Both are single-day outings that leave from Clover Pass.'],
-  'cruise-ship-fishing': ['cruise=1', 'Cruise pickup', 'On the date step, enter your ship’s port times and berth to find a departure that fits your visit.'],
+  'cruise-ship-fishing': ['cruise=1', 'Cruise pickup', 'Choose your Ketchikan date and ship to see which departures from Clover Pass Marina fit your time ashore.'],
   'gilligan-salmon-tour': ['species=salmon&length=3', 'Gilligan’s Three-Hour Tour', 'The three-hour salmon trip starts at $250 per angler before tax. Count everyone coming aboard.']
 };
 
@@ -39,7 +39,7 @@ module.exports = function inlineBooking(html, rel) {
     </div>
     <div data-inline-planner="${params}">
       <div class="sv-book-app" hidden>
-        <div class="topline"><span class="preview">Booking preview</span><span>Use fictional details. No live bookings or payments.</span><a id="switch" href="/book.html?${params}&amp;mode=express">Express checkout</a></div>
+        <div class="topline"><span class="preview">Booking preview</span><span>Use fictional guest details. No live bookings or payments.</span><a id="switch" href="/book.html?${params}&amp;mode=express">Express checkout</a></div>
         <nav id="progress" aria-label="Booking steps"></nav>
         <div class="layout">
           <div id="planner" tabindex="-1" aria-label="Charter choices"></div>
@@ -59,6 +59,6 @@ module.exports = function inlineBooking(html, rel) {
     banner.replace('href="../book.html?'+query+'"','href="#booking-easy"'));
   // angler.js must see #planner first so signed-in previews use the guest service.
   return html.replace('</head>',
-    '<link rel="preload" href="/book.css?v=7" as="style"><link rel="stylesheet" href="/booking-inline.css?v=1">'+
-    '<script defer src="/booking-inline.js?v=1"></script><script defer src="/book.js?v=13"></script></head>');
+    '<link rel="preload" href="/book.css?v=8" as="style"><link rel="stylesheet" href="/booking-inline.css?v=1">'+
+    '<script defer src="/booking-inline.js?v=2"></script><script defer src="/book.js?v=14"></script></head>');
 };
