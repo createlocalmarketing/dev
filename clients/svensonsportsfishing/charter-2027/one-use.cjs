@@ -3,6 +3,7 @@ const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypt
 const media=require('./media-seo.cjs'),share=require('./share-cards.cjs');
 const photos=media.photos;
 const products=require('./merch-small.json');
+const intermediate=require('./hero-688.json');
 const origin='https://svenson.createlocalmarketing.com';
 const strip=t=>t.replace(/<[^>]+>/g,' ').replace(/\s+/g,' ').trim();
 const plain=t=>strip(t).replaceAll('&amp;','&').replaceAll('&#x27;',"'").replaceAll('&#39;',"'").replaceAll('&quot;','"');
@@ -88,6 +89,7 @@ function relocate(html,key,card){
  .replace(/<div(?: class="(?:frame|dp-picture)")?>\s*<\/div>(?=\s*<div class="(?:info|dp-content|dp-body)")/g,'')
  .replace(/<video\b[^>]*>/g,tag=>tag.includes('wf-tips')?tag.replace(/ poster="[^"]*"/,' poster="'+new URL(card.url).pathname+'"'):tag.includes('aria-hidden="true"')?tag.replace(/ poster="[^"]*"/,''):tag);
  if(key==='shop')html=html.replace(/<img [^>]*src="(\/assets\/locker-[^"]+-tee)\.webp"[^>]*>/g,(tag,src)=>tag.replace('loading="lazy"','loading="lazy" sizes="auto, (max-width: 640px) 89vw, 294px" srcset="'+src+'-384.webp 384w, '+src+'.webp 1000w"'));
+ html=html.replace(/(\/assets\/field\/([a-z0-9-]+))-384.webp 384w, /g,(tag,stem,slug)=>intermediate[slug]?tag+stem+'-688.webp 688w, ':tag);
  if(!isAlbum)html=html.replace(/(aria-controls="wf-gallery"[^>]*>[\s\S]*?<\/svg>)Gallery/,'$1Guide').replace(/>Photo gallery(?=<svg)/g,'>Trip guide');
  if(key==='events'){
    const seen=new Set();
@@ -141,6 +143,7 @@ function prepare(out){
  const edit=(rel,fn)=>{
   const f=path.join(out,rel);fs.writeFileSync(f,fn(fs.readFileSync(f,'utf8')));
  };
+ for(const [id,bytes] of Object.entries(intermediate))fs.writeFileSync(path.join(out,'assets/field',id+'-688.webp'),Buffer.from(bytes,'base64'));
  for(const [id,bytes] of Object.entries(products))fs.writeFileSync(path.join(out,'assets',id+'-384.webp'),Buffer.from(bytes,'base64'));
  const used=new Map(),routes=[],copy=new Map(),cards=new Set();
  const unique=(s,rel)=>{
@@ -176,6 +179,8 @@ function prepare(out){
        .replaceAll('(max-width: 800px) 96vw, (max-width: 1440px) 50vw, 720px','(max-width: 800px) 88vw, (max-width: 1350px) 44vw, 610px')
        .replaceAll('href="/fishing-charters/"','href="/ketchikan-fishing-charters/"')
        .replaceAll('href="/license-guide/"','href="/fishing-license/"');
+     if(['fr','ja'].includes(key))html=html.replace('</head>','<style>body .localbar .max>a{font-size:12px}</style></head>');
+     if(['parks-public-lands','alaska-fishing-guide'].includes(key))html=html.replace('</head>','<style>body main p>a{padding-block:5px}</style></head>');
      routes.push([key,html]);
      return html;
    });
