@@ -13,13 +13,17 @@ body.sv-book-page{background:var(--mist);font:500 16px/1.5 var(--body);color:var
 .sv-book-page .skip:focus{z-index:55}
 .sv-book-page main.frame img{aspect-ratio:auto}
 .sv-book-page main.frame .actions{flex-wrap:wrap}
-.sv-book-page main.frame footer{background:none}
-.sv-book-page footer .foot-end{width:100%;color:var(--text);font-size:inherit;flex-wrap:wrap;gap:12px;padding:0;border:0}
-.sv-book-page footer .foot-end a:is(:hover,:focus-visible){color:var(--navy)}
+.sv-book-page main.frame{margin-bottom:clamp(32px,5vw,72px)}
+.sv-book-page > footer{line-height:1.65}
+.sv-book-page > footer :where(a,p){font-weight:inherit}
+.sv-book-page > footer a{min-height:28px;text-decoration:none}
+.sv-book-page > footer a:not(.sv-foot-plan,.foot-grid a:not(.phone)){color:inherit}
+.sv-book-page > footer .foot-grid p{font-size:inherit;line-height:1.75;margin:0}
+.sv-book-page > footer a:is(:hover,:focus-visible){text-decoration:underline}
+.sv-book-page > footer a.sv-foot-plan{gap:.5em}
+.sv-book-page > footer a.sv-foot-plan:not(:has(svg))::after{content:"";width:.54em;height:.54em;border:solid currentColor;border-width:2px 2px 0 0;transform:rotate(45deg)}
 .sv-book-page #planner :is(input,select){cursor:auto}
 .sv-book-page #planner :is(select,input[type=checkbox]){cursor:pointer}
-.sv-book-page #planner .primary{background:var(--sv-green,#0d746f);color:white;box-shadow:none}
-.sv-book-page #planner .primary:is(:hover,:focus-visible){background:var(--sv-orange,#ff9357);color:white;text-shadow:var(--sv-label-shadow)}
 @media(min-width:901px){
   .sv-book-page #summary{top:84px;max-height:calc(100dvh - 102px)}
 }

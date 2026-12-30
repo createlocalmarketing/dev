@@ -3,13 +3,13 @@
 // Reuse the site's planner and inventory. The home and charter pages differ only in the
 // trip they start with. Guests can still edit their selection during the trip step.
 const presets = {
-  home: ['privacy=private', 'Clover Pass Marina · Ketchikan', 'Choose one day or several. Enter your group size to see how many boats you’ll need and what each one costs.'],
-  'ketchikan-fishing-charters': ['privacy=private', 'Private charters from Clover Pass', 'Choose one day or several, then enter your group size. Compare salmon, halibut and combination trips before you choose a departure.'],
+  home: ['privacy=private', 'Clover Pass Marina · Ketchikan', 'Start with how you’re visiting Ketchikan. Match your trip to your time in port or plan several days on the water.'],
+  'ketchikan-fishing-charters': ['privacy=private', 'Private charters from Clover Pass', 'Choose a cruise stop or a local stay, then enter your group size. Compare salmon, halibut and combination trips before you choose a departure.'],
   'ketchikan-salmon-fishing': ['species=salmon', 'Salmon trolling', 'Start with a four-hour salmon trip. Choose a shorter troll or a longer day when you pick your trip.'],
   'ketchikan-halibut-fishing': ['species=halibut', 'Halibut fishing', 'See how much a private halibut trip costs for your group, then choose your day and departure.'],
   'salmon-halibut-combo-charter': ['species=combo&length=8', 'Salmon and halibut', 'Allow at least six hours to fish both ways. We suggest eight so you have time to change grounds.'],
   'all-day-fishing-charters': ['length=8', 'Full-day charters', 'Compare eight and ten hours on the water. Choose one full day or repeat the trip on several dates.'],
-  'cruise-ship-fishing': ['cruise=1', 'Cruise pickup', 'Choose your Ketchikan date and ship to see which departures from Clover Pass Marina fit your time ashore.'],
+  'cruise-ship-fishing': ['cruise=1', 'Cruise pickup', 'Find your ship and its Ketchikan stop to see which departures from Clover Pass Marina fit your time ashore.'],
   'gilligan-salmon-tour': ['species=salmon&length=3', 'Gilligan’s Three-Hour Tour', 'The three-hour salmon trip starts at $250 per angler before tax. Count everyone coming aboard.']
 };
 

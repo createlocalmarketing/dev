@@ -18,7 +18,7 @@ const S = window.Svenson;
 const link = new URLSearchParams(inline?.dataset.inlinePlanner ?? location.search);
 if(inline){
   const source=new URLSearchParams(location.search);
-  if(source.has('offer'))for(const key of ['offer','anglers','date'])if(source.has(key))link.set(key,source.get(key));
+  for(const key of ['offer','anglers','date','dates','cruise','ship'])if(source.has(key))link.set(key,source.get(key));
 }
 const fish = {
   salmon: ['Salmon','salmon-trip','Troll along wooded shorelines and watch the rods for a strike.'],
@@ -30,8 +30,8 @@ const policies = {
   open: ['Open to pairing',1,3,'Let the crew match your small party with others on the same trip.'],
   private: ['Private',2,24,'Reserve the whole boat for your group, up to six anglers.']
 };
-const stages = ['Group','Fishing date','Trip & duration','Departure','Payment plan','Checkout'];
-const titles = ['Plan your fishing trip', 'When will you be in Ketchikan?', 'What do you want to catch?', "Choose a departure", "Who’s paying?", "Review your charter"];
+const stages = ['Visit & dates','Group','Trip & duration','Departure','Payment plan','Checkout'];
+const titles = ['How are you visiting Ketchikan?', 'How many anglers?', 'What do you want to catch?', "Choose a departure", "Who’s paying?", "Review your charter"];
 const images = {sea:base+'assets/hero-poster.webp',...Object.fromEntries(Object.entries(fish).map(([k,v])=>[k,`${base}assets/${v[1]}.webp`]))};
 const min = '2027-05-01', max = '2027-09-30', sample = '2027-06-14';
 const dateObj = iso => new Date(iso+'T12:00:00Z');
@@ -84,7 +84,7 @@ const q={
   date:valid(link.get('date'))?link.get('date'):sample,
   species,hours:deal?.hours||(durations.includes(duration)?duration:species==='combo'?8:4),
   privacy,anglers:guests,start:null,
-  travel:cruise?'cruise':'land',ship:'',arrival:'',departure:'',allAboard:'',
+  travel:cruise?'cruise':link.get('cruise')==='0'?'land':'',ship:'',arrival:'',departure:'',allAboard:'',
   shuttle:cruise&&guests<=14,processing:false,payment:'deposit',...(deal?{offer:deal.id}:{})
 };
 if(q.anglers<policies[q.privacy][1]||q.anglers>policies[q.privacy][2])q.privacy=q.anglers===1?'shared':'private';
@@ -131,6 +131,7 @@ function planDays(amount){
 }
 const linkedDays=(link.get('dates')||'').split(',');
 if(!deal&&!cruise&&q.privacy==='private'&&linkedDays.length>1&&S?.validDates?.({date:linkedDays[0],dates:linkedDays})){
+  q.travel='land';
   q.dates=linkedDays;
   q.date=linkedDays[0];
 }
@@ -192,7 +193,7 @@ const paths={
 const icon = name => `<svg aria-hidden="true" viewBox="0 0 24 24"><path d="${paths[name]}"/></svg>`;
 const tick = `<span class="tick">${icon('check')}</span>`;
 const notice = (text,kind='')=>`<div class="notice ${kind}">${icon('info')}<div>${text}</div></div>`;
-const pressed=(field,value)=>field==='date'?fishingDays().includes(value):q[field]===value;
+const pressed=(field,value)=>field==='date'?(!cr()||hasDate)&&fishingDays().includes(value):q[field]===value;
 const opt = (field,value,body,classes='',disabled=false,extra='')=>`<button type="button" class="option ${classes}" data-name="${field}" data-value="${value}" aria-pressed="${pressed(field,value)}" ${disabled?'disabled':''} ${extra}>${body}</button>`;
 const jump = (i,body,cls='jump')=>`<button type="button" class="${cls}" data-go="${i}">${body}</button>`;
 let step = 1, viewed = q.date.slice(0,7)+'-01', failure='', receipt=null;
@@ -238,23 +239,24 @@ function calendarCell(d,i,snapshot){
 // Mount just the current step. Booking choices and guest fields live in this
 // closure, so editing a completed step never sends them to a new page.
 function plannerSteps(){
-  const panes=[groupStep,dateStep,tripStep,timeStep,payerStep,checkout];
+  const panes=[dateStep,groupStep,tripStep,timeStep,payerStep,checkout];
   const descriptions=[
-    nAnglers(q.anglers)+' · '+(multiDay()?dayCount()+' days':'Single day'),
-    dateText()+(q.ship?' · '+escapeHTML(q.ship):''),
+    (q.ship?escapeHTML(q.ship):'Staying locally')+' · '+dateText(),
+    nAnglers(q.anglers)+' · '+policies[q.privacy][0],
     tripLabel(),q.start===null?'':S.time(q.start)+' Alaska time',payerLabel(), ''
   ];
   return panes.map((pane,j)=>{
     const i=j+1, current=i===step, done=i<step;
-    const name=j===1&&multiDay()?'Fishing dates':stages[j];
+    const name=stages[j];
     const heading=current?'h1':'h2';
+    const symbol=icon(['boat','person','fish','clock','tag','check'][j]);
     const marker=done?icon('check'):i;
     return `<section id="stage-${i}" class="booking-step${current?' is-open':done?' is-done':''}">
       <${heading}><button type="button" class="step-toggle" id="step-toggle-${i}" data-go="${i}"
          aria-controls="step-body-${i}" aria-expanded="${current}" ${current?'aria-current="step" aria-disabled="true"':done?'':'disabled'}>
         <span class="step-number" aria-hidden="true">${marker}</span>
-        <span class="step-caption">${current?`<span class="step-overline">Step ${i} of ${panes.length} · ${name}</span><span class="step-question">${titles[j]}</span>`:
-          `<span class="step-name"><span class="sr">Step ${i} · </span>${name}</span>${done?`<span class="step-detail">${descriptions[j]}</span>`:''}`}</span>
+        <span class="step-caption">${current?`<span class="step-overline">${symbol} Step ${i} of ${panes.length} · ${name}</span><span class="step-question">${titles[j]}</span>`:
+          `<span class="step-name">${symbol} <span class="sr">Step ${i} · </span>${name}</span>${done?`<span class="step-detail">${descriptions[j]}</span>`:''}`}</span>
         ${done?`<span class="step-edit">${icon('edit')}<span>Edit</span></span>`:''}
       </button></${heading}>
       <div id="step-body-${i}" aria-labelledby="step-toggle-${i}" role="region"${current?'':' hidden'}>${current?pane()+actions():''}</div>
@@ -279,49 +281,109 @@ function calendar() {
     <div class="legend"><span><i></i>Selected</span><span><i></i>Salmon only · provisional</span>${!multiDay()&&snapshot.sharing&&!deal&&q.anglers<6?'<span class="pair"><i></i>Shared seats</span>':''}</div>
   </div>`;
 }
+// A season search is separate from the booked call. The selected date and
+// canonical ship name together identify the arrival, even for identical hours.
+let hasDate=valid(link.get('date'))||!!multiDay();
+let lineFilter='', browsingShip='', showAll=false, calendarOpen=false;
+const fleet=new Map();
+if(S)for(let date=min;date<=max;date=offset(date,1)){
+  for(const call of S.calls(date)){
+    if(!fleet.has(call.ship))fleet.set(call.ship,[]);
+    fleet.get(call.ship).push({...call,date});
+  }
+}
+const shipLabel=(call)=>escapeHTML(call.ship);
+const clockPair=call=>`<span class="ship-clock">
+  <span>Arrives<b>${S.time(S.minutes(call.arrival))}</b></span>
+  <span>Departs<b>${S.time(S.minutes(call.departure))}</b></span>
+</span>`;
+function vesselCard(call) {
+  const name=shipLabel(call), visits=fleet.get(call.ship);
+  const image=window.SvensonShipPhotos?.[call.ship];
+  const portPhoto=image?.port;
+  const visual=image?`<img src="${base}assets/ships/${image.slug}.webp" alt="${portPhoto?'Ketchikan waterfront seen from the cruise dock':name}" loading="lazy" decoding="async">${portPhoto?'<span class="port-caption">Ketchikan waterfront</span>':''}`:
+    `<span class="ship-illustration" aria-hidden="true">${icon('boat')}</span>`;
+  const dateLabel=hasDate?'':`<span class="first-call">${fmt(call.date)}${visits.length>1?' · +'+(visits.length-1)+' more':''}</span>`;
+  const action=hasDate?q.ship===call.ship?'Selected':'Select ship':'See dates';
+  return opt('ship',name,`<span class="ship-image">${visual}${tick}</span>
+    <span class="ship-copy"><span class="ship-line">${escapeHTML(call.line)}</span><strong>${name}</strong>
+      ${dateLabel}${clockPair(call)}<span class="ship-action">${action} ${icon(action==='Selected'?'check':'right')}</span>
+    </span>`,'ship-card');
+}
+function photoCredits(rows){
+  const credits=rows.map(call=>{
+    const photo=window.SvensonShipPhotos?.[call.ship];
+    if(!photo)return '';
+    const file='https://commons.wikimedia.org/wiki/File:'+encodeURIComponent(photo.file.replaceAll(' ','_'));
+    return `<li><a target="_blank" rel="noopener noreferrer" href="${file}">${photo.port?'Ketchikan waterfront':shipLabel(call)}</a> · ${escapeHTML(photo.author)} · <a target="_blank" rel="noopener noreferrer" href="${photo.terms}">${escapeHTML(photo.license)}</a></li>`;
+  }).join('');
+  return credits?`<details class="ship-credits"><summary>Ship photo credits</summary><p>Wikimedia Commons photographs resized for the planner.</p><ul>${credits}</ul></details>`:'';
+}
+function shipDates(){
+  const visits=fleet.get(browsingShip);
+  return `<div class="visit-list"><button type="button" class="jump" data-fleet="back">${icon('left')} All matching ships</button>
+    <h3 tabindex="-1" id="call-heading">${icon('boat')} ${escapeHTML(browsingShip)} in Ketchikan</h3>
+    <p>Choose the date your ship docks. All times are local to Ketchikan.</p>
+    <div class="call-dates">${visits.map(c=>`<button type="button" class="option" data-call="${c.date}" ${calendarLock(c.date)?'disabled':''}>
+      <strong>${fmt(c.date)}</strong> ${clockPair(c)}${calendarLock(c.date)?'<span>Salmon only</span>':''}</button>`).join('')}</div>
+    </div>`;
+}
 function timing() {
-  const calls=S.calls(q.date);
-  const call=S.sailing(q.date,q.ship);
+  const calls=hasDate?S.calls(q.date):[...fleet.values()].map(rows=>rows[0]).sort((a,b)=>a.line.localeCompare(b.line)||a.ship.localeCompare(b.ship));
+  const lines=[...new Set(calls.map(c=>c.line))].sort();
+  const visible=calls.filter(c=>!lineFilter||c.line===lineFilter);
+  const cards=hasDate||showAll?visible:visible.slice(0,6);
+  const call=hasDate&&S.sailing(q.date,q.ship);
   const help='<a href="tel:+19076177465">Call the crew</a>';
   const source='<a href="https://claalaska.com/wp-content/uploads/2026/10/KTN-Ketchikan-2027.pdf" target="_blank" rel="noopener noreferrer">CLAA schedule</a> · Oct 2, 2026';
   return `<div class="port-fields">
-    ${calls.length?`<label>Your cruise ship · ${fmt(q.date)}
-      <select data-field="ship" required>
-        <option value="" disabled ${!call?'selected':''}>Choose your ship</option>
-        ${calls.map(c=>`<option value="${escapeHTML(c.ship)}" ${c.ship===q.ship?'selected':''}>${escapeHTML(c.ship)}</option>`).join('')}
+    <div class="cruise-filters">
+      <label>Cruise line<select data-line aria-label="Cruise line">
+        <option value="">All cruise lines</option>
+        ${lines.map(line=>`<option ${lineFilter===line?'selected':''}>${escapeHTML(line)}</option>`).join('')}
       </select></label>
-    ${call?`<div class="ship-call" role="status">
-      <strong>${escapeHTML(call.line)}</strong>
-      <span>Ketchikan · Alaska time</span>
-      <div class="ship-clock">
-        <div>Ship arrives<b>${S.time(S.minutes(call.arrival))}</b></div>
-        <div>Ship departs<b>${S.time(S.minutes(call.departure))}</b></div>
-      </div>
+      <div><span>Ketchikan port date</span><button class="calendar-toggle" type="button" data-fleet="calendar" aria-expanded="${calendarOpen}" aria-controls="port-calendar">${icon('calendar')}${hasDate?fmt(q.date)+', 2027':'All dates in 2027'} ${icon('right')}</button></div>
     </div>
-    <label class="boarding-time">All aboard <span>(if known)</span>
-      <input type="time" data-field="allAboard" min="${call.arrival}" max="${call.departure}" value="${escapeHTML(q.allAboard)}" aria-describedby="boarding-note">
-    </label>
-    <p id="boarding-note">Check your ship’s boarding deadline. It can be earlier than departure.</p>`:
-    `<p>Choose a ship to see its scheduled times in Ketchikan.</p>`}
-    <p>Ship missing or times changed? ${help}.</p>`:
-    `<p class="ship-call" role="status">No cruise ships are listed for ${fmt(q.date)}. Check your date or ${help} to confirm your itinerary.</p>`}
-    <p class="ship-source">${source}</p>
+    <div id="port-calendar"${calendarOpen?'':' hidden'}>${calendar()}<button type="button" data-fleet="reset" class="jump">Show all port dates</button></div>
+    ${browsingShip?shipDates():`<div class="ship-picker">
+      <h3 id="call-heading" tabindex="-1">${icon('boat')} ${hasDate?'Ships in Ketchikan · '+fmt(q.date):'Choose your cruise ship'}</h3>
+      <p>${hasDate?'Select your ship below.':'Choose a ship for all its stops, or filter by your port date.'} Times are in Alaska time.</p>
+      ${cards.length?`<div class="ship-cards" role="group" aria-labelledby="call-heading">${cards.map(vesselCard).join('')}</div>
+      ${visible.length>6&&!hasDate?`<button type="button" class="jump more-ships" data-fleet="more">${showAll?'Show fewer ships':'Show all '+visible.length+' ships'} ${icon('right')}</button>`:''}`:
+      `<p class="ship-call" role="status">No cruise ships are listed for ${fmt(q.date)}. Choose a different port date or ${help}.</p>`}
+    </div>
+    ${call?`<div class="selected-call" role="status"><strong>${icon('check')} ${shipLabel(call)}</strong>
+      <span>${fmt(q.date)} · ${compactClock(call.arrival)} – ${compactClock(call.departure)}</span></div>
+      <label class="boarding-time">All aboard <span>(if known)</span>
+      <input type="time" data-field="allAboard" min="${call.arrival}" max="${call.departure}" value="${escapeHTML(q.allAboard)}" aria-describedby="boarding-note"></label>
+      <p id="boarding-note">Your boarding deadline can be earlier than departure.</p>`:''}
+    ${cards.length?`<p>Ship missing or times changed? ${help}.</p>`:''}
+    <div class="ship-foot"><p class="ship-source">${source}</p>${photoCredits(cards)}</div>`}
   </div>`;
 }
 function dateStep(){
-  return `<div class="when"><span>May – September 2027 · Alaska time</span><button type="button" data-weather="${multiDay()?q.dates[editingDay]:q.date}" aria-haspopup="dialog">${icon("forecast")} 7-day forecast</button></div>
-    ${overrideDate ? notice('That date falls outside the preview season. We selected June 14 so you can explore the calendar.','warning'):''}
-    <div class="ship-base">${icon('boat')}<span>Every charter leaves from <strong>Clover Pass Marina</strong> in Ketchikan.</span></div>
-    <div class="dategrid">${calendar()}
-      ${multiDay()?dayEditor():`<div class="arrival">
-        <h3>How are you visiting?</h3>
-        <div class="travel">${opt('travel','land',`${icon('mountain')}Staying locally`,'')}
-        ${opt('travel','cruise',`${icon('boat')}Cruise ship`)}</div>
-        ${cr()?timing():`<div class="arrival-image"><img src="${base}assets/boat-salmon.webp" alt="Charter boat circling in a forested inlet"></div><p class="small">Meet the crew at Clover Pass Marina. ${inline?'<a href="/contact/" target="_blank" rel="noopener">See marina directions</a>':''}</p>`}
-      </div>`}
-    </div>
-    ${fishingWindow()}
-    ${!multiDay()&&q.date.slice(0,7)!==viewed.slice(0,7)?notice(`Your selected date is still ${fmt(q.date)}.`):''}`;
+  const arrival=`<div class="travel" role="group" aria-label="How are you visiting Ketchikan?">
+    ${opt('travel','cruise',icon('boat')+'Cruise ship')}
+    ${opt('travel','land',icon('mountain')+'Staying locally')}
+  </div>`;
+  if(!q.travel)return `<div class="arrival">${arrival}${promoBanner()}</div>`;
+  const showDate=!cr()||hasDate;
+  const forecast=`<div class="when"><span>May – September 2027 · Alaska time</span>
+    <button type="button" data-weather="${multiDay()?q.dates[editingDay]:q.date}" aria-haspopup="dialog">${icon("forecast")} 7-day forecast</button></div>`;
+  return `<div class="arrival">${arrival}${promoBanner()}
+    ${overrideDate?notice('That date is outside the May–September 2027 season. Choose a new date.','warning'):''}
+    ${cr()?timing():daySelector()+forecast+`<div class="dategrid">${calendar()}
+      ${multiDay()?dayEditor():`<div class="local-info"><h3>When will you be in Ketchikan?</h3><p>Choose your fishing date on the calendar. Meet the crew at Clover Pass Marina.</p>
+        <a href="/contact/" target="_blank" rel="noopener">Marina directions ${icon('external')}</a></div>`}
+    </div>`}
+    ${cr()&&hasDate?forecast:''}
+    ${showDate?fishingWindow():''}
+    ${showDate&&calendarLock(q.date)&&!deal?jumpToSalmon():''}
+    ${!cr()&&!multiDay()&&q.date.slice(0,7)!==viewed.slice(0,7)?notice(`Your selected date is still ${fmt(q.date)}.`):''}
+  </div>`;
+}
+function jumpToSalmon(){
+  return `<button type="button" class="jump" data-name="species" data-value="salmon">Switch to salmon for this day ${icon('right')}</button>`;
 }
 function boatPlan(){
   const v=priceFor(q), lines=v.lines;
@@ -354,7 +416,7 @@ function daySelector(){
       <input id="day-count" type="number" inputmode="numeric" data-field="dayCount" min="1" max="${dayLimit()}" step="1" value="${dayCount()}" required>
       <button type="button" data-day-delta="1" aria-label="Add a fishing day" ${dayCount()>=dayLimit()?'disabled':''}>+</button>
     </div>
-    <small>Choose your dates next. Your private charter leaves Clover Pass Marina at the same time each day.${singleVisit?.travel==='cruise'?' Choose a single day to plan around a cruise stop.':''}</small>
+    <small>Choose your dates below. Your private charter leaves Clover Pass Marina at the same time each day.${singleVisit?.travel==='cruise'?' Choose a single day to plan around a cruise stop.':''}</small>
   </div>`:''}`;
 }
 
@@ -403,7 +465,7 @@ function itineraryCard(booking){
       const boats=booking?.itinerary?.[i]?.boats;
       return `<li><span>Day ${i+1}</span> <b>${fmt(day)}</b> ${boats?`<span>${boats.length===1?'Boat':'Boats'} ${boats.join(', ')}</span>`:''}</li>`;
     }).join('')}</ol>
-    ${booking?'':jump(2,'Edit fishing dates')}
+    ${booking?'':jump(1,'Edit fishing dates')}
   </div>`;
 }
 
@@ -411,9 +473,7 @@ function groupStep(){
   const allow=sharing()&&!multiDay();
   const large=Array.from({length:18},(_,i)=>i+7);
   const counts=allow?[1,2,3,4,5,6]:[2,3,4,5,6];
-  return `${promoBanner()}${daySelector()}
-    <h3 class="angler-question">How many anglers?</h3>
-    <p>${allow?'Count everyone in your party, including children.':'Private charters start at two anglers. Include children in your count.'} Each boat takes up to six guests.</p>
+  return `<p>${allow?'Count everyone in your party, including children.':'Private charters start at two anglers. Include children in your count.'} Each boat takes up to six guests.</p>
     <div class="count-grid">${counts.map(n=>opt('anglers',n,`${n}<span>${n===1?'angler':'anglers'}</span>`)).join('')}
       <label class="more ${q.anglers>6?'active':''}"><select aria-label="Groups of 7 to 24 anglers" data-field="anglers">
         <option value="" disabled ${q.anglers<7?'selected':''}>7 or more</option>
@@ -437,13 +497,13 @@ function fishingWindow(){
   const holds=fishingDays().filter(restricted);
   if(!holds.length)return '';
   const dates=holds.map(shortDate).join(', ');
-  const action=step===3?jump(2,'Edit fishing dates'):'';
+  const action=step===3?jump(1,'Edit fishing dates'):'';
   return notice(`<strong>Salmon only · ${dates}</strong><br>Halibut and combination trips are on a provisional hold on these dates.${multiDay()?' To fish for halibut on every day, replace the marked dates.':''} ${action}`,'warning');
 }
 function departurePreview(){
   const times=slots().filter(x=>x.available);
   const heading=multiDay()?'Departures that fit all '+dayCount()+' days':'Departures for '+shortDate(q.date);
-  if(!times.length)return notice(`No departure fits this trip${cr()?' and your time in port':''}. Try another length or ${jump(2,cr()?'change the date or ship':'edit your dates')}.${q.shuttle?' You can also review shuttle availability in the next step.':''}`,'warning');
+  if(!times.length)return notice(`No departure fits this trip${cr()?' and your time in port':''}. Try another length or ${jump(1,cr()?'change the date or ship':'edit your dates')}.${q.shuttle?' You can also review shuttle availability in the next step.':''}`,'warning');
   return `<div class="departure-preview">${icon('clock')}<div><b>${heading}</b><span>${times.map(x=>S.time(x.start)).join(' · ')} · Alaska time</span></div></div>`;
 }
 
@@ -489,9 +549,9 @@ function timeStep(){
     ${!cr()&&q.offer&&campaign.freeShuttle?`<label class="check"><input data-field="shuttle" type="checkbox" ${q.shuttle?'checked':''} ${q.anglers>14?'disabled':''}>Request free round-trip shuttle service</label>
       <p class="small">${q.anglers>14?'The shuttle seats 14. Please arrange your own transportation for larger groups.':'Confirm your pickup location and time with the crew. The shuttle seats up to 14 guests.'}</p>`:''}
     ${cr()?`<label class="check"><input data-field="shuttle" type="checkbox" ${q.shuttle?'checked':''} ${q.anglers>14?'disabled':''}>Request ${q.offer&&campaign.freeShuttle?'free ':''}round-trip shuttle service (14 seats)</label>
-    <p class="small">${window.error?escapeHTML(window.error):`${escapeHTML(q.ship)} · ${S.time(S.minutes(q.arrival))} to ${S.time(S.minutes(q.departure))} in Ketchikan. We allow ${S.transfer.inbound} minutes after arrival and ${S.transfer.outbound} minutes before departure for transfers and boarding.${q.allAboard?' We also allow at least '+S.transfer.boarding+' minutes before your '+S.time(S.minutes(q.allAboard))+' all-aboard deadline.':''}`} ${jump(2,'Review ship details')}</p>`:''}
+    <p class="small">${window.error?escapeHTML(window.error):`${escapeHTML(q.ship)} · ${S.time(S.minutes(q.arrival))} to ${S.time(S.minutes(q.departure))} in Ketchikan. We allow ${S.transfer.inbound} minutes after arrival and ${S.transfer.outbound} minutes before departure for transfers and boarding.${q.allAboard?' We also allow at least '+S.transfer.boarding+' minutes before your '+S.time(S.minutes(q.allAboard))+' all-aboard deadline.':''}`} ${jump(1,'Review ship details')}</p>`:''}
     <div class="times">${s.map(x=>opt('start',x.start,`${icon('clock')}<span><b class="daypart">${multiDay()?dayCount()+' days':shortDate(q.date)} · ${charterLabel(x.start)}</b><strong>${timeText(x)}</strong><small>${x.available?`${x.join?`${nAnglers(x.join)} on board`:`${x.boats} ${x.boats===1?'boat':'boats'} available${multiDay()?' each day':''}`}`:escapeHTML(x.reason||'Unavailable')}</small></span>${tick}`,'',!x.available)).join('')}</div>
-    ${!s.some(x=>x.available)?notice(`No departure fits these selections. ${cr()?'<a href="tel:+19076177465">Ask the crew about timing</a>. ':''}${jump(2,cr()?'Change date or ship':'Change date')}${deal?'':` or ${jump(3,'try a different trip')}`}.`,'warning'):''}
+    ${!s.some(x=>x.available)?notice(`No departure fits these selections. ${cr()?'<a href="tel:+19076177465">Ask the crew about timing</a>. ':''}${jump(1,cr()?'Change date or ship':'Change date')}${deal?'':` or ${jump(3,'try a different trip')}`}.`,'warning'):''}
     ${chosen&&q.privacy!=='private'?notice(chosen.join+q.anglers>=4?'Your party meets the minimum for this departure.':`${q.hold?'Departure guaranteed. Shared pricing needs':'Your group still needs'} ${nAnglers(4-q.anglers-(chosen.join||0))} ${q.hold?'more.':'for confirmation.'}`):''}
     ${matches()}`;
 }
@@ -1105,13 +1165,13 @@ function estimate() {
   return `<div class="slip">
     <div class="cover"><img src="${images[q.species]}" alt="${inline?imageText[q.species]:''}"><div><span>${r?'Demo reservation':'Clover Pass Marina'}</span><h2>${r?escapeHTML(r.id):'Your charter'}</h2></div>${inline?`<a class="sv-trip-info" href="/${details}/" target="_blank" rel="noopener" aria-label="Read about ${fish[q.species][0]} fishing in a new tab">Trip details ${icon('external')}</a>`:''}</div>
     <div class="selections">
-      ${selectionRow(1,'Group',`${nAnglers(q.anglers)} · ${v.lines.length>1?v.lines.length+' boats':policies[q.privacy][0]}`,'person')}
-      ${selectionRow(2,multiDay()?dayCount()+' fishing days':'Date',`${multiDay()?dateText():fmt(q.date)}, 2027`,'calendar')}
+      ${selectionRow(2,'Group',`${nAnglers(q.anglers)} · ${v.lines.length>1?v.lines.length+' boats':policies[q.privacy][0]}`,'person')}
+      ${selectionRow(1,multiDay()?dayCount()+' fishing days':'Date',!q.travel||cr()&&!hasDate?'Choose a date':`${multiDay()?dateText():fmt(q.date)}, 2027`,'calendar')}
       ${selectionRow(3,'Trip',tripLabel(),'fish')}
       ${selectionRow(4,departure?(multiDay()?'Daily':shortDate(q.date))+' · '+charterLabel(departure.start):'Time',time,'clock')}
       ${step>=5?selectionRow(5,'Who’s paying?',payerLabel(),'tag'):''}
-      ${selectionRow(2,'Charter departure',S.marina,'boat')}
-      ${cr()?selectionRow(2,'Cruise ship',q.ship?`${escapeHTML(q.ship)} · ${compactClock(q.arrival)} – ${compactClock(q.departure)}${q.allAboard?' · All aboard '+compactClock(q.allAboard):''}`:'Choose your ship','clock'):''}
+      ${selectionRow(1,'Charter departure',S.marina,'boat')}
+      ${cr()?selectionRow(1,'Cruise ship',q.ship?`${escapeHTML(q.ship)} · ${compactClock(q.arrival)} – ${compactClock(q.departure)}${q.allAboard?' · All aboard '+compactClock(q.allAboard):''}`:'Choose your ship','clock'):''}
     </div>${rates}
   </div>`;
 }
@@ -1160,11 +1220,11 @@ function needsAccount(){
 }
 function actions(){
   const final=step===6;
-  const next=['',multiDay()?'Choose dates':'Choose a date','Choose a trip','Find a time','Choose who pays','Review checkout'];
+  const next=['','Group size','Choose a trip','Find a time','Choose who pays','Review checkout'];
   return `${failure?`<div class="error" role="alert">${escapeHTML(failure)}</div>`:''}
     <div class="actions">
       ${step>1?jump(step-1,`${icon('left')} Back`,'backbtn'):''}
-      <button type="button" class="primary" id="advance">${final?needsAccount()?'Sign in for shared invoices':!promoReviewed?'Continue to checkout':`Simulate ${money(myDue(priceFor(q)))} ${q.payment==='deposit'&&!priceFor(q).assisted?'deposit':'payment'}`:'Next · '+next[step]} ${icon('right')}</button>
+      <button type="button" class="primary" id="advance" ${step===1&&(!q.travel||cr()&&!q.ship)?'disabled':''}>${final?needsAccount()?'Sign in for shared invoices':!promoReviewed?'Continue to checkout':`Simulate ${money(myDue(priceFor(q)))} ${q.payment==='deposit'&&!priceFor(q).assisted?'deposit':'payment'}`:'Next · '+next[step]} ${icon('right')}</button>
     </div>`;
 }
 function render(){
@@ -1173,6 +1233,8 @@ function render(){
   $('#switch').hidden=true;
   $('#switch').removeAttribute('href');
   const params=new URLSearchParams({date:q.date,species:q.species,length:q.hours,anglers:q.anglers,privacy:q.privacy,cruise:Number(cr())});
+  if(!q.travel)params.delete('cruise');
+  if(!hasDate&&q.travel!=='land')params.delete('date');
   if(multiDay())params.set('dates',q.dates.join(','));
   if(q.offer)params.set('offer',q.offer);
   if(localPreview)params.set('preview','local');
@@ -1183,7 +1245,7 @@ function render(){
     full.href='/book.html?'+params;
     full.hidden=!!receipt||roster;
   }
-  if(!inline){
+  if(!inline&&$('#dashboard')){
     $('#dashboard').href=signedIn?'/account/':'dashboard.html?date='+q.date;
     if(signedIn)$('#dashboard').textContent='My trips';
   }
@@ -1270,10 +1332,26 @@ function change(name,value,trigger){
     q.licenseConsent=false;
     people.forEach(p=>p.held=false);
   }
-  if(name==='travel')q.shuttle=cr();
+  if(name==='travel'){
+    if(cr()&&multiDay()){
+      delete q.dates;
+      singleVisit=null;
+      editingDay=0;
+      hasDate=false;
+    }
+    q.shuttle=cr()&&q.anglers<=14;
+    lineFilter=browsingShip='';
+    calendarOpen=showAll=false;
+    viewed=q.date.slice(0,7)+'-01';
+  }
   if(name==='ship')chooseShip(value);
   if(name==='travel'||name==='date')chooseShip('');
   if(name==='date'){
+    hasDate=true;
+    calendarOpen=false;
+    lineFilter='';
+    if(cr()&&browsingShip)chooseShip(browsingShip);
+    browsingShip='';
     overrideDate=false;
     viewed=q.date.slice(0,7)+'-01';
     people.forEach(p=>p.held=false);
@@ -1287,6 +1365,7 @@ function change(name,value,trigger){
     else if((q.privacy==='private'&&q.anglers===1)||(q.privacy==='open'&&q.anglers>3))q.privacy='shared';
   }
   if(name==='dates'){
+    hasDate=true;
     people.forEach(p=>p.held=false);
     if(singleVisit&&q.date!==singleVisit.date)singleVisit=null;
   }
@@ -1300,7 +1379,14 @@ function change(name,value,trigger){
   if(['date','dates','start','hours','anglers','privacy','travel','ship','shuttle'].includes(name))q.licenseConsent=false;
   refresh(trigger);
   if(switchTour)$('#announce').textContent='Switched to Gilligan’s three-hour salmon tour. '+$('#announce').textContent;
+
   if(name==='ship' && q.ship)$('#announce').textContent=q.ship+' in Ketchikan, '+S.time(S.minutes(q.arrival))+' to '+S.time(S.minutes(q.departure))+', Alaska time.';
+}
+function revealSelection(){
+  const target=$('.selected-call');
+  if(target&&$('#advance').getBoundingClientRect().bottom>innerHeight){
+    target.scrollIntoView({block:'start',behavior:'instant'});
+  }
 }
 function updateEntry(el) {
   const {person,entry}=el.dataset;
@@ -1349,16 +1435,17 @@ function fail(msg){
 }
 async function advance(){
   if(receipt||saving)return;
-  if(step>=2&&fishingDays().some(calendarLock)){
-    step=2;
+  if(!q.travel)return fail('Choose cruise ship or staying locally.');
+  if(fishingDays().some(calendarLock)){
+    step=1;
     return fail('Choose a different day on the calendar for this species.');
   }
-  if(step>=2&&cr()){
+  if(cr()){
     const issue=S.cruiseWindow(q).error;
     if(issue) {
-      step=2;
+      step=1;
       fail(issue);
-      const field=$(q.ship?'[data-field=allAboard]':'[data-field=ship]')||$('.arrival');
+      const field=$(q.ship?'[data-field=allAboard]':'[data-name=ship]')||$('.arrival');
       if(field){field.focus({preventScroll:true});field.scrollIntoView({block:'center'});}
       return;
     }
@@ -1441,7 +1528,45 @@ root.addEventListener('click',event=>{
   if(d.go)return Number(d.go)<step?go(Number(d.go)):undefined;
   if(d.dayDelta)return change('dayCount',dayCount()+Number(d.dayDelta),el);
   if(d.dayEdit!==undefined)return pickDay(Number(d.dayEdit),el);
+  if(d.fleet){
+    const action=d.fleet;
+    if(action==='more')showAll=!showAll;
+    if(action==='calendar')calendarOpen=!calendarOpen;
+    if(action==='back')browsingShip='';
+    if(action==='reset'){
+      hasDate=calendarOpen=showAll=false;
+      browsingShip=lineFilter='';
+      change('ship','',el);
+    }else render();
+    const focus=action==='calendar'?$('.calendar-toggle'):action==='more'&&showAll?root.querySelectorAll('.ship-card')[6]:$('#call-heading');
+    focus?.focus({preventScroll:true});
+    if(action!=='calendar')focus?.scrollIntoView({block:'nearest'});
+    return;
+  }
+  if(d.name==='ship'&&cr()&&!hasDate&&fleet.has(d.value)){
+    browsingShip=d.value;
+    calendarOpen=false;
+    render();
+    $('#call-heading').focus({preventScroll:true});
+    $('#call-heading').scrollIntoView({block:'start'});
+    return;
+  }
+  if(d.call&&cr()&&browsingShip&&S.sailing(d.call,browsingShip)){
+    change('date',d.call,el);
+    const chosen=$('.ship-card[aria-pressed=true]');
+    chosen?.focus({preventScroll:true});
+    chosen?.scrollIntoView({block:'center'});
+    if(event.detail>0)revealSelection();
+    return;
+  }
   if(d.name==='date'&&multiDay())return editDate(d.value,el);
+  if(d.name==='date'&&cr()){
+    if(hasDate&&q.date===d.value){calendarOpen=false;render();}
+    else {browsingShip='';change('date',d.value,el);}
+    $('.calendar-toggle').focus({preventScroll:true});
+    $('.calendar-toggle').scrollIntoView({block:'nearest'});
+    return;
+  }
   if(d.name==='date'&&q.date===d.value)return;
   if(el.id==='advance'){
     const days=$('#day-count');
@@ -1461,9 +1586,19 @@ root.addEventListener('click',event=>{
     return;
   }
   if(d.name&&el.getAttribute('aria-pressed')!=='true')change(d.name,d.value,el);
+  if(d.name==='ship'&&q.ship&&event.detail>0)revealSelection();
 });
 root.addEventListener('change',event=>{
   const el=event.target;
+  if(!receipt&&el.hasAttribute('data-line')){
+    lineFilter=el.value;
+    browsingShip='';
+    showAll=calendarOpen=false;
+    if(q.ship&&lineFilter&&S.sailing(q.date,q.ship)?.line!==lineFilter)change('ship','',el);
+    else render();
+    $('[data-line]').focus({preventScroll:true});
+    return;
+  }
   if(!receipt&&el.dataset.payer!==undefined)return changePayer(Number(el.dataset.payer),Number(el.value),el);
   if(!receipt&&el.dataset.entry)return updateEntry(el);
   if(!el.dataset.field||receipt||el.type==='time')return;

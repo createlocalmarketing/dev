@@ -19,15 +19,15 @@ img{display:block;width:100%;height:auto}
 .sr,.skip:not(:focus){position:absolute;clip-path:inset(50%);overflow:hidden;white-space:nowrap;width:1px;height:1px}
 .skip:focus{position:absolute;left:20px;top:8px;z-index:5;background:white;padding:8px}
 .mast{background:var(--navy);color:white}
-.mast .frame,.topline,footer,.actions,.guest,.check,.notice,.eyebrow,.primary,.back,.backbtn,.option,.month,.legend,.legend span,.pick,.numbers>div,.matches button,.toCheckout,.track button{display:flex;align-items:center;gap:10px}
+.mast .frame,.topline,main.frame > footer,.actions,.guest,.check,.notice,.eyebrow,.primary,.back,.backbtn,.option,.month,.legend,.legend span,.pick,.numbers>div,.matches button,.toCheckout,.track button{display:flex;align-items:center;gap:10px}
 .mast .frame{min-height:76px}
-.mast a,.primary,.toCheckout,footer a{text-decoration:none;color:inherit}
+.mast a,.primary,.toCheckout,main.frame > footer a{text-decoration:none;color:inherit}
 .brand{width:124px}
 .location,.eyebrow,.cover span,.preview,.chip{font-size:.69rem;line-height:1.45;font-weight:800;letter-spacing:.115em;text-transform:uppercase}
 .location{margin-left:7px;padding-left:18px;border-left:1px solid #55808b;color:#ccedeb}
 .back,.topline a{margin-left:auto}
 .back{font-size:.875rem;padding:12px 0;gap:7px}
-.back:hover,footer a:hover{text-decoration:underline}
+.back:hover,main.frame > footer a:hover{text-decoration:underline}
 .topline{font-size:.78rem;color:var(--text);margin:20px 0}
 .preview{display:inline-block;padding:5px 10px;background:#ffeadc;color:#8f360c;border-radius:5px;letter-spacing:.08em}
 .topline a{font-size:.82rem}
@@ -54,7 +54,7 @@ p{color:var(--text);font-size:.91rem;line-height:1.65;margin:10px 0 20px}
 small,.small,.legend,.card-text>span,.privacy .option>span:not(.chip,.tick,.price){font-size:.81rem;font-weight:500;line-height:1.58;color:var(--text)}
 small{display:block}
 .small{margin:10px 0 0}
-.actions,footer,.month,.numbers>div,.matches button{justify-content:space-between}
+.actions,main.frame > footer,.month,.numbers>div,.matches button{justify-content:space-between}
 .actions{border-top:1px solid #dfebe9;padding-top:20px;margin-top:23px}
 .backbtn,.actions a:not(.primary){min-height:46px;color:var(--green);font-size:.88rem;gap:4px}
 .backbtn:hover{text-decoration:underline}
@@ -173,8 +173,8 @@ small{display:block}
 .numbers .small{color:#c4dcdf}
 .toCheckout{width:100%;background:var(--green);color:white;margin-top:12px}
 .toCheckout:hover{background:var(--navy)}
-footer{margin:28px 0 32px;color:var(--text);font-size:.8rem}
-footer a{color:var(--green)}
+main.frame > footer{margin:28px 0 32px;color:var(--text);font-size:.8rem}
+main.frame > footer a{color:var(--green)}
 @media (max-height:790px) and (min-width:901px){
   .cover{height:128px}
   .pick{padding:7px 0}
@@ -276,7 +276,7 @@ footer a{color:var(--green)}
   .cover>div{padding:16px}
   .cover h2{font-size:1.58rem}
   .pick{padding:9px 0}
-  footer{margin:21px 0 24px;font-size:.71rem;gap:7px}
+  main.frame > footer{margin:21px 0 24px;font-size:.71rem;gap:7px}
 }
 @media (max-width:390px){
   .frame{width:calc(100% - 18px)}
@@ -553,7 +553,7 @@ button:disabled .daypart{color:var(--text)}
 .day-counter button:is(:focus-visible,:hover):enabled,.day-row button:last-child:is(:focus-visible,:hover){background:var(--sv-orange,#ff9357);color:white;text-shadow:0 1px 2px #522300b3}
 #day-count{width:61px;height:44px;padding:4px;text-align:center;background:white;border-radius:8px;font:800 1.15rem/1.4 "Plus Jakarta Sans",sans-serif;appearance:textfield;-moz-appearance:textfield}
 #day-count::-webkit-inner-spin-button,#day-count::-webkit-outer-spin-button{appearance:none;margin:0}
-#stage-1 .angler-question{font:650 clamp(22px,1.8vw,28px)/1.16 var(--display);letter-spacing:-.025em;margin:22px 0 0}
+
 .angler-question+p{margin:6px 0 14px}
 .day-editor{min-width:0}
 .day-editor .small{margin:5px 0 11px}
@@ -725,3 +725,80 @@ button:disabled .daypart{color:var(--text)}
 .guest-access>div{display:flex;align-items:center;gap:12px;flex-wrap:wrap;justify-content:space-between;padding-block:10px;border-top:1px solid var(--line)}
 .guest-access input{width:100%;font-size:.8rem}
 .guest-access button{display:flex;align-items:center;gap:8px;color:var(--green);border:1px solid #bbd0cc;border-radius:8px;background:white;padding:10px 12px;font-size:.83rem}
+
+/* The same responsive ship picker runs in the full and embedded planners. */
+.arrival{min-width:0;container-type:inline-size}
+.arrival .travel{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.arrival .travel .option{justify-content:center;min-height:57px;font-size:1rem}
+.arrival .when{margin:20px 0 14px}
+.arrival .local-info{padding:18px;background:var(--mist);align-self:start;border-radius:12px}
+.arrival .local-info :is(p,a){font-size:.86rem}
+.arrival .port-fields{gap:16px;margin:21px 0 0}
+.arrival .cruise-filters{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;font-size:.85rem;font-weight:750}
+.arrival .cruise-filters select,.calendar-toggle{background:#fff;border:1px solid var(--line);border-radius:9px;padding:8px 12px;min-height:47px;margin-top:5px;width:100%;font-size:.94rem;color:var(--deep);font-weight:650}
+.calendar-toggle{display:flex;align-items:center;justify-content:start;gap:8px}
+.calendar-toggle:hover,.arrival .cruise-filters select:hover{border-color:var(--sea)}
+.calendar-toggle svg{color:var(--green)}
+.calendar-toggle svg:last-child{margin-left:auto;transform:rotate(90deg)}
+.calendar-toggle[aria-expanded=true] svg:last-child{transform:rotate(-90deg)}
+#port-calendar{max-width:490px;width:100%;margin:auto}
+#port-calendar .jump,.more-ships{margin-top:12px;min-height:40px;font-size:.9rem}
+.arrival #call-heading{font:650 clamp(20px,3.5cqw,26px)/1.2 var(--display);letter-spacing:-.02em;margin:4px 0 5px;scroll-margin-top:125px}
+.ship-cards,.call-dates{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:13px}
+.ship-cards .ship-card{padding:0;overflow:hidden;align-items:stretch;justify-content:start;gap:0;text-align:left;min-width:0;border:2px solid var(--line);scroll-margin-top:120px}
+.ship-image{display:block;position:relative;aspect-ratio:2/1;width:100%;overflow:hidden;background:var(--mist)}
+.ship-image img,.ship-illustration{display:block;width:100%;height:100%;object-fit:cover}
+.ship-illustration{display:grid;place-items:center;color:var(--sea);font-size:2rem}
+.ship-image .tick{top:8px;right:8px;box-shadow:0 1px 6px #02222c4d}
+.ship-copy{display:flex;flex-direction:column;flex:1;padding:12px;gap:5px}
+.ship-line{font-size:.71rem;font-weight:800;color:var(--green);line-height:1.35;letter-spacing:.015em}
+.ship-copy strong{font:650 clamp(18px,2.9cqw,23px)/1.12 var(--display);letter-spacing:-.02em;margin-bottom:auto;color:var(--deep)}
+.first-call{color:var(--text);font-size:.74rem;padding-top:4px}
+.ship-cards .ship-clock,.call-dates .ship-clock{margin-top:5px;font-size:.72rem;line-height:1.45;font-weight:550;gap:5px}
+.ship-cards .ship-clock b,.call-dates .ship-clock b{font-size:clamp(12px,2.1cqw,15px);letter-spacing:-.025em}
+.ship-action{display:flex;align-items:center;justify-content:space-between;gap:5px;color:var(--green);font-size:.83rem;font-weight:800;margin-top:5px}
+.ship-action svg{stroke-width:2.5}
+.call-dates button{padding:10px;align-items:stretch}
+.call-dates strong{font-size:.92rem}
+.selected-call{scroll-margin-top:130px;display:flex;align-items:center;flex-wrap:wrap;justify-content:space-between;gap:6px;background:var(--foam);border-radius:10px;padding:12px 15px;font-size:.86rem;color:var(--green)}
+.selected-call strong{display:flex;gap:6px;align-items:center}
+.arrival .boarding-time{display:flex;flex-wrap:wrap;gap:5px;align-items:center}
+.arrival .boarding-time input{max-width:164px;margin:0 0 0 auto}
+.arrival #boarding-note{margin-top:-10px}
+.ship-foot{display:flex;flex-wrap:wrap;align-items:start;justify-content:space-between;gap:8px}
+.ship-credits{font-size:.75rem;color:var(--text);overflow-wrap:anywhere}
+.ship-credits summary{cursor:pointer;color:var(--green);font-weight:700}
+.ship-credits li{margin-block:6px}
+.ship-credits ul{padding-left:20px}
+#planner #advance:disabled{background:#e4eeec;color:#4b636a;text-shadow:none;box-shadow:none}
+@container (max-width:595px){
+ .ship-cards,.call-dates{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+ .ship-copy{padding:10px}
+ .ship-cards .ship-clock b,.call-dates .ship-clock b{font-size:.84rem}
+ .arrival .travel{gap:7px}
+ .arrival .travel .option{font-size:.88rem;padding:8px 4px;gap:6px;min-height:49px}
+}
+@container (max-width:440px){
+ .arrival .cruise-filters{grid-template-columns:1fr;gap:10px}
+ .arrival .cruise-filters select,.calendar-toggle{font-size:1rem}
+ .arrival .port-fields{gap:12px}
+ .arrival .travel .option{font-size:.79rem}
+ .arrival .boarding-time input{font-size:1rem}
+ .ship-card .ship-copy{padding:9px}
+ .ship-line,.first-call{font-size:.68rem}
+ .ship-cards .ship-clock,.call-dates .ship-clock{grid-template-columns:1fr;gap:2px}
+ .ship-clock>span{display:flex;align-items:center;justify-content:space-between;font-size:.68rem}
+ .ship-clock>span b{font-size:.78rem}
+ .ship-image .tick{width:18px;height:18px;top:6px;right:6px}
+ .ship-action{font-size:.76rem}
+}
+@container (max-width:279px){
+ .ship-cards,.call-dates,.arrival .travel{grid-template-columns:1fr}
+}
+
+.port-caption{position:absolute;bottom:0;left:0;padding:4px 7px;background:#052b39eb;color:#fff;font-size:.68rem;font-weight:700}
+.step-overline svg,.step-name svg,.arrival #call-heading svg{color:var(--green);margin-right:5px}
+.arrival #call-heading svg{width:.9em;height:.9em}
+.step-overline svg{width:16px;height:16px}
+.ship-foot .ship-credits summary{padding-block:4px;border:0;font-size:.8rem}
+.arrival .ship-foot{align-items:center}

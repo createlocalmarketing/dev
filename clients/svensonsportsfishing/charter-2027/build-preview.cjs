@@ -52,6 +52,7 @@ function publish(rel) {
     if (page.includes('book.js?')||rel==='dashboard.html'){
       page=page.replace(/<script defer src="[^"]*engine\.js[^"]*"><\/script>/,
         '<script defer src="/cruise-schedule.js?v=20261002"></script><script defer src="/engine.js?v=11"></script>');
+      if(page.includes('book.js?'))page=page.replace('<script defer src="/cruise-schedule.js','<script defer src="/ship-photos.js?v=20261230"></script><script defer src="/cruise-schedule.js');
       if(!page.includes('cruise-schedule.js')) throw Error('Missing ship schedule on '+rel);
     }
     fs.writeFileSync(dest,screens(page)
