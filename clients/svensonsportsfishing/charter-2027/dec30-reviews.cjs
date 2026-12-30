@@ -23,7 +23,7 @@ const star='<svg width="23" height="23" viewBox="0 0 24 24" aria-hidden="true"><
 const arrow='<svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>';
 function review(i,pos=0) {
   const r=rows[i];
-  const jump=pos?'<a class="sg-more" href="#guest-index">All 33 reviews</a>':'<a class="sg-more" href="/reviews/#guest-index">All 33 reviews '+arrow+'</a>';
+  const jump=pos?'<a class="sg-more" href="#guest-index">All 33 reviews '+arrow+'</a>':'<a class="sg-more" href="/reviews/#guest-index">All 33 reviews '+arrow+'</a>';
   return '<article class="sg-account" id="guest-story-'+(i+1)+'" aria-labelledby="sg-title-'+i+'"'+(pos>1?' hidden':'')+'>'+
     '<figure><div data-review-visual="'+i+'"></div><figcaption>Illustrative photo</figcaption></figure>'+
     '<div class="sg-copy"><div class="sg-score"><span role="img" aria-label="5 out of 5 stars">'+star.repeat(5)+'</span><span>Google review · Svenson Sportfishing</span></div>'+
@@ -87,7 +87,7 @@ const css=String.raw`
 #wf-reviews .sg-by strong{font-size:17px;color:#0a3441;font-weight:800}
 #wf-reviews .sg-actions{display:flex;flex-wrap:wrap;gap:10px 20px;margin-top:5px}
 #wf-reviews .sg-actions a{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:48px;padding:12px 0;font-size:16px;font-weight:800;line-height:1.35;text-decoration:none}
-#wf-reviews .sg-actions .sg-source{padding:13px 23px;border-radius:8px;background:#ff9558;color:#082c38}
+#wf-reviews .sg-actions .sg-source{padding:13px 23px;border-radius:8px;background:var(--sv-orange,#ff9357);color:#fff;text-shadow:var(--sv-label-shadow,0 1px 2px #522300b3)}
 #wf-reviews .sg-source svg{transform:rotate(-45deg)}
 #wf-reviews .sg-actions .sg-more{color:#08645f}
 #wf-reviews .sg-actions a:hover{text-decoration:underline}

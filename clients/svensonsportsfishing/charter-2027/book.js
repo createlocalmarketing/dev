@@ -179,8 +179,9 @@ const compactClock=t=>S.time(S.minutes(t)).replace(' ','&nbsp;');
 const nAnglers = n => n===1?'1 angler':`${n} anglers`;
 const chip = label => `<span class="chip">${label}</span>`;
 const paths={
+  copy:'M9 8h12v13H9zM5 16H3V3h12v2',reset:'M4 10a8 8 0 1 1 1 7M4 4v6h6',
   forecast:'M7 19a5 5 0 0 1 0-10 6 6 0 0 1 11 3 3 3 0 0 1 0 7Z',
-  left:'M15 5l-7 7 7 7',right:'M9 5l7 7-7 7',next:'M3 12h18m-7-7 7 7-7 7',check:'M4 13l5 5L20 6',
+  left:'M15 5l-7 7 7 7',right:'M9 5l7 7-7 7',check:'M4 13l5 5L20 6',
   calendar:'M4 5h16v16H4zM4 10h16M8 3v4m8-4v4',
   clock:'M22 12A10 10 0 1 1 2 12a10 10 0 1 1 20 0M12 6v6l4 3',
   boat:'M3 19q2 2 4 0t4 0 4 0 5 0M5 16l-2-5 9-3 9 3-2 5M6 9V5h12v4M10 5V2h4v3',
@@ -431,7 +432,7 @@ function matches(){
   }).slice(0,3);
   if(!candidates.length) return '';
   return `<div class="matches"><h3>Join a group nearby</h3><p class="small">Same species and trip length, with seats for your party.</p>
-    ${candidates.map(s=>`<button data-match="${s.date}" data-start="${s.start}"><span><b>${fmt(s.date)} · ${S.time(s.start)}</b><small>${nAnglers(s.join)} aboard · ${s.join+q.anglers>=4?'Your group meets the four-person minimum':'Still forming'}</small></span>${icon('next')}</button>`).join('')}</div>`;
+    ${candidates.map(s=>`<button data-match="${s.date}" data-start="${s.start}"><span><b>${fmt(s.date)} · ${S.time(s.start)}</b><small>${nAnglers(s.join)} aboard · ${s.join+q.anglers>=4?'Your group meets the four-person minimum':'Still forming'}</small></span>${icon('right')}</button>`).join('')}</div>`;
 }
 function timeStep(){
   const s=slots(), chosen=selected();
@@ -602,7 +603,7 @@ function profile(p,i,boatIndex,unitFee){
     <label class="product"><span class="sr">Angler ${i+1} license choice</span><select aria-label="Angler ${i+1} license choice" data-field="license-${i}">
       ${products.map(x=>`<option value="${x}" ${code===x?'selected':''}>${displayProduct(x,unitFee)}</option>`).join('')}</select></label>
       ${!i&&held?`<label class="check"><input type="checkbox" data-person="${i}" data-entry="held" ${p.held?'checked':''}>I already hold a valid ${held} for this trip.</label>`:''}`}
-    ${i?inviteFields(p,i):`<div class="demo-row"><b>Lead angler information</b><button data-sample>Fill test details</button></div>${fields(p,0)}`}
+    ${i?inviteFields(p,i):`<div class="demo-row"><b>Lead angler information</b><button data-sample>Fill test details ${icon('edit')}</button></div>${fields(p,0)}`}
   </div>`;
 }
 
@@ -630,11 +631,11 @@ function renderInvite(){
       <p>The lead guest selected coverage with the booking. Verify your eligibility at check-in. Ask the crew to correct any mismatched items before you fish.</p>
       ${held?`<label class="check"><input type="checkbox" data-person="0" data-entry="held" ${p.held?'checked':''}>I already hold a valid ${held} for the trip.</label>`:''}
       <p class="privacy-note"><b>Use fictional details only.</b> This test form saves only completion status. Names, contact details and ID numbers are discarded.</p>
-      <div class="person"><div class="demo-row"><b>Angler ${guestNo}</b><button data-sample>Fill test details</button></div>
+      <div class="person"><div class="demo-row"><b>Angler ${guestNo}</b><button data-sample>Fill test details ${icon('edit')}</button></div>
       ${fields(p,0)}</div>
     </div>
     ${failure?`<div role="alert" class="error">${escapeHTML(failure)}</div>`:''}
-    <div class="actions"><button class="primary" id="submit-invite">Complete test profile ${icon('next')}</button></div>`;
+    <div class="actions"><button class="primary" id="submit-invite">Complete test profile ${icon('right')}</button></div>`;
 }
 async function completeInvite(button){
   if(!invite||invite.ready||inviteSaved)return;
@@ -655,7 +656,7 @@ function partySummary(){
   return `<div class="roster-cta">
     <div><b>Other anglers · ${people.length-1}</b>
     <p class="small">${missing?`${missing} ${missing===1?'guest needs':'guests need'} details. Enter just a name for guests under 16.`:'Guest details complete. Only guests 16 or older need an invitation.'}</p></div>
-    <button data-roster="open">${missing?'Add anglers':'Edit anglers'} ${icon('next')}</button>
+    <button data-roster="open">${missing?'Add anglers':'Edit anglers'} ${icon('right')}</button>
   </div>`;
 }
 function guestScreen(){
@@ -663,13 +664,13 @@ function guestScreen(){
   const allocation=v.lines.flatMap((line,index)=>Array(line.anglers).fill(index));
   return `<section id="roster"><span class="eyebrow">Angler 1 · Paying guest</span><h1>Invite the rest of your party</h1>
     <p>Enter each guest’s name. For guests 16 or older, add a phone number or email so they can complete their own forms. You can choose their license coverage here.</p>
-    <div class="demo-row"><b>Use fictional contacts only</b><button data-fill-roster>Fill test contacts</button></div>
+    <div class="demo-row"><b>Use fictional contacts only</b><button data-fill-roster>Fill test contacts ${icon('edit')}</button></div>
     <div class="license">
       <div class="deadline"><b>Missing forms appear under your order</b>
         <p>Ketchikan is often a late cruise stop. Fill out forms before sailing to avoid limited internet at sea. If a form is missing, reminders are planned for these dates in Alaska time. This test sends no messages.</p>
         ${reminderPlan()}
       </div>
-      ${q.licenses.length>2?`<button class="copy-coverage" data-copy>Use Angler 1’s coverage for guests 16+</button>`:''}
+      ${q.licenses.length>2?`<button class="copy-coverage" data-copy>Use Angler 1’s coverage for guests 16+ ${icon('copy')}</button>`:''}
       <p>${multiDay()?coverageNote():fullDay()?'Only 3-day products are offered on full-day trips.':''} ${S.creditDays(q).length?`Each price includes the ${money(v.itemFee)} online booking fee per license or stamp.`:''}</p>
       ${people.slice(1).map((p,j)=>profile(p,j+1,allocation[j+1],v.itemFee)).join('')}
       <div class="license-totals">
@@ -678,7 +679,7 @@ function guestScreen(){
         <div><span>Party license add-ons</span><strong>${money(v.licenseCredit)}</strong></div>
       </div>
     </div>
-    <div class="actions"><button data-roster="back" class="backbtn">${icon('left')} Back</button><button class="primary" data-roster="save">Review checkout ${icon('next')}</button></div>
+    <div class="actions"><button data-roster="back" class="backbtn">${icon('left')} Back</button><button class="primary" data-roster="save">Review checkout ${icon('right')}</button></div>
   </section>`;
 }
 function showRoster(open){
@@ -723,7 +724,7 @@ function licensePanel(done=false){
       ${linksForGuests()}
       ${missing?`<p>Missing forms for ${nAnglers(missing)}. Sample reminders only, in Alaska time.</p>${reminderPlan()}`:''}
       <p>Names and identification were cleared. The dashboard keeps only product selections and completion status for this example.</p>
-      <a href="${receipt.account?'/account/':base+'dashboard.html?date='+q.date+'#license'}">Review license requests ${icon('next')}</a>${fees}${store}</div>`;
+      <a href="${receipt.account?'/account/':base+'dashboard.html?date='+q.date+'#license'}">Review license requests ${icon('right')}</a>${fees}${store}</div>`;
   }
   const service=v.itemFee;
   const baseFee=S.state().fee;
@@ -841,9 +842,9 @@ function showPromo(origin){
       `<p>Enter your code to check for savings before checkout.</p>
       <label for="cart-code">Your promo code</label>
       <input id="cart-code" type="text" autocapitalize="characters" spellcheck="false" maxlength="30" placeholder="Enter code" aria-describedby="cart-feedback">
-      <button type="submit" class="primary">Apply code</button>`}
+      <button type="submit" class="primary">Apply code ${icon('tag')}</button>`}
     <div id="cart-feedback" role="alert"></div>
-    <button type="button" class="promo-skip">${q.offer?'Keep offer and continue':'Continue without a code'}</button>
+    <button type="button" class="promo-skip">${q.offer?'Keep offer and continue':'Continue without a code'} ${icon('right')}</button>
     </div></form>`;
   $('#planner').append(box);
   const form=box.querySelector('form'),input=form.querySelector('input'),feedback=form.querySelector('[role=alert]');
@@ -922,7 +923,7 @@ function estimate() {
   const details=q.hours===3?'gilligan-salmon-tour':q.species==='combo'?'salmon-halibut-combo-charter':'ketchikan-'+q.species+'-fishing';
   const imageText={salmon:'Three anglers holding salmon on deck',halibut:'A halibut held beside the rail',combo:'A mixed catch on the rack at Clover Pass'};
   return `<div class="slip">
-    <div class="cover"><img src="${images[q.species]}" alt="${inline?imageText[q.species]:''}"><div><span>${r?'Demo reservation':'Clover Pass Marina'}</span><h2>${r?escapeHTML(r.id):'Your charter'}</h2></div>${inline?`<a class="sv-trip-info" href="/${details}/" target="_blank" rel="noopener" aria-label="Read about ${fish[q.species][0]} fishing in a new tab">Trip details</a>`:''}</div>
+    <div class="cover"><img src="${images[q.species]}" alt="${inline?imageText[q.species]:''}"><div><span>${r?'Demo reservation':'Clover Pass Marina'}</span><h2>${r?escapeHTML(r.id):'Your charter'}</h2></div>${inline?`<a class="sv-trip-info" href="/${details}/" target="_blank" rel="noopener" aria-label="Read about ${fish[q.species][0]} fishing in a new tab">Trip details ${icon('external')}</a>`:''}</div>
     <div class="selections">
       ${selectionRow(1,'Group',`${nAnglers(q.anglers)} · ${v.lines.length>1?v.lines.length+' boats':policies[q.privacy][0]}`,'person')}
       ${selectionRow(2,multiDay()?dayCount()+' fishing days':'Date',`${multiDay()?dateText():fmt(q.date)}, 2027`,'calendar')}
@@ -932,7 +933,7 @@ function estimate() {
       ${cr()?selectionRow(2,'Cruise ship',q.ship?`${escapeHTML(q.ship)} · ${compactClock(q.arrival)} – ${compactClock(q.departure)}${q.allAboard?' · All aboard '+compactClock(q.allAboard):''}`:'Choose your ship','clock'):''}
     </div>${rates}
   </div>
-  ${express&&!r&&!roster?`<button data-go="${selected()?5:4}" class="toCheckout">${selected()?"Review checkout":"Choose a departure"} ${icon('next')}</button>`:''}`;
+  ${express&&!r&&!roster?`<button data-go="${selected()?5:4}" class="toCheckout">${selected()?"Review checkout":"Choose a departure"} ${icon('right')}</button>`:''}`;
 }
 function finish() {
   const b=receipt.booking;
@@ -944,7 +945,7 @@ function finish() {
     ${receipt.account?notice('Your preview trip is saved to My trips and staff dispatch. Create angler invitation links in My trips.'):!receipt.persisted?notice('This browser blocked storage. Your example will disappear on reload.','warning'):notice('Your demo is saved in this browser. You can review it in the booking dashboard.')}
     ${b.adjustment?`<p>The group met its minimum. Your demo payment dropped by ${money(b.adjustment)} to the shared rate.</p>`:''}
     ${licensePanel(true)}
-    <div class="actions"><a href="${base}book.html">Plan another trip</a><a class="primary" href="${receipt.account?'/account/':base+'dashboard.html?date='+q.date}">${receipt.account?'My trips':'View dashboard'} ${icon('next')}</a></div>
+    <div class="actions"><a href="${base}book.html">Plan another trip ${icon('calendar')}</a><a class="primary" href="${receipt.account?'/account/':base+'dashboard.html?date='+q.date}">${receipt.account?'My trips':'View dashboard'} ${icon('right')}</a></div>
   </section>`;
 }
 function actions(){
@@ -952,8 +953,8 @@ function actions(){
   const next=['',multiDay()?'Choose dates':'Choose a date','Choose a trip','Find a time','Review checkout'];
   return `${failure?`<div class="error" role="alert">${escapeHTML(failure)}</div>`:''}
     <div class="actions">
-      ${!express&&step>1?jump(step-1,`${icon('left')} Back`,'backbtn'):express?`<a href="${base}book.html">Start over</a>`:''}
-      <button class="primary" id="advance">${final?!promoReviewed?'Continue to checkout':`Simulate ${money(priceFor(q).due)} ${q.payment==='deposit'&&!priceFor(q).assisted?'deposit':'payment'}`:next[step]} ${icon('next')}</button>
+      ${!express&&step>1?jump(step-1,`${icon('left')} Back`,'backbtn'):express?`<a href="${base}book.html">Start over ${icon('reset')}</a>`:''}
+      <button class="primary" id="advance">${final?!promoReviewed?'Continue to checkout':`Simulate ${money(priceFor(q).due)} ${q.payment==='deposit'&&!priceFor(q).assisted?'deposit':'payment'}`:next[step]} ${icon('right')}</button>
     </div>`;
 }
 function render(){

@@ -95,3 +95,95 @@ body main .rule-note div a{display:inline-flex;align-items:center;min-height:44p
 body main .sv-next{display:flex;align-items:center;gap:.4rem 1.8rem;flex-wrap:wrap;padding-block:clamp(28px,4vw,64px)}
 body main .sv-next h2{width:100%;margin:0 0 .4em;font-size:clamp(24px,2.3vw,38px)}
 body main .sv-next a{min-height:44px;display:inline-flex;align-items:center;max-width:100%}
+/* Leave headroom for high-density displays, including the actual cover crop. */
+@media (max-width:760px) and (min-resolution:1.5dppx){
+ body main .coast-photo[style]{
+   max-width:min(100%,round(down,calc(var(--native) / 2),1px));
+   border-radius:12px
+ }
+ body main .frame.coast-index .coast-photo{margin:14px auto 0}
+ body main .frame.coast-index:has(.coast-photo) nav{padding-top:12px}
+ body main .coast-photo>img.charter-original,
+ body main .sv-showcase .sv-still.scene .coast-photo img.charter-original{
+   height:min(50vw,round(down,calc(var(--photo-height) / 2),1px));
+   max-height:round(down,calc(var(--photo-height) / 2),1px);
+   aspect-ratio:auto
+ }
+ body main :is(.sv-still,.frame,.picture):has(>img[width="576"]){max-width:288px}
+ body main :is(.sv-still,.frame,.picture):has(>img[width="600"]){max-width:300px}
+ body main :is(.sv-still,.frame,.picture):has(>img[width="640"]){max-width:320px}
+ body main :is(.sv-still,.frame,.picture):has(>img[width="700"]){max-width:350px}
+ body main :is(.sv-still,.frame,.picture):has(>img[width="750"]){max-width:375px}
+ body main :is(.sv-still,.frame,.picture):has(>img){margin-inline:auto}
+ body main .gallery .photo:has(>img[width="614"]){width:min(100%,307px);justify-self:center}
+ body main .sv-fit-card>img.sv-choice-image{max-width:min(100%,var(--fit-limit,100%));margin-inline:auto}
+ body main .sv-fit-card>img.sv-choice-image[width="614"]{--fit-limit:307px}
+ body main .sv-fit-card>img.sv-choice-image[width="667"]{--fit-limit:333px}
+}
+@media(max-width:730px){
+ body .svm-tray .svm-tile{display:grid;grid-template-columns:minmax(86px,min(31%,142px)) minmax(0,1fr);grid-template-rows:1fr auto;align-items:center;padding:12px;gap:12px}
+ body .svm-tray .svm-photo:has(>img.charter-original){width:100%;border-radius:9px}
+ body .svm-tray .svm-photo img.charter-original{height:auto;max-height:144px;aspect-ratio:4/5;transform:none;object-fit:cover}
+ body .svm-tray .svm-tile .svm-detail{padding:0;min-width:0;overflow-wrap:anywhere}
+ body .svm-tray .svm-tile .svm-action{grid-column:1/-1;min-height:44px;margin:0}
+}
+main .sv-edition{padding-block:16px 30px;font-size:15px;color:#33555d;line-height:1.5}
+main .sv-edition a{display:inline-flex;align-items:center;min-height:44px;font-weight:700;text-decoration:underline;color:#08645d}
+
+/* Forward actions follow the label. Respect the cover link on a two-action card. */
+body main :is(.sv-trip-box .sv-short-action,.sv-book-open:not([hidden])){
+  display:flex;align-items:center;justify-content:center;gap:.54em;
+  color:#fff;text-shadow:var(--sv-label-shadow,0 1px 2px #522300b3)
+}
+body main svg.sv-forward{
+  flex:none;display:inline-block;pointer-events:none;width:1.07em;height:1.07em;
+  stroke-width:2.7;color:inherit;filter:drop-shadow(0 1px 1px #722c0070)
+}
+body main :is(.sv-tabs a,.ke-actions a,.kp-shortcuts a,.sv-tabs button):not([hidden]){
+  display:inline-flex;align-items:center;justify-content:center;gap:.5em
+}
+body main :is(.sv-pair>a.sv-choice,.btn:not(.main-book),.ke-actions a,#ke-view,#ke-more,.sv-tabs a,.kp-shortcuts a,.wf-jump a):not(:has(svg:not(.next),.sv-book-label)),
+body footer a.sv-foot-plan{gap:.5em}
+body main :is(.sv-pair>a.sv-choice,.btn:not(.main-book),.ke-actions a,#ke-view,#ke-more,.sv-tabs a,.kp-shortcuts a,.wf-jump a):not(:has(svg:not(.next),.sv-book-label))::before,
+body footer a.sv-foot-plan:not(:has(svg))::before{
+  content:"";order:2;display:inline-block;box-sizing:border-box;pointer-events:none;
+  width:.54em;height:.54em;flex:none;margin-right:.18em;
+  border:solid currentColor;border-width:2px 2px 0 0;transform:rotate(45deg)
+}
+body .svm-book .main-book{gap:5px}
+body .svm-book>.main-book>svg.ic.next{display:block;flex:none;color:#fff;width:17px;height:17px}
+body .svm-book>.main-book>svg.ic.next{order:-1}
+body .svm-book>.main-book>svg.ic.next path{d:path("M4 5h16a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1ZM7 3v4m10-4v4M3 10h18M8.5 15.5l2.5 2.4 4.8-5");stroke-width:2}
+body main .sv-pair>a.sv-choice:last-child,
+body main .sv-pair>a.sv-choice:is(:hover,:focus-visible),
+body main :is(.sv-story-link,.sv-showcase .sv-copy>.btn):is(:hover,:focus-visible),
+body main .sv-story-controls button.sv-arrow:is(:hover,:focus-visible),
+body main .hero .controls button[data-dir]:is(:hover,:focus-visible),
+body .svm-book>.main-book,body main .sv-trip-box:is(:hover,:focus-visible) .sv-short-action,
+body .hb-links a.hb-route:is(:hover,:focus-visible),body .hb-toggle:is(:hover,:focus-visible) .hb-switch,
+body .sv-film-screen button.sv-sound:hover,body .dr-main button:is(.kp-day,.kp-add):is(:hover,:focus-visible){
+ color:#fff;text-shadow:var(--sv-label-shadow,0 1px 2px #522300b3)
+}
+body main .sv-choice :is(.sv-book-label,.sv-story-icon),body main .sv-story-link:hover svg,
+body .svm-book .main-book svg,body main .sv-story-controls .sv-arrow:hover svg,
+body main .hero .controls button[data-dir]:hover svg{color:inherit}
+@media(max-width:580px){
+ body main .sv-trip-box .sv-short-action{gap:4px;padding-inline:5px;text-wrap:balance}
+ body main .sv-trip-box .sv-short-action .sv-forward{width:14px;height:14px}
+ body .svm-book>.main-book>svg.ic.next{width:13px;height:13px}
+ body .svm-book .main-book{gap:2px;padding-inline:7px 0}
+}
+/* Existing arrows are navigation icons, independent of the section controls. */
+body main .wf-jump a>svg:last-child,body main .kp-shortcuts a:first-child>svg:last-child{
+  display:block;flex:none;color:inherit;stroke:currentColor;pointer-events:none
+}
+body main .chapter-layout aside>a:not(:has(svg)){
+ display:flex;align-items:center;justify-content:space-between;gap:.6em
+}
+body main .chapter-layout aside>a:not(:has(svg))::after{
+ content:"";display:inline-block;width:.48em;height:.48em;flex:none;margin-right:.22em;
+ border:solid currentColor;border-width:2px 2px 0 0;transform:rotate(45deg)
+}
+@media(max-width:580px){
+ body main .sv-trip-box .sv-short-action{min-height:51px}
+}

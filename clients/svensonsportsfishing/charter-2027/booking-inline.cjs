@@ -87,6 +87,6 @@ module.exports = function inlineBooking(html, rel) {
     banner.replace('href="../book.html?'+query+'"','href="#booking-easy"'));
   // angler.js must see #planner first so signed-in previews use the guest service.
   return html.replace('</head>',
-    '<link rel="stylesheet" href="/booking-boxes.css?v=1"><link rel="preload" href="/book.css?v=9" as="style"><link rel="stylesheet" href="/booking-inline.css?v=1">'+
-    '<script defer src="/booking-inline.js?v=5"></script><script defer src="/book.js?v=14"></script></head>');
+    '<link rel="stylesheet" href="/booking-boxes.css?v=1"><link rel="preload" href="/book.css?v=2026123017" as="style"><link rel="stylesheet" href="/booking-inline.css?v=2026123017">'+
+    '<script defer src="/booking-inline.js?v=2026123017"></script><script defer src="/book.js?v=14"></script></head>');
 };

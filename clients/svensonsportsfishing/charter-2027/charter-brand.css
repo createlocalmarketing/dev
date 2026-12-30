@@ -53,7 +53,6 @@ body main .picture img[src$="/salmon-trip.webp"]{object-position:center 72%}
  background:var(--choice-accent);border-color:var(--choice-accent);
  color:white;box-shadow:none;text-shadow:var(--choice-shadow)
 }
-#summary .toCheckout svg{display:none}
 #planner .option[aria-pressed=true] .tick{border-color:white;box-shadow:0 0 0 1px var(--choice-accent)}
 #planner .option[aria-pressed=true] .tick svg{color:white}
 #planner .count-grid .option[aria-pressed=true] span{color:inherit}

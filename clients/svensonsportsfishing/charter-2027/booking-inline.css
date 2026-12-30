@@ -30,7 +30,6 @@
 :host .numbers{padding:15px 21px}
 :host .primary,:host .sv-trip-info,:host .roster-cta button{background:var(--sea);color:#fff;box-shadow:none;border-radius:7px;font-weight:800}
 :host .primary:is(:hover,:focus-visible),:host .sv-trip-info:is(:hover,:focus-visible),:host .roster-cta button:is(:hover,:focus-visible){background:var(--accent);color:white;text-shadow:0 1px 2px #522300b3}
-:host .primary svg{display:none}
 :host .count-grid .option[aria-pressed=true]{background:var(--sea);color:white}
 :host .count-grid .option[aria-pressed=true] span{color:white}
 :host .count-grid .option:is(:focus-visible,:hover):not(:disabled){background:var(--accent);border-color:var(--accent);color:white;box-shadow:none;text-shadow:0 1px 2px #522300b3}

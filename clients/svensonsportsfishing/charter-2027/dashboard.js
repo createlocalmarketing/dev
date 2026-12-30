@@ -2,6 +2,7 @@
 (() => {
 const S=window.Svenson, $=s=>document.querySelector(s);
 const paths={
+ copy:'M9 8h12v13H9zM5 16H3V3h12v2',edit:'M3 21l1-5L17 3l4 4L8 20zM14 6l4 4',
  boat:'M3 19q2 2 4 0t4 0 4 0 5 0M5 16l-2-5 9-3 9 3-2 5M6 9V5h12v4M10 5V2h4v3',
  book:'M5 4h14v17H5zM8 2v4m8-4v4M8 10h8m-8 4h5',
  match:'M4 5h3c4 0 6 14 10 14h4m-3-3 3 3-3 3M4 19h3q2 0 3.5-3M14 8q1.5-3 3-3h4m-3-3 3 3-3 3',
@@ -196,7 +197,7 @@ function manifests(){
 const licenseName=code=>code==='self'?'Guest handles':code==='exempt'?'Exemption claimed':code==='covered'?'Existing coverage':S.products[code].label;
 function creditRow(b,c,i){
   const key=esc(b.id)+','+i+',';
-  const act=(name,title,style='')=>`<button class="btn ${style}" data-credit="${key+name}">${title}</button>`;
+  const act=(name,title,style='')=>`<button class="btn ${style}" data-credit="${key+name}">${title} ${icon('right')}</button>`;
   const actions=[];
   if(c.status==='Pending')actions.push(act('arrive','Confirm arrival','solid'),act('miss','No-show'));
   if(['Pending','Arrived'].includes(c.status))actions.push(act('cancel','Cancel license request'));
@@ -241,7 +242,7 @@ function creditAction(key){
     return:['Record state credit return',`Simulate returning the unissued ${money(c.price)} state amount. This does not change the separate online booking fee.`],
     retain:['Retain agreed fee',`Record ${money(c.service)} of the agreed online booking fee as retained for a guest no-show. The state amount remains separate.`]
   }[action];
-  openPanel(details[0],`<h3>${esc(id)} · ${angler(b,Number(i))}</h3><p>${licenseName(c.code)}</p><p>${details[1]}</p><div class="row wrap"><button class="btn" data-dismiss>Go back</button><button class="btn solid" data-apply="${esc(key)}">Confirm simulation</button></div>`);
+  openPanel(details[0],`<h3>${esc(id)} · ${angler(b,Number(i))}</h3><p>${licenseName(c.code)}</p><p>${details[1]}</p><div class="row wrap"><button class="btn" data-dismiss>${icon('left')} Go back</button><button class="btn solid" data-apply="${esc(key)}">${icon('check')} Confirm simulation</button></div>`);
 }
 
 
@@ -255,10 +256,10 @@ function guestRow(b,i){
     <div class="sub">${licenseName(b.licenses[i])}${records.length?' · '+records.length+' simulated reminders':''}</div>
     ${fixed?'':`<div class="row wrap">
       ${!ready?(window.SvensonBridge?
-        `<button class="btn" data-copy="${where}">Copy invite link</button>`:
+        `<button class="btn" data-copy="${where}">${icon('copy')} Copy invite link</button>`:
         `<a class="btn" href="${link}">Open guest form ${icon('external')}</a>`):''}
-      ${!ready&&['email','phone'].includes(kind)?`<button class="btn" data-reminder="${where}">Simulate reminder</button>`:''}
-      <button class="btn ${ready?'':'solid'}" data-complete="${where},${ready?'0':'1'}">${ready?'Reopen':'Mark complete'}</button>
+      ${!ready&&['email','phone'].includes(kind)?`<button class="btn" data-reminder="${where}">${icon('clock')} Simulate reminder</button>`:''}
+      <button class="btn ${ready?'':'solid'}" data-complete="${where},${ready?'0':'1'}">${icon(ready?'reset':'check')} ${ready?'Reopen':'Mark complete'}</button>
     </div>`}
     <div class="guest-result sub" role="status"></div>
   </div>`;
@@ -277,7 +278,7 @@ function formPanel(id){
       <h3>Boat ${x.boat} · Capt. ${crew[x.boat]} · ${x.anglers} anglers</h3>
       ${x.invites.map((_,i)=>guestRow(x,i)).join('')}
     </section>`).join('')}
-    <button type="button" class="btn" data-dismiss>Done</button>`);
+    <button type="button" class="btn" data-dismiss>${icon('check')} Done</button>`);
 }
 async function copyInvite(button){
   const [id,i]=button.dataset.copy.split(',');
@@ -315,14 +316,14 @@ function licenses(){
 function rates(){
   const cols=['Shared / open','Private 2','Private 3','Private 4–6'];
   const visible=i=>i||data.sharing;
-  return `<form id="fee" class="card padded stack"><h2>Online booking fee</h2><p class="sub">State prices stay fixed. Svenson charges half the solo fee per item on bookings for two or more anglers, even if only one requests a license. A license and a king stamp count as two items. Changes affect new sample bookings only.</p><div class="notice">Solo · ${money(data.fee)} per item &nbsp; / &nbsp; 2+ anglers · ${money(Math.round(data.fee*50)/100)} per item (50% off)</div><p class="sub">Rates are locked when each party books.</p><div class="row wrap"><label class="field">Solo fee per license or stamp ($)<input name="fee" type="number" min="0" max="9999" step=".01" required value="${data.fee}"></label><button class="btn solid" type="submit">Save fee</button></div></form>
+  return `<form id="fee" class="card padded stack"><h2>Online booking fee</h2><p class="sub">State prices stay fixed. Svenson charges half the solo fee per item on bookings for two or more anglers, even if only one requests a license. A license and a king stamp count as two items. Changes affect new sample bookings only.</p><div class="notice">Solo · ${money(data.fee)} per item &nbsp; / &nbsp; 2+ anglers · ${money(Math.round(data.fee*50)/100)} per item (50% off)</div><p class="sub">Rates are locked when each party books.</p><div class="row wrap"><label class="field">Solo fee per license or stamp ($)<input name="fee" type="number" min="0" max="9999" step=".01" required value="${data.fee}"></label><button class="btn solid" type="submit">${icon('check')} Save fee</button></div></form>
     <div class="notice">Prices are in USD per angler. Seven guests pay the four-person rate for boat one and the three-person rate for boat two. Six- and ten-hour rates are estimates. Edits only affect future samples.</div>
-    <form id="rates" class="card"><div class="head"><h2>Rate matrix</h2><button class="btn solid" type="submit">Save rates</button></div>
+    <form id="rates" class="card"><div class="head"><h2>Rate matrix</h2><button class="btn solid" type="submit">${icon('check')} Save rates</button></div>
     <div class="tablewrap"><table class="rates"><thead><tr><th>Trip</th>${cols.filter((_,i)=>visible(i)).map(c=>`<th>${c}</th>`).join('')}</tr></thead><tbody>${S.species.map(s=>Object.entries(data.rates[s]).map(([h,vals])=>`<tr class="${Number(h)===S.durations(s)[0]?'rate-start':''}"><td><b>${h==='3'?'Gilligan’s':cap(s)} · ${h}h</b> ${h==='3'?'<small>Salmon</small>':['6','10'].includes(h)?'<small>Estimate</small>':''}</td>${vals.map((v,i)=>!visible(i)?'':`<td><input type="number" required min="1" max="9999" name="${s}-${h}-${i}" value="${v}" aria-label="${cap(s)} ${h} hours ${cols[i]}"></td>`).join('')}</tr>`).join('')).join('')}</tbody></table></div></form>
     <section class="card padded stack"><h2>Planning assumptions</h2>${row('Turnaround','60 minutes')}${data.sharing?row('Shared confirmation','4 anglers'):row('Private party','2–24 anglers')}${row('Maximum load','6 anglers')}${row('Shuttle','14 seats')}${row('Standard deposit','30% including estimated tax')}${row('Preview tax','8% Apr–Sep · 6.5% Oct–Mar')}${row('Provisional halibut holds','Wednesdays, May 12 – Sep 8, pending 2027 rules')}<p class="sub">Confirm actual rates, taxes, regulations and schedules before accepting reservations.</p></section>
     <section class="card padded stack"><div class="row between wrap"><h2>Operator preview</h2><span class="tag">${data.sharing?'Other charter company':'Svenson · Private only'}</span></div>
       <p class="sub">Svenson books private boats. A separate sample company offers shared and open departures. Switching changes this browser’s booking flow, rate card and fleet. Each keeps its own records.</p>
-      <div><button type="button" class="btn" data-operator>${data.sharing?'Return to Svenson':'Preview another operator'}</button></div></section>`;
+      <div><button type="button" class="btn" data-operator>${icon('people')} ${data.sharing?'Return to Svenson':'Preview another operator'}</button></div></section>`;
 }
 const promoSizes=new Map();
 const promoLink=(id,n)=>{
@@ -354,7 +355,7 @@ function promoCart(o){
     </div>
     <p class="sub" data-cart-boats>${promoBoats(o,n)}</p>
     <label class="field">Prefilled cart link<input type="url" data-cart-link readonly spellcheck="false" value="${link}"></label>
-    <div class="row wrap"><button type="button" class="btn" data-copy-cart>Copy link</button>
+    <div class="row wrap"><button type="button" class="btn" data-copy-cart>${icon('copy')} Copy link</button>
       <a class="btn solid" data-open-cart href="${link}" target="_blank" rel="noopener noreferrer">Open cart ${icon('external')}</a></div>`;
 }
 function offers(){
@@ -368,7 +369,7 @@ function offers(){
   </div>
   <div class="smallgrid">${data.offers.map(o=>`<section data-promotion="${esc(o.id)}" class="card padded stack" style="overflow-wrap:anywhere">
     <div class="row between wrap"><span class="tag ${o.active?'':'grey'}"><i></i>${o.active?'Active':'Paused'}</span>
-      <button class="btn" type="button" data-deal="${esc(o.id)}">Edit offer</button></div>
+      <button class="btn" type="button" data-deal="${esc(o.id)}">${icon('edit')} Edit offer</button></div>
     <div><h2>${esc(o.title)}</h2><p class="sub">${esc(trip(o))} · ${o.hours} hours · ${o.min===(o.max||6)?o.min:o.min+'–'+(o.max||6)} anglers</p></div>
     ${row('Promotion code',o.code?esc(o.code):'Link only')}
     ${row('Group discount',money(o.base))}${row('Per extra angler',money(o.extra))}
@@ -429,7 +430,7 @@ function reservation(id){
     ${q.assisted?`<div class="notice stack">${row('State prepayment',money(q.licenseTotal))}${row('Online booking fee · '+q.items+' × '+money(q.itemFee)+(b.anglers>=2?' (50% off)':''),money(q.serviceFee))}${row('Total due at checkout',money(q.due))}<button class="text" data-ledger>Review angler credits →</button></div>`:''}
     ${row(b.status==='Cancelled'?'Charter refund preview':'Charter balance',money(b.status==='Cancelled'?q.charterDue:q.balance))}
     ${b.adjustment?row('Match refund preview',money(b.adjustment)):''}
-    ${S.active(b)?`<div class="rule"></div><div class="row between"><label class="field">${b.tripId?'Move this day only':g.length>1?'Move all parties':'Move trip'}<select id="vessel">${S.boats.filter(n=>n!==b.boat).map(n=>`<option value="${n}">Boat ${n} · ${crew[n]}</option>`).join('')}</select></label><button class="btn" data-move="${b.id}">Reassign</button></div><div id="err" class="danger" role="alert"></div><div class="row wrap"><button class="btn danger" data-cancel="${b.id}">${b.tripId?'Cancel all fishing days':b.groupId?'Cancel entire party':'Cancel reservation'}</button><button class="btn" data-license="${b.id}">Simulate link resend</button></div>`:''}`);
+    ${S.active(b)?`<div class="rule"></div><div class="row between"><label class="field">${b.tripId?'Move this day only':g.length>1?'Move all parties':'Move trip'}<select id="vessel">${S.boats.filter(n=>n!==b.boat).map(n=>`<option value="${n}">Boat ${n} · ${crew[n]}</option>`).join('')}</select></label><button class="btn" data-move="${b.id}">${icon('match')} Reassign</button></div><div id="err" class="danger" role="alert"></div><div class="row wrap"><button class="btn danger" data-cancel="${b.id}">${icon('close')} ${b.tripId?'Cancel all fishing days':b.groupId?'Cancel entire party':'Cancel reservation'}</button><button class="btn" data-license="${b.id}">${icon('license')} Simulate link resend</button></div>`:''}`);
 }
 function confirmMerge(ids){
   const m=matches.find(x=>x.a.id+','+x.b.id===ids);
@@ -461,7 +462,7 @@ function dealForm(id){
     <label class="field check"><input type="checkbox" name="active" ${o.active?'checked':''}>${window.SvensonBridge?'Active for guest checkout':'Active in this browser'}</label>
     <div class="notice" id="example" aria-live="polite"></div>
     <p id="promo-error" class="danger" role="alert" hidden></p>
-    <button class="btn solid" type="submit">Save promotion</button></form>`);
+    <button class="btn solid" type="submit">${icon('check')} Save promotion</button></form>`);
   const form=$('#offer');
   form.addEventListener('input',e=>{
     const field=e.target;
@@ -519,12 +520,12 @@ async function saveOffer(form){
 }
 function crewText(n){
   const text=`Boat ${n} · Capt. ${crew[n]} · ${timeDate(date)} AK<br>${dayByBoat(n).map(b=>`${span(b)} · ${b.id} · ${b.status}<br>${b.anglers} anglers · ${cap(b.species)} · ${money(b.quote.balance)} due · Shuttle ${b.shuttle?'yes':'no'}`).join('<br><br>')}`;
-  openPanel('Captain text preview',`<div class="callout">${text}</div><p class="sub">Sample manifest only. Nothing is sent.</p><button class="btn" data-dismiss>Done</button>`);
+  openPanel('Captain text preview',`<div class="callout">${text}</div><p class="sub">Sample manifest only. Nothing is sent.</p><button class="btn" data-dismiss>${icon('check')} Done</button>`);
 }
 $('#menu').onclick=()=>drawer(true);
 $('#shade').onclick=$('#close').onclick=()=>drawer(false);
 nav.onclick=()=>drawer(false);
-$('#reset').onclick=()=>openPanel('Reset this preview?',`<p>This restores the sample schedule, rates and promotions and removes any test reservations you added in this browser.</p><div class="row"><button class="btn" data-dismiss>Keep changes</button><button class="btn danger" data-reset>Reset sample data</button></div>`);
+$('#reset').onclick=()=>openPanel('Reset this preview?',`<p>This restores the sample schedule, rates and promotions and removes any test reservations you added in this browser.</p><div class="row"><button class="btn" data-dismiss>${icon('check')} Keep changes</button><button class="btn danger" data-reset>${icon('reset')} Reset sample data</button></div>`);
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&side.classList.contains('shown')){drawer(false);$('#menu').focus()}});
 document.addEventListener('change',e=>{
   if(e.target.hasAttribute('data-prefill'))return updateCart(e.target);
@@ -554,7 +555,7 @@ document.addEventListener('click',event=>{
     const b=rows.find(x=>x.id===d.cancel),party=S.itinerary(data,b);
     const dates=[...new Set(party.map(x=>x.date))];
     const scope=b.tripId?`${pax(dailyParty(b))} seats per day on all ${dates.length} dates, including all boats`:`${pax(party)} seats${party.length>1?' across all '+party.length+' boats':''}`;
-    openPanel('Cancel '+esc(b.tripId||b.id)+'?',`${b.tripId?`<p>${dates.map(timeDate).join(' · ')}</p>`:''}<p>Release ${scope} and simulate a ${money(value(party,'charterDue'))} charter refund. ${party.some(x=>x.quote.assisted)?'Unissued state credits require separate review.':''} ${b.privacy!=='private'?'Any parties left below four anglers return to matching.':''}</p><div class="row"><button class="btn" data-view="${b.id}">Go back</button><button class="btn danger" data-confirm="${b.id}">Confirm cancellation</button></div>`);return;
+    openPanel('Cancel '+esc(b.tripId||b.id)+'?',`${b.tripId?`<p>${dates.map(timeDate).join(' · ')}</p>`:''}<p>Release ${scope} and simulate a ${money(value(party,'charterDue'))} charter refund. ${party.some(x=>x.quote.assisted)?'Unissued state credits require separate review.':''} ${b.privacy!=='private'?'Any parties left below four anglers return to matching.':''}</p><div class="row"><button class="btn" data-view="${b.id}">${icon('left')} Go back</button><button class="btn danger" data-confirm="${b.id}">${icon('close')} Confirm cancellation</button></div>`);return;
   }
   if('confirm' in d)return result(S.update(d.confirm,'cancel'),'Test booking cancelled. No payment was changed.');
   if('ledger' in d){modal.close();location.hash='license';return}

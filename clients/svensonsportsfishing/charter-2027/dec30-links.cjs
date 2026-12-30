@@ -20,6 +20,8 @@ module.exports.prepare=out=>{
   if(!html.includes(nav))throw Error('Missing Ketchikan related guides');
   fs.writeFileSync(file,html.replace(nav,nav+Object.entries(guides).map(([url,label])=>'<a class="text-link" href="/'+url+'/">'+label+'</a>').join('')));
   const links={
+    'boats-and-gear':['For days away from the charter',['directory/outdoors/fishing-rentals','Rent fishing gear for an independent outing'],['directory/outdoors/equipment-rentals','Find equipment for a day ashore']],
+    'policies':['Website and booking terms',['terms','Read the terms that apply to site visitors']],
     'cruise-ship-fishing':['Breakfast before the boat leaves',['directory/food/bakeries','Pick up pastries for the crossing'],['directory/food/cafes','Find a café near your stop']],
     'inside-ketchikan':['A walk through town',['directory/food/breweries','Explore local breweries'],['directory/shop/native-art','Browse Alaska Native art in Ketchikan'],['news/arts-culture','Catch up on the local arts calendar']],
     'alaska-hunting-guide':['Before and after a hunt',['directory/outdoors/hunting-outfitters','Find a local hunting outfitter'],['directory/game-care/game-meat-processing','Ask a processor about game meat'],['directory/game-care/taxidermists','Contact a Ketchikan taxidermist']],

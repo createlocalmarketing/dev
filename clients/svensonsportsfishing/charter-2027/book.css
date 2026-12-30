@@ -59,7 +59,7 @@ small{display:block}
 .backbtn,.actions a:not(.primary){min-height:46px;color:var(--green);font-size:.88rem;gap:4px}
 .backbtn:hover{text-decoration:underline}
 .primary,.toCheckout{justify-content:center;border-radius:11px;min-height:51px;font-weight:800;padding:12px 23px;font-size:.94rem;transition:background .16s,box-shadow .16s}
-.primary{margin-left:auto;background:var(--accent);color:#142822;box-shadow:0 5px 12px #b4460a21}
+.primary{margin-left:auto;background:var(--accent);color:#fff;text-shadow:var(--sv-label-shadow,0 1px 2px #522300b3);box-shadow:0 5px 12px #b4460a21}
 .primary:hover{background:#ff8144;box-shadow:0 5px 16px #b4460a29}
 .jump{color:var(--green);text-decoration:underline;text-underline-offset:2px}
 .option{position:relative;justify-content:center;flex-direction:column;gap:4px;border:1.5px solid var(--line);border-radius:13px;background:#fff;min-height:47px;transition:background .16s,border-color .16s}
@@ -621,3 +621,18 @@ button:disabled .daypart{color:var(--text)}
 #cart-feedback:not(:empty){font-size:.85rem;line-height:1.5;margin-top:12px;color:#833410}
 #charter-promo p{overflow-wrap:anywhere}
 @media(max-width:450px){.promo-content{padding:19px}.promo-title{padding:11px 14px;font-size:.69rem}.promo-title button{height:34px;width:34px}}
+
+/* Keep the checkout actions readable wherever the planner is mounted. */
+:is(#planner,#summary,#charter-promo) :is(.primary,.toCheckout,.sv-trip-info,.roster-cta button):not(:disabled){
+  color:#fff;text-shadow:var(--sv-label-shadow,0 1px 2px #522300b3)
+}
+.sv-trip-info,.roster-cta button,.demo-row button,.copy-coverage,#charter-promo .promo-skip{
+  display:inline-flex;align-items:center;justify-content:center;gap:.5em
+}
+:is(.primary,.toCheckout,.sv-trip-info,.roster-cta button,.promo-skip,.copy-coverage,.demo-row button)>svg{
+  color:inherit;flex:none;stroke-width:2.35;pointer-events:none
+}
+:is(.primary,.toCheckout,.roster-cta button,.sv-trip-info)>svg{
+  filter:drop-shadow(0 1px 1px #52230070)
+}
+:is(.primary,.toCheckout,.backbtn,.roster-cta button,.promo-skip){line-height:1.32;min-width:0;text-align:center}
