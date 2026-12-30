@@ -174,7 +174,7 @@ body main .hero .controls button[data-dir]:hover svg{color:inherit}
  body .svm-book .main-book{gap:2px;padding-inline:7px 0}
 }
 /* Existing arrows are navigation icons, independent of the section controls. */
-body main .wf-jump a>svg:last-child,body main .kp-shortcuts a:first-child>svg:last-child{
+body main .wf-jump a>svg:last-child,body main .kp-shortcuts a:first-child>svg.kp-icon:last-child{
   display:block;flex:none;color:inherit;stroke:currentColor;pointer-events:none
 }
 body main .chapter-layout aside>a:not(:has(svg)){
