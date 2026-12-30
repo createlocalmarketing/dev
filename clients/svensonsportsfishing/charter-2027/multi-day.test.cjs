@@ -98,9 +98,9 @@ test('invalid schedules, closures and one-day offers cannot partially reserve da
   for(const changes of [{offer:'halibut',species:'halibut',anglers:4},{privacy:'shared'},{travel:'cruise'},{shuttle:true}]){
     assert.equal(S.book({...trip,...changes}).ok,false);
   }
-  const closed={...trip,dates:[first,'2027-07-06'],species:'combo',hours:6};
+  const closed={...trip,dates:[first,'2027-07-07'],species:'combo',hours:6};
   assert.equal(S.slots(closed).some(s=>s.available),false);
-  assert.match(S.book(closed).error,/Jul 6.*Halibut/);
+  assert.match(S.book(closed).error,/Jul 7.*Halibut/);
   assert.equal(writes,0);
   assert.deepEqual(store,before);
 });

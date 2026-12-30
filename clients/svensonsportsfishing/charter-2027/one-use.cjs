@@ -2,6 +2,7 @@
 const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto');
 const media=require('./media-seo.cjs'),share=require('./share-cards.cjs');
 const photos=media.photos;
+const shots=require('./charter-images.cjs');
 const products=require('./merch-small.json');
 const intermediate=require('./hero-688.json');
 const origin='https://svenson.createlocalmarketing.com';
@@ -9,27 +10,29 @@ const strip=t=>t.replace(/<[^>]+>/g,' ').replace(/\s+/g,' ').trim();
 const plain=t=>strip(t).replaceAll('&amp;','&').replaceAll('&#x27;',"'").replaceAll('&#39;',"'").replaceAll('&quot;','"');
 const escape=t=>String(t).replaceAll('&','&amp;').replaceAll('"','&quot;').replaceAll('<','&lt;');
 const headlines={
- 'cruise-ship-fishing':'shuttle','ketchikan-salmon-fishing':'salmon-action',
+ 'cruise-ship-fishing':'shuttle','ketchikan-salmon-fishing':2,
  'ketchikan-halibut-fishing':'trip-gear','salmon-halibut-combo-charter':'license-guide',
  'gilligan-salmon-tour':'fishing-report',
- 'ketchikan':'ketchikan-creek-street','trip-planning':'sv-ktn-binoculars',
+ 'ketchikan':6,'trip-planning':'sv-ktn-binoculars',
  'travel-guides':'ketchikan-downtown-shuttle','inside-ketchikan':'ketchikan-historical-museum',
  'contact':'sv-ktn-harbor','plan':'sv-ktn-port','deals':'ketchikan-ketch-inn',
- 'news':'ketchikan-hillside-homes','reviews':'sv-ktn-eagle',
- 'boats-and-gear':'boat-gear','captains':'trip-island',
+ 'news':7,'reviews':'sv-ktn-eagle',
+ 'boats-and-gear':'boat-gear','captains':3,
  'blog':'sv-ktn-creek','things-to-do':'sv-ktn-floatplane',
- 'fishing-reports':'fishing-line','events':'ketchikan-blueberry-festival',
- 'directory':'ketchikan-alaska-fish-house','alaska-fishing-guide/rockfish':'crew-photo',
+ 'fishing-reports':4,'events':8,
+ 'directory':'ketchikan-alaska-fish-house','alaska-fishing-guide/rockfish':5,
  'hiking-trails':'ketchikan-tongass-trail','parks-public-lands':'sv-ktn-valley',
  'travel-guides/senior-visitors':'ketchikan-rainforest-tour',
  'deals/shopping':'ketchikan-local-jewelry'
 };
-const slides={'':['guest-catch','boat-salmon','guest-trip','salmon','boat-halibut','boat-crew'],
+const slides={'':['guest-catch',0,'guest-trip','salmon-action',1,'boat-crew'],
  'ketchikan-fishing-charters':['charter','all-day','hero-poster']};
 function photoMarkup(id,first=true){
+ if(typeof id==="number")return shots.markup(shots.registry.wide[id],"feature",first);
  const p=photos[id];
  if(!p)throw Error('Unknown editorial image '+id);
- return media.images('<img src="'+p.src+'" alt="'+escape(p.alt)+'">','en',!first);
+ // Carousel shots fill a taller crop than their width implies. Use the full source.
+ return media.images('<img src="'+p.src+'" alt="'+escape(p.alt)+'">','en',!first).replace(/ (srcset|sizes)="[^"]*"/g,'');
 }
 function relocate(html,key,card){
  const bookingTitles={'':'Plan your private charter','ketchikan-fishing-charters':'Compare departure times and rates','cruise-ship-fishing':'Find an opening during your port call','gilligan-salmon-tour':'Choose a three-hour salmon departure','ketchikan-salmon-fishing':'Plan a salmon troll','ketchikan-halibut-fishing':'Choose a day for halibut','salmon-halibut-combo-charter':'Set aside time for both species','all-day-fishing-charters':'Plan eight or ten hours on the water'};
@@ -103,7 +106,7 @@ function schema(html,card,key){
  const {url,width,height,caption}=card;
  html=html.replace(/<meta (?:name|property)="(?:og:image(?::[^"]+)?|twitter:image(?::[^"]+)?)"[^>]*>/g,'');
  const tags={'og:image':url,'og:image:width':width,'og:image:height':height,'og:image:type':'image/png','og:image:alt':caption,'twitter:image':url,'twitter:image:alt':caption};
- html=html.replace('</head>',Object.entries(tags).map(([k,v])=>'<meta '+(k.startsWith('twitter')?'name':'property')+'="'+k+'" content="'+escape(v)+'">').join('')+'<link rel="stylesheet" href="/coast.css?v=1"></head>');
+ html=html.replace('</head>',Object.entries(tags).map(([k,v])=>'<meta '+(k.startsWith('twitter')?'name':'property')+'="'+k+'" content="'+escape(v)+'">').join('')+'<link rel="stylesheet" href="/coast.css?v=2026123007"></head>');
  return html.replace(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g,(_,raw)=>{
    const doc=JSON.parse(raw);
    const nodes=doc['@graph']||[].concat(doc);
@@ -139,6 +142,7 @@ function schema(html,card,key){
  });
 }
 function prepare(out){
+ shots.prepare(out);
  const files=fs.readdirSync(out,{recursive:true}).filter(rel=>rel.endsWith('.html'));
  const edit=(rel,fn)=>{
   const f=path.join(out,rel);fs.writeFileSync(f,fn(fs.readFileSync(f,'utf8')));
@@ -159,7 +163,7 @@ function prepare(out){
    const key=rel.replace(/(?:^|\/)index\.html$/,'');
    edit(rel,html=>{
      html=html.replace(/(<main\b[^>]*>)([\s\S]*?)<\/main>/,(_,tag,content)=>{
-       let body=relocate(content,key,card);
+       let body=shots.illustrate(shots.cards(relocate(content,key,card),key),key);
        const hash=crypto.createHash('sha256').update(fs.readFileSync(path.join(out,new URL(card.url).pathname))).digest('hex');
        if(cards.has(hash))throw Error('Repeated social artwork '+rel);
        cards.add(hash);
@@ -181,6 +185,13 @@ function prepare(out){
        .replaceAll('href="/license-guide/"','href="/fishing-license/"');
      if(['fr','ja'].includes(key))html=html.replace('</head>','<style>body .localbar .max>a{font-size:12px}</style></head>');
      if(['parks-public-lands','alaska-fishing-guide'].includes(key))html=html.replace('</head>','<style>body main p>a{padding-block:5px}</style></head>');
+     html=require('./dec30-pages.cjs')(html,key);
+     html=require('./dec30-motion.cjs')(html,key);
+     html=require('./dec30-copy.cjs')(html,key);
+     html=require('./dec30-search.cjs')(html,key);
+     html=require('./dec30-reviews.cjs')(html,key);
+     html=require('./dec30-news.cjs')(html,key);
+     html=require('./guest-images.cjs')(html,key);
      routes.push([key,html]);
      return html;
    });
@@ -199,7 +210,7 @@ function prepare(out){
  edit('angler.css',s=>s.replace(/,url\([^)]*\) 52% center\/cover/,',#0c4853'));
  edit('angler.js',s=>s.replace(/(<article class="ga-trip"><div>)<img [^>]*>/g,'$1'));
  edit('booking-inline.js',s=>s.replaceAll('book.css?v=9','book.css?v=10'));
- for(const rel of files)edit(rel,s=>s.replace(/(angler\.css|angler\.js|style\.css|book\.css|book\.js|booking-inline\.js|showcase\.js|offers-ui\.js|deals-home\.js|site\.js|nav\.js|visual-menu\.js|catalog\.js)\?v=\d+/g,'$1?v=2026122904'));
+ for(const rel of files)edit(rel,s=>s.replace(/(angler\.css|angler\.js|style\.css|book\.css|book\.js|booking-inline\.js|showcase\.js|offers-ui\.js|deals-home\.js|site\.js|nav\.js|visual-menu\.js|catalog\.js)\?v=\d+/g,'$1?v=2026123007'));
  edit('deals-home.js',s=>s.replace(/<img loading="lazy" [^>]*>/g,''));
  edit('catalog.js',s=>{
    const records=JSON.parse(s.slice(s.indexOf('['),s.lastIndexOf(']')+1));

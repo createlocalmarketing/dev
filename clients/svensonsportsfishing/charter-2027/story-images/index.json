@@ -1,0 +1,2003 @@
+{
+ "packs": [
+  "pictures-00.json",
+  "pictures-01.json",
+  "pictures-02.json",
+  "pictures-03.json",
+  "pictures-04.json",
+  "pictures-05.json",
+  "pictures-06.json",
+  "pictures-07.json",
+  "pictures-08.json",
+  "pictures-09.json",
+  "pictures-10.json",
+  "pictures-11.json",
+  "pictures-12.json",
+  "pictures-13.json",
+  "pictures-14.json",
+  "pictures-15.json",
+  "pictures-16.json",
+  "pictures-17.json",
+  "pictures-18.json",
+  "pictures-19.json",
+  "pictures-20.json",
+  "pictures-21.json",
+  "pictures-22.json"
+ ],
+ "images": {
+  "r31": {
+   "alt": "A breaching humpback whale in Resurrection Bay near Seward, Alaska",
+   "variants": [
+    [
+     "guest-story-a-breaching-humpback-whale-in-resurrection-bay-near-seward-420.webp",
+     420,
+     280,
+     "ba4c2f3c372f71369eb8e4304686732b170bc8d7a52a4840686ae74780576fa7"
+    ],
+    [
+     "guest-story-a-breaching-humpback-whale-in-resurrection-bay-near-seward-720.webp",
+     720,
+     480,
+     "cc7ebac7b271923247acc0aaa2a07c4e15d8dd0b831ee8ff7449664430000ffe"
+    ],
+    [
+     "guest-story-a-breaching-humpback-whale-in-resurrection-bay-near-seward-1152.webp",
+     1152,
+     768,
+     "13bd7b72a37bfd53b3e12ce80d329199b28e8c7912526e689661e34782c85687"
+    ]
+   ]
+  },
+  "r27": {
+   "alt": "Tail of Humpback Whale on rocky shore, Alaska",
+   "variants": [
+    [
+     "guest-story-tail-of-humpback-whale-on-rocky-shore-alaska-420.webp",
+     420,
+     280,
+     "11954f890aaad9b4281d1a7c61c7f5ab9d5fe3e5aa7ea28266e35eced5fec6ed"
+    ],
+    [
+     "guest-story-tail-of-humpback-whale-on-rocky-shore-alaska-720.webp",
+     720,
+     480,
+     "9ad72f17bc25a0efa8bf597dd259d21f96e931d20812cd339a8b9cf957014538"
+    ],
+    [
+     "guest-story-tail-of-humpback-whale-on-rocky-shore-alaska-1152.webp",
+     1152,
+     768,
+     "c2b51c135f3a19f5d9246f667cdd0d5442d9234e06468565ba95e6ee19b5e523"
+    ]
+   ]
+  },
+  "r0": {
+   "alt": "Whale Tail Emerging in Misty Ocean Waters",
+   "variants": [
+    [
+     "guest-story-whale-tail-emerging-in-misty-ocean-waters-420.webp",
+     420,
+     280,
+     "734ddbc84325a3bd03afda1c229d1c5ec9cf4022cbcee85c59016c17bb9ef14f"
+    ],
+    [
+     "guest-story-whale-tail-emerging-in-misty-ocean-waters-720.webp",
+     720,
+     480,
+     "d8a3f1130fa09a0f4abab1e333fc1b84366af59cccfea674fa69510a3ad6f5c7"
+    ],
+    [
+     "guest-story-whale-tail-emerging-in-misty-ocean-waters-1152.webp",
+     1152,
+     768,
+     "9a7e1865542a6c52ee287cd2e34dc992b8ce48b92dd3d3af908e3f146cea8423"
+    ]
+   ]
+  },
+  "photos-videos": {
+   "alt": "Humpback Whale Emerging from the Open Ocean",
+   "variants": [
+    [
+     "photos-videos-news-humpback-whale-emerging-from-the-open-ocean-420.webp",
+     420,
+     280,
+     "b9a6a585dd94d2b8706111b2bd9430dcf66e4c41a4294b44629f5819eb7f552e"
+    ],
+    [
+     "photos-videos-news-humpback-whale-emerging-from-the-open-ocean-720.webp",
+     720,
+     480,
+     "917ab2a6f694fc2c82634b126a8100a4f7838d7e731ffa086083f5df73ca73a4"
+    ],
+    [
+     "photos-videos-news-humpback-whale-emerging-from-the-open-ocean-1152.webp",
+     1152,
+     768,
+     "325f9882d33dd1ac6e5d5e8878007be533fa453c4184143007824392e438d547"
+    ]
+   ]
+  },
+  "r4": {
+   "alt": "Two fresh caught silver Coho salmon in Alaska",
+   "variants": [
+    [
+     "guest-story-two-fresh-caught-silver-coho-salmon-in-alaska-420.webp",
+     420,
+     280,
+     "f739398c17ce2374a7e207f0c54c4bc54aae92d99e7e07a85d7e7a73a58edc66"
+    ],
+    [
+     "guest-story-two-fresh-caught-silver-coho-salmon-in-alaska-720.webp",
+     720,
+     480,
+     "105b3f2d7ba50b7339c72f652b42a946268f76ac97532b8731bc1611fda940d0"
+    ],
+    [
+     "guest-story-two-fresh-caught-silver-coho-salmon-in-alaska-1152.webp",
+     1152,
+     768,
+     "535aeaa3b0f30b2666678e55b76aaadecdd1cc9c87feb2328b6cd94da0939a75"
+    ]
+   ]
+  },
+  "r25": {
+   "alt": "Fresh silver salmon caught in Alaska river",
+   "variants": [
+    [
+     "guest-story-fresh-silver-salmon-caught-in-alaska-river-420.webp",
+     420,
+     280,
+     "d3e6b8daba1349b18684e3ac3e13123ab2a6274a065b0acfdb605bb9473d9bc1"
+    ],
+    [
+     "guest-story-fresh-silver-salmon-caught-in-alaska-river-720.webp",
+     720,
+     480,
+     "9ec96d2b5c842407dde9177c7b1a5e4106f0b794536f982004e3784603f966d0"
+    ],
+    [
+     "guest-story-fresh-silver-salmon-caught-in-alaska-river-1152.webp",
+     1152,
+     768,
+     "57cc008548678e924f5ea72a9741a891840a2c081a8f455eb13e11858da2b311"
+    ]
+   ]
+  },
+  "ketchikan-salmon-fishing": {
+   "alt": "Sockeye Salmon (oncorhynchus Nerka) On The Deck Of A Fishing Vessel, Bristol Bay, Al",
+   "variants": [
+    [
+     "ketchikan-salmon-fishing-news-sockeye-salmon-oncorhynchus-nerka-on-the-deck-of-a-420.webp",
+     420,
+     278,
+     "fc11e20f59cdad7a99f3e440607c46a99381998897a1baa86562389274260095"
+    ],
+    [
+     "ketchikan-salmon-fishing-news-sockeye-salmon-oncorhynchus-nerka-on-the-deck-of-a-720.webp",
+     720,
+     478,
+     "56635721a0e5a3f2a12387357893fd4262ed07e069f8a7d332ede6e1c2a2f944"
+    ],
+    [
+     "ketchikan-salmon-fishing-news-sockeye-salmon-oncorhynchus-nerka-on-the-deck-of-a-1152.webp",
+     1152,
+     766,
+     "7ec04dac67c82a7d8d06b26b1bff458bf3507e965941f66f065f86e5eedc8fc3"
+    ]
+   ]
+  },
+  "blog": {
+   "alt": "Salmon Fishing in Alaska Near Seward",
+   "variants": [
+    [
+     "blog-news-salmon-fishing-in-alaska-near-seward-420.webp",
+     420,
+     280,
+     "6f39bf6cf27d4935596775ccde55d75c0cd20a57b6b2e3ee6e5e3756136815af"
+    ],
+    [
+     "blog-news-salmon-fishing-in-alaska-near-seward-720.webp",
+     720,
+     480,
+     "9ce6a9d2024838b353a79d6b13756fce66b21f7824c218e9c4414622a0d507c5"
+    ],
+    [
+     "blog-news-salmon-fishing-in-alaska-near-seward-1152.webp",
+     1152,
+     768,
+     "088e7e3bb0531aa240a0586744334627a9aeb0cf40e91eacebe6246c4f6ea707"
+    ]
+   ]
+  },
+  "reviews": {
+   "alt": "Senior Fisherman in Alaska Catches Silver Salmon",
+   "variants": [
+    [
+     "reviews-news-senior-fisherman-in-alaska-catches-silver-salmon-420.webp",
+     420,
+     280,
+     "80122542682b577506a27531a379e5b16762a14cb1609ca077e9388827c77d78"
+    ],
+    [
+     "reviews-news-senior-fisherman-in-alaska-catches-silver-salmon-720.webp",
+     720,
+     480,
+     "854ebfcd1b1d1512add6f3374662c89595e20ed70161b4d625fa2dd81b4ca938"
+    ],
+    [
+     "reviews-news-senior-fisherman-in-alaska-catches-silver-salmon-1152.webp",
+     1152,
+     768,
+     "e5856be85f731546d973652c0dc1c22ad805ce8552934f370c9a690930dfa5a0"
+    ]
+   ]
+  },
+  "home": {
+   "alt": "Alaska Fishing",
+   "variants": [
+    [
+     "home-news-alaska-fishing-420.webp",
+     420,
+     280,
+     "66239404cf3911f3bab2ef5b3526daa981cb9c0c6fa8a8e0008c7dbc0c0b0407"
+    ],
+    [
+     "home-news-alaska-fishing-720.webp",
+     720,
+     480,
+     "d16c6ab86f3c98be5acd20b405fe96d7531c3f29a7a4675a0e525ec06032e6ca"
+    ],
+    [
+     "home-news-alaska-fishing-1152.webp",
+     1152,
+     768,
+     "c39b3f41a126f94cd550b3d5b5e93d0d5ad90c03cf68e59755a4d72bd120c6b0"
+    ]
+   ]
+  },
+  "inside-ketchikan": {
+   "alt": "Scenic Alaska Town with Mountains and Large Cruise",
+   "variants": [
+    [
+     "inside-ketchikan-news-scenic-alaska-town-with-mountains-and-large-cruise-420.webp",
+     420,
+     164,
+     "d1f664e3ab3db2a6166a4fc733b25c3c0d0bcc11019ab5b5f8b830421325673b"
+    ],
+    [
+     "inside-ketchikan-news-scenic-alaska-town-with-mountains-and-large-cruise-720.webp",
+     720,
+     280,
+     "dd223d9bd23214b1609e77f2bf230581fe6847817d861e6b032927f035b977e6"
+    ],
+    [
+     "inside-ketchikan-news-scenic-alaska-town-with-mountains-and-large-cruise-1152.webp",
+     1152,
+     448,
+     "6a44dac4d863807a890fdca454aaff30ab1d2e92c97fd672ab3d47b3a00609b7"
+    ]
+   ]
+  },
+  "ketchikan": {
+   "alt": "Kayaker paddling calm waters near colorful wooden buildings",
+   "variants": [
+    [
+     "ketchikan-news-kayaker-paddling-calm-waters-near-colorful-wooden-buildings-420.webp",
+     420,
+     630,
+     "8f2de86ec56aed714b2684ec76fac0bb528f938817b7256a191fcadd2a4aea3b"
+    ],
+    [
+     "ketchikan-news-kayaker-paddling-calm-waters-near-colorful-wooden-buildings-720.webp",
+     720,
+     1080,
+     "95847ecd17e5ede89d0a09908e6c322870a6c8d1644283409d10881c6ca76200"
+    ],
+    [
+     "ketchikan-news-kayaker-paddling-calm-waters-near-colorful-wooden-buildings-1152.webp",
+     1152,
+     1728,
+     "c300b0c38e2d695d52adbd186f588391fe2f5f89f1c1a268bb2c93871086f5a6"
+    ]
+   ]
+  },
+  "r26": {
+   "alt": "Row boat and two small fishing boats share quiet cove outside Juneau Alaska",
+   "variants": [
+    [
+     "guest-story-row-boat-and-two-small-fishing-boats-share-quiet-420.webp",
+     420,
+     248,
+     "623f55c7e9307ad0768e8c675eaf8513765e2d0e6041dd415299da5c798ada83"
+    ],
+    [
+     "guest-story-row-boat-and-two-small-fishing-boats-share-quiet-720.webp",
+     720,
+     424,
+     "e2abfa904375242e9601ddd5cd30b0dbdc37378524f53ba4d6ef2a759987110b"
+    ],
+    [
+     "guest-story-row-boat-and-two-small-fishing-boats-share-quiet-1152.webp",
+     1152,
+     678,
+     "3e5f1a5dbce46251d80a512a242bf5fb7afc427c9abe81fcc28e92255b2b37c4"
+    ]
+   ]
+  },
+  "salmon-halibut-combo-charter": {
+   "alt": "Fishing Boat In Auke Bay With Snow Mountain On Background, Alaska",
+   "variants": [
+    [
+     "salmon-halibut-combo-charter-news-fishing-boat-in-auke-bay-with-snow-mountain-on-420.webp",
+     420,
+     280,
+     "f8e4fe653cfc15ffa1c6c73910e864e2ab5ff3049856d0b4d653db878b30c98e"
+    ],
+    [
+     "salmon-halibut-combo-charter-news-fishing-boat-in-auke-bay-with-snow-mountain-on-720.webp",
+     720,
+     480,
+     "123a2da1012e0715c962d1d495a44f5a8bef3e697012843546afb1d852628934"
+    ],
+    [
+     "salmon-halibut-combo-charter-news-fishing-boat-in-auke-bay-with-snow-mountain-on-1152.webp",
+     1152,
+     768,
+     "6d79a8460d8fcfdf39e906668813bc377373755e6d9ae7bf4b8e78bed376cba8"
+    ]
+   ]
+  },
+  "fishing-reports": {
+   "alt": "View of the boat and fishing rod in the Kenai River in beautiful Alaska",
+   "variants": [
+    [
+     "fishing-reports-news-view-of-the-boat-and-fishing-rod-in-the-420.webp",
+     420,
+     280,
+     "19c0f2a884dc885334c69cb39013234e6ab96c1ab92c38d370e16d5bd33c0c48"
+    ],
+    [
+     "fishing-reports-news-view-of-the-boat-and-fishing-rod-in-the-720.webp",
+     720,
+     480,
+     "842e38be99775966fa6b449dfe958934975d8f9cd6e5355fea848bd6a89c3fab"
+    ],
+    [
+     "fishing-reports-news-view-of-the-boat-and-fishing-rod-in-the-1152.webp",
+     1152,
+     768,
+     "8ad53d80a9539291f8fc2d48f5d0ff8c4c6059dc08844a2f51b326d88a4a7820"
+    ]
+   ]
+  },
+  "r16": {
+   "alt": "Boat Leaves Seward Alaska Ocean Wake Seafoam Resurrection Bay",
+   "variants": [
+    [
+     "guest-story-boat-leaves-seward-alaska-ocean-wake-seafoam-resurrection-bay-420.webp",
+     420,
+     280,
+     "e778d623ff111b7558688c525ab68a80a558f8d0e296f8ae4d3aa2dae33f5eb3"
+    ],
+    [
+     "guest-story-boat-leaves-seward-alaska-ocean-wake-seafoam-resurrection-bay-720.webp",
+     720,
+     480,
+     "c6c345d750310d9d76933daadaa1f3c546d1e38dc1d831287e87172531e8daea"
+    ],
+    [
+     "guest-story-boat-leaves-seward-alaska-ocean-wake-seafoam-resurrection-bay-1152.webp",
+     1152,
+     768,
+     "a8911f808f8e8dc9109f2b6f22e24a62d9dd918a111c2a787c35be6701d2209e"
+    ]
+   ]
+  },
+  "all-day-fishing-charters": {
+   "alt": "Blue Boats Floating on Sparkling Clear Ocean Waters",
+   "variants": [
+    [
+     "all-day-fishing-charters-news-blue-boats-floating-on-sparkling-clear-ocean-waters-420.webp",
+     420,
+     314,
+     "71a478558366d12158540e32adb89b2d2a4cb7f0c1786d05c24c4230cf596a09"
+    ],
+    [
+     "all-day-fishing-charters-news-blue-boats-floating-on-sparkling-clear-ocean-waters-720.webp",
+     720,
+     540,
+     "edc9b58de8efa0443978ad47e0efd1b3ff7ff37fbe0ed69537eb4a0d318a3772"
+    ],
+    [
+     "all-day-fishing-charters-news-blue-boats-floating-on-sparkling-clear-ocean-waters-1152.webp",
+     1152,
+     862,
+     "e0b282454aba3d8e1e71a9973b72ae6b304d1633465b25b2d30aee3cc1753ec7"
+    ]
+   ]
+  },
+  "r14": {
+   "alt": "Fishing Pole Against Calm Blue Ocean Waters",
+   "variants": [
+    [
+     "guest-story-fishing-pole-against-calm-blue-ocean-waters-420.webp",
+     420,
+     560,
+     "1302d087ad1494304de4bf3e0d5b689d3be3e9c4f01b65f41dc6f8d1aee3e24b"
+    ],
+    [
+     "guest-story-fishing-pole-against-calm-blue-ocean-waters-720.webp",
+     720,
+     960,
+     "3fb07e3e3a470a08685fac73b35f686f13e2fa02c3bcbc22373ad378b7619de8"
+    ],
+    [
+     "guest-story-fishing-pole-against-calm-blue-ocean-waters-1152.webp",
+     1152,
+     1536,
+     "0cdb5960aafae7653149ef4068924bf77f6ba068cad0281c6c8573771b6b234f"
+    ]
+   ]
+  },
+  "r18": {
+   "alt": "Man Fishing at Sea with Fishing Rods",
+   "variants": [
+    [
+     "guest-story-man-fishing-at-sea-with-fishing-rods-420.webp",
+     420,
+     658,
+     "fdc5515b33522bd6da4cfae0b7a9d8c9122f33e564d28c5260bf05c5bfe253a0"
+    ],
+    [
+     "guest-story-man-fishing-at-sea-with-fishing-rods-720.webp",
+     720,
+     1126,
+     "5bd80a068e8651ca4e5ce013661511ac7ba6d1158d77f8d559d4a7aa83b9ed0c"
+    ],
+    [
+     "guest-story-man-fishing-at-sea-with-fishing-rods-1152.webp",
+     1152,
+     1802,
+     "e327e6e084b464597cd79f82fc44c92613f02f58462b094ff45dbb671fb2b6ab"
+    ]
+   ]
+  },
+  "r10": {
+   "alt": "Fishing Rod Over Deep Blue Ocean Water",
+   "variants": [
+    [
+     "guest-story-fishing-rod-over-deep-blue-ocean-water-420.webp",
+     420,
+     560,
+     "f93695911cc86024d91ac1a750ca73003cb4ec28fd3a2b8425170719cca216d2"
+    ],
+    [
+     "guest-story-fishing-rod-over-deep-blue-ocean-water-720.webp",
+     720,
+     960,
+     "839d37dcfe77f0ce7dbe357b17fef5470446d7d0c43358a4bab92ff8c8a46a05"
+    ],
+    [
+     "guest-story-fishing-rod-over-deep-blue-ocean-water-1152.webp",
+     1152,
+     1536,
+     "c5684cf1578fa681448c86143816b87784bbaaf56dcc7957d28c160bf9cfedb5"
+    ]
+   ]
+  },
+  "r13": {
+   "alt": "Fishing Rods on a Boat at Sunset",
+   "variants": [
+    [
+     "guest-story-fishing-rods-on-a-boat-at-sunset-420.webp",
+     420,
+     280,
+     "a69950664b8046dc8721cf5418e5f6129f0ba3b1442f9a3db396186e8a4cdc85"
+    ],
+    [
+     "guest-story-fishing-rods-on-a-boat-at-sunset-720.webp",
+     720,
+     480,
+     "356647306b1fb10dbfd9d2190b32bfd103622309074dfdf7540f119729b5aedd"
+    ],
+    [
+     "guest-story-fishing-rods-on-a-boat-at-sunset-1152.webp",
+     1152,
+     768,
+     "3e9496f438c11f6bdde1f96d3ea296fd586cc0a7afeb139ff90bf10d9e5f2ce0"
+    ]
+   ]
+  },
+  "boats-and-gear": {
+   "alt": "Detailed Close-up of a Fishing Rod and Reel Over the Ocean",
+   "variants": [
+    [
+     "boats-and-gear-news-detailed-close-up-of-a-fishing-rod-and-reel-420.webp",
+     420,
+     630,
+     "70eeb02842fb1b434220b1b002132e89f4c41bd1146a0bb63872d8d68f8d7e83"
+    ],
+    [
+     "boats-and-gear-news-detailed-close-up-of-a-fishing-rod-and-reel-720.webp",
+     720,
+     1080,
+     "48d0b563bf80d8fcc9850eb40ed758b4f97694ef9346b2edb19326f3e7f06ebb"
+    ],
+    [
+     "boats-and-gear-news-detailed-close-up-of-a-fishing-rod-and-reel-1152.webp",
+     1152,
+     1728,
+     "6973345835a81d63ffc13be64c9a1fc6cac12e78bf604ec839cc3094ffdec93c"
+    ]
+   ]
+  },
+  "r19": {
+   "alt": "Fishing Rods Overlooking a Calm Ocean",
+   "variants": [
+    [
+     "guest-story-fishing-rods-overlooking-a-calm-ocean-420.webp",
+     420,
+     280,
+     "7cda47a438480687c94e44b500d96471dbf6c7495a6727d572897b1baafacff3"
+    ],
+    [
+     "guest-story-fishing-rods-overlooking-a-calm-ocean-720.webp",
+     720,
+     480,
+     "c0cd8b94bd5ac075c3bccef9bd4f17a38c34defac00b1c9864033618b89b787a"
+    ],
+    [
+     "guest-story-fishing-rods-overlooking-a-calm-ocean-1152.webp",
+     1152,
+     768,
+     "f185711cc4670d9ade4dc5256643c09572ba70b9b5cd45b6860ab0d5f82190ea"
+    ]
+   ]
+  },
+  "r15": {
+   "alt": "Fishing Rod and Reel Against the Ocean Backdrop",
+   "variants": [
+    [
+     "guest-story-fishing-rod-and-reel-against-the-ocean-backdrop-420.webp",
+     420,
+     280,
+     "3d85c104a7f9f9cd1d2370c4a57b0730fe84371f5137fdbf38d617209d4eec21"
+    ],
+    [
+     "guest-story-fishing-rod-and-reel-against-the-ocean-backdrop-720.webp",
+     720,
+     480,
+     "f000641bef156c4ea9c083f94cfb8dae9eac34548cb3c12d9c9b2adb30bf4879"
+    ],
+    [
+     "guest-story-fishing-rod-and-reel-against-the-ocean-backdrop-1152.webp",
+     1152,
+     768,
+     "d89cec5ae0ec9c6ef585162eac3e8fad92de7d7aa4c142665c8253d248add970"
+    ]
+   ]
+  },
+  "r32": {
+   "alt": "Fishing Rod Against a Calm Blue Ocean Backdrop",
+   "variants": [
+    [
+     "guest-story-fishing-rod-against-a-calm-blue-ocean-backdrop-420.webp",
+     420,
+     280,
+     "74f295d4367bc8e2d6227e2b3ea97f2fc4a30e0021cf6aea9688b683d82c60e1"
+    ],
+    [
+     "guest-story-fishing-rod-against-a-calm-blue-ocean-backdrop-720.webp",
+     720,
+     480,
+     "bbf7392ec692ec8f7806c08ad59dbec3a05f5fd367d3e1c581260c49835003b5"
+    ],
+    [
+     "guest-story-fishing-rod-against-a-calm-blue-ocean-backdrop-1152.webp",
+     1152,
+     766,
+     "ce22d4252b6062ef34a1fb247ab0db28bf9900b948a8c4833fd0252e956362aa"
+    ]
+   ]
+  },
+  "r11": {
+   "alt": "Man Fishing with Rod and Tackle by Ocean",
+   "variants": [
+    [
+     "guest-story-man-fishing-with-rod-and-tackle-by-ocean-420.webp",
+     420,
+     280,
+     "e00bc70b0170e2ec6aa76326f655a25d71216085770e5c4eb25376a852a6dace"
+    ],
+    [
+     "guest-story-man-fishing-with-rod-and-tackle-by-ocean-720.webp",
+     720,
+     480,
+     "6d4c1d7ea2d9fbb2c8f190872d614ec43f0627ce2f31c2f5f66644040881e10d"
+    ],
+    [
+     "guest-story-man-fishing-with-rod-and-tackle-by-ocean-1152.webp",
+     1152,
+     768,
+     "6142dfe6debcdc8fc11f0eabbca8ed703cc50caa2bf7aec4162d2bc870c5fe37"
+    ]
+   ]
+  },
+  "gilligan-salmon-tour": {
+   "alt": "Fishing Rods Ready for a Day on the Water",
+   "variants": [
+    [
+     "gilligan-salmon-tour-news-fishing-rods-ready-for-a-day-on-the-water-420.webp",
+     420,
+     280,
+     "ee75f39131117ea684ac4129ab10ceb560bef8919e3169fef7c4f4890b3e0bf5"
+    ],
+    [
+     "gilligan-salmon-tour-news-fishing-rods-ready-for-a-day-on-the-water-720.webp",
+     720,
+     480,
+     "1cdeadc9da1d8d6f68e031462776e0b1722dad0066afc6a2e815b414de492c5d"
+    ],
+    [
+     "gilligan-salmon-tour-news-fishing-rods-ready-for-a-day-on-the-water-1152.webp",
+     1152,
+     768,
+     "be299392629536e87cc4555b4acdd825c51b66e2a646f8681a8eab9641826986"
+    ]
+   ]
+  },
+  "r3": {
+   "alt": "Fishing Rods Aboard Boat On Cloudy Day",
+   "variants": [
+    [
+     "guest-story-fishing-rods-aboard-boat-on-cloudy-day-420.webp",
+     420,
+     280,
+     "1782ae9f6971034f3ec24795a99612dfcd2759b7417afa7abf6c9821c31892c1"
+    ],
+    [
+     "guest-story-fishing-rods-aboard-boat-on-cloudy-day-720.webp",
+     720,
+     480,
+     "7f1ccd199ef64af77f79f8980cf5b26ae0ea6b6ea53e872c792aa25a79ffcded"
+    ],
+    [
+     "guest-story-fishing-rods-aboard-boat-on-cloudy-day-1152.webp",
+     1152,
+     768,
+     "6513740759789f497ac70334d926c5862c5d4ddd192353714d3b8fc8ddbb7fc1"
+    ]
+   ]
+  },
+  "r20": {
+   "alt": "A Bald Eagle Soars Over The Turqoise Waters Of Halibut Cove In Alaska",
+   "variants": [
+    [
+     "guest-story-a-bald-eagle-soars-over-the-turqoise-waters-of-420.webp",
+     420,
+     280,
+     "b9aa4f52f9747ac1904d284439cff7c085eb4583c738dd38d9c81cf6422e6dcd"
+    ],
+    [
+     "guest-story-a-bald-eagle-soars-over-the-turqoise-waters-of-720.webp",
+     720,
+     480,
+     "218dcfe1f260e3e05848d468d7c654f7ad216cd461e0adbb3683988fea50bbf8"
+    ],
+    [
+     "guest-story-a-bald-eagle-soars-over-the-turqoise-waters-of-1152.webp",
+     1152,
+     768,
+     "29f524a476d5282aec98e119214469a1d2aff362649564f3c85ae805f4f9abda"
+    ]
+   ]
+  },
+  "ketchikan-halibut-fishing": {
+   "alt": "Fishing in Alaska",
+   "variants": [
+    [
+     "ketchikan-halibut-fishing-news-fishing-in-alaska-420.webp",
+     420,
+     280,
+     "ba844d2cb3803f4250e8fab9b730e5ffe3fc2d5d6e049ebbd565dd8eab3203a3"
+    ],
+    [
+     "ketchikan-halibut-fishing-news-fishing-in-alaska-720.webp",
+     720,
+     480,
+     "928f78d0597e6ea09b8b379e93e67d744d483fa0a911bececafe9805c1d4a602"
+    ],
+    [
+     "ketchikan-halibut-fishing-news-fishing-in-alaska-1152.webp",
+     1152,
+     766,
+     "603a22a1162c8032aa856ab97bcf5eec7548910e4674e084e6bfde7941affb8a"
+    ]
+   ]
+  },
+  "r9": {
+   "alt": "Sliced Fish Served on Wooden Cutting Board",
+   "variants": [
+    [
+     "guest-story-sliced-fish-served-on-wooden-cutting-board-420.webp",
+     420,
+     280,
+     "971f87a269875bc754e86c7e92358f8e70f1c30b3a6cbda0f52308dad1b36f6d"
+    ],
+    [
+     "guest-story-sliced-fish-served-on-wooden-cutting-board-720.webp",
+     720,
+     480,
+     "66c4b12a5ba33a5a2a06f22d6c4695c3dd39431514ccd9fee4ddf90df3dbc9e6"
+    ],
+    [
+     "guest-story-sliced-fish-served-on-wooden-cutting-board-1152.webp",
+     1152,
+     768,
+     "343effb8789025d250e8bd68ceb403b495ce1c50777c8a92d1619e564585c117"
+    ]
+   ]
+  },
+  "r22": {
+   "alt": "Alaska wilderness",
+   "variants": [
+    [
+     "guest-story-alaska-wilderness-420.webp",
+     420,
+     280,
+     "03a2268adb696b45789a7845d16ba6f0242a91d2ab1423274c38f81bc5a7b268"
+    ],
+    [
+     "guest-story-alaska-wilderness-720.webp",
+     720,
+     480,
+     "de67990d2bef33d7fd6299de81a04d9d4d2a5fda8a25b23079ad3a12543a80ae"
+    ],
+    [
+     "guest-story-alaska-wilderness-1152.webp",
+     1152,
+     768,
+     "e2d00c563a157aa9a7174f5656223fc5da86fad0fb4b4540b2318222167403bb"
+    ]
+   ]
+  },
+  "r8": {
+   "alt": "Glacier Bay National Park and Preserve, Alaska, USA. Cruise Ship",
+   "variants": [
+    [
+     "guest-story-glacier-bay-national-park-and-preserve-alaska-usa-cruise-420.webp",
+     420,
+     280,
+     "d567cf36653cef6401b5046d8b616c0091a0ed1d23dc94a27fc15fb2d491afbd"
+    ],
+    [
+     "guest-story-glacier-bay-national-park-and-preserve-alaska-usa-cruise-720.webp",
+     720,
+     480,
+     "546e439126b440555b149d0595c2de96984eef51a6e3bb7b8ebc471bef344467"
+    ],
+    [
+     "guest-story-glacier-bay-national-park-and-preserve-alaska-usa-cruise-1152.webp",
+     1152,
+     768,
+     "8e65bd6833ddd3416a057fe7b1616bc7c2516879f335bfdd3a4ec2e403f82319"
+    ]
+   ]
+  },
+  "cruise-ship-fishing": {
+   "alt": "Large cruise ship sailing on a sunny day",
+   "variants": [
+    [
+     "cruise-ship-fishing-news-large-cruise-ship-sailing-on-a-sunny-day-420.webp",
+     420,
+     236,
+     "191a1d08ca0ed35ff4c46258a0d4c886704f6c9f883a18f85ce328924d00968f"
+    ],
+    [
+     "cruise-ship-fishing-news-large-cruise-ship-sailing-on-a-sunny-day-720.webp",
+     720,
+     406,
+     "5c459d1994c116067e4a3f66c0d6ef1246703bc9a43706d6733e635a668b13bf"
+    ],
+    [
+     "cruise-ship-fishing-news-large-cruise-ship-sailing-on-a-sunny-day-1152.webp",
+     1152,
+     648,
+     "b73d3fda9db92a369a8230cbf3145de3b8a8d39cd12e549a8333381ba2a70f58"
+    ]
+   ]
+  },
+  "contact": {
+   "alt": "Cruise Ship Deck on Sunny Day at Sea",
+   "variants": [
+    [
+     "contact-news-cruise-ship-deck-on-sunny-day-at-sea-420.webp",
+     420,
+     316,
+     "fd6cecc28755982c1e6f470373b08212627f783bcacc9f6d2456201bb11fc2ea"
+    ],
+    [
+     "contact-news-cruise-ship-deck-on-sunny-day-at-sea-720.webp",
+     720,
+     540,
+     "95f5a7b374a0e6cbae5b30857d618a8b4e1346fe0aee0fd428de06eed8fd6c7d"
+    ],
+    [
+     "contact-news-cruise-ship-deck-on-sunny-day-at-sea-1152.webp",
+     1152,
+     864,
+     "6199754976b1d31ac2892a8ff12d06fe4a6dffbe6020d3c6612624e882bf4834"
+    ]
+   ]
+  },
+  "r30": {
+   "alt": "Man Looking Through Binoculars at a Mountain Range",
+   "variants": [
+    [
+     "guest-story-man-looking-through-binoculars-at-a-mountain-range-420.webp",
+     420,
+     280,
+     "f488720506f65c6dfdc75a46ce3ccfe8db28841e3a600daa7ca513a216412075"
+    ],
+    [
+     "guest-story-man-looking-through-binoculars-at-a-mountain-range-720.webp",
+     720,
+     480,
+     "d5e066c648e2781eacdab87a7a594e6cd6dc4b8e62e2bf00e025bb64f718305c"
+    ],
+    [
+     "guest-story-man-looking-through-binoculars-at-a-mountain-range-1152.webp",
+     1152,
+     768,
+     "c8771458261e88ddfd8fef7b8ca0b562c524f3f9f3a3044f7ebf2340de77e2ea"
+    ]
+   ]
+  },
+  "r23": {
+   "alt": "Senior Man Fishing on a Sunny Day at Sea",
+   "variants": [
+    [
+     "guest-story-senior-man-fishing-on-a-sunny-day-at-sea-420.webp",
+     420,
+     630,
+     "c1021ba1f33ac29c3b07069e73e103f6ada1a3c4a951786bac6ea7c7d0afb2af"
+    ],
+    [
+     "guest-story-senior-man-fishing-on-a-sunny-day-at-sea-720.webp",
+     720,
+     1080,
+     "bec2a056df2735834caee5b9225f73e4ad4a31da15d3a375b863a553bf9a229b"
+    ],
+    [
+     "guest-story-senior-man-fishing-on-a-sunny-day-at-sea-1152.webp",
+     1152,
+     1728,
+     "c4918ba4eba3cdcb0a23c6660cb51e024ab38daf445e4ddfe5ebf5be9ed4916e"
+    ]
+   ]
+  },
+  "r29": {
+   "alt": "Fisherman with a Rod in the Bright Sunlight",
+   "variants": [
+    [
+     "guest-story-fisherman-with-a-rod-in-the-bright-sunlight-420.webp",
+     420,
+     280,
+     "4ed90b910ff430964aa59df73edb84ee27135309201867ce374e102c2b428fd4"
+    ],
+    [
+     "guest-story-fisherman-with-a-rod-in-the-bright-sunlight-720.webp",
+     720,
+     480,
+     "16abc7bec64897665d156c4ed7c9ff73ce4b680b864ce4dbf826565af301d0e1"
+    ],
+    [
+     "guest-story-fisherman-with-a-rod-in-the-bright-sunlight-1152.webp",
+     1152,
+     768,
+     "8cc7ffc40b7693072d70271fc69ee32ee941457bc1d0fa45591c57c5d8e4e5cd"
+    ]
+   ]
+  },
+  "ketchikan-fishing-charters": {
+   "alt": "Man Fishing from Boat on Ocean Waters",
+   "variants": [
+    [
+     "ketchikan-fishing-charters-news-man-fishing-from-boat-on-ocean-waters-420.webp",
+     420,
+     280,
+     "d6a25d834466e32a4dd2d7619f585a3294d57fd7981195eaab1c328808347ca0"
+    ],
+    [
+     "ketchikan-fishing-charters-news-man-fishing-from-boat-on-ocean-waters-720.webp",
+     720,
+     480,
+     "efe8622100238205ff35e8a682d5517948c4d4c02110d1e46e998a8deb7c4b92"
+    ],
+    [
+     "ketchikan-fishing-charters-news-man-fishing-from-boat-on-ocean-waters-1152.webp",
+     1152,
+     768,
+     "4ee5cc147665c9502a309f274c998fb5c2ed99159f9f58e490de879cf6c57425"
+    ]
+   ]
+  },
+  "captains": {
+   "alt": "Person on a Boat in Foggy Waters",
+   "variants": [
+    [
+     "captains-news-person-on-a-boat-in-foggy-waters-420.webp",
+     420,
+     280,
+     "f02dcb3274cb9a89baf65a49e036f498ec050bb576a0b15bf42a0e211a27eb1b"
+    ],
+    [
+     "captains-news-person-on-a-boat-in-foggy-waters-720.webp",
+     720,
+     480,
+     "93187f27df50e27ddabca5a938e061f53fa6882ad83d77702b84fdd2dd6fd55e"
+    ],
+    [
+     "captains-news-person-on-a-boat-in-foggy-waters-1152.webp",
+     1152,
+     768,
+     "12335f047b62ebfa7849e071f1dbf89589120e4335ab564102c50dea5156cc6e"
+    ]
+   ]
+  },
+  "r2": {
+   "alt": "Silhouette of Fisherman in Boat at Sunset",
+   "variants": [
+    [
+     "guest-story-silhouette-of-fisherman-in-boat-at-sunset-420.webp",
+     420,
+     630,
+     "a63ea6261f70ce7d5c7df55ec197c58511cd35822ca00f559b58702975db1035"
+    ],
+    [
+     "guest-story-silhouette-of-fisherman-in-boat-at-sunset-720.webp",
+     720,
+     1080,
+     "f8c2bb4d9c74aefdeff21236cc67f6ba854a4b63c70d2b9acce7c5433b20b851"
+    ],
+    [
+     "guest-story-silhouette-of-fisherman-in-boat-at-sunset-1152.webp",
+     1152,
+     1728,
+     "a90a5820077b3b8e366f06d42e1c429806657c16e8b084edef05a53bb6b08412"
+    ]
+   ]
+  },
+  "r7": {
+   "alt": "Father and Sons Fishing Together Outdoors in Nature",
+   "variants": [
+    [
+     "guest-story-father-and-sons-fishing-together-outdoors-in-nature-420.webp",
+     420,
+     420,
+     "422304e36e7065bd9945999d89faedcde16ab85866f36c391e354b0d909af4c5"
+    ],
+    [
+     "guest-story-father-and-sons-fishing-together-outdoors-in-nature-720.webp",
+     720,
+     720,
+     "877c5972f0d53f83410b3882a32f94f249ccf83ff246daac9ac81f2b4c559b90"
+    ],
+    [
+     "guest-story-father-and-sons-fishing-together-outdoors-in-nature-1152.webp",
+     1152,
+     1152,
+     "c07118e3b6dcd921a8500db47709d33e598172079b02a9a6a8a0b383cda7583f"
+    ]
+   ]
+  },
+  "r5": {
+   "alt": "Family Fishing from a Wooden Pier on Sunny Day",
+   "variants": [
+    [
+     "guest-story-family-fishing-from-a-wooden-pier-on-sunny-day-420.webp",
+     420,
+     280,
+     "8d07b404a524805c3a006af3706dc7da56c12615e7a641b69624cc829f79a0d2"
+    ],
+    [
+     "guest-story-family-fishing-from-a-wooden-pier-on-sunny-day-720.webp",
+     720,
+     480,
+     "61b531c8984f3afaf51aebc6b3e16e7f3d66769c7ac95a03fd0f871e99c68f36"
+    ],
+    [
+     "guest-story-family-fishing-from-a-wooden-pier-on-sunny-day-1152.webp",
+     1152,
+     768,
+     "94a8376000a24d94afa35b72d258a9a6d80cba57af2cd016bf1fe742fc6bceed"
+    ]
+   ]
+  },
+  "r1": {
+   "alt": "Fresh Salmon Fish on Ice Close Up",
+   "variants": [
+    [
+     "guest-story-fresh-salmon-fish-on-ice-close-up-420.webp",
+     420,
+     280,
+     "de2f287b6fb215638bc52042ae570e72cbdf038fd00ddbadc2792457768bd23e"
+    ],
+    [
+     "guest-story-fresh-salmon-fish-on-ice-close-up-720.webp",
+     720,
+     480,
+     "b6dacdef568cd8b50cb3946104c006120c9c3bfc60d692b3a45e7bbaab5705b1"
+    ],
+    [
+     "guest-story-fresh-salmon-fish-on-ice-close-up-1152.webp",
+     1152,
+     768,
+     "36165c30e240ed96ce54c565ced3152596f1c33af1b1818ab9e386f5836255da"
+    ]
+   ]
+  },
+  "r12": {
+   "alt": "Fresh Whole Salmon on Wooden Board",
+   "variants": [
+    [
+     "guest-story-fresh-whole-salmon-on-wooden-board-420.webp",
+     420,
+     188,
+     "b19908dececf96fe5783cce677611cb5d4368a8e8c2827a5f8a23fc00f5e09b7"
+    ],
+    [
+     "guest-story-fresh-whole-salmon-on-wooden-board-720.webp",
+     720,
+     324,
+     "aa4872593859ea1b663e3edec3ce53dc0f1e9978656cfecee100200c199a0e92"
+    ],
+    [
+     "guest-story-fresh-whole-salmon-on-wooden-board-1152.webp",
+     1152,
+     518,
+     "eec1a36daafcd719668506d42955e754c7f1da0e32476507eb0e67bb0c3bbd54"
+    ]
+   ]
+  },
+  "r28": {
+   "alt": "Fresh Raw Salmon on Textured Gray Surface",
+   "variants": [
+    [
+     "guest-story-fresh-raw-salmon-on-textured-gray-surface-420.webp",
+     420,
+     280,
+     "f398b5f576e33ab05fdda9bebd14e75b19f38f726e1065418563f602ea4fa1cc"
+    ],
+    [
+     "guest-story-fresh-raw-salmon-on-textured-gray-surface-720.webp",
+     720,
+     480,
+     "c884e11595d47449c102aea89e71225c72e6c6c393752a9f8bad3423b8eb7655"
+    ],
+    [
+     "guest-story-fresh-raw-salmon-on-textured-gray-surface-1152.webp",
+     1152,
+     768,
+     "acb479be2ad538f35e63cfab328add21f18e26e1c88f74cdd44c4ff1fd6b049e"
+    ]
+   ]
+  },
+  "travel-guides": {
+   "alt": "Ferry Docks at Terminal Next to Evergreen Mountain",
+   "variants": [
+    [
+     "travel-guides-news-ferry-docks-at-terminal-next-to-evergreen-mountain-420.webp",
+     420,
+     280,
+     "c1688c7fbc65f6c5d8171ed2954890be39026b4f8152a49c04540624523e8fd1"
+    ],
+    [
+     "travel-guides-news-ferry-docks-at-terminal-next-to-evergreen-mountain-720.webp",
+     720,
+     480,
+     "685dc8a63e7be15b6332c346b77e71bf3ab63f4bb0c7fd51d8edab15bfdbcdaf"
+    ],
+    [
+     "travel-guides-news-ferry-docks-at-terminal-next-to-evergreen-mountain-1152.webp",
+     1152,
+     768,
+     "b9622597faea785bb467fbce7fd1038b7da9566de268b0b16e095bf79c982ac1"
+    ]
+   ]
+  },
+  "plan": {
+   "alt": "Aerial View of Boats Docked in Harbor",
+   "variants": [
+    [
+     "plan-news-aerial-view-of-boats-docked-in-harbor-420.webp",
+     420,
+     236,
+     "d5f431769a5d12d649146b0132db37ab1db5bd979847921a83e42f9c3fc60e84"
+    ],
+    [
+     "plan-news-aerial-view-of-boats-docked-in-harbor-720.webp",
+     720,
+     406,
+     "c0f679e10e2d735681e910da845829ade278521933ba615befd19ac1a908a5f0"
+    ],
+    [
+     "plan-news-aerial-view-of-boats-docked-in-harbor-1152.webp",
+     1152,
+     648,
+     "2f8adfeb23a8478888d9915b13c71a155038159ae069c4c7fdfd07a0498e97e3"
+    ]
+   ]
+  },
+  "directory": {
+   "alt": "Commercial Boats in the Water Near Dock",
+   "variants": [
+    [
+     "directory-news-commercial-boats-in-the-water-near-dock-420.webp",
+     420,
+     278,
+     "639d429f3125dd9a96806117f27dfe61ef68bae7ffaead6c06edca1cf63f6cb4"
+    ],
+    [
+     "directory-news-commercial-boats-in-the-water-near-dock-720.webp",
+     720,
+     478,
+     "7069e7fcc70c57cf5c5d05570d9b2cbf0e51c4902aee92dff5b02649d1b06b11"
+    ],
+    [
+     "directory-news-commercial-boats-in-the-water-near-dock-1152.webp",
+     1152,
+     766,
+     "6140159e6cebc414e611d2aff91f5950771015e63255afe0cd50ef4b09ab11b4"
+    ]
+   ]
+  },
+  "r17": {
+   "alt": "Dramatic Sunrise over Alaska Coast. Nature Background",
+   "variants": [
+    [
+     "guest-story-dramatic-sunrise-over-alaska-coast-nature-background-420.webp",
+     420,
+     168,
+     "bffa4790cb66fcdce203fc855337b7e2fe28fd9c2f867fbf7aaa70ae31a0a230"
+    ],
+    [
+     "guest-story-dramatic-sunrise-over-alaska-coast-nature-background-720.webp",
+     720,
+     288,
+     "858813ef19fad3fbf2fd3e7b0f5964b1da9f400af830371dd989a0ff53ef8a8c"
+    ],
+    [
+     "guest-story-dramatic-sunrise-over-alaska-coast-nature-background-1152.webp",
+     1152,
+     462,
+     "c5f184163215cb25314297bc5ca2839690acdf013174dc625782611718d34503"
+    ]
+   ]
+  },
+  "r21": {
+   "alt": "Water In Alaska",
+   "variants": [
+    [
+     "guest-story-water-in-alaska-420.webp",
+     420,
+     236,
+     "e9991147d689cc2d370c46239b20972944319f3ffb2105590ac06a18fc6c5dc9"
+    ],
+    [
+     "guest-story-water-in-alaska-720.webp",
+     720,
+     404,
+     "9c7044241effe526deca4a31236211ea5810a1e250037a5176a4198dc631a802"
+    ],
+    [
+     "guest-story-water-in-alaska-1152.webp",
+     1152,
+     646,
+     "0b51bc11c108deab9eea21d71f5c1a6e78fb091ab52bd84b6c40006759f5b225"
+    ]
+   ]
+  },
+  "r24": {
+   "alt": "Coastal Landscape at Dusk - Alaska",
+   "variants": [
+    [
+     "guest-story-coastal-landscape-at-dusk-alaska-420.webp",
+     420,
+     188,
+     "555d62c6b70cfdbb8e7a884e463a02a69835534d9e097e5aa3bc61366ef18437"
+    ],
+    [
+     "guest-story-coastal-landscape-at-dusk-alaska-720.webp",
+     720,
+     322,
+     "c5706389373a1733b162c8492a8bb64309a7cd13757c407d15f8d64f00ab87db"
+    ],
+    [
+     "guest-story-coastal-landscape-at-dusk-alaska-1152.webp",
+     1152,
+     516,
+     "785786fd5286e833b06dfe92ebbe433895afc9dd53afc4d9c860e961148b3445"
+    ]
+   ]
+  },
+  "news": {
+   "alt": "Classic Sailboats Docked in Calm Water Harbor",
+   "variants": [
+    [
+     "news-news-classic-sailboats-docked-in-calm-water-harbor-420.webp",
+     420,
+     630,
+     "05cce7ca557089c8442e6b45465583ad7f5e1ef5360d38742f63e0fc9d21849f"
+    ],
+    [
+     "news-news-classic-sailboats-docked-in-calm-water-harbor-720.webp",
+     720,
+     1080,
+     "723f468d3a9c17432b525dc282e11830fc3755dd0b0252eb57f662963333c5b8"
+    ],
+    [
+     "news-news-classic-sailboats-docked-in-calm-water-harbor-1152.webp",
+     1152,
+     1726,
+     "9e7111ec0b05ec42b22b24b37750222e2b43b2bf1592b439e8a700faebec2a44"
+    ]
+   ]
+  },
+  "r6": {
+   "alt": "Sailboats Docked at the Harbour on a Cloudy Day",
+   "variants": [
+    [
+     "guest-story-sailboats-docked-at-the-harbour-on-a-cloudy-day-420.webp",
+     420,
+     280,
+     "a9533e23029f3ec58a4e96d5c18300cc0e6d6b2805a7df6bea2462d96899edce"
+    ],
+    [
+     "guest-story-sailboats-docked-at-the-harbour-on-a-cloudy-day-720.webp",
+     720,
+     480,
+     "199754131084c7dc8e70043381da9832a0270cf256c6f20021efe9548119640d"
+    ],
+    [
+     "guest-story-sailboats-docked-at-the-harbour-on-a-cloudy-day-1152.webp",
+     1152,
+     768,
+     "ca852fe47b1ddd6e727261e918cfffe868c86afb78097f2880b4cfe67380d656"
+    ]
+   ]
+  },
+  "deals": {
+   "alt": "Two Ice Cream Cones With Berries and Mint",
+   "variants": [
+    [
+     "deals-news-two-ice-cream-cones-with-berries-and-mint-420.webp",
+     420,
+     272,
+     "31d685baeb898b6282b4524c3f534a3541c4734ddee03920513e21bd72ece633"
+    ],
+    [
+     "deals-news-two-ice-cream-cones-with-berries-and-mint-720.webp",
+     720,
+     466,
+     "e2124059fedd6bc72bc1d9deffc5c65229f4cea5f3f2a4cdafa6c62cb15921de"
+    ],
+    [
+     "deals-news-two-ice-cream-cones-with-berries-and-mint-1152.webp",
+     1152,
+     744,
+     "b0364fc99c0a1d5d6f1cb34df3eb8d93cb3a756ec9b55ea4910e8347e97008c2"
+    ]
+   ]
+  },
+  "events": {
+   "alt": "Fresh Blueberries and a Scoop of Blueberry Ice Cream",
+   "variants": [
+    [
+     "events-news-fresh-blueberries-and-a-scoop-of-blueberry-ice-cream-420.webp",
+     420,
+     200,
+     "9a010c7771122e7abbab21ba6bd5174a91bc56a212f5af784f7fc629c1ac46ec"
+    ],
+    [
+     "events-news-fresh-blueberries-and-a-scoop-of-blueberry-ice-cream-720.webp",
+     720,
+     342,
+     "2d4e9bae9cd956a86ef7c21c14d0f01cc6d7c79c4fcf001bb432c0e5e88a4d80"
+    ],
+    [
+     "events-news-fresh-blueberries-and-a-scoop-of-blueberry-ice-cream-1152.webp",
+     1152,
+     548,
+     "f93763da54a28e7f97858edc01644629e74beed34716e9eaafa85cea88e54748"
+    ]
+   ]
+  },
+  "trip-planning": {
+   "alt": "White Car Boarding a Large Ferry on Calm Blue Water",
+   "variants": [
+    [
+     "trip-planning-news-white-car-boarding-a-large-ferry-on-calm-blue-420.webp",
+     420,
+     280,
+     "e5b330f3933c8b70f2ab09cf29c8898262f1815264282c51a011cb8686cc47ab"
+    ],
+    [
+     "trip-planning-news-white-car-boarding-a-large-ferry-on-calm-blue-720.webp",
+     720,
+     480,
+     "76beb9c3fdee80595610e647562ee8dfe21d12e20be129c5650bc29dbb0da9be"
+    ],
+    [
+     "trip-planning-news-white-car-boarding-a-large-ferry-on-calm-blue-1152.webp",
+     1152,
+     768,
+     "24328102a6209d6d279ea290737303066cf87f4c3683c8c76339d7f7347ac490"
+    ]
+   ]
+  },
+  "things-to-do": {
+   "alt": "Enthusiastic Male Tour Guide Leading a Group Through Historic City",
+   "variants": [
+    [
+     "things-to-do-news-enthusiastic-male-tour-guide-leading-a-group-through-historic-420.webp",
+     420,
+     280,
+     "727b42de6ce857f79cbf61bf1f6dd3a65d36ca038ff9d9a1acb22efd49f803f7"
+    ],
+    [
+     "things-to-do-news-enthusiastic-male-tour-guide-leading-a-group-through-historic-720.webp",
+     720,
+     480,
+     "645827866caa69bb977eb1e404052706de88078c36ba92feac315d027b3526c3"
+    ],
+    [
+     "things-to-do-news-enthusiastic-male-tour-guide-leading-a-group-through-historic-1152.webp",
+     1152,
+     768,
+     "03663eca130b2efdbe99298abeadc14b7da2cbaa5d9b3425690b790e5842faa0"
+    ]
+   ]
+  }
+ },
+ "credits": [
+  {
+   "placement": "r31",
+   "asset": "52fb4c01-b7f8-4a93-8c53-7078b7f0a264",
+   "creator": "cbruggenthies",
+   "license": "Envato · automatically licensed 2026-12-30 for Svenson Sportfishing",
+   "title": "A breaching humpback whale in Resurrection Bay near Seward, Alaska",
+   "originalSize": [
+    4474,
+    2983
+   ]
+  },
+  {
+   "placement": "r27",
+   "asset": "1eb406a0-fb46-4253-9e4d-dad41807b63f",
+   "creator": "Image-Source",
+   "license": "Envato · automatically licensed 2026-12-30 for Svenson Sportfishing",
+   "title": "Tail of Humpback Whale on rocky shore, Alaska",
+   "originalSize": [
+    5200,
+    3467
+   ]
+  },
+  {
+   "placement": "r0",
+   "asset": "169723c0-6c99-4a72-b1bf-f5e2406ef8e8",
+   "creator": "Arrlxx",
+   "license": "Envato · automatically licensed 2026-12-30 for Svenson Sportfishing",
+   "title": "Whale Tail Emerging in Misty Ocean Waters",
+   "originalSize": [
+    4500,
+    3000
+   ]
+  },
+  {
+   "placement": "photos-videos",
+   "asset": "0113ad46-65a7-484c-8fe8-e31ce31508f2",
+   "creator": "emneemsphotos",
+   "license": "Envato · automatically licensed 2026-12-30 for Svenson Sportfishing",
+   "title": "Humpback Whale Emerging from the Open Ocean",
+   "originalSize": [
+    5855,
+    3903
+   ]
+  },
+  {
+   "placement": "r4",
+   "asset": "a1207a8c-0ed6-4ee6-a87e-2a3022658d81",
+   "creator": "MatHayward",
+   "license": "Envato · automatically licensed 2026-12-30 for Svenson Sportfishing",
+   "title": "Two fresh caught silver Coho salmon in Alaska",
+   "originalSize": [
+    3824,
+    2549
+   ]
+  },
+  {
+   "placement": "r25",
+   "asset": "0990f3f2-4d6c-460c-835a-9739d945c85e",
+   "creator": "MatHayward",
+   "license": "Envato · automatically licensed 2026-12-30 for Svenson Sportfishing",
+   "title": "Fresh silver salmon caught in Alaska river",
+   "originalSize": [
+    3924,
+    2616
+   ]
+  },
+  {
+   "placement": "ketchikan-salmon-fishing",
+   "asset": "259898b6-2e0d-4282-80a4-05a7d610fe4a",
+   "creator": "cavanimages",
+   "license": "Envato · automatically licensed 2026-12-30 for Svenson Sportfishing",
+   "title": "Sockeye Salmon (oncorhynchus Nerka) On The Deck Of A Fishing Vessel, Bristol Bay, Al",
+   "originalSize": [
+    5350,
+    3553
+   ]
+  },
+  {
+   "placement": "blog",
+   "asset": "2f7898d7-042e-4bb1-a231-9ffc49ac9c67",
+   "creator": "DanThornberg",
+   "license": "Envato · automatically licensed 2026-12-30 for Svenson Sportfishing",
+   "title": "Salmon Fishing in Alaska Near Seward",
+   "originalSize": [
+    4368,
+    2912
+   ]
+  },
+  {
+   "placement": "reviews",
+   "asset": "fc4f34d3-ba6b-42dd-a06f-1c750297a3b0",
+   "creator": "DanThornberg",
+   "license": "Envato · automatically licensed 2026-12-30 for Svenson Sportfishing",
+   "title": "Senior Fisherman in Alaska Catches Silver Salmon",
+   "originalSize": [
+    4368,
+    2912
+   ]
+  },
+  {
+   "placement": "home",
+   "asset": "c003149a-7b6d-4754-957e-78c24ffcaf64",
+   "creator": "ronm19",
+   "license": "Envato · automatically licensed 2026-12-30 for Svenson Sportfishing",
+   "title": "Alaska Fishing",
+   "originalSize": [
+    5472,
+    3648
+   ]
+  },
+  {
+   "placement": "inside-ketchikan",
+   "asset": "7f3a8d61-ad82-45db-8a61-d923c71fd3d6",
+   "creator": "edb3_16",
+   "license": "Envato · automatically licensed 2026-12-30 for Svenson Sportfishing",
+   "title": "Scenic Alaska Town with Mountains and Large Cruise",
+   "originalSize": [
+    8887,
+    3452
+   ]
+  },
+  {
+   "placement": "ketchikan",
+   "asset": "515f56bd-ead7-4f4c-b395-5cb1b6b721c0",
+   "creator": "Mint_Images",
+   "license": "Envato · automatically licensed 2026-12-30 for Svenson Sportfishing",
+   "title": "Kayaker paddling calm waters near colorful wooden buildings",
+   "originalSize": [
+    3481,
+    5221
+   ]
+  },
+  {
+   "placement": "r26",
+   "asset": "b3116893-c356-4ac3-95dd-c1c2a0189704",
+   "creator": "Malisunshine",
+   "license": "Envato · automatically licensed 2026-12-30 for Svenson Sportfishing",
+   "title": "Row boat and two small fishing boats share quiet cove outside Juneau Alaska",
+   "originalSize": [
+    4685,
+    2756
+   ]
+  },
+  {
+   "placement": "salmon-halibut-combo-charter",
+   "asset": "a6ddb583-6579-4303-a95b-1b6ad07aa16e",
+   "creator": "StructuredVision",
+   "license": "Envato · automatically licensed 2026-12-30 for Svenson Sportfishing",
+   "title": "Fishing Boat In Auke Bay With Snow Mountain On Background, Alaska",
+   "originalSize": [
+    5472,
+    3648
+   ]
+  },
+  {
+   "placement": "fishing-reports",
+   "asset": "9e8d4c48-effd-42ab-873e-5eb7729b4da8",
+   "creator": "wirestock",
+   "license": "Envato · automatically licensed 2026-12-30 for Svenson Sportfishing",
+   "title": "View of the boat and fishing rod in the Kenai River in beautiful Alaska",
+   "originalSize": [
+    5184,
+    3456
+   ]
+  },
+  {
+   "placement": "r16",
+   "asset": "6f38b5da-7ca3-4f6f-8975-b3317e9a0ea1",
+   "creator": "Christopher_Boswell",
+   "license": "Envato · automatically licensed 2026-12-30 for Svenson Sportfishing",
+   "title": "Boat Leaves Seward Alaska Ocean Wake Seafoam Resurrection Bay",
+   "originalSize": [
+    6048,
+    4032
+   ]
+  },
+  {
+   "placement": "all-day-fishing-charters",
+   "asset": "7cd288b6-2f9a-4024-b6d8-c798767fe71e",
+   "creator": "Lelia_Milaya",
+   "license": "Envato · automatically licensed 2026-12-30 for Svenson Sportfishing",
+   "title": "Blue Boats Floating on Sparkling Clear Ocean Waters",
+   "originalSize": [
+    10281,
+    7701
+   ]
+  },
+  {
+   "placement": "r14",
+   "asset": "5d77128a-bf03-4e9b-ac6c-7ae3182470dc",
+   "creator": "wirestock",
+   "license": "Envato · automatically licensed 2026-12-30 for Svenson Sportfishing",
+   "title": "Fishing Pole Against Calm Blue Ocean Waters",
+   "originalSize": [
+    3024,
+    4032
+   ]
+  },
+  {
+   "placement": "r18",
+   "asset": "9c22fd4c-b037-4eaa-86f8-a2031f12202f",
+   "creator": "wear-it-out",
+   "license": "Envato · automatically licensed 2026-12-30 for Svenson Sportfishing",
+   "title": "Man Fishing at Sea with Fishing Rods",
+   "originalSize": [
+    2025,
+    3168
+   ]
+  },
+  {
+   "placement": "r10",
+   "asset": "df12c649-22e8-45a9-83ef-74611a154c4c",
+   "creator": "marisap7",
+   "license": "Envato · automatically licensed 2026-12-30 for Svenson Sportfishing",
+   "title": "Fishing Rod Over Deep Blue Ocean Water",
+   "originalSize": [
+    2762,
+    3683
+   ]
+  },
+  {
+   "placement": "r13",
+   "asset": "9bcf7c61-8f80-44ed-a7c3-815881f8552e",
+   "creator": "MatHayward",
+   "license": "Envato · automatically licensed 2026-12-30 for Svenson Sportfishing",
+   "title": "Fishing Rods on a Boat at Sunset",
+   "originalSize": [
+    5472,
+    3648
+   ]
+  },
+  {
+   "placement": "boats-and-gear",
+   "asset": "eb591437-56e8-4835-ab25-608986abe991",
+   "creator": "cavanimages",
+   "license": "Envato · automatically licensed 2026-12-30 for Svenson Sportfishing",
+   "title": "Detailed Close-up of a Fishing Rod and Reel Over the Ocean",
+   "originalSize": [
+    3744,
+    5616
+   ]
+  },
+  {
+   "placement": "r19",
+   "asset": "6a67c5b0-0268-4020-aadb-8da8e3262ea8",
+   "creator": "SergioPhotone",
+   "license": "Envato · automatically licensed 2026-12-30 for Svenson Sportfishing",
+   "title": "Fishing Rods Overlooking a Calm Ocean",
+   "originalSize": [
+    5910,
+    3945
+   ]
+  },
+  {
+   "placement": "r15",
+   "asset": "8a72b9ec-38a1-438a-9562-1f85eada9091",
+   "creator": "Image-Source",
+   "license": "Envato · automatically licensed 2026-12-30 for Svenson Sportfishing",
+   "title": "Fishing Rod and Reel Against the Ocean Backdrop",
+   "originalSize": [
+    5197,
+    3465
+   ]
+  },
+  {
+   "placement": "r32",
+   "asset": "d3057ce0-ce7a-4c9c-98ff-eb4d5244bf99",
+   "creator": "travelarium",
+   "license": "Envato · automatically licensed 2026-12-30 for Svenson Sportfishing",
+   "title": "Fishing Rod Against a Calm Blue Ocean Backdrop",
+   "originalSize": [
+    5672,
+    3775
+   ]
+  },
+  {
+   "placement": "r11",
+   "asset": "0a2a6311-54ab-47f4-b9b3-233798eb864a",
+   "creator": "fotodestock",
+   "license": "Envato · automatically licensed 2026-12-30 for Svenson Sportfishing",
+   "title": "Man Fishing with Rod and Tackle by Ocean",
+   "originalSize": [
+    5426,
+    3617
+   ]
+  },
+  {
+   "placement": "gilligan-salmon-tour",
+   "asset": "1c4957ca-3f31-49be-a6ca-2966badd98fc",
+   "creator": "kryzhov",
+   "license": "Envato · automatically licensed 2026-12-30 for Svenson Sportfishing",
+   "title": "Fishing Rods Ready for a Day on the Water",
+   "originalSize": [
+    5616,
+    3744
+   ]
+  },
+  {
+   "placement": "r3",
+   "asset": "a75fbda2-6fef-4e39-8f47-591f3d95572a",
+   "creator": "NickBulanov",
+   "license": "Envato · automatically licensed 2026-12-30 for Svenson Sportfishing",
+   "title": "Fishing Rods Aboard Boat On Cloudy Day",
+   "originalSize": [
+    6000,
+    4000
+   ]
+  },
+  {
+   "placement": "r20",
+   "asset": "615dbc63-e836-4b0d-b9d9-de6eca4fb4ee",
+   "creator": "cavanimages",
+   "license": "Envato · automatically licensed 2026-12-30 for Svenson Sportfishing",
+   "title": "A Bald Eagle Soars Over The Turqoise Waters Of Halibut Cove In Alaska",
+   "originalSize": [
+    5400,
+    3600
+   ]
+  },
+  {
+   "placement": "ketchikan-halibut-fishing",
+   "asset": "82005508-af47-4a48-a172-0d1a171129fd",
+   "creator": "Galyna_Andrushko",
+   "license": "Envato · automatically licensed 2026-12-30 for Svenson Sportfishing",
+   "title": "Fishing in Alaska",
+   "originalSize": [
+    5705,
+    3796
+   ]
+  },
+  {
+   "placement": "r9",
+   "asset": "aa1db490-42a6-4090-af0b-0f10c765f8cc",
+   "creator": "Svetlana_Lazhko",
+   "license": "Envato · automatically licensed 2026-12-30 for Svenson Sportfishing",
+   "title": "Sliced Fish Served on Wooden Cutting Board",
+   "originalSize": [
+    5568,
+    3712
+   ]
+  },
+  {
+   "placement": "r22",
+   "asset": "03d8ac13-4e3e-4797-a46d-29465ee31ef7",
+   "creator": "Malisunshine",
+   "license": "Envato · automatically licensed 2026-12-30 for Svenson Sportfishing",
+   "title": "Alaska wilderness",
+   "originalSize": [
+    6000,
+    4000
+   ]
+  },
+  {
+   "placement": "r8",
+   "asset": "f3400405-0e23-4173-8c41-86a56970fc90",
+   "creator": "edb3_16",
+   "license": "Envato · automatically licensed 2026-12-30 for Svenson Sportfishing",
+   "title": "Glacier Bay National Park and Preserve, Alaska, USA. Cruise Ship",
+   "originalSize": [
+    6000,
+    4000
+   ]
+  },
+  {
+   "placement": "cruise-ship-fishing",
+   "asset": "feee39da-a78b-4c82-b4c1-7527a1b9af88",
+   "creator": "Bluesandisland",
+   "license": "Envato · automatically licensed 2026-12-30 for Svenson Sportfishing",
+   "title": "Large cruise ship sailing on a sunny day",
+   "originalSize": [
+    4032,
+    2268
+   ]
+  },
+  {
+   "placement": "contact",
+   "asset": "f5783e42-6e3d-483a-98c4-ceaddaa716f3",
+   "creator": "MargJohnsonVA",
+   "license": "Envato · automatically licensed 2026-12-30 for Svenson Sportfishing",
+   "title": "Cruise Ship Deck on Sunny Day at Sea",
+   "originalSize": [
+    4320,
+    3240
+   ]
+  },
+  {
+   "placement": "r30",
+   "asset": "e9816587-8109-41a9-b16a-77038bb4e566",
+   "creator": "langalvezjen",
+   "license": "Envato · automatically licensed 2026-12-30 for Svenson Sportfishing",
+   "title": "Man Looking Through Binoculars at a Mountain Range",
+   "originalSize": [
+    6000,
+    4000
+   ]
+  },
+  {
+   "placement": "r23",
+   "asset": "f991b6fa-f08e-4e44-b608-4c4fd0819b69",
+   "creator": "AltrendoImages",
+   "license": "Envato · automatically licensed 2026-12-30 for Svenson Sportfishing",
+   "title": "Senior Man Fishing on a Sunny Day at Sea",
+   "originalSize": [
+    3334,
+    5000
+   ]
+  },
+  {
+   "placement": "r29",
+   "asset": "f4c034d3-7982-40c2-bf12-64e394d951a6",
+   "creator": "vadymvdrobot",
+   "license": "Envato · automatically licensed 2026-12-30 for Svenson Sportfishing",
+   "title": "Fisherman with a Rod in the Bright Sunlight",
+   "originalSize": [
+    6000,
+    4000
+   ]
+  },
+  {
+   "placement": "ketchikan-fishing-charters",
+   "asset": "ca05f27d-1c72-4e93-9fef-d53d5f439d13",
+   "creator": "FabrikaPhoto",
+   "license": "Envato · automatically licensed 2026-12-30 for Svenson Sportfishing",
+   "title": "Man Fishing from Boat on Ocean Waters",
+   "originalSize": [
+    5919,
+    3946
+   ]
+  },
+  {
+   "placement": "captains",
+   "asset": "977239ae-991d-4ee4-b902-4fcfbf9bb22a",
+   "creator": "flaviutanase",
+   "license": "Envato · automatically licensed 2026-12-30 for Svenson Sportfishing",
+   "title": "Person on a Boat in Foggy Waters",
+   "originalSize": [
+    5240,
+    3495
+   ]
+  },
+  {
+   "placement": "r2",
+   "asset": "9c899692-3a5c-4e1a-a3b0-98f9b55a85d4",
+   "creator": "TrueTouchLifestyle",
+   "license": "Envato · automatically licensed 2026-12-30 for Svenson Sportfishing",
+   "title": "Silhouette of Fisherman in Boat at Sunset",
+   "originalSize": [
+    5792,
+    8688
+   ]
+  },
+  {
+   "placement": "r7",
+   "asset": "40edc8f1-f9fb-44e9-8c0b-f5ec92d9729e",
+   "creator": "YuriArcursPeopleimages",
+   "license": "Envato · automatically licensed 2026-12-30 for Svenson Sportfishing",
+   "title": "Father and Sons Fishing Together Outdoors in Nature",
+   "originalSize": [
+    5683,
+    5683
+   ]
+  },
+  {
+   "placement": "r5",
+   "asset": "8a2a5744-8cbd-4a1c-99a3-75935370e26d",
+   "creator": "Image-Source",
+   "license": "Envato · automatically licensed 2026-12-30 for Svenson Sportfishing",
+   "title": "Family Fishing from a Wooden Pier on Sunny Day",
+   "originalSize": [
+    5832,
+    3889
+   ]
+  },
+  {
+   "placement": "r1",
+   "asset": "a908f5aa-4696-4702-ab84-318934023371",
+   "creator": "amenic181",
+   "license": "Envato · automatically licensed 2026-12-30 for Svenson Sportfishing",
+   "title": "Fresh Salmon Fish on Ice Close Up",
+   "originalSize": [
+    8000,
+    5333
+   ]
+  },
+  {
+   "placement": "r12",
+   "asset": "15b41d05-e287-4459-92f0-314a69289f79",
+   "creator": "Alex9500",
+   "license": "Envato · automatically licensed 2026-12-30 for Svenson Sportfishing",
+   "title": "Fresh Whole Salmon on Wooden Board",
+   "originalSize": [
+    4583,
+    2059
+   ]
+  },
+  {
+   "placement": "r28",
+   "asset": "11879dc2-776a-4804-9446-62f81530455c",
+   "creator": "Chatham172",
+   "license": "Envato · automatically licensed 2026-12-30 for Svenson Sportfishing",
+   "title": "Fresh Raw Salmon on Textured Gray Surface",
+   "originalSize": [
+    5469,
+    3646
+   ]
+  },
+  {
+   "placement": "travel-guides",
+   "asset": "ae512a6f-800a-4b9c-80d3-aea0dec474cd",
+   "creator": "wirestock",
+   "license": "Envato · automatically licensed 2026-12-30 for Svenson Sportfishing",
+   "title": "Ferry Docks at Terminal Next to Evergreen Mountain",
+   "originalSize": [
+    7300,
+    4867
+   ]
+  },
+  {
+   "placement": "plan",
+   "asset": "401433ad-0e38-4b57-a074-f50c2f59655b",
+   "creator": "Angelov1",
+   "license": "Envato · automatically licensed 2026-12-30 for Svenson Sportfishing",
+   "title": "Aerial View of Boats Docked in Harbor",
+   "originalSize": [
+    4000,
+    2250
+   ]
+  },
+  {
+   "placement": "directory",
+   "asset": "6e88a9ce-d395-44ab-a719-416512fd6df2",
+   "creator": "crshelare",
+   "license": "Envato · automatically licensed 2026-12-30 for Svenson Sportfishing",
+   "title": "Commercial Boats in the Water Near Dock",
+   "originalSize": [
+    3600,
+    2391
+   ]
+  },
+  {
+   "placement": "r17",
+   "asset": "ddd37ecb-241c-472f-803c-f47c19b06cbd",
+   "creator": "edb3_16",
+   "license": "Envato · automatically licensed 2026-12-30 for Svenson Sportfishing",
+   "title": "Dramatic Sunrise over Alaska Coast. Nature Background",
+   "originalSize": [
+    9301,
+    3728
+   ]
+  },
+  {
+   "placement": "r21",
+   "asset": "a9a5a323-274e-49b0-846b-0fdb94b849b7",
+   "creator": "NaturesCharm",
+   "license": "Envato · automatically licensed 2026-12-30 for Svenson Sportfishing",
+   "title": "Water In Alaska",
+   "originalSize": [
+    2736,
+    1536
+   ]
+  },
+  {
+   "placement": "r24",
+   "asset": "b422b419-8172-4425-b86d-ea2ae9f058e8",
+   "creator": "SteveAllenPhoto999",
+   "license": "Envato · automatically licensed 2026-12-30 for Svenson Sportfishing",
+   "title": "Coastal Landscape at Dusk - Alaska",
+   "originalSize": [
+    5230,
+    2339
+   ]
+  },
+  {
+   "placement": "news",
+   "asset": "3cdbd7df-dcc4-442e-af2f-d5c862739af1",
+   "creator": "Elisall",
+   "license": "Envato · automatically licensed 2026-12-30 for Svenson Sportfishing",
+   "title": "Classic Sailboats Docked in Calm Water Harbor",
+   "originalSize": [
+    3448,
+    5168
+   ]
+  },
+  {
+   "placement": "r6",
+   "asset": "7ba89078-e20f-4687-a2e9-5a68e97fefe6",
+   "creator": "darrenb29",
+   "license": "Envato · automatically licensed 2026-12-30 for Svenson Sportfishing",
+   "title": "Sailboats Docked at the Harbour on a Cloudy Day",
+   "originalSize": [
+    6000,
+    4000
+   ]
+  },
+  {
+   "placement": "deals",
+   "asset": "7e337da6-981e-4925-98e3-b266687c9bac",
+   "creator": "Tania232323",
+   "license": "Envato · automatically licensed 2026-12-30 for Svenson Sportfishing",
+   "title": "Two Ice Cream Cones With Berries and Mint",
+   "originalSize": [
+    4500,
+    2907
+   ]
+  },
+  {
+   "placement": "events",
+   "asset": "cd1d8c4c-5472-49ac-a959-0fd4b212a4bb",
+   "creator": "prosto_juli",
+   "license": "Envato · automatically licensed 2026-12-30 for Svenson Sportfishing",
+   "title": "Fresh Blueberries and a Scoop of Blueberry Ice Cream",
+   "originalSize": [
+    6706,
+    3194
+   ]
+  },
+  {
+   "placement": "trip-planning",
+   "asset": "bc50e832-e81b-4d0a-bb7e-bd0c7f2d952f",
+   "creator": "FabrikaPhoto",
+   "license": "Envato · automatically licensed 2026-12-30 for Svenson Sportfishing",
+   "title": "White Car Boarding a Large Ferry on Calm Blue Water",
+   "originalSize": [
+    6879,
+    4586
+   ]
+  },
+  {
+   "placement": "things-to-do",
+   "asset": "01aceaf3-5976-4e64-a9b2-beb26bb2073e",
+   "creator": "africaimages",
+   "license": "Envato · automatically licensed 2026-12-30 for Svenson Sportfishing",
+   "title": "Enthusiastic Male Tour Guide Leading a Group Through Historic City",
+   "originalSize": [
+    8192,
+    5464
+   ]
+  }
+ ]
+}

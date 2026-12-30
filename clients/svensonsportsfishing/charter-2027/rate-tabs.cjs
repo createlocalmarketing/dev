@@ -1,0 +1,103 @@
+'use strict';
+const fs=require('node:fs'), path=require('node:path');
+function comparison(){
+  const table=document.querySelector('.prices tbody');
+  if(!table)return;
+  // An entire row, including the trip name, tracks the guest's finger or mouse.
+  function mark(row){
+    table.querySelector('.sv-trace')?.classList.remove('sv-trace');
+    row?.classList.add('sv-trace');
+  }
+  table.addEventListener('click',e=>{
+    const row=e.target.closest('tr');
+    if(row&&!e.target.closest('a'))mark(row.classList.contains('sv-trace')?null:row);
+  });
+  table.addEventListener('focusin',()=>mark(null));
+  table.addEventListener('pointerover',e=>{if(e.pointerType==='mouse'&&!e.target.closest('.sv-trace'))mark(null)});
+  document.addEventListener('pointerdown',e=>{if(!table.contains(e.target))mark(null)});
+  const bar=document.querySelector('#sv-price-tabs');
+  if(!bar)return;
+  const tabs=Array.from(bar.querySelectorAll('[role=tab]'));
+  const panels=tabs.map(b=>document.getElementById(b.getAttribute('aria-controls')));
+  function select(i,focus=false){
+    tabs.forEach((b,j)=>{
+      b.setAttribute('aria-selected',String(i===j));
+      b.tabIndex=i===j?0:-1;
+      panels[j].hidden=i!==j;
+    });
+    if(focus)tabs[i].focus({preventScroll:true});
+  }
+  function activate(i){
+    select(i,true);
+    if(location.hash==='#private-rates'||location.hash==='#booking-easy'){
+      history.replaceState(history.state,'',i?'#private-rates':'#booking-easy');
+    }
+  }
+  tabs.forEach((b,i)=>{
+    b.addEventListener('click',()=>activate(i));
+    b.addEventListener('keydown',e=>{
+      const next={Home:0,End:1,ArrowLeft:1-i,ArrowRight:1-i}[e.key];
+      if(Number.isInteger(next)){e.preventDefault();activate(next)}
+    });
+  });
+  function reveal(hash){
+    if(hash==='#private-rates')select(1);
+    if(['#booking-easy','#charter-details','#sv-planner'].includes(hash))select(0);
+  }
+  window.addEventListener('hashchange',()=>reveal(location.hash));
+  document.addEventListener('click',e=>{
+    const a=e.target.closest('a[href]');
+    if(a&&a.origin===location.origin&&a.pathname===location.pathname)reveal(a.hash);
+  });
+  bar.hidden=false;
+  reveal(location.hash);
+  if(location.hash==='#private-rates')bar.scrollIntoView({block:'start'});
+}
+const css=`
+.sv-book [hidden]{display:none!important}
+#sv-price-tabs{display:flex;align-items:stretch;gap:6px;background:#ecf5f2;padding:6px;border:1px solid #c2d8d2;border-radius:14px;width:fit-content;max-width:100%;margin:0 auto clamp(22px,2.3vw,38px);scroll-margin-top:116px}
+#sv-price-tabs button{color:#075b56;background:transparent;cursor:pointer;border:0;border-radius:9px;padding:15px clamp(18px,2.4vw,42px);font:inherit;font-weight:800;line-height:1.35;min-height:50px}
+#sv-price-tabs button:hover{background:#fff}
+#sv-price-tabs [aria-selected=true],#sv-price-tabs [aria-selected=true]:hover{color:#092f3c;background:#ff9759}
+#sv-price-tabs button:focus-visible,.prices a:focus-visible{outline:3px solid #095759;outline-offset:2px}
+#private-rates{scroll-margin-top:194px}
+#private-rates p{max-width:76ch}
+.prices tbody tr:is(:hover,:focus-within,.sv-trace)>:is(th,td){background:#ffe2c7!important;color:#082f3b;box-shadow:inset 0 1px #ed8a45,inset 0 -1px #ed8a45}
+.prices tbody tr:is(:hover,:focus-within,.sv-trace)>th{box-shadow:inset 5px 0 #e86823,inset 0 1px #ed8a45,inset 0 -1px #ed8a45}
+.prices tbody tr:is(:hover,:focus-within,.sv-trace) a{color:#064e49}
+@media(max-width:560px){#sv-price-tabs{width:100%;display:grid;grid-template-columns:2fr 3fr}#sv-price-tabs button{padding:10px 4px;font-size:clamp(14px,3.7vw,16px)}}
+`;
+exports.prepare=out=>{
+  const read=f=>fs.readFileSync(path.join(out,f),'utf8'),write=(f,s)=>fs.writeFileSync(path.join(out,f),s);
+  const table=read('rates/index.html').match(/<div class="prices"><table>[\s\S]*?<\/table><\/div>/)?.[0];
+  if(!table||table.split('data-rate=').length!==37)throw Error('Expected 12 private charter tiers');
+  const assets='<link rel="stylesheet" href="/compare-rates.css?v=1"><script defer src="/compare-rates.js?v=1"></script>';
+  write('compare-rates.css',css);
+  write('compare-rates.js','('+comparison.toString()+')();');
+  const bar=`<div id="sv-price-tabs" role="tablist" aria-label="Plan a charter" hidden>
+    <button type="button" role="tab" id="sv-plan-tab" aria-selected="true" aria-controls="sv-planner">Book a trip</button>
+    <button type="button" role="tab" id="sv-rates-tab" tabindex="-1" aria-selected="false" aria-controls="private-rates">Private charter rates</button>
+  </div>`;
+  const prices=`<div id="private-rates" class="rateblock" role="tabpanel" aria-labelledby="sv-rates-tab" tabindex="0" hidden>
+    <span class="kicker">2027 preview · USD per angler</span><h2>What will each angler pay?</h2>
+    <p>Find your trip, then read across to the number fishing on your boat. For seven guests, use the four-person price for one boat and the three-person price for the other.</p>
+    ${table.replaceAll('href="../book.html','href="/book.html').replace('<table>','<table aria-label="Private trip prices per angler in US dollars">')}
+    <p class="small">Six- and ten-hour prices are estimates. Tax, licenses and extras are separate. Confirm the final rate with the crew. <a href="/rates/#boats">Calculate a group total</a></p>
+  </div>`;
+  const gates={'directory-ui':/id="(?:directory-filters|dr-submit)"/,'places':/id="kp-day"/,'offers-ui':/id="(?:local-offers|sv-draft|sv-styles)"/,'editorial':/class="[^"]*ed-check|class="[^"]*ed-shelf[\s\S]*?<input[^>]+type=["']?search/};
+  for(const file of fs.readdirSync(out,{recursive:true}).filter(f=>f.endsWith('.html'))){
+    const orig=read(file);
+    let s=orig.replace(/(src="(?:\.{0,2}\/)*(?:book|engine|dashboard)\.js)(?:\?v=[^"]*)?"/g,'$1?v=2026123012"');
+    s=s.replace(/<script [^>]*src="(?:\.{0,2}\/)*(directory-ui|places|offers-ui|editorial)\.js[^"]*"><\/script>/g,(tag,name)=>gates[name].test(orig)?tag:'');
+    if(file==='events/index.html')s=s.replace(/<script [^>]*src="[^"]*editorial\.js[^"]*"><\/script>/g,'');
+    s=s.replace(/coast\.css\?v=\d+/g,'coast.css?v=2026123014');
+    if(file==='index.html'){
+      const segment=s.match(/<section [^>]*id="booking-easy"[^>]*>[\s\S]*?<\/section>/)?.[0];
+      if(!segment||!segment.includes('data-inline-planner'))throw Error('Missing homepage booking section');
+      const planner=segment.slice(segment.indexOf('>')+1,-10);
+      s=s.replace(segment,()=>`<section class="max sv-book" id="booking-easy" aria-label="Charter booking and rates">${bar}<div id="sv-planner" role="tabpanel" aria-labelledby="sv-plan-tab">${planner}</div>${prices}</section>`);
+    }
+    if(s.includes('data-rate="'))s=s.replace('</head>',assets+'</head>');
+    if(s!==orig)write(file,s);
+  }
+};

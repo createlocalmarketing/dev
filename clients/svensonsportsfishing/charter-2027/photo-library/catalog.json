@@ -1,0 +1,2685 @@
+{
+ "packs": [
+  "collection-01.json",
+  "collection-02.json",
+  "collection-03.json",
+  "collection-04.json",
+  "collection-05.json",
+  "collection-06.json",
+  "collection-07.json",
+  "collection-08.json",
+  "collection-09.json",
+  "collection-10.json",
+  "collection-11.json",
+  "collection-12.json",
+  "collection-13.json",
+  "collection-14.json",
+  "collection-15.json",
+  "collection-16.json",
+  "collection-17.json",
+  "collection-18.json",
+  "collection-19.json",
+  "collection-20.json",
+  "collection-21.json",
+  "collection-22.json",
+  "collection-23.json",
+  "collection-24.json",
+  "collection-25.json",
+  "collection-26.json",
+  "collection-27.json",
+  "collection-28.json",
+  "collection-29.json",
+  "collection-30.json",
+  "collection-31.json",
+  "collection-32.json",
+  "collection-33.json",
+  "collection-34.json",
+  "collection-35.json",
+  "collection-36.json",
+  "collection-37.json",
+  "collection-38.json",
+  "collection-39.json",
+  "collection-40.json",
+  "collection-41.json",
+  "collection-42.json",
+  "collection-43.json"
+ ],
+ "registry": {
+  "wide": [
+   {
+    "file": "ketchikan-charter-fishing-rod-trailing-over-a-white-wake.webp",
+    "width": 1024,
+    "height": 683,
+    "alt": "Fishing rod trailing over a white wake near wooded mountains"
+   },
+   {
+    "file": "ketchikan-charter-small-boats-tied-up-at-a-marina.webp",
+    "width": 1536,
+    "height": 1025,
+    "alt": "Small boats tied up at a marina below snowcapped peaks"
+   },
+   {
+    "file": "ketchikan-charter-angler-and-boat-rods-silhouetted-against-the.webp",
+    "width": 1024,
+    "height": 769,
+    "alt": "Angler and boat rods silhouetted against the evening sky"
+   },
+   {
+    "file": "ketchikan-charter-wooden-wheel-and-instruments-at-a-boat.webp",
+    "width": 927,
+    "height": 1024,
+    "alt": "Wooden wheel and instruments at a boat helm"
+   },
+   {
+    "file": "ketchikan-charter-open-fishing-skiff-on-rippled-blue-water.webp",
+    "width": 1536,
+    "height": 1152,
+    "alt": "Open fishing skiff on rippled blue water"
+   },
+   {
+    "file": "ketchikan-charter-shaft-of-sunlight-reaching-a-fish-beneath.webp",
+    "width": 1024,
+    "height": 683,
+    "alt": "Shaft of sunlight reaching a fish beneath the surface"
+   },
+   {
+    "file": "ketchikan-charter-waterfront-buildings-lining-the-boardwalk-along-ketchikan.webp",
+    "width": 1024,
+    "height": 683,
+    "alt": "Waterfront buildings lining the boardwalk along Ketchikan Creek"
+   },
+   {
+    "file": "ketchikan-charter-low-clouds-over-islands-across-a-calm.webp",
+    "width": 1536,
+    "height": 1017,
+    "alt": "Low clouds over islands across a calm stretch of water"
+   },
+   {
+    "file": "ketchikan-charter-frosted-blueberries-piled-together.webp",
+    "width": 576,
+    "height": 768,
+    "alt": "Frosted blueberries piled together"
+   }
+  ],
+  "home": [
+   {
+    "file": "home-trolling-rods-and-reels-across-the-stern.webp",
+    "width": 768,
+    "height": 512,
+    "alt": "Trolling rods and reels across the stern of a boat"
+   },
+   {
+    "file": "home-small-fishing-vessel-at-anchor-beneath-a.webp",
+    "width": 1000,
+    "height": 665,
+    "alt": "Small fishing vessel at anchor beneath a mountain ridge"
+   },
+   {
+    "file": "home-cruise-liner-approaching-a-green-headland.webp",
+    "width": 768,
+    "height": 576,
+    "alt": "Cruise liner approaching a green headland"
+   },
+   {
+    "file": "home-paperwork-being-signed-on-a-desk.webp",
+    "width": 1000,
+    "height": 667,
+    "alt": "Paperwork being signed on a desk"
+   },
+   {
+    "file": "home-fishing-rods-leaning-over-water-in-the.webp",
+    "width": 1000,
+    "height": 667,
+    "alt": "Fishing rods leaning over water in the evening light"
+   },
+   {
+    "file": "home-assortment-of-bright-metal-fishing-spoons.webp",
+    "width": 1000,
+    "height": 563,
+    "alt": "Assortment of bright metal fishing spoons"
+   },
+   {
+    "file": "home-mottled-flatfish-resting-on-wooden-boards.webp",
+    "width": 1000,
+    "height": 667,
+    "alt": "Mottled flatfish resting on wooden boards"
+   },
+   {
+    "file": "home-two-people-facing-the-water-between-boat.webp",
+    "width": 1000,
+    "height": 667,
+    "alt": "Two people facing the water between boat rods"
+   }
+  ],
+  "ketchikan-fishing-charters": [
+   {
+    "file": "ketchikan-fishing-charters-rods-pointed-toward-a-coastal-horizon.webp",
+    "width": 768,
+    "height": 462,
+    "alt": "Rods pointed toward a coastal horizon"
+   },
+   {
+    "file": "ketchikan-fishing-charters-heavy-mooring-lines-knotted-together-at-the.webp",
+    "width": 1000,
+    "height": 667,
+    "alt": "Heavy mooring lines knotted together at the rail"
+   },
+   {
+    "file": "ketchikan-fishing-charters-white-passenger-ship-viewed-from-above.webp",
+    "width": 768,
+    "height": 577,
+    "alt": "White passenger ship viewed from above"
+   },
+   {
+    "file": "ketchikan-fishing-charters-black-pen-laid-on-white-forms.webp",
+    "width": 1000,
+    "height": 667,
+    "alt": "Black pen laid on white forms"
+   },
+   {
+    "file": "ketchikan-fishing-charters-fishing-reel-silhouetted-above-the-setting-sun.webp",
+    "width": 1000,
+    "height": 563,
+    "alt": "Fishing reel silhouetted above the setting sun"
+   },
+   {
+    "file": "ketchikan-fishing-charters-salmon-jumping-through-rushing-white-water.webp",
+    "width": 1000,
+    "height": 629,
+    "alt": "Salmon jumping through rushing white water"
+   },
+   {
+    "file": "ketchikan-fishing-charters-pale-flatfish-swimming-just-above-the-seabed.webp",
+    "width": 1000,
+    "height": 667,
+    "alt": "Pale flatfish swimming just above the seabed"
+   },
+   {
+    "file": "ketchikan-fishing-charters-fishing-fleet-reflected-in-still-water.webp",
+    "width": 768,
+    "height": 512,
+    "alt": "Fishing fleet reflected in still water"
+   }
+  ],
+  "gilligan-salmon-tour": [
+   {
+    "file": "gilligan-salmon-tour-boats-crossing-a-horizon-under-a-break.webp",
+    "width": 768,
+    "height": 512,
+    "alt": "Boats crossing a horizon under a break in the clouds"
+   },
+   {
+    "file": "gilligan-salmon-tour-calculator-on-a-pale-desktop.webp",
+    "width": 1000,
+    "height": 667,
+    "alt": "Calculator on a pale desktop"
+   },
+   {
+    "file": "gilligan-salmon-tour-white-cruise-ship-beside-a-pier.webp",
+    "width": 768,
+    "height": 512,
+    "alt": "White cruise ship beside a pier"
+   },
+   {
+    "file": "gilligan-salmon-tour-hands-filling-in-a-printed-form.webp",
+    "width": 1000,
+    "height": 800,
+    "alt": "Hands filling in a printed form"
+   },
+   {
+    "file": "gilligan-salmon-tour-rod-tips-at-the-end-of-a.webp",
+    "width": 667,
+    "height": 1000,
+    "alt": "Rod tips at the end of a pier in golden light"
+   },
+   {
+    "file": "gilligan-salmon-tour-fish-leaping-up-a-cascade.webp",
+    "width": 1000,
+    "height": 852,
+    "alt": "Fish leaping up a cascade"
+   },
+   {
+    "file": "gilligan-salmon-tour-single-barbed-fishing-hook-on-a-fine.webp",
+    "width": 1000,
+    "height": 667,
+    "alt": "Single barbed fishing hook on a fine line"
+   },
+   {
+    "file": "gilligan-salmon-tour-colorful-fishing-boats-moored-along-a-quay.webp",
+    "width": 768,
+    "height": 509,
+    "alt": "Colorful fishing boats moored along a quay"
+   }
+  ],
+  "cruise-ship-fishing": [
+   {
+    "file": "cruise-ship-fishing-cruise-ship-under-a-pink-sky.webp",
+    "width": 768,
+    "height": 512,
+    "alt": "Cruise ship under a pink sky"
+   },
+   {
+    "file": "cruise-ship-fishing-desk-with-calculator-and-planning-notes.webp",
+    "width": 747,
+    "height": 768,
+    "alt": "Desk with calculator and planning notes"
+   },
+   {
+    "file": "cruise-ship-fishing-blank-travel-journal-laid-out-on-a.webp",
+    "width": 768,
+    "height": 512,
+    "alt": "Blank travel journal laid out on a map"
+   },
+   {
+    "file": "cruise-ship-fishing-open-notebook-with-a-black-pen-on.webp",
+    "width": 1000,
+    "height": 667,
+    "alt": "Open notebook with a black pen on a dark desk"
+   },
+   {
+    "file": "cruise-ship-fishing-fishing-pole-angled-above-a-calm-shoreline.webp",
+    "width": 1000,
+    "height": 667,
+    "alt": "Fishing pole angled above a calm shoreline"
+   },
+   {
+    "file": "cruise-ship-fishing-detailed-view-of-the-spool-and-handle.webp",
+    "width": 1000,
+    "height": 667,
+    "alt": "Detailed view of the spool and handle on a fishing reel"
+   },
+   {
+    "file": "cruise-ship-fishing-foaming-wake-stretching-out-into-open-water.webp",
+    "width": 768,
+    "height": 512,
+    "alt": "Foaming wake stretching out into open water"
+   },
+   {
+    "file": "cruise-ship-fishing-fishing-vessel-working-offshore-in-soft-light.webp",
+    "width": 768,
+    "height": 512,
+    "alt": "Fishing vessel working offshore in soft light"
+   }
+  ],
+  "ketchikan-salmon-fishing": [
+   {
+    "file": "ketchikan-salmon-fishing-ship-anchored-near-a-wooded-coastal-town.webp",
+    "width": 1000,
+    "height": 750,
+    "alt": "Ship anchored near a wooded coastal town"
+   },
+   {
+    "file": "ketchikan-salmon-fishing-wooden-boat-wheel-framed-by-a-metal.webp",
+    "width": 768,
+    "height": 577,
+    "alt": "Wooden boat wheel framed by a metal rail"
+   },
+   {
+    "file": "ketchikan-salmon-fishing-hands-writing-on-a-document-in-black.webp",
+    "width": 667,
+    "height": 1000,
+    "alt": "Hands writing on a document in black and white"
+   },
+   {
+    "file": "ketchikan-salmon-fishing-travel-documents-and-a-packed-bag-ready.webp",
+    "width": 768,
+    "height": 512,
+    "alt": "Travel documents and a packed bag ready for departure"
+   },
+   {
+    "file": "ketchikan-salmon-fishing-slender-rod-reaching-into-the-evening-sky.webp",
+    "width": 667,
+    "height": 1000,
+    "alt": "Slender rod reaching into the evening sky"
+   },
+   {
+    "file": "ketchikan-salmon-fishing-fish-swimming-just-below-a-rippled-surface.webp",
+    "width": 667,
+    "height": 1000,
+    "alt": "Fish swimming just below a rippled surface"
+   },
+   {
+    "file": "ketchikan-salmon-fishing-twin-tracks-of-white-water-behind-a.webp",
+    "width": 768,
+    "height": 576,
+    "alt": "Twin tracks of white water behind a speeding boat"
+   },
+   {
+    "file": "ketchikan-salmon-fishing-anglers-aboard-a-small-boat-on-steel.webp",
+    "width": 667,
+    "height": 1000,
+    "alt": "Anglers aboard a small boat on steel blue water"
+   }
+  ],
+  "ketchikan-halibut-fishing": [
+   {
+    "file": "ketchikan-halibut-fishing-passenger-ship-crossing-a-misty-mountain-inlet.webp",
+    "width": 1000,
+    "height": 664,
+    "alt": "Passenger ship crossing a misty mountain inlet"
+   },
+   {
+    "file": "ketchikan-halibut-fishing-rope-loop-secured-to-a-weathered-piling.webp",
+    "width": 1000,
+    "height": 750,
+    "alt": "Rope loop secured to a weathered piling"
+   },
+   {
+    "file": "ketchikan-halibut-fishing-pen-and-coffee-cup-beside-an-open.webp",
+    "width": 1000,
+    "height": 667,
+    "alt": "Pen and coffee cup beside an open notebook"
+   },
+   {
+    "file": "ketchikan-halibut-fishing-pen-poised-over-a-printed-application.webp",
+    "width": 667,
+    "height": 1000,
+    "alt": "Pen poised over a printed application"
+   },
+   {
+    "file": "ketchikan-halibut-fishing-rod-stretching-diagonally-toward-the-sunset.webp",
+    "width": 768,
+    "height": 576,
+    "alt": "Rod stretching diagonally toward the sunset"
+   },
+   {
+    "file": "ketchikan-halibut-fishing-metallic-fishing-lures-in-orange-blue-and.webp",
+    "width": 1000,
+    "height": 563,
+    "alt": "Metallic fishing lures in orange, blue and silver"
+   },
+   {
+    "file": "ketchikan-halibut-fishing-view-down-the-bow-rail-into-deep.webp",
+    "width": 768,
+    "height": 512,
+    "alt": "View down the bow rail into deep water"
+   },
+   {
+    "file": "ketchikan-halibut-fishing-overhead-view-of-a-small-boat-crossing.webp",
+    "width": 667,
+    "height": 1000,
+    "alt": "Overhead view of a small boat crossing dark teal water"
+   }
+  ],
+  "salmon-halibut-combo-charter": [
+   {
+    "file": "salmon-halibut-combo-charter-banks-of-mist-moving-across-a-coastal.webp",
+    "width": 768,
+    "height": 512,
+    "alt": "Banks of mist moving across a coastal forest"
+   },
+   {
+    "file": "salmon-halibut-combo-charter-hand-holding-a-compass-against-a-blue.webp",
+    "width": 800,
+    "height": 1000,
+    "alt": "Hand holding a compass against a blue horizon"
+   },
+   {
+    "file": "salmon-halibut-combo-charter-chart-spread-out-on-a-table-for.webp",
+    "width": 800,
+    "height": 1000,
+    "alt": "Chart spread out on a table for route planning"
+   },
+   {
+    "file": "salmon-halibut-combo-charter-notebook-and-pen-ready-for-trip-details.webp",
+    "width": 614,
+    "height": 768,
+    "alt": "Notebook and pen ready for trip details"
+   },
+   {
+    "file": "salmon-halibut-combo-charter-rod-guides-and-reel-above-blue-water.webp",
+    "width": 667,
+    "height": 1000,
+    "alt": "Rod guides and reel above blue water"
+   },
+   {
+    "file": "salmon-halibut-combo-charter-bent-rod-held-out-above-still-water.webp",
+    "width": 667,
+    "height": 1000,
+    "alt": "Bent rod held out above still water"
+   },
+   {
+    "file": "salmon-halibut-combo-charter-open-sea-beyond-a-stainless-steel-bow.webp",
+    "width": 768,
+    "height": 432,
+    "alt": "Open sea beyond a stainless steel bow rail"
+   },
+   {
+    "file": "salmon-halibut-combo-charter-steering-wheel-on-a-boat-overlooking-the.webp",
+    "width": 614,
+    "height": 768,
+    "alt": "Steering wheel on a boat overlooking the water"
+   }
+  ],
+  "all-day-fishing-charters": [
+   {
+    "file": "all-day-fishing-charters-long-view-along-a-boat-deck-toward.webp",
+    "width": 1000,
+    "height": 667,
+    "alt": "Long view along a boat deck toward the evening sun"
+   },
+   {
+    "file": "all-day-fishing-charters-marine-compass-mounted-on-a-boat-rail.webp",
+    "width": 667,
+    "height": 1000,
+    "alt": "Marine compass mounted on a boat rail"
+   },
+   {
+    "file": "all-day-fishing-charters-maps-and-pencils-spread-out-on-a.webp",
+    "width": 1000,
+    "height": 313,
+    "alt": "Maps and pencils spread out on a planning table"
+   },
+   {
+    "file": "all-day-fishing-charters-daylight-across-a-folded-navigation-chart.webp",
+    "width": 1000,
+    "height": 667,
+    "alt": "Daylight across a folded navigation chart"
+   },
+   {
+    "file": "all-day-fishing-charters-angler-lifting-a-rod-against-the-last.webp",
+    "width": 667,
+    "height": 1000,
+    "alt": "Angler lifting a rod against the last light of day"
+   },
+   {
+    "file": "all-day-fishing-charters-two-anglers-with-rods-beneath-an-orange.webp",
+    "width": 1000,
+    "height": 665,
+    "alt": "Two anglers with rods beneath an orange sky"
+   },
+   {
+    "file": "all-day-fishing-charters-baitcasting-rod-and-reel-held-above-still.webp",
+    "width": 667,
+    "height": 1000,
+    "alt": "Baitcasting rod and reel held above still water"
+   },
+   {
+    "file": "all-day-fishing-charters-boat-framed-by-an-orange-sunset-on.webp",
+    "width": 768,
+    "height": 512,
+    "alt": "Boat framed by an orange sunset on open water"
+   },
+   {
+    "file": "all-day-fishing-charters-boat-rods-pointing-into-the-orange-glow.webp",
+    "width": 940,
+    "height": 705,
+    "alt": "Boat rods pointing into the orange glow at the horizon"
+   }
+  ],
+  "nav": [
+   {
+    "file": "menu-salmon-fishing-small-fishing-boat-on-a-wide-expanse.webp",
+    "width": 700,
+    "height": 466,
+    "alt": "Small fishing boat on a wide expanse of blue"
+   },
+   {
+    "file": "menu-halibut-fishing-loops-of-turquoise-fishing-net.webp",
+    "width": 512,
+    "height": 341,
+    "alt": "Loops of turquoise fishing net"
+   },
+   {
+    "file": "menu-combo-charters-long-wake-splitting-the-open-water.webp",
+    "width": 512,
+    "height": 384,
+    "alt": "Long wake splitting the open water"
+   },
+   {
+    "file": "menu-all-day-trips-long-pier-pointing-toward-a-sunset-horizon.webp",
+    "width": 700,
+    "height": 467,
+    "alt": "Long pier pointing toward a sunset horizon"
+   },
+   {
+    "file": "menu-gilligan-s-3-hour-tour-three-rods-by-the-shore-in-soft.webp",
+    "width": 525,
+    "height": 700,
+    "alt": "Three rods by the shore in soft pink light"
+   },
+   {
+    "file": "menu-compare-trips-rows-of-boats-at-a-crowded-marina.webp",
+    "width": 700,
+    "height": 525,
+    "alt": "Rows of boats at a crowded marina"
+   },
+   {
+    "file": "menu-boats-and-gear-controls-and-instruments-in-a-wheelhouse.webp",
+    "width": 560,
+    "height": 700,
+    "alt": "Controls and instruments in a wheelhouse"
+   },
+   {
+    "file": "menu-catch-gallery-slices-of-fresh-salmon-on-a-cutting.webp",
+    "width": 467,
+    "height": 700,
+    "alt": "Slices of fresh salmon on a cutting board"
+   },
+   {
+    "file": "menu-species-and-seasons-bald-eagle-with-a-bright-yellow-beak.webp",
+    "width": 700,
+    "height": 467,
+    "alt": "Bald eagle with a bright yellow beak"
+   },
+   {
+    "file": "menu-guest-reviews-a-boat-backlit-by-the-setting-sun.webp",
+    "width": 700,
+    "height": 525,
+    "alt": "A boat backlit by the setting sun"
+   },
+   {
+    "file": "menu-cruise-ship-fishing-passenger-ships-moored-on-opposite-sides-of.webp",
+    "width": 700,
+    "height": 525,
+    "alt": "Passenger ships moored on opposite sides of a pier"
+   },
+   {
+    "file": "menu-ride-to-the-marina-winding-paved-road-through-a-conifer-forest.webp",
+    "width": 700,
+    "height": 525,
+    "alt": "Winding paved road through a conifer forest"
+   },
+   {
+    "file": "menu-2027-ship-schedule-passenger-ship-illuminated-at-night.webp",
+    "width": 700,
+    "height": 467,
+    "alt": "Passenger ship illuminated at night"
+   },
+   {
+    "file": "menu-three-hours-for-salmon-lure-suspended-over-the-water.webp",
+    "width": 467,
+    "height": 700,
+    "alt": "Lure suspended over the water"
+   },
+   {
+    "file": "menu-last-port-of-call-cruise-ship-bow-above-turquoise-water.webp",
+    "width": 525,
+    "height": 700,
+    "alt": "Cruise ship bow above turquoise water"
+   },
+   {
+    "file": "menu-accessible-shore-days-level-waterfront-path-alongside-moored-boats.webp",
+    "width": 700,
+    "height": 467,
+    "alt": "Level waterfront path alongside moored boats"
+   },
+   {
+    "file": "menu-charter-rates-mooring-bollard-and-taut-boat-line.webp",
+    "width": 700,
+    "height": 452,
+    "alt": "Mooring bollard and taut boat line"
+   },
+   {
+    "file": "menu-group-calculator-calculator-on-a-dark-work-surface.webp",
+    "width": 495,
+    "height": 700,
+    "alt": "Calculator on a dark work surface"
+   },
+   {
+    "file": "menu-seven-anglers-snowy-peaks-and-a-glacier-reflected-in.webp",
+    "width": 700,
+    "height": 579,
+    "alt": "Snowy peaks and a glacier reflected in still blue water"
+   },
+   {
+    "file": "menu-license-costs-travel-papers-and-a-notebook-arranged-on.webp",
+    "width": 484,
+    "height": 700,
+    "alt": "Travel papers and a notebook arranged on a table"
+   },
+   {
+    "file": "menu-deposits-and-changes-hand-checking-a-digital-stopwatch.webp",
+    "width": 700,
+    "height": 463,
+    "alt": "Hand checking a digital stopwatch"
+   },
+   {
+    "file": "menu-fishing-offers-pier-silhouetted-on-a-still-inlet.webp",
+    "width": 700,
+    "height": 467,
+    "alt": "Pier silhouetted on a still inlet"
+   },
+   {
+    "file": "menu-meet-the-captains-spoked-wheel-overlooking-the-marina.webp",
+    "width": 700,
+    "height": 467,
+    "alt": "Spoked wheel overlooking the marina"
+   },
+   {
+    "file": "menu-aboard-the-boat-bow-rail-above-a-sheltered-stretch-of.webp",
+    "width": 467,
+    "height": 700,
+    "alt": "Bow rail above a sheltered stretch of water"
+   },
+   {
+    "file": "menu-guests-at-the-dock-view-down-the-length-of-a-marina.webp",
+    "width": 700,
+    "height": 464,
+    "alt": "View down the length of a marina pier"
+   },
+   {
+    "file": "menu-guest-experiences-humpback-whale-surfacing-in-blue-water.webp",
+    "width": 700,
+    "height": 524,
+    "alt": "Humpback whale surfacing in blue water"
+   },
+   {
+    "file": "menu-ask-the-crew-white-headed-eagle-in-side-profile.webp",
+    "width": 700,
+    "height": 491,
+    "alt": "White-headed eagle in side profile"
+   },
+   {
+    "file": "menu-planning-guide-camera-and-travel-accessories-on-a-map.webp",
+    "width": 413,
+    "height": 512,
+    "alt": "Camera and travel accessories on a map"
+   },
+   {
+    "file": "menu-license-and-stamps-signing-papers-at-the-edge-of-a.webp",
+    "width": 467,
+    "height": 700,
+    "alt": "Signing papers at the edge of a desk"
+   },
+   {
+    "file": "menu-ship-your-catch-fish-taking-an-orange-lure-at-the.webp",
+    "width": 467,
+    "height": 700,
+    "alt": "Fish taking an orange lure at the water’s surface"
+   },
+   {
+    "file": "menu-booking-policies-hand-checking-an-outdoor-wristwatch.webp",
+    "width": 467,
+    "height": 700,
+    "alt": "Hand checking an outdoor wristwatch"
+   },
+   {
+    "file": "menu-faqs-eagle-looking-across-the-water.webp",
+    "width": 700,
+    "height": 511,
+    "alt": "Eagle looking across the water"
+   },
+   {
+    "file": "menu-contact-viewing-scope-overlooking-the-shoreline.webp",
+    "width": 700,
+    "height": 467,
+    "alt": "Viewing scope overlooking the shoreline"
+   },
+   {
+    "file": "menu-explore-ketchikan-buildings-on-stilts-along-ketchikan-creek.webp",
+    "width": 700,
+    "height": 466,
+    "alt": "Buildings on stilts along Ketchikan Creek"
+   },
+   {
+    "file": "menu-hiking-trails-trail-under-a-canopy-of-tall-trees.webp",
+    "width": 512,
+    "height": 341,
+    "alt": "Trail under a canopy of tall trees"
+   },
+   {
+    "file": "menu-local-directory-fishing-boats-and-masts-at-a-working.webp",
+    "width": 700,
+    "height": 525,
+    "alt": "Fishing boats and masts at a working harbor"
+   },
+   {
+    "file": "menu-plan-my-charter-open-brass-compass-beside-a-pencil-on.webp",
+    "width": 524,
+    "height": 700,
+    "alt": "Open brass compass beside a pencil on a desk"
+   },
+   {
+    "file": "menu-express-checkout-departure-hall-windows-overlooking-an-airport.webp",
+    "width": 525,
+    "height": 700,
+    "alt": "Departure hall windows overlooking an airport"
+   },
+   {
+    "file": "menu-cruise-guests-passenger-liner-at-a-coastal-dock.webp",
+    "width": 700,
+    "height": 525,
+    "alt": "Passenger liner at a coastal dock"
+   },
+   {
+    "file": "menu-gilligan-s-salmon-tour-fishing-pole-pointing-toward-a-blue-horizon.webp",
+    "width": 525,
+    "height": 700,
+    "alt": "Fishing pole pointing toward a blue horizon"
+   },
+   {
+    "file": "menu-my-trips-passport-and-packed-travel-essentials.webp",
+    "width": 512,
+    "height": 341,
+    "alt": "Passport and packed travel essentials"
+   },
+   {
+    "file": "menu-ketchikan-directory-waterside-buildings-below-a-wooded-slope.webp",
+    "width": 467,
+    "height": 700,
+    "alt": "Waterside buildings below a wooded slope"
+   },
+   {
+    "file": "menu-food-and-drink-platter-of-seafood-with-lemon.webp",
+    "width": 700,
+    "height": 394,
+    "alt": "Platter of seafood with lemon"
+   },
+   {
+    "file": "menu-places-to-stay-log-cabin-beside-a-green-meadow.webp",
+    "width": 512,
+    "height": 384,
+    "alt": "Log cabin beside a green meadow"
+   },
+   {
+    "file": "menu-getting-around-winding-road-seen-through-a-dense-forest.webp",
+    "width": 700,
+    "height": 524,
+    "alt": "Winding road seen through a dense forest"
+   },
+   {
+    "file": "menu-fish-processors-fish-packed-in-crushed-ice.webp",
+    "width": 409,
+    "height": 512,
+    "alt": "Fish packed in crushed ice"
+   },
+   {
+    "file": "menu-shops-and-gifts-colorful-paper-shopping-bags.webp",
+    "width": 700,
+    "height": 552,
+    "alt": "Colorful paper shopping bags"
+   },
+   {
+    "file": "menu-outdoor-services-sturdy-hiking-boots-on-a-forest-trail.webp",
+    "width": 700,
+    "height": 467,
+    "alt": "Sturdy hiking boots on a forest trail"
+   },
+   {
+    "file": "menu-tours-and-excursions-whales-seen-from-directly-above.webp",
+    "width": 700,
+    "height": 524,
+    "alt": "Whales seen from directly above"
+   },
+   {
+    "file": "menu-special-offers-a-pair-of-railings-leading-toward-the.webp",
+    "width": 525,
+    "height": 700,
+    "alt": "A pair of railings leading toward the horizon"
+   },
+   {
+    "file": "menu-charter-savings-fishing-boat-rail-over-moving-water.webp",
+    "width": 512,
+    "height": 341,
+    "alt": "Fishing boat rail over moving water"
+   },
+   {
+    "file": "menu-lodging-offers-small-red-cabin-among-the-trees.webp",
+    "width": 512,
+    "height": 341,
+    "alt": "Small red cabin among the trees"
+   },
+   {
+    "file": "menu-restaurant-offers-seafood-with-lemon-served-on-a-platter.webp",
+    "width": 700,
+    "height": 467,
+    "alt": "Seafood with lemon served on a platter"
+   },
+   {
+    "file": "menu-tours-and-activities-bright-kayaks-in-clear-water.webp",
+    "width": 512,
+    "height": 341,
+    "alt": "Bright kayaks in clear water"
+   },
+   {
+    "file": "menu-shopping-offers-selection-of-brightly-colored-shopping-bags.webp",
+    "width": 700,
+    "height": 468,
+    "alt": "Selection of brightly colored shopping bags"
+   },
+   {
+    "file": "menu-travel-offers-airplane-approaching-at-sunset.webp",
+    "width": 700,
+    "height": 467,
+    "alt": "Airplane approaching at sunset"
+   },
+   {
+    "file": "menu-how-to-redeem-cup-of-coffee-on-a-cafe-table.webp",
+    "width": 467,
+    "height": 700,
+    "alt": "Cup of coffee on a cafe table"
+   },
+   {
+    "file": "menu-travel-guides-hands-unfolding-a-travel-map.webp",
+    "width": 409,
+    "height": 512,
+    "alt": "Hands unfolding a travel map"
+   },
+   {
+    "file": "menu-alaska-fishing-guide-green-tree-canopy-in-a-dense-forest.webp",
+    "width": 700,
+    "height": 463,
+    "alt": "Green tree canopy in a dense forest"
+   },
+   {
+    "file": "menu-hiking-trails-narrow-walking-trail-surrounded-by-greenery.webp",
+    "width": 409,
+    "height": 512,
+    "alt": "Narrow walking trail surrounded by greenery"
+   },
+   {
+    "file": "menu-without-a-car-walking-boots-among-fallen-leaves.webp",
+    "width": 512,
+    "height": 341,
+    "alt": "Walking boots among fallen leaves"
+   },
+   {
+    "file": "menu-fishing-with-kids-rod-and-line-against-a-clear-sky.webp",
+    "width": 467,
+    "height": 700,
+    "alt": "Rod and line against a clear sky"
+   },
+   {
+    "file": "menu-catch-shipping-checklist-small-fish-in-a-bed-of-ice.webp",
+    "width": 505,
+    "height": 512,
+    "alt": "Small fish in a bed of ice"
+   },
+   {
+    "file": "menu-inside-ketchikan-evergreen-trees-above-a-rocky-coastline.webp",
+    "width": 512,
+    "height": 342,
+    "alt": "Evergreen trees above a rocky coastline"
+   },
+   {
+    "file": "menu-ketchikan-events-coffee-and-a-pastry-at-a-local.webp",
+    "width": 467,
+    "height": 700,
+    "alt": "Coffee and a pastry at a local gathering place"
+   },
+   {
+    "file": "menu-annual-calendar-sunset-over-the-far-end-of-a.webp",
+    "width": 499,
+    "height": 700,
+    "alt": "Sunset over the far end of a wooden dock"
+   },
+   {
+    "file": "menu-blueberry-arts-festival-close-view-of-ripe-blueberries.webp",
+    "width": 700,
+    "height": 467,
+    "alt": "Close view of ripe blueberries"
+   },
+   {
+    "file": "menu-things-to-do-bald-eagle-with-its-wings-outstretched.webp",
+    "width": 560,
+    "height": 700,
+    "alt": "Bald eagle with its wings outstretched"
+   },
+   {
+    "file": "menu-local-notices-coffee-beside-a-stack-of-papers.webp",
+    "width": 467,
+    "height": 700,
+    "alt": "Coffee beside a stack of papers"
+   },
+   {
+    "file": "menu-organizer-guide-map-and-travel-documents-for-a-journey.webp",
+    "width": 512,
+    "height": 341,
+    "alt": "Map and travel documents for a journey"
+   },
+   {
+    "file": "menu-fishing-blog-spray-lifting-from-a-boat-wake.webp",
+    "width": 512,
+    "height": 341,
+    "alt": "Spray lifting from a boat wake"
+   },
+   {
+    "file": "menu-first-time-trolling-fishing-rod-above-rippling-water.webp",
+    "width": 384,
+    "height": 512,
+    "alt": "Fishing rod above rippling water"
+   },
+   {
+    "file": "menu-six-or-eight-hours-sunset-reflected-on-water-beyond-a-boat.webp",
+    "width": 560,
+    "height": 700,
+    "alt": "Sunset reflected on water beyond a boat"
+   },
+   {
+    "file": "menu-seven-anglers-two-boats-boats-at-separate-piers-in-clear-blue.webp",
+    "width": 700,
+    "height": 467,
+    "alt": "Boats at separate piers in clear blue water"
+   },
+   {
+    "file": "menu-who-needs-a-king-stamp-knotted-cord-around-a-mooring-ring.webp",
+    "width": 700,
+    "height": 467,
+    "alt": "Knotted cord around a mooring ring"
+   },
+   {
+    "file": "menu-last-stop-in-alaska-ships-moored-in-a-mountain-harbor.webp",
+    "width": 467,
+    "height": 700,
+    "alt": "Ships moored in a mountain harbor"
+   },
+   {
+    "file": "menu-fishing-reports-water-rushing-over-rocks-in-a-forest.webp",
+    "width": 700,
+    "height": 467,
+    "alt": "Water rushing over rocks in a forest stream"
+   },
+   {
+    "file": "menu-sven-s-locker-detail-of-folded-charcoal-cotton-fabric.webp",
+    "width": 700,
+    "height": 467,
+    "alt": "Detail of folded charcoal cotton fabric"
+   },
+   {
+    "file": "menu-choose-your-design-hooded-blue-rain-jacket-beside-a-woodland.webp",
+    "width": 433,
+    "height": 700,
+    "alt": "Hooded blue rain jacket beside a woodland trail"
+   },
+   {
+    "file": "menu-find-your-size-orange-and-navy-outerwear-in-wet-weather.webp",
+    "width": 467,
+    "height": 700,
+    "alt": "Orange and navy outerwear in wet weather"
+   },
+   {
+    "file": "menu-shipping-and-orders-traveler-walking-through-an-airport-terminal.webp",
+    "width": 512,
+    "height": 512,
+    "alt": "Traveler walking through an airport terminal"
+   },
+   {
+    "file": "menu-contact-the-crew-helm-under-a-cockpit-canopy.webp",
+    "width": 700,
+    "height": 467,
+    "alt": "Helm under a cockpit canopy"
+   },
+   {
+    "file": "menu-finding-clover-pass-white-car-on-a-paved-road-through.webp",
+    "width": 560,
+    "height": 700,
+    "alt": "White car on a paved road through dense forest"
+   },
+   {
+    "file": "menu-clover-pass-resort-rugged-cove-bordered-by-trees.webp",
+    "width": 700,
+    "height": 467,
+    "alt": "Rugged cove bordered by trees"
+   },
+   {
+    "file": "menu-ride-to-the-dock-blue-and-white-van-parked-beside-a.webp",
+    "width": 467,
+    "height": 700,
+    "alt": "Blue and white van parked beside a coastal road"
+   },
+   {
+    "file": "menu-boarding-access-walkway-along-a-passenger-ship-overlooking-open.webp",
+    "width": 466,
+    "height": 700,
+    "alt": "Walkway along a passenger ship overlooking open water"
+   }
+  ],
+  "directory/business/108-tap-house-burger-bar": [
+   {
+    "file": "108-tap-house-burger-bar-three-cheeseburgers-with-lettuce-and-sliced-tomatoes.webp",
+    "width": 768,
+    "height": 576,
+    "alt": "Three cheeseburgers with lettuce and sliced tomatoes on sesame buns"
+   }
+  ],
+  "directory/business/5th-day-taxidermy": [
+   {
+    "file": "5th-day-taxidermy-brown-bear-walking-between-slender-tree-trunks.webp",
+    "width": 768,
+    "height": 494,
+    "alt": "Brown bear walking between slender tree trunks in a clearing"
+   }
+  ],
+  "directory/business/airport-ferry": [
+   {
+    "file": "airport-ferry-a-ferry-crosses-choppy-water-in-a.webp",
+    "width": 768,
+    "height": 512,
+    "alt": "A ferry crosses choppy water in a black and white photograph"
+   }
+  ],
+  "directory/business/airport-lounge-snack-bar": [
+   {
+    "file": "airport-lounge-snack-bar-espresso-and-a-spoon-on-a-white.webp",
+    "width": 661,
+    "height": 940,
+    "alt": "Espresso and a spoon on a white saucer atop a small round table"
+   }
+  ],
+  "directory/business/alaska-air-cargo": [
+   {
+    "file": "alaska-air-cargo-baggage-carts-beside-a-passenger-plane-at.webp",
+    "width": 768,
+    "height": 432,
+    "alt": "Baggage carts beside a passenger plane at an airport gate"
+   }
+  ],
+  "directory/business/alaska-car-rental-ketchikan": [
+   {
+    "file": "alaska-car-rental-ketchikan-a-hand-holding-a-key-fob-with.webp",
+    "width": 752,
+    "height": 940,
+    "alt": "A hand holding a key fob with a silver car in the background"
+   }
+  ],
+  "directory/business/alaska-eagle-arts": [
+   {
+    "file": "alaska-eagle-arts-bald-eagle-in-profile-framed-by-green.webp",
+    "width": 614,
+    "height": 768,
+    "alt": "Bald eagle in profile framed by green leaves and branches"
+   }
+  ],
+  "directory/business/alaska-fish-house": [
+   {
+    "file": "alaska-fish-house-three-silver-fish-arranged-on-a-bed.webp",
+    "width": 768,
+    "height": 509,
+    "alt": "Three silver fish arranged on a bed of ice"
+   }
+  ],
+  "directory/business/alaska-fishing-company-processing-shipping": [
+   {
+    "file": "alaska-fishing-company-processing-shipping-a-market-worker-in-blue-gloves-sorts.webp",
+    "width": 512,
+    "height": 768,
+    "alt": "A market worker in blue gloves sorts whole fish on a counter"
+   }
+  ],
+  "directory/business/alaska-legends-cider-wine": [
+   {
+    "file": "alaska-legends-cider-wine-a-glass-of-ros-catches-the-light.webp",
+    "width": 768,
+    "height": 506,
+    "alt": "A glass of rosé catches the light between two other wine glasses"
+   }
+  ],
+  "directory/business/alaska-travelers": [
+   {
+    "file": "alaska-travelers-an-open-laptop-on-a-white-table.webp",
+    "width": 627,
+    "height": 940,
+    "alt": "An open laptop on a white table with space for travel planning"
+   }
+  ],
+  "directory/business/annabelles-keg-chowder-house": [
+   {
+    "file": "annabelles-keg-chowder-house-a-bartender-pours-a-beer-from-a.webp",
+    "width": 768,
+    "height": 512,
+    "alt": "A bartender pours a beer from a row of polished taps"
+   }
+  ],
+  "directory/business/baleen-brewing-co": [
+   {
+    "file": "baleen-brewing-co-tall-metal-brewing-tanks-and-pipes-in.webp",
+    "width": 512,
+    "height": 768,
+    "alt": "Tall metal brewing tanks and pipes in warm amber light"
+   }
+  ],
+  "directory/business/bering-sea-crab-tour": [
+   {
+    "file": "bering-sea-crab-tour-a-fishing-boat-with-a-bright-orange.webp",
+    "width": 512,
+    "height": 768,
+    "alt": "A fishing boat with a bright orange wheelhouse at a marina"
+   }
+  ],
+  "directory/business/budget-car-rental-ketchikan-airport": [
+   {
+    "file": "budget-car-rental-ketchikan-airport-a-key-held-up-in-front-of.webp",
+    "width": 752,
+    "height": 940,
+    "alt": "A key held up in front of a red car outdoors"
+   }
+  ],
+  "directory/business/cape-fox-lodge": [
+   {
+    "file": "cape-fox-lodge-snowy-mountain-slopes-reflected-in-still-water.webp",
+    "width": 940,
+    "height": 705,
+    "alt": "Snowy mountain slopes reflected in still water beyond a forest"
+   }
+  ],
+  "directory/business/cape-fox-tours": [
+   {
+    "file": "cape-fox-tours-a-visitor-raises-a-camera-among-the.webp",
+    "width": 768,
+    "height": 575,
+    "alt": "A visitor raises a camera among the trees on a woodland walk"
+   }
+  ],
+  "directory/business/chinook-shores-lodge": [
+   {
+    "file": "chinook-shores-lodge-sailboat-masts-and-white-hulls-reflected-in.webp",
+    "width": 768,
+    "height": 576,
+    "alt": "Sailboat masts and white hulls reflected in a sheltered harbor"
+   }
+  ],
+  "directory/business/clover-pass-resort": [
+   {
+    "file": "clover-pass-resort-aerial-view-of-boats-tied-up-along.webp",
+    "width": 512,
+    "height": 383,
+    "alt": "Aerial view of boats tied up along branching marina docks"
+   }
+  ],
+  "directory/business/dalin-charters-guiding": [
+   {
+    "file": "dalin-charters-guiding-an-angler-holds-a-long-rod-against.webp",
+    "width": 940,
+    "height": 627,
+    "alt": "An angler holds a long rod against an orange sunset at the water’s edge"
+   }
+  ],
+  "directory/business/downtown-shuttle": [
+   {
+    "file": "downtown-shuttle-a-small-white-shuttle-bus-seen-through.webp",
+    "width": 940,
+    "height": 627,
+    "alt": "A small white shuttle bus seen through roadside trees"
+   }
+  ],
+  "directory/business/dsantas-restaurant": [
+   {
+    "file": "dsantas-restaurant-a-bowl-of-noodles-on-a-table.webp",
+    "width": 512,
+    "height": 768,
+    "alt": "A bowl of noodles on a table with shared dishes"
+   }
+  ],
+  "directory/business/family-air-tours": [
+   {
+    "file": "family-air-tours-front-view-of-a-three-blade-propeller.webp",
+    "width": 512,
+    "height": 512,
+    "alt": "Front view of a three-blade propeller on a yellow aircraft"
+   }
+  ],
+  "directory/business/fat-stans-sports-bar-pizzeria": [
+   {
+    "file": "fat-stans-sports-bar-pizzeria-a-round-pizza-topped-with-fresh-basil.webp",
+    "width": 940,
+    "height": 627,
+    "alt": "A round pizza topped with fresh basil on a white surface"
+   }
+  ],
+  "directory/business/fedex-ship-center": [
+   {
+    "file": "fedex-ship-center-a-red-ribbon-tied-around-a-parcel.webp",
+    "width": 940,
+    "height": 627,
+    "alt": "A red ribbon tied around a parcel wrapped in patterned brown paper"
+   }
+  ],
+  "directory/business/fish-creek-company": [
+   {
+    "file": "fish-creek-company-a-small-gift-tied-with-a-pink.webp",
+    "width": 627,
+    "height": 940,
+    "alt": "A small gift tied with a pink bow on a floral background"
+   }
+  ],
+  "directory/business/fishes-and-dishes": [
+   {
+    "file": "fishes-and-dishes-a-row-of-fish-displayed-on-ice.webp",
+    "width": 512,
+    "height": 768,
+    "alt": "A row of fish displayed on ice at an outdoor market stall"
+   }
+  ],
+  "directory/business/good-fortune-chinese-restaurant": [
+   {
+    "file": "good-fortune-chinese-restaurant-chopsticks-lifting-steaming-noodles-from-a-white.webp",
+    "width": 512,
+    "height": 768,
+    "alt": "Chopsticks lifting steaming noodles from a white bowl"
+   }
+  ],
+  "directory/business/heen-kahidi-dining-room-cape-fox-lodge": [
+   {
+    "file": "heen-kahidi-dining-room-cape-fox-lodge-a-single-glass-of-red-wine-on.webp",
+    "width": 627,
+    "height": 940,
+    "alt": "A single glass of red wine on a dark tabletop"
+   }
+  ],
+  "directory/business/highlander-laundromat": [
+   {
+    "file": "highlander-laundromat-a-receding-row-of-round-doors-on.webp",
+    "width": 768,
+    "height": 512,
+    "alt": "A receding row of round doors on front-loading washing machines"
+   }
+  ],
+  "directory/business/inn-at-creek-street": [
+   {
+    "file": "inn-at-creek-street-daylight-falling-across-white-bed-linens-beside.webp",
+    "width": 940,
+    "height": 627,
+    "alt": "Daylight falling across white bed linens beside a tall window"
+   }
+  ],
+  "directory/business/inter-island-ferry-authority": [
+   {
+    "file": "inter-island-ferry-authority-overhead-view-of-a-ferry-leaving-a.webp",
+    "width": 512,
+    "height": 384,
+    "alt": "Overhead view of a ferry leaving a narrow wake across blue water"
+   }
+  ],
+  "directory/business/island-wings-air-service": [
+   {
+    "file": "island-wings-air-service-a-small-plane-flying-above-open-water.webp",
+    "width": 627,
+    "height": 940,
+    "alt": "A small plane flying above open water and a distant shoreline"
+   }
+  ],
+  "directory/business/kawanti-adventures": [
+   {
+    "file": "kawanti-adventures-a-dark-bear-foraging-in-dense-green.webp",
+    "width": 768,
+    "height": 476,
+    "alt": "A dark bear foraging in dense green undergrowth"
+   }
+  ],
+  "directory/business/ketchikan-fishing-company-processing": [
+   {
+    "file": "ketchikan-fishing-company-processing-a-fish-seller-arranging-seafood-on-a.webp",
+    "width": 512,
+    "height": 768,
+    "alt": "A fish seller arranging seafood on a counter above red crates"
+   }
+  ],
+  "directory/business/ketchikan-kayak-company": [
+   {
+    "file": "ketchikan-kayak-company-a-paddler-with-a-yellow-paddle-in.webp",
+    "width": 512,
+    "height": 341,
+    "alt": "A paddler with a yellow paddle in a blue kayak on rippled water"
+   }
+  ],
+  "directory/business/ketchikan-mining-company": [
+   {
+    "file": "ketchikan-mining-company-a-shopper-holding-paper-bags-in-several.webp",
+    "width": 940,
+    "height": 628,
+    "alt": "A shopper holding paper bags in several colors"
+   }
+  ],
+  "directory/business/ketchikan-visitors-bureau": [
+   {
+    "file": "ketchikan-visitors-bureau-a-compass-resting-on-a-folded-map.webp",
+    "width": 512,
+    "height": 341,
+    "alt": "A compass resting on a folded map among fallen leaves"
+   }
+  ],
+  "directory/business/ketchikan-yellow-taxi": [
+   {
+    "file": "ketchikan-yellow-taxi-side-view-of-a-yellow-taxi-passing.webp",
+    "width": 768,
+    "height": 620,
+    "alt": "Side view of a yellow taxi passing blurred storefronts"
+   }
+  ],
+  "directory/business/lesters-wild-game-processing": [
+   {
+    "file": "lesters-wild-game-processing-a-hiker-carrying-a-large-blue-backpack.webp",
+    "width": 512,
+    "height": 768,
+    "alt": "A hiker carrying a large blue backpack along a wooded trail"
+   }
+  ],
+  "directory/business/peacehealth-medical-center": [
+   {
+    "file": "peacehealth-medical-center-packaged-tablets-and-capsules-laid-out-on.webp",
+    "width": 512,
+    "height": 768,
+    "alt": "Packaged tablets and capsules laid out on a blue surface"
+   }
+  ],
+  "directory/business/petro-one-town-center": [
+   {
+    "file": "petro-one-town-center-a-row-of-fuel-pumps-under-an.webp",
+    "width": 768,
+    "height": 512,
+    "alt": "A row of fuel pumps under an illuminated canopy at night"
+   }
+  ],
+  "directory/business/safeway-ketchikan": [
+   {
+    "file": "safeway-ketchikan-a-grocery-display-with-rows-of-brightly.webp",
+    "width": 512,
+    "height": 371,
+    "alt": "A grocery display with rows of brightly colored fruit and vegetables"
+   }
+  ],
+  "directory/business/salmon-etc": [
+   {
+    "file": "salmon-etc-a-school-of-silver-fish-swimming-together.webp",
+    "width": 768,
+    "height": 512,
+    "alt": "A school of silver fish swimming together beneath the surface"
+   }
+  ],
+  "directory/business/settlers-cove-state-recreation-site": [
+   {
+    "file": "settlers-cove-state-recreation-site-waves-moving-between-dark-rocks-along-a.webp",
+    "width": 768,
+    "height": 512,
+    "alt": "Waves moving between dark rocks along a rugged shoreline"
+   }
+  ],
+  "directory/business/signal-creek-campground": [
+   {
+    "file": "signal-creek-campground-a-red-tent-pitched-in-open-grassland.webp",
+    "width": 512,
+    "height": 768,
+    "alt": "A red tent pitched in open grassland below snowcapped mountains"
+   }
+  ],
+  "directory/business/sourdough-cab-company": [
+   {
+    "file": "sourdough-cab-company-a-yellow-cab-crossing-a-sunlit-city.webp",
+    "width": 512,
+    "height": 768,
+    "alt": "A yellow cab crossing a sunlit city intersection"
+   }
+  ],
+  "directory/business/super-8-ketchikan": [
+   {
+    "file": "super-8-ketchikan-two-hiking-packs-with-rolled-sleeping-mats.webp",
+    "width": 512,
+    "height": 385,
+    "alt": "Two hiking packs with rolled sleeping mats overlooking a mountain valley"
+   }
+  ],
+  "directory/business/temsco-helicopters-ketchikan": [
+   {
+    "file": "temsco-helicopters-ketchikan-a-red-helicopter-flying-beneath-a-blue.webp",
+    "width": 940,
+    "height": 627,
+    "alt": "A red helicopter flying beneath a blue sky with scattered clouds"
+   }
+  ],
+  "directory/business/the-landing-hotel": [
+   {
+    "file": "the-landing-hotel-three-cups-of-coffee-on-a-small.webp",
+    "width": 512,
+    "height": 768,
+    "alt": "Three cups of coffee on a small table beside a green seat"
+   }
+  ],
+  "directory/business/the-tipsy-crab": [
+   {
+    "file": "the-tipsy-crab-a-lobster-on-a-white-plate-with.webp",
+    "width": 752,
+    "height": 940,
+    "alt": "A lobster on a white plate with corn and drinks on the table"
+   }
+  ],
+  "directory/business/tongass-historical-museum": [
+   {
+    "file": "tongass-historical-museum-hands-at-the-keys-of-a-manual.webp",
+    "width": 940,
+    "height": 623,
+    "alt": "Hands at the keys of a manual typewriter in black and white"
+   }
+  ],
+  "directory/business/tongass-outfitters": [
+   {
+    "file": "tongass-outfitters-a-pair-of-lace-up-hiking-boots.webp",
+    "width": 768,
+    "height": 512,
+    "alt": "A pair of lace-up hiking boots resting on a rock"
+   }
+  ],
+  "directory/business/totem-heritage-center": [
+   {
+    "file": "totem-heritage-center-shelves-filled-with-old-books-with-decorated.webp",
+    "width": 512,
+    "height": 341,
+    "alt": "Shelves filled with old books with decorated spines"
+   }
+  ],
+  "directory/business/ward-lake-cabin": [
+   {
+    "file": "ward-lake-cabin-a-small-log-cabin-with-a-chimney.webp",
+    "width": 768,
+    "height": 512,
+    "alt": "A small log cabin with a chimney in a clearing among tall trees"
+   }
+  ],
+  "directory/culture": [
+   {
+    "file": "culture-wooden-bird-of-prey-carved-into-a.webp",
+    "width": 576,
+    "height": 768,
+    "alt": "Wooden bird of prey carved into a stump among trees"
+   }
+  ],
+  "directory/culture/galleries": [
+   {
+    "file": "culture-galleries-visitor-studying-a-row-of-framed-pictures.webp",
+    "width": 768,
+    "height": 548,
+    "alt": "Visitor studying a row of framed pictures on a gallery wall"
+   }
+  ],
+  "directory/culture/historic-sites": [
+   {
+    "file": "culture-historic-sites-shelves-of-historic-leather-bound-books-with.webp",
+    "width": 512,
+    "height": 384,
+    "alt": "Shelves of historic leather-bound books with worn spines"
+   }
+  ],
+  "directory/culture/museums": [
+   {
+    "file": "culture-museums-museum-visitor-looking-at-paintings-beneath-a.webp",
+    "width": 512,
+    "height": 768,
+    "alt": "Museum visitor looking at paintings beneath a vaulted skylight"
+   }
+  ],
+  "directory/culture/performances": [
+   {
+    "file": "culture-performances-stage-microphone-and-instruments-under-blue-lights.webp",
+    "width": 940,
+    "height": 627,
+    "alt": "Stage microphone and instruments under blue lights"
+   }
+  ],
+  "directory/culture/tlingit-culture": [
+   {
+    "file": "culture-tlingit-culture-sunlight-filtering-through-a-dense-forest-onto.webp",
+    "width": 614,
+    "height": 768,
+    "alt": "Sunlight filtering through a dense forest onto moss-covered rocks"
+   }
+  ],
+  "directory/food": [
+   {
+    "file": "food-chopsticks-lifting-noodles-from-a-bowl-with.webp",
+    "width": 768,
+    "height": 512,
+    "alt": "Chopsticks lifting noodles from a bowl with greens"
+   }
+  ],
+  "directory/food/bakeries": [
+   {
+    "file": "food-bakeries-baskets-of-baguettes-above-rows-of-freshly.webp",
+    "width": 512,
+    "height": 341,
+    "alt": "Baskets of baguettes above rows of freshly baked loaves"
+   }
+  ],
+  "directory/food/bars": [
+   {
+    "file": "food-bars-glass-filling-with-golden-beer-beneath-a.webp",
+    "width": 512,
+    "height": 768,
+    "alt": "Glass filling with golden beer beneath a polished tap"
+   }
+  ],
+  "directory/food/breweries": [
+   {
+    "file": "food-breweries-copper-brewing-kettles-and-tall-pipes-inside.webp",
+    "width": 940,
+    "height": 627,
+    "alt": "Copper brewing kettles and tall pipes inside a brewery"
+   }
+  ],
+  "directory/food/cafes": [
+   {
+    "file": "food-cafes-black-coffee-in-a-white-cup-and.webp",
+    "width": 627,
+    "height": 940,
+    "alt": "Black coffee in a white cup and saucer beside a window"
+   }
+  ],
+  "directory/food/cruise-port": [
+   {
+    "file": "food-cruise-port-two-hands-holding-a-burger-stacked-with.webp",
+    "width": 627,
+    "height": 940,
+    "alt": "Two hands holding a burger stacked with lettuce and cheese"
+   }
+  ],
+  "directory/food/food-trucks": [
+   {
+    "file": "food-food-trucks-customers-ordering-at-a-food-truck-on.webp",
+    "width": 768,
+    "height": 512,
+    "alt": "Customers ordering at a food truck on a street at dusk"
+   }
+  ],
+  "directory/food/groceries": [
+   {
+    "file": "food-groceries-fresh-vegetables-arranged-in-rows-of-market.webp",
+    "width": 512,
+    "height": 384,
+    "alt": "Fresh vegetables arranged in rows of market baskets"
+   }
+  ],
+  "directory/food/restaurants": [
+   {
+    "file": "food-restaurants-pizza-topped-with-peppers-and-olives-on.webp",
+    "width": 512,
+    "height": 341,
+    "alt": "Pizza topped with peppers and olives on an orange table"
+   }
+  ],
+  "directory/food/seafood": [
+   {
+    "file": "food-seafood-slices-of-salmon-topped-with-sprigs-of.webp",
+    "width": 940,
+    "height": 623,
+    "alt": "Slices of salmon topped with sprigs of fresh dill"
+   }
+  ],
+  "directory/game-care": [
+   {
+    "file": "game-care-striped-fish-nestled-in-a-bed-of.webp",
+    "width": 512,
+    "height": 384,
+    "alt": "Striped fish nestled in a bed of crushed ice"
+   }
+  ],
+  "directory/game-care/fish-cut-pack-ship": [
+   {
+    "file": "game-care-fish-cut-pack-ship-workers-sorting-a-catch-of-fish-into.webp",
+    "width": 768,
+    "height": 509,
+    "alt": "Workers sorting a catch of fish into containers at the dock"
+   }
+  ],
+  "directory/game-care/fish-freezing-storage": [
+   {
+    "file": "game-care-fish-freezing-storage-whole-fish-lined-up-side-by-side.webp",
+    "width": 512,
+    "height": 287,
+    "alt": "Whole fish lined up side by side on ice"
+   }
+  ],
+  "directory/game-care/game-meat-processing": [
+   {
+    "file": "game-care-game-meat-processing-a-cut-of-meat-cooking-over-glowing.webp",
+    "width": 768,
+    "height": 573,
+    "alt": "A cut of meat cooking over glowing grill bars"
+   }
+  ],
+  "directory/game-care/taxidermists": [
+   {
+    "file": "game-care-taxidermists-brown-bear-pausing-among-mossy-boulders-in.webp",
+    "width": 940,
+    "height": 627,
+    "alt": "Brown bear pausing among mossy boulders in a shaded forest"
+   }
+  ],
+  "directory/game-care/trophy-freight": [
+   {
+    "file": "game-care-trophy-freight-propeller-blades-and-engine-housing-on-the.webp",
+    "width": 768,
+    "height": 511,
+    "alt": "Propeller blades and engine housing on the nose of a plane"
+   }
+  ],
+  "directory/hunting": [
+   {
+    "file": "hunting-winding-river-through-evergreen-forest-below-snow.webp",
+    "width": 940,
+    "height": 627,
+    "alt": "Winding river through evergreen forest below snow-streaked mountains"
+   }
+  ],
+  "directory/local-services": [
+   {
+    "file": "local-services-compass-on-a-folded-road-map-beside.webp",
+    "width": 768,
+    "height": 512,
+    "alt": "Compass on a folded road map beside a camera"
+   }
+  ],
+  "directory/local-services/fuel": [
+   {
+    "file": "local-services-fuel-illuminated-fuel-pumps-under-a-red-edged.webp",
+    "width": 768,
+    "height": 512,
+    "alt": "Illuminated fuel pumps under a red-edged station canopy at night"
+   }
+  ],
+  "directory/local-services/laundry": [
+   {
+    "file": "local-services-laundry-rows-of-front-loading-laundry-machines-in.webp",
+    "width": 768,
+    "height": 512,
+    "alt": "Rows of front-loading laundry machines in a tiled room"
+   }
+  ],
+  "directory/local-services/medical": [
+   {
+    "file": "local-services-medical-bright-medical-corridor-with-doors-along-both.webp",
+    "width": 940,
+    "height": 628,
+    "alt": "Bright medical corridor with doors along both sides"
+   }
+  ],
+  "directory/local-services/pharmacy": [
+   {
+    "file": "local-services-pharmacy-shopping-cart-beside-stocked-shelves-in-a.webp",
+    "width": 705,
+    "height": 940,
+    "alt": "Shopping cart beside stocked shelves in a supermarket aisle"
+   }
+  ],
+  "directory/local-services/visitor-centers": [
+   {
+    "file": "local-services-visitor-centers-view-over-marina-docks-and-waterfront-streets.webp",
+    "width": 512,
+    "height": 288,
+    "alt": "View over marina docks and waterfront streets from above"
+   }
+  ],
+  "directory/outdoors": [
+   {
+    "file": "outdoors-waves-breaking-against-a-rocky-coast-lined.webp",
+    "width": 768,
+    "height": 432,
+    "alt": "Waves breaking against a rocky coast lined with evergreens"
+   }
+  ],
+  "directory/outdoors/camping": [
+   {
+    "file": "outdoors-camping-orange-tent-in-open-grass-below-a.webp",
+    "width": 512,
+    "height": 768,
+    "alt": "Orange tent in open grass below a bank of low clouds"
+   }
+  ],
+  "directory/outdoors/equipment-rentals": [
+   {
+    "file": "outdoors-equipment-rentals-laced-hiking-boots-beside-a-small-pine.webp",
+    "width": 512,
+    "height": 341,
+    "alt": "Laced hiking boots beside a small pine on a rocky slope"
+   }
+  ],
+  "directory/outdoors/fishing-rentals": [
+   {
+    "file": "outdoors-fishing-rentals-angler-casting-from-a-rocky-ledge-above.webp",
+    "width": 768,
+    "height": 512,
+    "alt": "Angler casting from a rocky ledge above blue water"
+   }
+  ],
+  "directory/outdoors/hunting-outfitters": [
+   {
+    "file": "outdoors-hunting-outfitters-backpacker-on-a-sunlit-trail-through-dense.webp",
+    "width": 768,
+    "height": 512,
+    "alt": "Backpacker on a sunlit trail through dense trees"
+   }
+  ],
+  "directory/outdoors/public-cabins": [
+   {
+    "file": "outdoors-public-cabins-wooden-cabin-framed-by-tall-conifers-on.webp",
+    "width": 614,
+    "height": 768,
+    "alt": "Wooden cabin framed by tall conifers on a hillside"
+   }
+  ],
+  "directory/outdoors/wildlife-viewing": [
+   {
+    "file": "outdoors-wildlife-viewing-brown-bear-moving-through-green-undergrowth-beside.webp",
+    "width": 768,
+    "height": 512,
+    "alt": "Brown bear moving through green undergrowth beside a tree"
+   }
+  ],
+  "directory/shop": [
+   {
+    "file": "shop-shopper-carrying-red-and-blue-paper-bags.webp",
+    "width": 940,
+    "height": 628,
+    "alt": "Shopper carrying red and blue paper bags by their handles"
+   }
+  ],
+  "directory/shop/gift-shops": [
+   {
+    "file": "shop-gift-shops-shirts-and-jackets-hanging-on-a-rail.webp",
+    "width": 768,
+    "height": 512,
+    "alt": "Shirts and jackets hanging on a rail inside a shop"
+   }
+  ],
+  "directory/shop/jewelry": [
+   {
+    "file": "shop-jewelry-close-view-of-an-earring-with-a.webp",
+    "width": 627,
+    "height": 940,
+    "alt": "Close view of an earring with a jeweled hoop"
+   }
+  ],
+  "directory/shop/local-makers": [
+   {
+    "file": "shop-local-makers-craftsperson-working-at-a-bench-beneath-hanging.webp",
+    "width": 768,
+    "height": 511,
+    "alt": "Craftsperson working at a bench beneath hanging tools"
+   }
+  ],
+  "directory/shop/native-art": [
+   {
+    "file": "shop-native-art-individual-artworks-illuminated-in-glass-display-cases.webp",
+    "width": 768,
+    "height": 605,
+    "alt": "Individual artworks illuminated in glass display cases"
+   }
+  ],
+  "directory/shop/seafood-products": [
+   {
+    "file": "shop-seafood-products-vendor-standing-between-rows-of-fish-at.webp",
+    "width": 512,
+    "height": 405,
+    "alt": "Vendor standing between rows of fish at a market counter"
+   }
+  ],
+  "directory/shop/sporting-goods": [
+   {
+    "file": "shop-sporting-goods-hiker-in-brown-lace-up-boots-stepping.webp",
+    "width": 512,
+    "height": 768,
+    "alt": "Hiker in brown lace-up boots stepping onto rock"
+   }
+  ],
+  "directory/stay": [
+   {
+    "file": "stay-tall-masts-and-waterfront-buildings-silhouetted-in.webp",
+    "width": 768,
+    "height": 512,
+    "alt": "Tall masts and waterfront buildings silhouetted in golden light"
+   }
+  ],
+  "directory/stay/cabins": [
+   {
+    "file": "stay-cabins-log-cabin-with-a-sheltered-entrance-among.webp",
+    "width": 512,
+    "height": 341,
+    "alt": "Log cabin with a sheltered entrance among forest trees"
+   }
+  ],
+  "directory/stay/campgrounds": [
+   {
+    "file": "stay-campgrounds-clear-creek-running-past-moss-covered-stones.webp",
+    "width": 512,
+    "height": 341,
+    "alt": "Clear creek running past moss-covered stones in the woods"
+   }
+  ],
+  "directory/stay/cruise-area": [
+   {
+    "file": "stay-cruise-area-fishing-vessels-and-coils-of-rope-at.webp",
+    "width": 512,
+    "height": 341,
+    "alt": "Fishing vessels and coils of rope at a waterfront dock"
+   }
+  ],
+  "directory/stay/glamping": [
+   {
+    "file": "stay-glamping-woodland-cabin-with-high-windows-and-a.webp",
+    "width": 512,
+    "height": 341,
+    "alt": "Woodland cabin with high windows and a lawn in front"
+   }
+  ],
+  "directory/stay/hotels": [
+   {
+    "file": "stay-hotels-bed-with-a-padded-headboard-between-two.webp",
+    "width": 627,
+    "height": 940,
+    "alt": "Bed with a padded headboard between two lit bedside lamps"
+   }
+  ],
+  "directory/stay/inns": [
+   {
+    "file": "stay-inns-two-cups-of-coffee-on-a-round.webp",
+    "width": 512,
+    "height": 768,
+    "alt": "Two cups of coffee on a round table beside a window"
+   }
+  ],
+  "directory/stay/lodges": [
+   {
+    "file": "stay-lodges-rustic-wooden-lodge-in-a-mountain-meadow.webp",
+    "width": 512,
+    "height": 384,
+    "alt": "Rustic wooden lodge in a mountain meadow near evergreen trees"
+   }
+  ],
+  "directory/stay/motels": [
+   {
+    "file": "stay-motels-white-car-crossing-a-narrow-bridge-in.webp",
+    "width": 768,
+    "height": 513,
+    "alt": "White car crossing a narrow bridge in wooded hills"
+   }
+  ],
+  "directory/stay/rv-parks": [
+   {
+    "file": "stay-rv-parks-white-camper-van-with-a-roof-rack.webp",
+    "width": 768,
+    "height": 432,
+    "alt": "White camper van with a roof rack parked beside the water"
+   }
+  ],
+  "directory/stay/vacation-rentals": [
+   {
+    "file": "stay-vacation-rentals-a-frame-house-with-wide-windows-among.webp",
+    "width": 512,
+    "height": 341,
+    "alt": "A-frame house with wide windows among trees in autumn"
+   }
+  ],
+  "directory/submit-a-business": [
+   {
+    "file": "submit-a-business-detail-of-a-black-and-silver-laptop.webp",
+    "width": 940,
+    "height": 576,
+    "alt": "Detail of a black and silver laptop keyboard"
+   }
+  ],
+  "directory/tours": [
+   {
+    "file": "tours-whale-surfacing-in-clear-blue-water-seen.webp",
+    "width": 940,
+    "height": 529,
+    "alt": "Whale surfacing in clear blue water seen from above"
+   }
+  ],
+  "directory/tours/boat": [
+   {
+    "file": "tours-boat-small-boat-silhouetted-beneath-clouds-at-sunset.webp",
+    "width": 614,
+    "height": 768,
+    "alt": "Small boat silhouetted beneath clouds at sunset"
+   }
+  ],
+  "directory/tours/cruise-excursions": [
+   {
+    "file": "tours-cruise-excursions-cruise-ship-sailing-past-a-headland-in.webp",
+    "width": 627,
+    "height": 940,
+    "alt": "Cruise ship sailing past a headland in evening light"
+   }
+  ],
+  "directory/tours/floatplane": [
+   {
+    "file": "tours-floatplane-floatplane-resting-on-orange-water-at-sunset.webp",
+    "width": 614,
+    "height": 768,
+    "alt": "Floatplane resting on orange water at sunset"
+   }
+  ],
+  "directory/tours/guided-walking": [
+   {
+    "file": "tours-guided-walking-hiker-carrying-a-rolled-mat-along-a.webp",
+    "width": 512,
+    "height": 341,
+    "alt": "Hiker carrying a rolled mat along a rocky forest trail"
+   }
+  ],
+  "directory/tours/helicopter": [
+   {
+    "file": "tours-helicopter-blue-and-white-helicopter-flying-across-a.webp",
+    "width": 940,
+    "height": 627,
+    "alt": "Blue and white helicopter flying across a clear sky"
+   }
+  ],
+  "directory/tours/kayak": [
+   {
+    "file": "tours-kayak-lone-kayaker-on-a-calm-lake-below.webp",
+    "width": 627,
+    "height": 940,
+    "alt": "Lone kayaker on a calm lake below a distant mountain"
+   }
+  ],
+  "directory/tours/wildlife": [
+   {
+    "file": "tours-wildlife-orca-surfacing-in-still-water-against-distant.webp",
+    "width": 768,
+    "height": 487,
+    "alt": "Orca surfacing in still water against distant hills"
+   }
+  ],
+  "directory/transportation": [
+   {
+    "file": "transportation-overhead-view-of-a-narrow-road-through.webp",
+    "width": 768,
+    "height": 768,
+    "alt": "Overhead view of a narrow road through a forest"
+   }
+  ],
+  "directory/transportation/airport-ferry": [
+   {
+    "file": "transportation-airport-ferry-open-blue-deck-and-white-railings-along.webp",
+    "width": 512,
+    "height": 768,
+    "alt": "Open blue deck and white railings along the side of a vessel"
+   }
+  ],
+  "directory/transportation/car-rentals": [
+   {
+    "file": "transportation-car-rentals-car-key-hanging-from-the-ignition-beside.webp",
+    "width": 627,
+    "height": 940,
+    "alt": "Car key hanging from the ignition beside a steering wheel"
+   }
+  ],
+  "directory/transportation/courier": [
+   {
+    "file": "transportation-courier-airplane-climbing-above-the-water-against-a.webp",
+    "width": 627,
+    "height": 940,
+    "alt": "Airplane climbing above the water against a pink evening sky"
+   }
+  ],
+  "directory/transportation/ferry": [
+   {
+    "file": "transportation-ferry-passenger-ferry-crossing-dark-water-with-a.webp",
+    "width": 512,
+    "height": 341,
+    "alt": "Passenger ferry crossing dark water with a white wake behind it"
+   }
+  ],
+  "directory/transportation/shuttles": [
+   {
+    "file": "transportation-shuttles-blue-bus-traveling-along-an-open-road.webp",
+    "width": 512,
+    "height": 768,
+    "alt": "Blue bus traveling along an open road between hills"
+   }
+  ],
+  "directory/transportation/taxis": [
+   {
+    "file": "transportation-taxis-yellow-taxi-moving-past-a-row-of.webp",
+    "width": 940,
+    "height": 529,
+    "alt": "Yellow taxi moving past a row of lit storefronts"
+   }
+  ],
+  "accessibility-statement": [
+   {
+    "file": "accessibility-statement-long-waterfront-walkway-with-railings-on-both.webp",
+    "width": 940,
+    "height": 627,
+    "alt": "Long waterfront walkway with railings on both sides"
+   }
+  ],
+  "advertise": [
+   {
+    "file": "advertise-notebook-beside-a-laptop-and-coffee-on.webp",
+    "width": 768,
+    "height": 512,
+    "alt": "Notebook beside a laptop and coffee on a sunny desk"
+   }
+  ],
+  "alaska-fishing-guide": [
+   {
+    "file": "alaska-fishing-guide-yellow-fishing-lure-suspended-over-green-water.webp",
+    "width": 940,
+    "height": 627,
+    "alt": "Yellow fishing lure suspended over green water"
+   }
+  ],
+  "alaska-fishing-guide/catch-care": [
+   {
+    "file": "alaska-fishing-guide-catch-care-portions-of-salmon-with-skin-intact.webp",
+    "width": 384,
+    "height": 512,
+    "alt": "Portions of salmon with skin intact"
+   }
+  ],
+  "alaska-fishing-guide/salmon-identification": [
+   {
+    "file": "alaska-fishing-guide-salmon-identification-fish-making-their-way-through-the-current.webp",
+    "width": 940,
+    "height": 626,
+    "alt": "Fish making their way through the current"
+   }
+  ],
+  "alaska-history": [
+   {
+    "file": "alaska-history-old-map-opened-along-its-fold.webp",
+    "width": 940,
+    "height": 705,
+    "alt": "Old map opened along its fold"
+   }
+  ],
+  "alaska-hunting-guide": [
+   {
+    "file": "alaska-hunting-guide-a-quiet-clearing-between-tall-evergreens.webp",
+    "width": 512,
+    "height": 341,
+    "alt": "A quiet clearing between tall evergreens"
+   }
+  ],
+  "blog/first-time-trolling": [
+   {
+    "file": "blog-first-time-trolling-long-green-lure-hanging-above-the-water.webp",
+    "width": 627,
+    "height": 940,
+    "alt": "Long green lure hanging above the water"
+   }
+  ],
+  "blog/king-salmon-stamp": [
+   {
+    "file": "blog-king-salmon-stamp-hand-holding-the-line-above-a-small.webp",
+    "width": 627,
+    "height": 940,
+    "alt": "Hand holding the line above a small lure"
+   }
+  ],
+  "blog/last-port-fishing": [
+   {
+    "file": "blog-last-port-fishing-sunlight-falling-along-a-cruise-ship-railing.webp",
+    "width": 627,
+    "height": 940,
+    "alt": "Sunlight falling along a cruise ship railing"
+   }
+  ],
+  "blog/seven-anglers-two-boats": [
+   {
+    "file": "blog-seven-anglers-two-boats-white-wakes-crossing-deep-green-water.webp",
+    "width": 768,
+    "height": 512,
+    "alt": "White wakes crossing deep green water"
+   }
+  ],
+  "blog/six-or-eight-hours": [
+   {
+    "file": "blog-six-or-eight-hours-watch-face-on-a-wrist-above-an.webp",
+    "width": 940,
+    "height": 627,
+    "alt": "Watch face on a wrist above an orange cuff"
+   }
+  ],
+  "blog/three-hour-salmon-trip": [
+   {
+    "file": "blog-three-hour-salmon-trip-a-single-fishing-rod-silhouetted-at-dusk.webp",
+    "width": 940,
+    "height": 940,
+    "alt": "A single fishing rod silhouetted at dusk"
+   }
+  ],
+  "blog/two-mornings-or-one-full-day": [
+   {
+    "file": "blog-two-mornings-or-one-full-day-two-people-fishing-from-a-canoe-in.webp",
+    "width": 940,
+    "height": 627,
+    "alt": "Two people fishing from a canoe in low morning fog"
+   }
+  ],
+  "de": [
+   {
+    "file": "de-eisberge-vor-den-steilen-h-ngen-eines.webp",
+    "width": 940,
+    "height": 584,
+    "alt": "Eisberge vor den steilen Hängen eines Gletschers"
+   }
+  ],
+  "deals/businesses": [
+   {
+    "file": "deals-businesses-laptop-and-cup-of-coffee-ready-for.webp",
+    "width": 768,
+    "height": 512,
+    "alt": "Laptop and cup of coffee ready for the workday"
+   }
+  ],
+  "deals/fishing": [
+   {
+    "file": "deals-fishing-fishing-boat-trailing-white-foam-across-dark.webp",
+    "width": 548,
+    "height": 768,
+    "alt": "Fishing boat trailing white foam across dark water"
+   }
+  ],
+  "deals/how-to-use": [
+   {
+    "file": "deals-how-to-use-open-laptop-and-papers-beside-a-cup.webp",
+    "width": 512,
+    "height": 512,
+    "alt": "Open laptop and papers beside a cup"
+   }
+  ],
+  "deals/lodging": [
+   {
+    "file": "deals-lodging-morning-light-falling-on-an-open-book.webp",
+    "width": 627,
+    "height": 940,
+    "alt": "Morning light falling on an open book indoors"
+   }
+  ],
+  "deals/restaurants": [
+   {
+    "file": "deals-restaurants-seafood-dish-with-a-wedge-of-lime.webp",
+    "width": 627,
+    "height": 940,
+    "alt": "Seafood dish with a wedge of lime"
+   }
+  ],
+  "deals/submit-offer": [
+   {
+    "file": "deals-submit-offer-person-filling-a-small-notebook-by-hand.webp",
+    "width": 627,
+    "height": 940,
+    "alt": "Person filling a small notebook by hand"
+   }
+  ],
+  "deals/terms": [
+   {
+    "file": "deals-terms-person-holding-a-pen-and-an-open.webp",
+    "width": 627,
+    "height": 940,
+    "alt": "Person holding a pen and an open notebook beside a laptop"
+   }
+  ],
+  "deals/tours": [
+   {
+    "file": "deals-tours-whale-rising-out-of-the-water-in.webp",
+    "width": 512,
+    "height": 341,
+    "alt": "Whale rising out of the water in a burst of spray"
+   }
+  ],
+  "deals/transportation": [
+   {
+    "file": "deals-transportation-car-on-a-two-lane-road-surrounded.webp",
+    "width": 627,
+    "height": 940,
+    "alt": "Car on a two-lane road surrounded by forest"
+   }
+  ],
+  "editorial-policy": [
+   {
+    "file": "editorial-policy-vintage-typewriter-with-paper-in-the-carriage.webp",
+    "width": 940,
+    "height": 627,
+    "alt": "Vintage typewriter with paper in the carriage"
+   }
+  ],
+  "es": [
+   {
+    "file": "es-frente-de-un-glaciar-entre-monta-as.webp",
+    "width": 768,
+    "height": 512,
+    "alt": "Frente de un glaciar entre montañas sobre las aguas de un fiordo"
+   }
+  ],
+  "events/annual-calendar": [
+   {
+    "file": "events-annual-calendar-wet-street-lit-by-shop-lights-in.webp",
+    "width": 512,
+    "height": 342,
+    "alt": "Wet street lit by shop lights in the evening"
+   }
+  ],
+  "events/blueberry-arts-festival-2027": [
+   {
+    "file": "events-blueberry-arts-festival-2027-plump-blueberries-seen-up-close.webp",
+    "width": 512,
+    "height": 768,
+    "alt": "Plump blueberries seen up close"
+   }
+  ],
+  "events/organizer-guide": [
+   {
+    "file": "events-organizer-guide-microphone-in-front-of-a-theater-curtain.webp",
+    "width": 768,
+    "height": 538,
+    "alt": "Microphone in front of a theater curtain"
+   }
+  ],
+  "faq": [
+   {
+    "file": "faq-coffee-cups-and-books-set-out-for.webp",
+    "width": 512,
+    "height": 768,
+    "alt": "Coffee cups and books set out for a conversation"
+   }
+  ],
+  "fish-processing-and-shipping": [
+   {
+    "file": "fish-processing-and-shipping-preparing-fish-by-hand-at-a-market.webp",
+    "width": 512,
+    "height": 341,
+    "alt": "Preparing fish by hand at a market counter"
+   }
+  ],
+  "fishing-license": [
+   {
+    "file": "fishing-license-handwriting-on-a-paper-form-beside-a.webp",
+    "width": 627,
+    "height": 940,
+    "alt": "Handwriting on a paper form beside a laptop"
+   }
+  ],
+  "fishing-seasons/ketchikan": [
+   {
+    "file": "fishing-seasons-ketchikan-water-churning-around-a-fish-moving-upstream.webp",
+    "width": 940,
+    "height": 735,
+    "alt": "Water churning around a fish moving upstream"
+   }
+  ],
+  "fr": [
+   {
+    "file": "fr-petit-bateau-moteur-sur-une-mer-calme.webp",
+    "width": 621,
+    "height": 940,
+    "alt": "Petit bateau à moteur sur une mer calme"
+   }
+  ],
+  "hiking-trails/deer-mountain-trail": [
+   {
+    "file": "hiking-trails-deer-mountain-trail-sunlight-filtering-over-a-path-through-the.webp",
+    "width": 512,
+    "height": 768,
+    "alt": "Sunlight filtering over a path through the forest"
+   }
+  ],
+  "hiking-trails/rainbird-trail": [
+   {
+    "file": "hiking-trails-rainbird-trail-small-waterfall-on-a-mossy-slope.webp",
+    "width": 512,
+    "height": 384,
+    "alt": "Small waterfall on a mossy slope"
+   }
+  ],
+  "hiking-trails/ward-lake": [
+   {
+    "file": "hiking-trails-ward-lake-dense-stand-of-conifers-beside-still-water.webp",
+    "width": 768,
+    "height": 512,
+    "alt": "Dense stand of conifers beside still water"
+   }
+  ],
+  "inside-ketchikan/history": [
+   {
+    "file": "inside-ketchikan-history-tall-shelves-of-books-in-a-quiet.webp",
+    "width": 512,
+    "height": 768,
+    "alt": "Tall shelves of books in a quiet library"
+   }
+  ],
+  "inside-ketchikan/history/canneries": [
+   {
+    "file": "inside-ketchikan-history-canneries-fishing-vessel-and-rigging-at-the-dock.webp",
+    "width": 512,
+    "height": 768,
+    "alt": "Fishing vessel and rigging at the dock"
+   }
+  ],
+  "inside-ketchikan/history/creek-street": [
+   {
+    "file": "inside-ketchikan-history-creek-street-narrow-wooded-creek-running-over-rocks.webp",
+    "width": 768,
+    "height": 513,
+    "alt": "Narrow wooded creek running over rocks"
+   }
+  ],
+  "inside-ketchikan/history/japanese-american-community": [
+   {
+    "file": "inside-ketchikan-history-japanese-american-community-books-and-documents-stored-on-wooden-shelves.webp",
+    "width": 512,
+    "height": 511,
+    "alt": "Books and documents stored on wooden shelves"
+   }
+  ],
+  "inside-ketchikan/history/kichxaan": [
+   {
+    "file": "inside-ketchikan-history-kichxaan-stream-flowing-through-the-evergreen-understory.webp",
+    "width": 512,
+    "height": 341,
+    "alt": "Stream flowing through the evergreen understory"
+   }
+  ],
+  "inside-ketchikan/history/mining": [
+   {
+    "file": "inside-ketchikan-history-mining-exposed-layers-of-rock-at-an-open.webp",
+    "width": 940,
+    "height": 627,
+    "alt": "Exposed layers of rock at an open mine"
+   }
+  ],
+  "inside-ketchikan/history/museums-archives": [
+   {
+    "file": "inside-ketchikan-history-museums-archives-rows-of-bound-volumes-in-a-reference.webp",
+    "width": 512,
+    "height": 341,
+    "alt": "Rows of bound volumes in a reference library"
+   }
+  ],
+  "inside-ketchikan/history/oral-histories": [
+   {
+    "file": "inside-ketchikan-history-oral-histories-metal-microphone-against-a-dark-backdrop.webp",
+    "width": 940,
+    "height": 627,
+    "alt": "Metal microphone against a dark backdrop"
+   }
+  ],
+  "inside-ketchikan/history/salmon-fishing": [
+   {
+    "file": "inside-ketchikan-history-salmon-fishing-fishing-from-a-small-boat-on-misty.webp",
+    "width": 940,
+    "height": 587,
+    "alt": "Fishing from a small boat on misty water"
+   }
+  ],
+  "inside-ketchikan/history/saxman-totem": [
+   {
+    "file": "inside-ketchikan-history-saxman-totem-carved-wooden-figure-among-trees.webp",
+    "width": 627,
+    "height": 940,
+    "alt": "Carved wooden figure among trees"
+   }
+  ],
+  "inside-ketchikan/history/stedman-thomas": [
+   {
+    "file": "inside-ketchikan-history-stedman-thomas-boats-and-dock-lines-against-an-overcast.webp",
+    "width": 512,
+    "height": 768,
+    "alt": "Boats and dock lines against an overcast sky"
+   }
+  ],
+  "inside-ketchikan/history/ward-cove": [
+   {
+    "file": "inside-ketchikan-history-ward-cove-morning-light-across-a-wooded-inlet.webp",
+    "width": 940,
+    "height": 705,
+    "alt": "Morning light across a wooded inlet"
+   }
+  ],
+  "ja": [
+   {
+    "file": "ja-.webp",
+    "width": 768,
+    "height": 512,
+    "alt": "海に沈む夕日と船の手すり"
+   }
+  ],
+  "listing-policy": [
+   {
+    "file": "listing-policy-pen-touching-a-blank-sheet-of-paper.webp",
+    "width": 940,
+    "height": 752,
+    "alt": "Pen touching a blank sheet of paper"
+   }
+  ],
+  "news/arts-culture": [
+   {
+    "file": "news-arts-culture-guitarist-under-warm-stage-lighting.webp",
+    "width": 940,
+    "height": 627,
+    "alt": "Guitarist under warm stage lighting"
+   }
+  ],
+  "news/business-community": [
+   {
+    "file": "news-business-community-reader-holding-a-newspaper-in-the-light.webp",
+    "width": 768,
+    "height": 514,
+    "alt": "Reader holding a newspaper in the light"
+   }
+  ],
+  "news/corrections": [
+   {
+    "file": "news-corrections-making-a-handwritten-note-in-a-journal.webp",
+    "width": 940,
+    "height": 627,
+    "alt": "Making a handwritten note in a journal"
+   }
+  ],
+  "news/fishing-hunting": [
+   {
+    "file": "news-fishing-hunting-bald-eagle-perched-beside-water.webp",
+    "width": 768,
+    "height": 595,
+    "alt": "Bald eagle perched beside water"
+   }
+  ],
+  "news/outdoors": [
+   {
+    "file": "news-outdoors-water-cascading-down-a-lush-green-hillside.webp",
+    "width": 512,
+    "height": 341,
+    "alt": "Water cascading down a lush green hillside"
+   }
+  ],
+  "news/visitor-notices": [
+   {
+    "file": "news-visitor-notices-newspaper-spread-across-an-open-page.webp",
+    "width": 512,
+    "height": 768,
+    "alt": "Newspaper spread across an open page"
+   }
+  ],
+  "policies": [
+   {
+    "file": "policies-pen-standing-above-an-open-book.webp",
+    "width": 627,
+    "height": 940,
+    "alt": "Pen standing above an open book"
+   }
+  ],
+  "privacy": [
+   {
+    "file": "privacy-computer-keyboard-in-shadow.webp",
+    "width": 940,
+    "height": 627,
+    "alt": "Computer keyboard in shadow"
+   }
+  ],
+  "rates": [
+   {
+    "file": "rates-small-working-vessel-on-a-calm-blue.webp",
+    "width": 512,
+    "height": 768,
+    "alt": "Small working vessel on a calm blue sea"
+   }
+  ],
+  "real-estate": [
+   {
+    "file": "real-estate-house-keys-hanging-at-a-doorway.webp",
+    "width": 705,
+    "height": 940,
+    "alt": "House keys hanging at a doorway"
+   }
+  ],
+  "safety-guide": [
+   {
+    "file": "safety-guide-person-wearing-flotation-gear-on-the-deck.webp",
+    "width": 768,
+    "height": 512,
+    "alt": "Person wearing flotation gear on the deck of a boat"
+   }
+  ],
+  "safety-survival": [
+   {
+    "file": "safety-survival-wind-driven-waves-on-the-open-sea.webp",
+    "width": 768,
+    "height": 512,
+    "alt": "Wind-driven waves on the open sea"
+   }
+  ],
+  "shop/shipping": [
+   {
+    "file": "shop-shipping-freight-ship-seen-from-directly-overhead.webp",
+    "width": 940,
+    "height": 627,
+    "alt": "Freight ship seen from directly overhead"
+   }
+  ],
+  "shop/size-guide": [
+   {
+    "file": "shop-size-guide-shirts-arranged-by-color-on-a-clothing.webp",
+    "width": 512,
+    "height": 341,
+    "alt": "Shirts arranged by color on a clothing rack"
+   }
+  ],
+  "sitemap": [
+   {
+    "file": "sitemap-dock-boards-leading-toward-the-open-horizon.webp",
+    "width": 768,
+    "height": 465,
+    "alt": "Dock boards leading toward the open horizon"
+   }
+  ],
+  "terms": [
+   {
+    "file": "terms-writing-notes-beside-an-open-book.webp",
+    "width": 771,
+    "height": 940,
+    "alt": "Writing notes beside an open book"
+   }
+  ],
+  "things-to-do/flightseeing": [
+   {
+    "file": "things-to-do-flightseeing-helicopter-silhouetted-against-a-blue-sky.webp",
+    "width": 940,
+    "height": 625,
+    "alt": "Helicopter silhouetted against a blue sky"
+   }
+  ],
+  "things-to-do/historic-downtown": [
+   {
+    "file": "things-to-do-historic-downtown-traditional-shopfronts-along-a-walking-street.webp",
+    "width": 512,
+    "height": 339,
+    "alt": "Traditional shopfronts along a walking street"
+   }
+  ],
+  "things-to-do/kayaking": [
+   {
+    "file": "things-to-do-kayaking-canoes-lined-up-on-the-shore-of.webp",
+    "width": 512,
+    "height": 341,
+    "alt": "Canoes lined up on the shore of a mountain lake"
+   }
+  ],
+  "things-to-do/museums": [
+   {
+    "file": "things-to-do-museums-close-view-of-old-book-bindings.webp",
+    "width": 288,
+    "height": 512,
+    "alt": "Close view of old book bindings"
+   }
+  ],
+  "things-to-do/wildlife-tours": [
+   {
+    "file": "things-to-do-wildlife-tours-sea-lions-resting-together-at-the-water.webp",
+    "width": 768,
+    "height": 512,
+    "alt": "Sea lions resting together at the water’s edge"
+   }
+  ],
+  "travel-guides/accessible-cruise-day": [
+   {
+    "file": "travel-guides-accessible-cruise-day-passenger-looking-along-the-side-of-a.webp",
+    "width": 627,
+    "height": 940,
+    "alt": "Passenger looking along the side of a cruise ship"
+   }
+  ],
+  "travel-guides/catch-shipping-checklist": [
+   {
+    "file": "travel-guides-catch-shipping-checklist-fish-kept-cold-on-a-bed-of.webp",
+    "width": 768,
+    "height": 576,
+    "alt": "Fish kept cold on a bed of ice"
+   }
+  ],
+  "travel-guides/cruise-one-day": [
+   {
+    "file": "travel-guides-cruise-one-day-late-light-on-the-upper-decks-of.webp",
+    "width": 664,
+    "height": 940,
+    "alt": "Late light on the upper decks of a passenger ship"
+   }
+  ],
+  "travel-guides/family": [
+   {
+    "file": "travel-guides-family-bald-eagle-looking-out-from-a-high.webp",
+    "width": 627,
+    "height": 940,
+    "alt": "Bald eagle looking out from a high perch"
+   }
+  ],
+  "travel-guides/fishing-packing-list": [
+   {
+    "file": "travel-guides-fishing-packing-list-hiking-packs-and-a-tent-at-a.webp",
+    "width": 512,
+    "height": 384,
+    "alt": "Hiking packs and a tent at a woodland campsite"
+   }
+  ],
+  "travel-guides/rainy-day": [
+   {
+    "file": "travel-guides-rainy-day-raindrops-beading-on-a-dark-hooded-jacket.webp",
+    "width": 627,
+    "height": 940,
+    "alt": "Raindrops beading on a dark hooded jacket"
+   }
+  ],
+  "travel-guides/transport-without-car": [
+   {
+    "file": "travel-guides-transport-without-car-handrails-lining-an-open-pier-over-calm.webp",
+    "width": 512,
+    "height": 512,
+    "alt": "Handrails lining an open pier over calm water"
+   }
+  ],
+  "travel-guides/visitor-safety": [
+   {
+    "file": "travel-guides-visitor-safety-waves-breaking-against-a-rocky-coastline.webp",
+    "width": 768,
+    "height": 443,
+    "alt": "Waves breaking against a rocky coastline"
+   }
+  ],
+  "travel-guides/what-to-wear": [
+   {
+    "file": "travel-guides-what-to-wear-hiker-wearing-a-daypack-on-a-mountain.webp",
+    "width": 473,
+    "height": 512,
+    "alt": "Hiker wearing a daypack on a mountain trail"
+   }
+  ],
+  "travel-guides/wildlife-ethics": [
+   {
+    "file": "travel-guides-wildlife-ethics-whale-flukes-disappearing-below-the-surface.webp",
+    "width": 768,
+    "height": 511,
+    "alt": "Whale flukes disappearing below the surface"
+   }
+  ]
+ }
+}

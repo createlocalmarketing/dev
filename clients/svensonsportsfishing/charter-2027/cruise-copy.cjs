@@ -21,7 +21,7 @@ const updates = {
      'Your cruise berth determines where you meet your driver. Whether you dock downtown, arrive at Ward Cove or take a tender ashore, you board your fishing boat at Clover Pass Marina.'],
     ['Try your actual schedule', 'Find your ship by date'],
     ['In the planner, choose cruise ship and enter the time you can leave, plus the time you must be back aboard. The sample schedule filters departures that don’t fit. Ask the crew to confirm a shorter trip if the window looks tight.',
-     'Choose the day your ship visits Ketchikan, then select its name. The planner fills in the scheduled port times and allows 60 minutes after arrival and 90 minutes before sailing. If you enter an earlier all-aboard time, the charter must also finish at least 60 minutes before that deadline.']
+     'Choose the day your ship visits Ketchikan, then select its name. The planner fills in the scheduled port times and allows 60 minutes after arrival and 60 minutes before sailing. If you enter an earlier all-aboard time, the charter must also finish at least 60 minutes before that deadline.']
   ],
   'plan/index.html': [
     ['Choose your arrival point first. The airport ferry, waterfront cruise berths and Ward Cove each call for a different route to Clover Pass.',

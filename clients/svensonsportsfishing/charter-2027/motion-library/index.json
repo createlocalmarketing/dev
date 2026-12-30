@@ -1,0 +1,182 @@
+{
+ "packs": [
+  "media-01.json",
+  "media-02.json",
+  "media-03.json",
+  "media-04.json",
+  "media-05.json",
+  "media-06.json",
+  "media-07.json",
+  "media-08.json",
+  "media-09.json",
+  "media-10.json",
+  "media-11.json",
+  "media-12.json",
+  "media-13.json",
+  "media-14.json",
+  "media-15.json",
+  "media-16.json",
+  "media-17.json",
+  "media-18.json",
+  "media-19.json",
+  "media-20.json",
+  "media-21.json",
+  "media-22.json",
+  "media-23.json",
+  "media-24.json"
+ ],
+ "guides": {
+  "directory": {
+   "file": "ketchikan-directory-walk",
+   "movie": "95b8acf8b08a2a702d548b18d9a3462757b492aa6b9547b48e8527f9676d5fec",
+   "poster": "b732766133c28b9db4a6feb1636b63133ec951e5360653dc489f0db3f15124c7",
+   "captions": "565a1008c7316df2f2cf73a0f848628910781f4b61a7addbf976fd469e2c1962"
+  },
+  "": {
+   "file": "clover-pass-charter",
+   "movie": "368619c82b395821e4fe715fac9368c282d7a95b06bb93f2e86f0749ce68d9e3",
+   "poster": "aff5019bfe7a1c687c6a783cca74a41522dd23173869b9f323d3dc20704702d2",
+   "captions": "4f442f70efaa671f33f3b358b49b79e0c2fcfb2bfb6aeb2104c5ef8172e47a2a"
+  },
+  "cruise-ship-fishing": {
+   "file": "cruise-ship-timing",
+   "movie": "822d8f612fed99f07a3e5ce85f144ee432892b7cea1e125c3bf418671198b45c",
+   "poster": "86a35301b0cd703519b38594360c0f1c8c9288662b4c99de2bbbbd4f1d58be69",
+   "captions": "e5de081f4d73bc7730f7117e29008a50e337787d199555bf2a14c871cee2606d"
+  },
+  "ketchikan-fishing-charters": {
+   "file": "compare-ketchikan-trips",
+   "movie": "c95a4af288bdb40ff4acc9cce3d7b839d52a98988dc6d559c3735c12dd18715d",
+   "poster": "356d3028297f7ff46d9f40ca140b9e5b9f936418365f280d4fbe53de99062f6b",
+   "captions": "0755221585a5cc3d2f7122c8c8cb6df645871551178fd9ab85bdbe165a994dbd"
+  },
+  "ketchikan-salmon-fishing": {
+   "file": "salmon-trolling",
+   "movie": "18d8ee626fad9c40856a3e50a377d842182e342a6fb61b4721c34bad3f81ae9b",
+   "poster": "73a18ceae37b39962ca6a5ffb7fcf1a4450a91d9c330d83e0a78f8cfe0cd63bd",
+   "captions": "ba357404b031da4400512acfbd7cf58d2a0ef85dcba89515815ac5a6f783e2a7"
+  },
+  "ketchikan-halibut-fishing": {
+   "file": "halibut-deep-drop",
+   "movie": "a0aafbdddaa7ae07d26be6177d8cca0d50d1203fe13fb426c5c1f31ba1279870",
+   "poster": "cf9f634fd1aae4f23839180b888e01f764e8dbea0d93b61615773be426b3f607",
+   "captions": "fcffce3bd07ae522b461708d1f119ec0e6df5f6fe53711b884d49f1ee28e1bdd"
+  },
+  "salmon-halibut-combo-charter": {
+   "file": "combo-trip-length",
+   "movie": "a7b0ff4f665c1b879ec11369f63328a927a19305aa9c81a3373e39fe5ab7da43",
+   "poster": "e7ae8a47ee12a059036dc5d2535c667c81055772dbfe1e15edef88a8fc99f264",
+   "captions": "2e8c870ef8b0da953be7a25d8020a3f48932a8a2c178252f7156d8d882b5cab6"
+  },
+  "gilligan-salmon-tour": {
+   "file": "three-hour-salmon",
+   "movie": "99c6dc231a300becaea9da75d0df99c2177b319157a2cbb2faed812d4b7a7b00",
+   "poster": "968a22143f1ac78f3744e8b5a7418976fc4084c05f49dadbab129f759b747568",
+   "captions": "4c3e84d44e9b5d282acb481ab7ab9e0dad200726976ad5f96a382d125bb77a5d"
+  },
+  "all-day-fishing-charters": {
+   "file": "full-day-fishing",
+   "movie": "2c812fed8b28e3df602efd5407469c9e7390e16dea393c0c5230f970cc6f189a",
+   "poster": "1b4953901765dd6425da73678ff35302cff01aeed84cc3bf0fa6e20969dd80dc",
+   "captions": "e4fe9d67b506d870198d96d3e6f73292870011739cb6652d0b9ea624faba4185"
+  },
+  "ketchikan": {
+   "file": "creek-street-walk",
+   "movie": "b3d6ccb29c0289ff010794fe27b03c0202c60d5a68c0009f8ca0c2be36bbbdf0",
+   "poster": "b822730f8253f71b156d27c6d57142c36097dcc7b58ec71de5ebd118577fc712",
+   "captions": "3c440306d6b90ea1caed4b4c96ab3e06f0acbaa0437f184dae3212e2ad645dcd"
+  },
+  "trip-planning": {
+   "file": "fishing-packing-list",
+   "movie": "a3bdd77fd277cf10415b7b6c8e29a6550764d839179f986f74504ceefacf858f",
+   "poster": "82df8447978ad0ae587abd3ab7e0b32aedc6597fefab16bbc280fc6c3fe5dd20",
+   "captions": "038487d8e81ee099367156b6fa0761591ddedc59ccc7dd7f4ea1872535693ada"
+  },
+  "travel-guides": {
+   "file": "port-day-itinerary",
+   "movie": "46ac108dc92dfde32d85b8cec3ddd136aa3e365b97f069bf3a50fda01937e2ac",
+   "poster": "d1093dc6ae290fc7c8ea06c8fb7cacf6891528e17d3daf34e4885fbfa2c71ae4",
+   "captions": "b988962b1cdbac68bf64c2c31f7e673a24462ef4310bf33b0e6bec8cfbf87caa"
+  },
+  "inside-ketchikan": {
+   "file": "waterfront-history",
+   "movie": "e93aa14561bfc81c981c3b9055b64aaaeb1ee92a5a5df0de8648312d98a0ec09",
+   "poster": "4db331beb89ef53b087be6bdd5871c6665e6849535808be6558e8d835e0bef21",
+   "captions": "16117811250d0b640a308cb7e1e669ed751a327712d625d7a46671df0b383202"
+  },
+  "contact": {
+   "file": "charter-request",
+   "movie": "a8dceeab3ccdee4f0e55d1366079b88f9c4d56fd9e5a9dc4675c78b7f7fa7871",
+   "poster": "7053786f12f13ba5043b024b8251a1591a63f26282bf8bdc3c84718672ca5cdb",
+   "captions": "335e892e6df00b600a2085a59c0efbfb44e991890cb87a799bae10731207a19b"
+  },
+  "plan": {
+   "file": "ketchikan-transfers",
+   "movie": "be02ebcc84e490802786daf9695b99530a0224598aa1d945c92eefa3a58101b7",
+   "poster": "9e7c0aaee01c4db53d63f0f8df64ecea3a1c0ec2c849ff4f64a74596718c283f",
+   "captions": "2801f88da1d64cf93a5c04bd4960bbeab6fa8d784ff181dc4425d10b8258e192"
+  },
+  "deals": {
+   "file": "local-offer-tips",
+   "movie": "84fd17d3c77d2863bc346d63cb738249d6bbce4b3ae0ec1c6d2a81e01db29027",
+   "poster": "f7e4ad3f9a5ff97300ca7f583987fddeb1f6affc8a898cd2fe98a008cf3869be",
+   "captions": "9068905dd574f7faddbfcd914fd64d785b770bf5a2cf79a93c7d9cfd39c4bd54"
+  },
+  "news": {
+   "file": "ketchikan-notices",
+   "movie": "cc71ea140521cb0a0b22d63d7593a23675de5b565e3beda2a92ba661536312fd",
+   "poster": "6e5722dd403cf8b1bab9b6b330e9705b97f921d71b370db8751aa52274e5c258",
+   "captions": "4687b62d21ee254978d3e4da032012841ede45542b6e7b8593c46b75d7315796"
+  },
+  "reviews": {
+   "file": "reading-guest-reviews",
+   "movie": "3508cc3db50781bae28bc565ffd9aff95d5822269c19322eb87da1b5aebd88b6",
+   "poster": "98fefc9beba9300a755384682b672d3d687c193256d96cd0e018063c0378eb16",
+   "captions": "25df2eaa03a863dc34c5de703b8e705e83274c383389c792323e773b72690536"
+  },
+  "boats-and-gear": {
+   "file": "charter-tackle",
+   "movie": "31eb6a719a99a8daab03682cf59a5d58abeef07534426b7f1ace51a88a50c1ab",
+   "poster": "514d85c7dbfb44604dacc093fe4cf3759a64bea70570480442fd0c58c3e56e11",
+   "captions": "fe7a43688381786861851c1117d96b03e4146825a8e8e4a8bf2fb7253c6a463f"
+  },
+  "captains": {
+   "file": "meet-the-crew",
+   "movie": "719a3a5c01005f15caa777eea62d35884c6f0dff776140f5d0c8a3bf6b0b34e2",
+   "poster": "7d0f65ed46f303e3be13137adb5f2b086697c426f5959949044e72643c4781eb",
+   "captions": "01bc1e5bca78107c1e4aba27f66f863659c931a98488563683b7495c85fced56"
+  },
+  "blog": {
+   "file": "group-fishing-plans",
+   "movie": "a8897ec3377f4511adc34a8d65cfc792d15d8259100d0e13738a80d977cc59a0",
+   "poster": "897db8d9c067185ca585314f332891151937dbf536df6991283a21b221e751fa",
+   "captions": "ac06f4932ecc618e329d777f7be4e4e4afcd0adf92d046753325368aa5b54120"
+  },
+  "things-to-do": {
+   "file": "ketchikan-outings",
+   "movie": "a2bec1d283d251df239e854486664fcf88ceac69defcbba3079c355c66c19cd8",
+   "poster": "f549cdc46042ea24812626ccb556d2bc27a6bd443216f4934f639cfbe1e343f5",
+   "captions": "95298d92d424b57fa0754cf4ba7a3aa8b7d5d5d95e521c8aee0e22d71e2b7e00"
+  },
+  "fishing-reports": {
+   "file": "fishing-report-dates",
+   "movie": "058114eb04d4d23ea8587cffe965ee2f54e39e2c62c699029f96d60faab84652",
+   "poster": "7a714fbe598c4d9b9669098ed830fbfaceceebaafa9cc0a323b6a9d0eff4c636",
+   "captions": "bd419dd42cb1823546a1054f39d9d1e09d42851ba29b0e4d647a1c1158dc6ed3"
+  },
+  "events": {
+   "file": "arts-festival-plans",
+   "movie": "d90c33f4465be20d8138dab3b89d2b77b4082a33631b8e38c864bf91488ff217",
+   "poster": "8ecda4f174008b1572bc60987cf607a0570b76076f2dc702b65f81365bc3b419",
+   "captions": "bcf2dca8afb32f631fdbb1c97df66aa97d768aa6e0c08ae2067257c5cdced5f3"
+  },
+  "faq": {
+   "file": "family-booking-guest-ages",
+   "poster": "d6db86d1611e6facd24f3650baff33c979be89ffbdc2dd063e1cfe74d0b8c5f1"
+  },
+  "rates": {
+   "file": "seven-guests-two-boats",
+   "poster": "e65dfcc942805f236ac9e9192df2218e5bad30dc114fd3b0586ca0f93f40102a"
+  }
+ }
+}

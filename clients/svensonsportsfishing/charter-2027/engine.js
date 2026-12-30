@@ -29,9 +29,14 @@
   const schedule = typeof module!=='undefined' && module.exports ? require('./cruise-schedule.js') : root.SvensonCruises;
   const calls = date => schedule && Object.hasOwn(schedule,date) ? schedule[date] : [];
   const sailing = (date,ship) => calls(date).find(call=>call.ship===ship);
-  // With no confirmed berth, use the existing longest transfer allowances.
+  // The crew allows one hour per transfer, including the return to the ship.
   // The published departure and the ship's earlier boarding cutoff are distinct.
-  const transfer = Object.freeze({inbound:60,outbound:90,boarding:60});
+  const transfer = Object.freeze({inbound:60,outbound:60,boarding:60});
+  // Provisional inventory holds only. 2C recommendation, December 2, 2026,
+  // Table 2C.7c, pending the 2027 allocation and final annual measures.
+  // Never apply the old weekday mask from a saved 2026 preview to these dates.
+  const halibutHold = date => date >= '2027-05-12' && date <= '2027-09-08' &&
+    new Date(date).getUTCDay() === 3;
   function cruiseWindow(q) {
     const call=sailing(q.date,q.ship);
     if(!call) return {error:'Choose your cruise ship for this date.'};
@@ -91,7 +96,7 @@
         combo:{6:[450,700,700,475],8:[525,825,825,550],10:[600,950,950,630]}
       },
       offers:[{id:'halibut',title:'Halibut group special',species:'halibut',hours:4,active:true,min:4,base:200,extra:50,freeShuttle:true}],
-      blocked:[2],turnaround:60
+      blocked:[],turnaround:60
     };
     const add = (date,boat,start,fish,hours,privacy,anglers,ship) => {
       const call=sailing(date,ship);
@@ -229,7 +234,7 @@
     if(q.privacy!=='private'&&!d.sharing)return 'Svenson offers private charters only.';
     const range=({private:[2,24],shared:[1,5],open:[1,3]})[q.privacy];
     if(!range || !Number.isInteger(q.anglers) || q.anglers<range[0] || q.anglers>range[1]) return 'Check party size for this trip.';
-    if(q.species!=='salmon' && d.blocked.includes(new Date(q.date).getUTCDay())) return 'Halibut closed in preview. Try salmon.';
+    if(q.species!=='salmon' && halibutHold(q.date)) return 'Halibut is on hold pending 2027 rules. Try salmon.';
     if(q.travel==='cruise') {
       const window=cruiseWindow(q);
       if(window.error)return window.error;
@@ -557,7 +562,7 @@
     const {other,...previous}=current;
     return save({...(other||seed(!!enabled)),other:previous});
   }
-  const api={KEY,payerBirthDateLimit,validBirthDate,canPurchase,ensurePromotions,offerFor,validDates,creditDays,marina,calls,sailing,cruiseWindow,transfer,minutes,seed,guest,completeGuest,reminder,sharing,split,durations,itinerary,reminders,formStatus,today,boats,starts,species,time,state,quote,slots,book,group,active,matches,merge,update,rates,offer,products,fee,fulfill,reset:()=>save(seed())};
+  const api={KEY,payerBirthDateLimit,validBirthDate,canPurchase,ensurePromotions,offerFor,validDates,creditDays,marina,calls,sailing,cruiseWindow,transfer,halibutHold,minutes,seed,guest,completeGuest,reminder,sharing,split,durations,itinerary,reminders,formStatus,today,boats,starts,species,time,state,quote,slots,book,group,active,matches,merge,update,rates,offer,products,fee,fulfill,reset:()=>save(seed())};
   root.Svenson=api;
   if(typeof module!=='undefined'&&module.exports)module.exports=api;
 })(globalThis);

@@ -40,7 +40,7 @@ const fmt = (date, options={weekday:'short', month:'short', day:'numeric'}) => d
 const offset = (date,n) => iso(new Date(dateObj(date).getTime()+n*86400000));
 const inRange = d => d >= min && d <= max;
 const valid = d => /^\d{4}-\d{2}-\d{2}$/.test(d) && inRange(d) && !isNaN(dateObj(d)) && iso(dateObj(d))===d;
-const restricted = d => dateObj(d).getUTCDay()===2;
+const restricted = S.halibutHold;
 const money = n => n.toLocaleString('en-US',{style:'currency',currency:'USD',minimumFractionDigits:Number.isInteger(n)?0:2,maximumFractionDigits:2});
 const escapeHTML = t => String(t).replace(/[&<>"']/g, x=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[x]));
 const choose = (k,opts,fallback) => opts.includes(link.get(k))?link.get(k):fallback;
@@ -225,7 +225,7 @@ function calendarCell(d,i,snapshot){
   const limited=restricted(d);
   const mayJoin=!multiDay()&&snapshot.sharing&&!deal && q.anglers<6 && S.slots({...q,date:d,privacy:'shared'},snapshot).some(x=>x.available&&x.join);
   const cls=[multiDay()&&q.dates[editingDay]===d?'editing':'',limited?'limited':'',mayJoin?'pair':''].join(' ');
-  const name=fmt(d,{month:'long',weekday:'long',day:'numeric'})+(limited?', salmon only':'')+(mayJoin?', shared seats available':'');
+  const name=fmt(d,{month:'long',weekday:'long',day:'numeric'})+(limited?', salmon only pending final halibut rules':'')+(mayJoin?', shared seats available':'');
   return opt('date',d,i+1,cls,calendarLock(d),`aria-label="${name}"`);
 }
 
@@ -248,7 +248,7 @@ function calendar() {
     <div class="days">${['Su','Mo','Tu','We','Th','Fr','Sa'].map(d=>`<span>${d}</span>`).join('')}
     ${'<span></span>'.repeat(first.getUTCDay())}
     ${days.map((d,i)=>calendarCell(d,i,snapshot)).join('')}</div>
-    <div class="legend"><span><i></i>Selected</span><span><i></i>Salmon only</span>${!multiDay()&&snapshot.sharing&&!deal&&q.anglers<6?'<span class="pair"><i></i>Shared seats</span>':''}</div>
+    <div class="legend"><span><i></i>Selected</span><span><i></i>Salmon only · provisional</span>${!multiDay()&&snapshot.sharing&&!deal&&q.anglers<6?'<span class="pair"><i></i>Shared seats</span>':''}</div>
   </div>`;
 }
 function timing() {
@@ -292,7 +292,7 @@ function dateStep(){
         ${cr()?timing():`<div class="arrival-image"><img src="${base}assets/boat-salmon.webp" alt="Charter boat circling in a forested inlet"></div><p class="small">Meet the crew at Clover Pass Marina. ${inline?'<a href="/contact/" target="_blank" rel="noopener">See marina directions</a>':''}</p>`}
       </div>`}
     </div>
-    ${fishingDays().some(calendarLock)?notice(`Select another date for ${fish[q.species][0].toLowerCase()}. The demo fleet runs salmon trips only on Tuesdays.`,'warning'):''}
+    ${fishingDays().some(calendarLock)?notice(`Select another date for ${fish[q.species][0].toLowerCase()}. We’re holding Wednesday halibut trips from May 12 through September 8 pending the final 2027 rules.`,'warning'):''}
     ${!multiDay()&&q.date.slice(0,7)!==viewed.slice(0,7)?notice(`Your selected date is still ${fmt(q.date)}.`):''}`);
 }
 function boatPlan(){
@@ -413,7 +413,7 @@ function tripStep(){
       const off=fishingDays().some(restricted)&&key!=='salmon';
       return opt('species',key,`<img src="${images[key]}" alt=""><span class="card-text"><strong>${title}</strong><span>${off?'Choose another day for this trip.':text}</span></span>${tick}`,'',off);
     }).join('')}</div>
-    ${fishingDays().some(restricted)?notice(`Our sample fleet offers salmon only on Tuesdays. ${jump(2,'Change date')}`,'warning'):''}
+    ${fishingDays().some(restricted)?notice(`This preview holds Wednesday halibut trips from May 12 through September 8. The 2027 dates are provisional. ${jump(2,'Change date')}`,'warning'):''}
     <h3>Time on the water</h3>
     ${combo?`<p class="combo-note"><strong>6 hours minimum · 8 recommended.</strong> A full day gives your captain more time to switch grounds between salmon and halibut.</p>`:''}
     <div class="lengths">${[4,6,8,10].map(h=>opt('hours',h,`<strong>${h} hr</strong><small>${desc[h]}</small>${combo&&h===8?'<b class="best">Recommended</b>':''}`,'',!S.durations(q.species).includes(h))).join('')}</div>
