@@ -8,7 +8,7 @@
   const root=host.attachShadow({mode:'open'});
   const fallback=document.createElement('slot');
   root.append(fallback);
-  const styles=['/book.css?v=2026123017','/booking-inline.css?v=2026123017','/charter-brand.css?v=2026123017'].map(url=>{
+  const styles=['/book.css?v=2026123021','/booking-inline.css?v=2026123017','/charter-brand.css?v=2026123017'].map(url=>{
     const link=document.createElement('link');
     link.rel='stylesheet';
     link.href=url;

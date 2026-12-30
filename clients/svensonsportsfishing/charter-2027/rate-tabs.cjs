@@ -97,6 +97,8 @@ exports.prepare=out=>{
     s=s.replace(/<script [^>]*src="(?:\.{0,2}\/)*(directory-ui|places|offers-ui|editorial)\.js[^"]*"><\/script>/g,(tag,name)=>gates[name].test(orig)?tag:'');
     if(file==='events/index.html')s=s.replace(/<script [^>]*src="[^"]*editorial\.js[^"]*"><\/script>/g,'');
     s=s.replace(/((?:coast|charter-brand|booking-inline|book|dashboard|weather)\.css|booking-inline\.js)\?v=[\w.-]+/g,'$1?v=2026123017');
+    s=s.replace(/(\b(?:engine\.js|book\.js|book\.css|booking-inline\.js))\?v=2026123017/g,'$1?v=2026123021');
+    s=s.replace(/(\bangler\.(?:js|css))\?v=[\w.-]+/g,'$1?v=2026123021');
     s=s.replaceAll("coast.css?v=2026123017","coast.css?v=2026123018");
     s=s.replace(/(<span class="sv-short-action">[^<]+|<a class="sv-book-open"[^>]*>[^<]+)(?=<\/)/g,label=>label+chevron);
     if(file==='index.html'){

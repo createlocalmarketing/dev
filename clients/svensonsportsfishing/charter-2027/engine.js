@@ -322,6 +322,19 @@
       x.status=x.privacy==='private'||matched||x.hold?'Confirmed':'Matching';
     }
   }
+  // A preview assignment points directly to the angler covering that share.
+  // Angler 1 makes the booking and covers every guest marked under 16.
+  function validPayers({anglers,payers,invites}){
+    if(payers===undefined)return true;
+    if(!Number.isInteger(anglers)||anglers<1||anglers>24||
+       !Array.isArray(payers)||payers.length!==anglers||payers[0]!==0)return false;
+    for(let i=0;i<anglers;i++){
+      const payer=payers[i];
+      if(!Number.isInteger(payer)||payer<0||payer>=anglers||payers[payer]!==payer)return false;
+      if(invites?.[i]==='minor'&&payer!==0)return false;
+    }
+    return true;
+  }
   function book(q,publicOffer) {
     const d=state();
     // A live ad can override a stale local preview for this reservation only.
@@ -346,6 +359,7 @@
       return {ok:false,error:'Check the invitation method for each guest.'};
     }
     if(selected.some((code,i)=>q.invites?.[i]==='minor'&&(products[code].price||q.detailsReady[i]!==true)))return {ok:false,error:'Enter a name for each guest under 16 and remove their license items.'};
+    if(!validPayers(q))return {ok:false,error:'Review who is paying. Angler 1 covers guests under 16. Each payer must cover their own share.'};
     const total=quote(q,d);
     // All dates and boats were checked against the same snapshot. Build
     // their records together before doing a single local or server write.
@@ -364,7 +378,7 @@
     });
     d.bookings.push(...bookings);
     bookings.forEach(b=>refresh(d,b));
-    const booking={...bookings[0],boats:slot.assigned};
+    const booking={...bookings[0],boats:slot.assigned,payers:q.payers?.slice()??Array(selected.length).fill(0)};
     if(bookings.length>1){
       const firstDay=bookings.slice(0,slot.assigned.length);
       Object.assign(booking,{anglers:Number(q.anglers),licenses:selected,credits:firstDay.flatMap(x=>x.credits),
@@ -384,6 +398,8 @@
       const detailsReady=indexes.map((_,j)=>q.detailsReady?.[offset+j]===true);
       const invites=indexes.map((_,j)=>offset+j===0?'payer':q.invites?.[offset+j]||(detailsReady[j]?'complete':'missing'));
       const b=makeBooking({...q,anglers:line.anglers,licenses:indexes,detailsReady,invites},d,assigned[i]);
+      // Store this boat's slice. Payer numbers remain relative to the whole party.
+      b.payers=indexes.map((_,j)=>q.payers?.[offset+j]??0);
       if(total.lines.length>1)Object.assign(b,{groupId,offset,partySize:Number(q.anglers)});
       offset+=line.anglers;
       return b;
@@ -562,7 +578,7 @@
     const {other,...previous}=current;
     return save({...(other||seed(!!enabled)),other:previous});
   }
-  const api={KEY,payerBirthDateLimit,validBirthDate,canPurchase,ensurePromotions,offerFor,validDates,creditDays,marina,calls,sailing,cruiseWindow,transfer,halibutHold,minutes,seed,guest,completeGuest,reminder,sharing,split,durations,itinerary,reminders,formStatus,today,boats,starts,species,time,state,quote,slots,book,group,active,matches,merge,update,rates,offer,products,fee,fulfill,reset:()=>save(seed())};
+  const api={KEY,validPayers,payerBirthDateLimit,validBirthDate,canPurchase,ensurePromotions,offerFor,validDates,creditDays,marina,calls,sailing,cruiseWindow,transfer,halibutHold,minutes,seed,guest,completeGuest,reminder,sharing,split,durations,itinerary,reminders,formStatus,today,boats,starts,species,time,state,quote,slots,book,group,active,matches,merge,update,rates,offer,products,fee,fulfill,reset:()=>save(seed())};
   root.Svenson=api;
   if(typeof module!=='undefined'&&module.exports)module.exports=api;
 })(globalThis);
