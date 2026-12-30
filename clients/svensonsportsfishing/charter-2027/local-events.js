@@ -52,7 +52,7 @@
      a.href='#'+c.el.id;
      a.textContent=c.name;
      const note=document.createElement('small');
-     note.textContent=c.el.querySelector('time').textContent+' · '+c.el.querySelector('.ke-info>div').textContent;
+     note.textContent=c.el.querySelector('.ke-dates, time').textContent+' · '+c.el.querySelector('.ke-info>div').textContent;
      a.append(note);agenda.append(a);
    }
    q('#ke-view').textContent=selected?'See all '+filter.options[month].text+' events':'View '+filter.options[month].text+' listings';

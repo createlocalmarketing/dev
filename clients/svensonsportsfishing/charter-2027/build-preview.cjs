@@ -113,6 +113,7 @@ require('./rate-tabs.cjs').prepare(out);
 require('./dec30-links.cjs').prepare(out);
 require('./dec30-clarity.cjs').prepare(out);
 require('./dec30-entities.cjs').prepare(out);
+require('./trip-comparisons.cjs').prepare(out);
 console.log('Prepared',pages,'preview pages for',preview);
 };
 build().catch(err=>{console.error(err);process.exitCode=1});

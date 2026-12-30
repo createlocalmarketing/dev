@@ -1,0 +1,217 @@
+{
+  "/hiking-trails/": {
+    "title": "Where to walk from downtown Ketchikan",
+    "headers": [
+      "Walk",
+      "What to look for"
+    ],
+    "rows": [
+      [
+        "Waterfront Promenade",
+        "Watch the fishing boats at Thomas Basin and look for public art along the berths."
+      ],
+      [
+        "Married Man’s Trail",
+        "Trace the creek upstream from the boardwalk toward the fish ladder."
+      ],
+      [
+        "Schoenbar Trail",
+        "Pair the creek walk with a stop by City Park or the Totem Heritage Center."
+      ]
+    ],
+    "questions": [
+      [
+        "Which walk near Settlers Cove has a waterfall overlook?",
+        "Choose Lunch Falls for the shorter walk with steps and a view of the falls. The similarly named Lunch Creek route continues inland toward Lake Emery Tobin."
+      ],
+      [
+        "Where can I turn back on a shorter hike up Deer Mountain?",
+        "You can head back from the first overlook. Look up Deer Mountain in the trail guide linked here for the route to that landmark."
+      ]
+    ]
+  },
+  "/inside-ketchikan/history/": {
+    "title": "Reading the Ketchikan waterfront",
+    "headers": [
+      "Place",
+      "A clue to its past"
+    ],
+    "rows": [
+      [
+        "Creek Street",
+        "Tide marks below the storefronts show how the water rises and falls beneath the street."
+      ],
+      [
+        "Thomas Basin",
+        "The harbor tells the story of a fishing fleet that needed a winter home."
+      ],
+      [
+        "Ward Cove",
+        "A wooden pipeline once brought water from Connell Lake to the mill site where cruise ships dock today."
+      ]
+    ],
+    "questions": [
+      [
+        "Can an old salmon label tell me where the fish was packed?",
+        "The address might belong to the seller. Look for a separate packing company or plant name before you place the cannery on a map."
+      ],
+      [
+        "Where can I read about family businesses on Stedman Street?",
+        "Start with the article on the Tatsuda family. It follows their business across three addresses. The Stedman–Thomas neighborhood guide adds a hotel and a noodle café to the picture."
+      ]
+    ]
+  },
+  "/directory/": {
+    "title": "Finding a stop near your berth",
+    "headers": [],
+    "rows": [],
+    "questions": [
+      [
+        "How do I narrow the map to downtown restaurants?",
+        "Choose Food & drink under Category and Downtown under Area. Open a listing for its street address and call to check hours for the day your ship arrives."
+      ],
+      [
+        "Where can I find a place to pack my fish?",
+        "Under Category, choose Fish & game care. Ask about freezer space, the drop-off deadline and when your box will be ready."
+      ]
+    ]
+  },
+  "/travel-guides/": {
+    "title": "Planning for a group in Ketchikan",
+    "headers": [],
+    "rows": [],
+    "questions": [
+      [
+        "What can the rest of the family do while we fish?",
+        "Pick a downtown meeting place and a time to regroup. The easier-pace guide suggests spending the morning at one stop. The rainy-day guide has a museum photo hunt for anyone who wants to stay indoors."
+      ],
+      [
+        "How do we compare a direct ride with taking the bus?",
+        "Add up fares for everyone in your party on each leg, including the return. Compare that total with a quote for a direct ride, then count the transfers each person would need to make."
+      ]
+    ]
+  },
+  "/deals/": {
+    "title": "When to ask for a Ketchikan discount",
+    "headers": [
+      "Offer",
+      "When to act"
+    ],
+    "rows": [
+      [
+        "The Landing Hotel price match",
+        "Before booking, show the hotel a lower published rate for the same room and dates."
+      ],
+      [
+        "The Landing Hotel TourSaver coupon",
+        "Mention the coupon on your first call about a new stay of two nights or more."
+      ],
+      [
+        "Inter-Island Ferry youth group fare",
+        "Before buying tickets, ask reservations whether your nonprofit group qualifies on the Ketchikan–Hollis sailing."
+      ],
+      [
+        "Baleen Brewing tasting flights",
+        "Show the coupon at the taproom when you arrive. Guests must be 21 or older."
+      ]
+    ],
+    "questions": [
+      [
+        "Can I combine the hotel price match with the $100 coupon?",
+        "The Landing Hotel excludes combined discounts on this coupon. Ask for the total under each offer before choosing one."
+      ],
+      [
+        "Can I show this page to redeem a TourSaver deal?",
+        "You’ll need the coupon and unique number from a purchased 2027 Alaska TourSaver book or app. If you use the book, leave the coupon attached."
+      ]
+    ]
+  },
+  "/deals/fishing/": {
+    "title": "Eight-hour halibut trip with the $250 group discount",
+    "headers": [
+      "Private party",
+      "Preview total before tax, licenses and extras"
+    ],
+    "rows": [
+      [
+        "2 anglers",
+        "2 × $750 less $250 = $1,250"
+      ],
+      [
+        "3 anglers",
+        "3 × $750 less $250 = $2,000"
+      ],
+      [
+        "4 anglers",
+        "4 × $495 less $250 = $1,730"
+      ],
+      [
+        "7 anglers on two boats",
+        "4 × $495 plus 3 × $750 less $250 = $3,980"
+      ]
+    ],
+    "questions": [
+      [
+        "Why does the boat cost less for four anglers than for three?",
+        "The fourth angler brings the per-person rate down from $750 to $495 for everyone on that boat. That saves the group $270 even with one more person aboard."
+      ],
+      [
+        "Can a party of 15 request the free shuttle?",
+        "The shuttle offer covers groups of 2–14 when seats are available. A party of 15 can still preview the charter discount and would need to arrange its own transportation."
+      ]
+    ]
+  },
+  "/shop/": {
+    "title": "Matching gear for two",
+    "headers": [
+      "Garment",
+      "Price for two before shipping"
+    ],
+    "rows": [
+      [
+        "Short-sleeve tees",
+        "$69.98"
+      ],
+      [
+        "Long-sleeve tees",
+        "$89.98"
+      ],
+      [
+        "Hoodies",
+        "$129.98"
+      ]
+    ],
+    "questions": [
+      [
+        "Can we choose different artwork for the same price?",
+        "Yes. All four designs have the same listed price for a given garment. A Classic Angler tee and a King Salmon tee cost the same when you choose the same sleeve length."
+      ],
+      [
+        "Can I return a gift if I guessed the wrong size?",
+        "Sven’s Locker makes garments to order and generally doesn’t accept returns for sizing mistakes. Compare the width and length of a favorite shirt with the product chart before ordering."
+      ]
+    ]
+  },
+  "/faq/": {
+    "title": "Who goes on the booking form?",
+    "headers": [
+      "Guest",
+      "What to enter"
+    ],
+    "rows": [
+      [
+        "Purchaser, age 18 or older",
+        "Enter the adult who is booking as Angler 1. Use their own contact details for the reservation."
+      ],
+      [
+        "Additional angler, age 16 or 17",
+        "Include them in the headcount and invite them to complete their guest details."
+      ],
+      [
+        "Additional child under 16",
+        "Enter the child’s name and select Under 16 only if they will be under 16 on every day of fishing."
+      ]
+    ],
+    "questions": []
+  }
+}
