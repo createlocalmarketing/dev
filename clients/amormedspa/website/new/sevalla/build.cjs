@@ -14,7 +14,7 @@ const receipts=Object.values(schedule.topics).map(t=>t.receipt)
 const redirects=csv('src/redirects.csv').map(x=>x+'index.html')
 const routes=new Set([...pageList,...receipts,...redirects])
 const assets=['app.js','catalog.js','interactions.js','media-targets.js','style.css','inside.css','inject-nav.css','interactions.css','guide-form.css','guides.css','consultations.css']
-const replacements=['intake.js','intake.css','consultations.js','guides.js']
+const replacements=['intake.js','intake.css','consultations.js','guides.js','staff.js','staff.css','editor.js','editor.css']
 const hash={}
 const stamp=key=>key+'?v='+hash[key]
 function write(name,data){
@@ -27,7 +27,7 @@ function asset(name){
  let source=read((replacements.includes(name)?'sevalla/':'')+name)
  if(name==='catalog.js')source=source.replaceAll('website preview','website')
  if(name==='app.js'){
-  source=source.replace("const home='"+old+"'","const home=location.origin+'/'")
+  source=source.replace("const home='"+old+"'","if(window.top!==window.self)return;const home=location.origin+'/'")
     .replace("const url=endpoint+'images/'+entry.rev+'.webp'", "const url=endpoint+'images/'+entry.rev+(/^[a-z0-9_-]{1,175}\\.webp$/.test(entry.filename)?'/'+entry.filename:'.webp')")
     .replace('entries=data.photos.filter(x=>x&&','entries=data.photos.filter(x=>x&&!x.stock&&')
     .replace(/ d\.querySelectorAll\('\[data-choice\]'\)\.forEach\(b=>b\.onclick=[\s\S]*?\n \}\)\n/, '\n')
@@ -50,9 +50,9 @@ function html(file){
  .replace(/<p>Choose a sign-in method to preview the account experience\.<\/p>[\s\S]*?<p role="status">[^<]*<\/p>/g,
   '<p role="status">Choose the secure portal for your appointments or rewards.</p>')
  .replace(/((?:src|href)=")([\w.-]+\.(?:js|css))(?:\?[^"]*)?"/g,(m,start,key)=>hash[key]?start+stamp(key)+'"':m)
- .replace('</head>', '<link rel="stylesheet" href="'+stamp('intake.css')+'"/></head>')
+ .replace('</head>', ['intake.css','staff.css','editor.css'].map(key=>'<link rel="stylesheet" href="'+stamp(key)+'"/>').join('')+'</head>')
  .replace(/<head\b[^>]*>/,m=>m+'<meta name="referrer" content="no-referrer">')
- .replace(/<script\b[^>]*\bsrc="catalog\.js[^"]*"[^>]*><\/script>/,m=>m+'<script src="/'+stamp('intake.js')+'" defer></script>')
+ .replace(/<script\b[^>]*\bsrc="catalog\.js[^"]*"[^>]*><\/script>/,m=>m+['intake.js','staff.js','editor.js'].map(key=>'<script src="/'+stamp(key)+'" defer></script>').join(''))
  .replace(/href="(https:\/\/booking\.amormedspa\.com\/webstoreNew\/services\/[^"?#]+)"/g,
      'href="$1?utm_source=amor_website&amp;utm_medium=referral"')
  .replaceAll('Open Amor’s Booking Calendar</button>', 'See Booking Options</button>')
