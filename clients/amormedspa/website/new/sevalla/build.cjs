@@ -25,6 +25,7 @@ function write(name,data){
 }
 function asset(name){
  let source=read((replacements.includes(name)?'sevalla/':'')+name)
+ if(name==='catalog.js')source=source.replaceAll('website preview','website')
  if(name==='app.js'){
   source=source.replace("const home='"+old+"'","const home=location.origin+'/'")
     .replace("const url=endpoint+'images/'+entry.rev+'.webp'", "const url=endpoint+'images/'+entry.rev+(/^[a-z0-9_-]{1,175}\\.webp$/.test(entry.filename)?'/'+entry.filename:'.webp')")
@@ -40,6 +41,12 @@ function html(file){
  const src=read(file)
  if(redirects.includes(file))return src.replaceAll(old,site)
  let s=transform(src.replaceAll(old,site))
+ // The numbered placement stays in the DOM for dashboard replacements.
+ // Staff shooting instructions belong in the editor, never the page copy.
+ .replace(/<i\b([^>]*\bdata-shot="[^"]+"[^>]*)>[^<]*<\/i>/g,(_,attrs)=>
+   '<i'+attrs.replace(/\saria-label="[^"]*"/,'')+'></i>')
+ .replaceAll('Additional Photos Needed for This Page','Additional before and after photos')
+ .replace(/(<span class="portrait"><img\b[^>]*?)loading="lazy"/g,'$1loading="eager"')
  .replace(/<p>Choose a sign-in method to preview the account experience\.<\/p>[\s\S]*?<p role="status">[^<]*<\/p>/g,
   '<p role="status">Choose the secure portal for your appointments or rewards.</p>')
  .replace(/((?:src|href)=")([\w.-]+\.(?:js|css))(?:\?[^"]*)?"/g,(m,start,key)=>hash[key]?start+stamp(key)+'"':m)
@@ -50,9 +57,13 @@ function html(file){
      'href="$1?utm_source=amor_website&amp;utm_medium=referral"')
  .replaceAll('Open Amor’s Booking Calendar</button>', 'See Booking Options</button>')
  .replaceAll('website preview only.', 'website, including its online request forms.')
- .replaceAll('GitHub Pages hosts this preview and logs visitors’ IP addresses for security.', 'Sevalla hosts these pages. Hosting and network providers may process network information for delivery and security.')
+ .replace(/(?:<a\b[^>]*>)?GitHub Pages(?:<\/a>)? hosts this preview and logs visitors’ IP addresses for security\./g, 'Sevalla hosts these pages. Hosting and network providers may process network information for delivery and security.')
  .replaceAll('The preview’s sign-in choices do not collect passwords or codes.', 'Sign-in takes place on external portals.')
  .replaceAll('Choosing a sign-in method here demonstrates the interface.', 'Requests go to Amor for review. Sending one does not reserve an appointment.')
+ if(['privacy-policy/index.html','terms-of-service/index.html'].includes(file)){
+  s=s.replace(/(website) preview/gi,'$1').replace(/\bpreview\b/gi,'website')
+  if(/GitHub Pages|docs\.github\.com/.test(s))throw Error('Outdated hosting notice in '+file)
+ }
  if(file==='privacy-policy/index.html'){
   s=s.replace(/<dl\b[^>]*>/,m=>m+'<div style="padding:1.4rem 0"><dt><strong>Website requests and downloads</strong></dt><dd>When you submit a form, Amor stores your contact details, topic, request, callback choice and page path in its private dashboard. Administrators use them to handle your request or deliver your guide. A booking request does not reserve a time. Do not include medical, financial or other sensitive information. Booking links identify this website as the referral source. Contact reception with questions about your information.</dd></div>')
  }
