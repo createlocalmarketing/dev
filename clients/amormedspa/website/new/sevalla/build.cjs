@@ -45,7 +45,7 @@ function html(file){
  .replace(/((?:src|href)=")([\w.-]+\.(?:js|css))(?:\?[^"]*)?"/g,(m,start,key)=>hash[key]?start+stamp(key)+'"':m)
  .replace('</head>', '<link rel="stylesheet" href="'+stamp('intake.css')+'"/></head>')
  .replace(/<head\b[^>]*>/,m=>m+'<meta name="referrer" content="no-referrer">')
- .replace(/<script\b[^>]*\bsrc="[^"]+"[^>]*>/,m=>'<script src="/'+stamp('intake.js')+'" defer></script>'+m)
+ .replace(/<script\b[^>]*\bsrc="catalog\.js[^"]*"[^>]*><\/script>/,m=>m+'<script src="/'+stamp('intake.js')+'" defer></script>')
  .replace(/href="(https:\/\/booking\.amormedspa\.com\/webstoreNew\/services\/[^"?#]+)"/g,
      'href="$1?utm_source=amor_website&amp;utm_medium=referral"')
  .replaceAll('Open Amor’s Booking Calendar</button>', 'See Booking Options</button>')
@@ -85,6 +85,7 @@ function build(sampleOnly=false){
   media('media')
   if(!fs.existsSync(path.join(output,'media/amor-med-spa-aesthetics-logo.webp'))||pageList.length<126||receipts.length<86||count!==routes.size)throw Error('Incomplete site')
  }
+ write('_headers','/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: no-referrer\n  X-Robots-Tag: noindex, noarchive\n  X-Frame-Options: DENY\n  Permissions-Policy: camera=(), microphone=(), geolocation=()\n')
  write('robots.txt','User-agent: *\nDisallow: /\n')
  write('404.html','<!doctype html><html lang="en"><head><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Page not found | Amor Med Spa</title><link rel="stylesheet" href="/style.css"></head><body><main class="wrap block"><h1>Page not found</h1><p>Find the service you’re looking for or contact the studio.</p><div class="actions"><a class="btn" href="/">Amor Med Spa</a> <a class="btn" href="/contact/">Contact Us</a></div></main></body></html>')
  console.log('Amor site built', {pages:pageList.length,receipts:receipts.length,redirects:redirects.length,written:count,sampleOnly})
