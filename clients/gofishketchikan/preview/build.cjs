@@ -10,6 +10,7 @@ const esc=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll
 function icon(k){if(!shapes[k])throw Error('unknown icon '+k);return `<svg class="ic" viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" fill="none" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="${shapes[k]}"/></svg>`}
 const btn=(url,label,k='calendar',cls='orange')=>`<a class="btn ${cls}" href="${esc(url)}">${icon(k)}${esc(label)}</a>`;
 const {slides,cards,heads}=require('./art.json');
+const vessel=require('./vessel-view.cjs');
 const used=new Set();
 function photo(n,priority=false){
  const p=photos[n];if(!p||used.has(n))throw Error('invalid or repeated photo '+n);
@@ -33,14 +34,18 @@ function render({slug,title,h1,description,body,hero,custom=false,port=false,kin
  const route=slug?link(slug):'/',url=origin+route;
  if(all.some(p=>p.route===route||p.h1===h1||p.description===description||p.title===title))throw Error('same page data '+route);
  all.push({route,h1,description,title});
- const image=hero!=null?origin+'/assets/fish/'+photos[hero].file:'';
+ const profile=port?vessel.details(slug):null;
+ const image=profile?origin+profile.src:hero!=null?origin+'/assets/fish/'+photos[hero].file:'';
+ const primary=profile?profile.img:photos[hero];
  const operator={'@type':'SportsActivityLocation','@id':origin+'/#outfitter',name:'Go Fish Charters Ketchikan',url:origin+'/',telephone:'+12069100853',email:'gofishketchikan@aol.com',areaServed:'Ketchikan, Alaska',logo:origin+'/assets/fish/logo.webp'};
  const pg={'@type':kind,'@id':url+'#page',url,name:title,description,inLanguage:'en-US',publisher:{'@id':operator['@id']},isPartOf:{'@id':origin+'/#site'},...(image?{image}:{})};
+ if(primary)pg.primaryImageOfPage={'@type':'ImageObject',url:image,width:primary.width,height:primary.height,caption:primary.alt};
+ if(port)pg.mainEntity=vessel.roster(url,slug);
  const graph=[operator,{'@type':'WebSite','@id':origin+'/#site',url:origin+'/',name:'Go Fish Ketchikan',publisher:{'@id':operator['@id']}},pg,...extra];
  if(slug)graph.push({'@type':'BreadcrumbList',itemListElement:[['Go Fish',origin+'/'],...(slug.startsWith('cruise-ships/')?[['Ketchikan ship finder',origin+'/cruise-ships/']]:[]),[h1,url]].map(([name,item],i)=>({'@type':'ListItem',position:i+1,name,item}))});
- const top=custom?'':`<div class="port-head"><div class="max"><a class="label" href="${slug.startsWith('cruise-ships/')?'/cruise-ships/':'/'}">${icon(port?'ship':'fish')}${port?'Ketchikan port calendar · 2027':'Go Fish Ketchikan'}</a><h1>${esc(h1)}</h1><p>${esc(description)}</p></div></div>`;
+ const top=custom?'':`<div class="port-head"><div class="max split-lead"><div><a class="label" href="${slug.startsWith('cruise-ships/')?'/cruise-ships/':'/'}">${icon(port?'ship':'fish')}${port?'Ketchikan port calendar · 2027':'Go Fish Ketchikan'}</a><h1>${esc(h1)}</h1><p>${esc(description)}</p></div><figure>${profile?profile.picture:photo(hero,true)}</figure></div></div>`;
  put(route.endsWith('/')?route+'index.html':route,`<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>${esc(title)}</title><meta name="description" content="${esc(description)}"><link rel="canonical" href="${url}"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(description)}"><meta property="og:type" content="website"><meta property="og:url" content="${url}">${image?`<meta property="og:image" content="${image}"><meta name="twitter:card" content="summary_large_image">`:''}
-<link rel="stylesheet" href="/assets/fonts.css"><link rel="stylesheet" href="/main.css?v=1"><link rel="stylesheet" href="/planner.css"><script defer src="/site.js?v=1"></script>${port?'<link rel="stylesheet" href="/ports.css"><script defer src="/ports.js"></script>':''}${custom && !hero && slug!=='book.html' && slug!==''?'':''}
+<link rel="stylesheet" href="/assets/fonts.css"><link rel="stylesheet" href="/main.css?v=2"><link rel="stylesheet" href="/planner.css"><script defer src="/site.js?v=1"></script>${port?'<link rel="stylesheet" href="/ports.css"><script defer src="/ports.js"></script>':''}
 <script type="application/ld+json">${JSON.stringify({'@context':'https://schema.org','@graph':graph}).replaceAll('<','\\u003c')}</script></head><body>${header}<main id="main">${top}${body}</main>${footer}</body></html>`);
 }
 
@@ -63,8 +68,8 @@ const choices=[
 ];
 const shortcuts=`<section class="max choices" aria-label="Choose an outing">${choices.map(([key,title,sub,slug,label],i)=>`<article>${photo(cards[i])}<div><h2>${icon(key)}${title}</h2><p>${sub}</p>${btn(link(slug),label,'next')}</div></article>`).join('')}</section>`;
 render({slug:'',h1:'Ketchikan fishing charters',title:'Ketchikan Fishing Charters with Joe Bowen | Go Fish',description:'Plan a private salmon or halibut trip aboard the Josie Lyn from Knudson Cove. Compare port days, full days and stays with lodging for up to six guests.',hero:slides[0],custom:true,body:hero+shortcuts+planner});
-render({slug:'book.html',h1:'Plan your charter',title:'Plan a Ketchikan Fishing Trip | Go Fish Reservations',description:'Choose a local stay or cruise arrival to estimate the cost for your party. Check openings directly with Joe or use Go Fish’s FareHarbor calendar.',body:planner});
-const usedByGuide=new Set(Object.values(heads));
+render({slug:'book.html',hero:23,h1:'Plan your charter',title:'Plan a Ketchikan Fishing Trip | Go Fish Reservations',description:'Choose a local stay or cruise arrival to estimate the cost for your party. Check openings directly with Joe or use Go Fish’s FareHarbor calendar.',body:planner});
+const usedByGuide=new Set([...Object.values(heads),20]);
 for(const [slug,h1,flag,description,a,p,b,q,url,action] of articles){
  const n=heads[slug],className=slug==='boat'||slug==='getting-here'?'wide':photos[n].height>photos[n].width?'tall':'';
  let more='',kind='WebPage',extra=[];
@@ -81,10 +86,11 @@ for(const [slug,h1,flag,description,a,p,b,q,url,action] of articles){
  const intro=`<section class="story-top"><div class="max ${className}"><div><span class="label">${icon('anchor')}${esc(flag)}</span><h1>${esc(h1)}</h1><p>${esc(description)}</p>${btn(url,action,slug==='contact'?'phone':slug==='map'?'map':'next')}</div><figure>${photo(n,true)}</figure></div></section>`;
  render({slug,h1,title:h1+' | Go Fish Ketchikan',description,hero:n,kind,extra,custom:true,body:intro+`<div class="max story"><div><h2>${esc(a)}</h2><p>${esc(p)}</p><h2>${esc(b)}</h2><p>${esc(q)}</p>${more}</div><aside><h3>${icon('compass')} Trip resources</h3>${[['book.html','Choose a date','calendar'],['cruise-ships','Compare ship schedules','ship'],['gofish-ketchikan-charters-information','Prices and deposits','tag'],['boat','Boat features','boat'],['getting-here','Travel to the marina','map'],['contact','Reach the captain','phone']].filter(([s])=>s!==slug).map(([s,t,k])=>btn(link(s),t,k,'lite')).join('')}</aside></div>`});
 }
-for(const page of require('./ports.cjs').pages())render({...page,port:true});
+for(const page of require('./ports.cjs').pages())render({...page,hero:page.slug==='cruise-ships'?20:undefined,port:true});
 put('404.html',`<!doctype html><html lang="en"><meta name="robots" content="noindex"><title>Page unavailable | Go Fish</title><link rel="stylesheet" href="/main.css"><main class="max story"><div><h1>We couldn’t find that page.</h1>${btn('/','Go Fish home','anchor')}</div></main></html>`);
 put('robots.txt','User-agent: *\nDisallow: /\n');
 put('sitemap.xml','<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+all.filter(p=>p.route!='/book.html').map(p=>'<url><loc>'+origin+p.route+'</loc></url>').join('')+'</urlset>');
 if(used.size!==photos.length)throw Error('Incomplete photo collection');
 console.log(all.length,'routes,',used.size,'unique photographs');
 
+require('./check.cjs')(out,all);
