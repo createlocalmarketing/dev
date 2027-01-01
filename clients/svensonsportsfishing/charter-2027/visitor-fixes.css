@@ -1,0 +1,62 @@
+/* At compact desktop widths the booking menu is absolutely positioned.
+   Make its placeholder reserve exactly the same space as the rendered control. */
+@media (min-width: 921px) and (max-width: 1100px) {
+  header .nav-inner:has(> .svm-book) {
+    --home-book-width: 120px;
+  }
+  header .nav-inner:has(> .svm-book) #svm-nav .spacer {
+    flex: 0 0 var(--home-book-width);
+    min-width: 0;
+  }
+  header .nav-inner > .svm-book {width: var(--home-book-width)}
+  body header .nav-inner > .svm-book .main-book {
+    flex: 1;
+    min-width: 0;
+    padding-inline: 8px 0;
+    font-size: 13px;
+    gap: 4px;
+  }
+  body header .nav-inner > .svm-book .svm-expand {
+    width: 30px;
+    padding-inline: 0 4px;
+  }
+}
+/* Keep the video and carousel play targets separate on phone screens. */
+@media (max-width: 440px) {
+  main .hero .stage:has(> .movie) {
+    display: grid;
+    grid-template-columns: minmax(0,1fr) auto;
+    column-gap: 6px;
+    align-items: center;
+  }
+  main .hero .stage:has(> .movie) > :first-child {grid-column: 1 / -1}
+  main .hero .stage > .movie {
+    position: static;
+    margin-top: 17px;
+  }
+  main .hero .stage > .controls {gap: 0}
+  main .hero .stage > .controls [data-go] {width: 24px}
+}
+/* Keep the comma attached to Ketchikan on the utility strip. */
+header .utility .max > span:first-child:has(.coast-state) {column-gap: 0}
+header .utility .max > span:first-child:has(.coast-state) > svg {margin-inline-end: 5px}
+header .utility .max > span:first-child:has(.coast-state) #clock {margin-inline-start: 7px}
+#cr-page .cr-brand {font-size:12px}
+#cr-page :is(.cr-count-line,p,.port-credits,figcaption) a:not(.btn) {display:inline-flex; min-height:28px; align-items:center}
+#cr-page .cr-offers {align-items:start}
+#crew-text {padding-block:clamp(20px,3vw,46px)}
+#crew-text form {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:1rem;align-items:end}
+#crew-text label {font-weight:700;min-width:0}
+#crew-text :is(input,select,textarea) {border:1px solid #93b7b0;border-radius:8px;padding:.65em;min-height:48px;min-width:0;width:100%;background:white;color:#092f3d;font:inherit;font-weight:500;box-sizing:border-box;display:block;margin-top:.35em}
+#crew-text .message-body {grid-column:1/-1}
+#crew-text .actions {display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;grid-column:1/-1}
+#crew-text .btn.orange {background:var(--sv-orange,#ff9357);color:white}
+#crew-text svg {width:1.3em;height:1.3em;flex:none}
+main p a.sv-port-date-link {display:inline-flex;align-items:center;min-height:28px}
+/* Keep the guide citations visible when the masthead switches to its mobile menu. */
+#cr-page .cr-sources > nav {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}

@@ -1,0 +1,5 @@
+.crew-photographs{display:flex;flex-wrap:wrap;column-gap:1.3rem;margin-top:.65rem}
+.crew-photographs a{display:inline-flex;align-items:center;gap:.5rem;min-height:44px;color:#086862;font-size:1rem;font-weight:700;text-decoration:underline;text-underline-offset:.2em}
+.crew-photographs a:hover{color:#0b3240}
+.crew-photographs a:focus-visible{outline:3px solid #0b716d;outline-offset:3px}
+.crew-photographs svg{flex:none}

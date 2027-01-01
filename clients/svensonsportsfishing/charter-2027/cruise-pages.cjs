@@ -2,6 +2,7 @@
 const fs=require('node:fs'),path=require('node:path');
 const D=require('./cruise-data.json'),F=require('./cruise-finder.js');
 const {esc,btn,icon,ships,lines,fleet,calls,fmt,port,pair,ranked,plan,filterForm,cards,table,scoreText}=F;
+const S=require('./engine.js'),notes=require('./port-notes.json');
 const hub='/cruise-ships/',css='/cruise-pages.css?v=20261231b';
 const anchor=(href,label)=>'<a href="'+esc(href)+'">'+esc(label)+'</a>';
 function credit(p){
@@ -13,14 +14,14 @@ function credits(items){
 }
 function base(name){
  const ship=!!name,rows=ship?fleet.get(name):calls,line=ship?rows[0].line:'',list=ranked(rows),best=list[0];
+ if(ship&&(!notes[name]?.intro||!notes[name].advice?.length))throw Error('Missing port note for '+name);
  const route=ship?F.path(name):hub;
  const p=ship?D.photos[name]||F.photos[name]:D.hero;
  const image=D.photos[name]||!ship?'/assets/ports/'+p.slug+'.webp':F.photo(name);
  const title=ship?name+' in Ketchikan | 2027 Port Dates & Fishing':'Ketchikan Cruise Schedule 2027 | Compare Fishing Trips';
  const desc=ship?name+' has '+rows.length+' Ketchikan '+(rows.length===1?'visit':'visits')+' in 2027, starting '+fmt(rows[0].date)+'. Check '+line+' port times, fishing options, offers and transfers.':
    'Compare '+ships.length+' cruise ships by Ketchikan port date, fishing season and time ashore. See which 2027 stops fit a private salmon, halibut or combination charter.';
- const summary=ship?(rows.length>1?rows.length+' stops from '+fmt(rows[0].date)+' to '+fmt(rows.at(-1).date):'One visit on '+fmt(rows[0].date))+
-   '. '+(best?'The longest scheduled charter that fits is '+best.o.hours+' hours on '+fmt(best.c.date)+', from '+pair(best.o.start,best.o.end)+'.':'The published port hours leave too little time for a standard charter start. Compare other sailings or ask the crew about timing.'):
+ const summary=ship?notes[name].intro:
    'Pick a fish and a month. Compare how much time you could spend on the water before you choose an Alaska cruise.';
  return {name,ship,rows,line,list,best,route,p,image,title,desc,summary};
 }
@@ -33,10 +34,19 @@ function hero(m){
    <div class="cr-actions">${ship?btn('#schedule','Port schedule')+btn('#ship-offers','Specials & offers','tag','cr-glass'):btn('#compare','Compare dates','lens')+btn('#ships','All '+ships.length+' ships','boat','cr-glass')}</div>
    </div><figure><img src="${image}" alt="${esc(p.alt||F.poster(name))}" fetchpriority="high">${p.port?'<figcaption>Ketchikan, Alaska</figcaption>':''}</figure></div></section>`;
 }
+function directoryEntry(name){
+ const rows=fleet.get(name),matches=ranked(rows),best=matches[0];
+ const bottom=ranked(rows,{fish:'halibut'}),both=ranked(rows,{fish:'combo'});
+ const count=n=>n+' '+(n===1?'visit':'visits');
+ const details=best?'Best fit · '+fmt(best.c.date)+' · '+best.o.hours+' hr':'No scheduled charter fits';
+ const dates=rows.length>1?fmt(rows[0].date)+' – '+fmt(rows.at(-1).date):fmt(rows[0].date);
+ const options=matches.length?matches.length+' salmon · '+bottom.length+' halibut · '+both.length+' combo':'Ask about a custom departure';
+ return `<a href="${F.path(name)}">${icon('boat')}<div>${esc(name)}<br><small>${count(rows.length)} · ${dates}<br>${details}<br>${options}</small></div></a>`;
+}
 function directory(){
  return `<section class="cr-band" id="ships"><div class="max"><div class="cr-over">${icon('boat')} Ketchikan directory</div><h2>All ${ships.length} ships by cruise line</h2>
- <p>See every port call, including short visits and dates outside our fishing season.</p>
- <div class="cr-directory">${lines.map(line=>`<div><h3>${esc(line)}</h3>${ships.filter(name=>fleet.get(name)[0].line===line).map(name=>`<a href="${F.path(name)}">${icon('boat')}${esc(name)}<span>${fleet.get(name).length} ${fleet.get(name).length===1?'visit':'visits'}</span></a>`).join('')}</div>`).join('')}</div></div></section>`;
+ <p>Compare each vessel’s longest salmon trip and the number of port dates that fit each type of charter. The same date can work for more than one trip.</p>
+ <div class="cr-directory">${lines.map(line=>`<div><h3>${esc(line)}</h3>${ships.filter(name=>fleet.get(name)[0].line===line).map(directoryEntry).join('')}</div>`).join('')}</div></div></section>`;
 }
 function offers(m){
  const {line,name,rows,best}=m;
@@ -47,21 +57,48 @@ function offers(m){
    return btn(url,label,'external','cr-light','target="_blank" rel="noopener noreferrer"');
  }).join('');
  const short=ranked(rows,{length:3})[0];
- const suggestion=short?'The three-hour salmon tour fits on '+fmt(short.c.date)+' from '+pair(short.o.start,short.o.end)+'. Preview rate of $250 per angler before tax and licenses.':best?'Compare private charter prices by party size and trip length.':'Ask about a custom departure before planning a charter around this stop.';
- return `<section id="ship-offers" class="cr-band"><div class="max"><div class="cr-over">${icon('tag')} Offers for your Alaska trip</div><h2>Specials &amp; sailing information</h2>
+ const suggestion=short?'Salmon preview · $250 per angler on '+fmt(short.c.date)+' · '+pair(short.o.start,short.o.end)+'. Tax and licenses extra.':best?name+' fits a '+best.o.hours+'-hour departure on '+fmt(best.c.date)+'. Ask for group pricing.':'Ask the crew about a custom start for '+name+'.';
+ return `<section id="ship-offers" class="cr-band"><div class="max"><div class="cr-over">${icon('tag')} ${esc(line)}</div><h2>${esc(name)} specials &amp; fares</h2>
    <div class="cr-offers">
-    <section><h3>${esc(line)}</h3><p>Check the cruise line’s site for ${esc(name)} sailings and current fares. Offer eligibility varies by departure.</p><div class="cr-actions">${external}</div></section>
-    <section><h3>Svenson fishing offers</h3><div id="cr-promos"></div><p>${esc(suggestion)}</p><div class="cr-actions">${short?btn(plan(short.c,short.o),'Plan the 3-hour trip'):btn('tel:+19076177465','Call the crew','phone')}${btn('/deals/#charter-offers','All charter offers','tag','cr-light')}</div></section>
+    <section><h3>Cruise offers</h3><p>Check ${esc(name)} fare conditions with ${esc(line)}.</p><div class="cr-actions">${external}</div></section>
+    <section><h3>Fishing offers</h3><div id="cr-promos"></div><p>${esc(suggestion)}</p><div class="cr-actions">${short?btn(plan(short.c,short.o),'Plan a 3-hour trip'):btn('tel:+19076177465','Call the crew','phone')}${btn('/deals/#charter-offers','All charter offers','tag','cr-light')}</div></section>
    </div>
  </div></section>`;
 }
+function sailingPrompt({rows,name,best}){
+ const stop=best?.c||rows.find(c=>c.open);
+ if(!stop)throw Error('No in-season stop recorded for '+name);
+ const title=rows.length===1?'One visit on '+fmt(stop.date):rows.length+' calls · '+fmt(rows[0].date)+' through '+fmt(rows.at(-1).date);
+ const sample=best?best.o.hours+' hours of fishing · '+pair(best.o.start,best.o.end)+(rows.length===1?'':' on '+fmt(stop.date)):'No regular departure fits '+name;
+ return '<p class="cr-intro"><strong>'+esc(title)+'</strong>. '+esc(sample)+'.</p>'+
+   '<p class="cr-note">Allow 60 minutes each way. '+esc(name)+' guests have '+pair(stop.earliest,stop.latest)+' at Clover Pass on '+fmt(stop.date)+'. Check '+esc(name)+'’s all-aboard time. Earlier boarding shortens your window.</p>';
+}
+function seasonGuide({name,rows}){
+ const dates=[];
+ for(const [fish,label] of [['king','King salmon'],['coho','Coho salmon'],['pink','Pink salmon'],['halibut','Halibut'],['combo','Salmon and halibut']]){
+   const matches=ranked(rows,{fish,sort:'date'}).filter(x=>x.peak);
+   if(!matches.length)continue;
+   const links=matches.map(({c})=>anchor('?fish='+fish+'&date='+c.date+'#schedule',fmt(c.date).split(', ')[1]));
+   dates.push('<p><strong>'+label+'</strong> · '+links.join(' · ')+'</p>');
+ }
+ const holds=rows.filter(c=>c.open&&S.halibutHold(c.date));
+ return '<h2>'+esc(name)+' fishing tips</h2>'+notes[name].advice.map(p=>'<p>'+esc(p)+'</p>').join('')+
+   (dates.length?'<p>Seasonal picks for '+esc(name)+'. Verify current regulations.</p>'+dates.join(''):
+    '<p>'+anchor(hub+'#seasons','Compare fish seasons')+' before choosing '+esc(name)+'.</p>')+
+   (holds.length?'<p>Provisional salmon-only Wednesdays on '+esc(name)+' pending 2027 halibut rules · '+holds.map(c=>fmt(c.date)).join(' · ')+'</p>':'');
+}
 function alternatives(m){
- const alternatives=ranked(calls.filter(c=>c.ship!==m.name));
- const sameLine=alternatives.filter(x=>x.c.line===m.line);
- const list=[...sameLine,...alternatives.filter(x=>x.c.line!==m.line)];
- return `<section class="max cr-section"><div class="cr-over">${icon('boat')} Still choosing a sailing?</div><h2>More time to fish in Ketchikan</h2>
- <p>Compare other ships with room for a fishing trip, starting with ${sameLine.length?'other '+esc(m.line)+' sailings.':'the longest charter windows.'}</p>
- <div class="cr-other">${list.filter((x,i)=>list.findIndex(y=>x.c.ship===y.c.ship)===i).slice(0,3).map(({c,o})=>`<a href="${F.path(c.ship)}?date=${c.date}#schedule"><strong>${icon('boat')}${esc(c.ship)}</strong><span>${fmt(c.date)} · ${o.hours} hours</span></a>`).join('')}</div></section>`;
+ // Compare sailings near the guest's actual day in port, never arbitrary dates months apart.
+ const distance=(a,b)=>Math.abs(Date.parse(a)-Date.parse(b))/86400000;
+ const candidates=ranked(calls.filter(c=>c.ship!==m.name));
+ const focus=m.best?.c||m.rows.find(c=>c.open);
+ const near=c=>candidates.filter(x=>distance(c.date,x.c.date)<=7)
+    .sort((a,b)=>Number(b.c.line===m.line)-Number(a.c.line===m.line)||b.o.hours-a.o.hours||
+      distance(a.c.date,c.date)-distance(b.c.date,c.date)||b.o.extra-a.o.extra);
+ const list=near(focus).filter((x,i,arr)=>arr.findIndex(y=>x.c.ship===y.c.ship)===i).slice(0,3);
+ return `<section class="max cr-section"><div class="cr-over">${icon('boat')} Alternatives to ${esc(m.name)}</div><h2>Other ships near ${fmt(focus.date)}</h2>
+ <div class="cr-other">${list.map(({c,o})=>`<a href="${F.path(c.ship)}?date=${c.date}#schedule"><strong>${icon('boat')}${esc(c.ship)}</strong><span>${fmt(c.date)} · ${o.hours} hours</span></a>`).join('')}</div>
+</section>`;
 }
 function main(m){
  const {name,ship,rows,list}=m;
@@ -72,19 +109,19 @@ function main(m){
  <section id="${ship?'schedule':'compare'}" class="max cr-section">
    <div class="cr-over">${icon('date')} 2027 · Alaska time</div>
    <h2>${ship?esc(name)+' port schedule':'Which ships give you time to fish?'}</h2>
-   <p class="cr-intro">${ship?'Choose a fish and trip length to check each stop. You’ll see the longest trip that fits by default.':'See one recommended date per ship. We favor the target fish’s usual season, then longer charters and more spare time ashore.'} We allow an hour after arrival and an hour before departure. An earlier all-aboard time can shorten your trip.</p>
+   ${ship?sailingPrompt(m):'<p class="cr-intro">See one recommended date per ship. We favor the target fish’s usual season, then longer charters and more spare time ashore. We allow an hour after arrival and an hour before departure. An earlier all-aboard time can shorten your trip.</p>'}
    ${filterForm(ship)}
    <div class="cr-count-line"><strong id="cr-count" aria-live="polite">${esc(scoreText(list,ship))}</strong>${ship?'<a id="cr-compare" href="/cruise-ships/#compare">'+icon('filter')+'Compare other ships</a>':'<a href="#seasons">'+icon('date')+'Fishing seasons</a>'}</div>
    <div id="cr-results">${ship?table(rows):cards(list)}</div>
-   <p class="cr-note">Times show a schedule match only. Boat availability, pickup and return times need crew confirmation. ${anchor('/cruise-ship-fishing/#harbor-map','Check shuttle and pickup details')}.</p>
+   <p class="cr-note">${ship?'Confirm boat availability and '+esc(name)+' pickup with the crew.':'Times show a schedule match only. Boat availability, pickup and return times need crew confirmation.'} ${anchor('/cruise-ship-fishing/#harbor-map','Shuttle details')}.</p>
  </section>
  ${ship?offers(m):directory()}
  ${ship?alternatives(m):''}
  <section class="max cr-sources" id="seasons">
-   <h2>When to fish in Ketchikan</h2>
+   ${ship?seasonGuide(m):`<h2>When to fish in Ketchikan</h2>
    <p>For mature kings, start with June. For coho, look from mid-July to mid-September. Pink salmon often overlap from mid-July through August. For a halibut trip, start with July or August. These are historical patterns. Runs, openings and retention rules change.</p>
-   <p>The planner reserves Wednesdays from May 12 through September 8 for salmon only while 2027 halibut rules are pending. Confirm current restrictions and any earlier boarding deadline before booking travel.</p>
-   <p>${anchor('https://claalaska.com/wp-content/uploads/2026/10/KTN-Ketchikan-2027.pdf','CLAA port schedule · October 2, 2026')} · ${anchor('https://www.ketchikan.gov/Tourism','City of Ketchikan')} · ${anchor('https://www.adfg.alaska.gov/static-sf/Region1/guides/PDFs/ktn_salmon.pdf','ADF&G salmon guide')} · ${anchor('https://www.adfg.alaska.gov/Static-sf/Region1/guides/pdfs/ktn1-20.pdf','Ketchikan fishing guide')} · ${anchor('https://www.adfg.alaska.gov/sf/EONR/index.cfm','Current fishing notices')}</p>
+   <p>The planner reserves Wednesdays from May 12 through September 8 for salmon only while 2027 halibut rules are pending. Confirm current restrictions and any earlier boarding deadline before booking travel.</p>`}
+   <p>${ship?esc(name)+' dates · ':''}${anchor('https://claalaska.com/wp-content/uploads/2026/10/KTN-Ketchikan-2027.pdf','CLAA · Oct 2, 2026')} · ${anchor('https://www.ketchikan.gov/Tourism','Ketchikan tourism')} · ${anchor('https://www.adfg.alaska.gov/static-sf/Region1/guides/PDFs/ktn_salmon.pdf','ADF&G salmon guide')} · ${anchor('https://www.adfg.alaska.gov/Static-sf/Region1/guides/pdfs/ktn1-20.pdf','Ketchikan guide')} · ${anchor('https://www.adfg.alaska.gov/sf/EONR/index.cfm','Current fishing notices')}</p>
    ${credits(items)}
  </section></div></main>`;
 }

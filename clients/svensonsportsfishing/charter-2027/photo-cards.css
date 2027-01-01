@@ -1,0 +1,36 @@
+main .card > .day-guide-photo {
+  width: 100%;
+  aspect-ratio: 8 / 5;
+  overflow: hidden;
+  background-color: #e4f2f0;
+}
+main .card > .day-guide-photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+main .card .day-guide-photo img[src$="/chinook-at-tuluksak.webp"] { object-position: 50% 90%; }
+main .card .day-guide-photo img[src$="/ketchikan-city-hall.webp"] { object-position: 50% 78%; }
+main .card .day-guide-photo img[src$="/ketchikan-welcome-arch.webp"] { object-position: 50% 25%; }
+main .day-guide-credits {
+  margin-block: clamp(24px, 3vw, 42px);
+  color: #254953;
+  font-size: 15px;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+main .day-guide-credits summary {
+  color: #075f5c;
+  font-size: 16px;
+  padding-block: 14px;
+}
+main .day-guide-credits p { margin-block: 4px 16px; }
+main .day-guide-credits ul { margin: 0 0 20px; padding-left: 1.3em; }
+main .day-guide-credits li + li { margin-top: 0.5em; }
+main .day-guide-credits a {
+  color: #075f5c;
+  text-decoration: underline;
+  text-underline-offset: 0.16em;
+}
