@@ -2,7 +2,7 @@
 const fs=require('node:fs'),path=require('node:path');
 const D=require('./cruise-data.json'),F=require('./cruise-finder.js');
 const {esc,btn,icon,ships,lines,fleet,calls,fmt,port,pair,ranked,plan,filterForm,cards,table,scoreText}=F;
-const hub='/cruise-ships/',css='/cruise-pages.css?v=20261231a';
+const hub='/cruise-ships/',css='/cruise-pages.css?v=20261231b';
 const anchor=(href,label)=>'<a href="'+esc(href)+'">'+esc(label)+'</a>';
 function credit(p){
  const link=p.source||'https://commons.wikimedia.org/wiki/File:'+encodeURIComponent(p.file.replaceAll(' ','_'));
@@ -88,6 +88,28 @@ function main(m){
    ${credits(items)}
  </section></div></main>`;
 }
+function plannerTabs(planner){
+ return `<section class="max sv-book" id="booking-easy" aria-label="Cruise guest planning">
+   <div id="sv-price-tabs" role="tablist" aria-label="Cruise guest options" hidden>
+     <button type="button" id="cr-plan-tab" role="tab" aria-selected="true" aria-controls="sv-planner">${icon('date')}<span>Book a trip</span></button>
+     <button type="button" id="cr-finder-tab" role="tab" aria-selected="false" aria-controls="cr-page" tabindex="-1">${icon('boat')}<span>Compare cruises</span></button>
+   </div>
+   <div id="sv-planner" role="tabpanel" aria-labelledby="cr-plan-tab">${planner}</div>
+   <div id="cr-page" data-ship="" role="tabpanel" aria-labelledby="cr-finder-tab" hidden>
+     <div class="sv-book-intro">
+       <div><span class="kicker">Ketchikan · 2027</span><h2>Which cruise fits your fishing trip?</h2>
+       <p>Choose your fish and month to see the best stop for each ship. Times are local, with an hour for each transfer.</p></div>
+       <a class="cr-btn" href="${hub}#ships">${icon('boat')}All ${ships.length} ships</a>
+     </div>
+     ${filterForm(false)}
+     <div class="cr-count-line"><strong id="cr-count" aria-live="polite"></strong><a href="${hub}#seasons">${icon('date')}Fishing seasons</a></div>
+     <div id="cr-results"></div>
+     <p class="cr-note">Check boat availability and your all-aboard deadline with the crew before booking travel.</p>
+     ${credits(ships.map(n=>F.photos[n]))}
+   </div>
+   <noscript>${anchor(hub,'Compare cruise ships and dates')}</noscript>
+ </section>`;
+}
 function prepare(out){
  const guideFile=path.join(out,'cruise-ship-fishing/index.html');
  const guide=fs.readFileSync(guideFile,'utf8');
@@ -110,16 +132,17 @@ function prepare(out){
       {'@type':'ItemList',itemListElement:ships.map((name,i)=>({'@type':'ListItem',position:i+1,url:origin+F.path(name),name}))}}]};
    const page=`<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>${esc(m.title)}</title><meta name="description" content="${esc(m.desc)}"><link rel="canonical" href="${url}">
    <meta property="og:type" content="website"><meta property="og:title" content="${esc(m.title)}"><meta property="og:description" content="${esc(m.desc)}"><meta property="og:url" content="${url}"><meta property="og:image" content="${origin+m.image}"><meta name="twitter:card" content="summary_large_image">
-   ${links}<link rel="stylesheet" href="${css}"><script type="application/ld+json">${asJson(schema)}</script><script type="application/json" id="port-data">${asJson({extra:D.extra})}</script>${script}<script defer src="/cruise-finder.js?v=20261231a"></script></head>${top}${main(m)}${bottom}`;
+   ${links}<link rel="stylesheet" href="${css}"><script type="application/ld+json">${asJson(schema)}</script><script type="application/json" id="port-data">${asJson({extra:D.extra})}</script>${script}<script defer src="/cruise-finder.js?v=20261231b"></script></head>${top}${main(m)}${bottom}`;
    fs.mkdirSync(path.dirname(doc),{recursive:true});fs.writeFileSync(doc,page);
  }
  let n=0;
  const updated=guide.replace(/<div class="max story section wf-port"><article>[\s\S]*?<\/aside>/,block=>block.replaceAll('<section><div>',()=>{
     const p=D.guide[n++];return `<section><img loading="lazy" decoding="async" src="/assets/ports/${p.slug}.webp" width="${p.width}" height="${p.height}" alt="${esc(p.alt)}"><div>`;
- })+credits(D.guide)).replace('</head>','<link rel="stylesheet" href="'+css+'"></head>')
- .replace('<section class="max sv-book" id="booking-easy"',s=>'<div class="max cr-invite"><div><strong>Still choosing your Alaska cruise?</strong><p>Compare Ketchikan stops by fish, month and time ashore.</p></div>'+btn(hub,'Compare ships & dates','boat')+'</div>'+s)
+ })+credits(D.guide)).replace('</head>',`<link rel="stylesheet" href="/compare-rates.css?v=2"><link rel="stylesheet" href="${css}"><script type="application/json" id="port-data">${asJson({extra:D.extra})}</script><script defer src="/cruise-finder.js?v=20261231b"></script></head>`)
+ .replace(/<section class="max sv-book" id="booking-easy"[^>]*>([\s\S]*?)<\/section>/,(_,planner)=>plannerTabs(planner))
  .replace('before choosing a trip.</p></div>','before choosing a trip. '+anchor(hub+'#ships','Look up your ship’s port dates')+'.</p></div>');
  if(n!==D.guide.length)throw Error('Unexpected number of port cards '+n);
+ if(!updated.includes('id="cr-finder-tab"'))throw Error('Cruise booking section missing');
  fs.writeFileSync(guideFile,updated);
  const sitemap=path.join(out,'sitemap/index.html');
  const map=fs.readFileSync(sitemap,'utf8').replace('<h2 id="coast-part-2">','<h2 id="ships">Ketchikan cruise ships</h2><div>'+records.map(m=>'<a class="text-link" href="'+m.route+'">'+esc(m.name||'Compare cruises by fishing date')+icon('boat')+'</a>').join('')+'</div><h2 id="coast-part-2">');

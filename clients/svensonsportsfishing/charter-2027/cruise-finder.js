@@ -97,7 +97,7 @@ function cards(list,filter={},limit=6){
   const seen=new Set();
   const unique=list.filter(({c})=>!seen.has(c.ship)&&seen.add(c.ship));
   const {fish='salmon',length=''}=filter;
-  if(!list.length)return '<div class="cr-zero"><h3>No standard charter fits those filters</h3><p>Try a shorter charter or a different month. The ship directory below includes stops with limited time ashore.</p>'+btn('#ships','See every ship','boat','cr-light')+'</div>';
+  if(!list.length)return '<div class="cr-zero"><h3>No standard charter fits those filters</h3><p>Try a shorter charter or a different month. The ship directory includes stops with limited time ashore.</p>'+btn('/cruise-ships/#ships','See every ship','boat','cr-light')+'</div>';
   return `<div class="cr-cards">${unique.slice(0,limit).map(({c,o,peak})=>{
     const link=path(c.ship)+'?'+new URLSearchParams({date:c.date,fish,length,...(filter.month?{month:filter.month}:{})})+'#schedule';
     return `<article class="cr-card">
@@ -144,6 +144,7 @@ if(node){module.exports=api;return}
 const $=id=>document.getElementById(id);
 const filter=$('cr-filter'),ship=$('cr-page').dataset.ship;
 const rows=ship?fleet.get(ship):calls;
+const embedded=$('cr-finder-tab');
 let limit=6,chosen='',stored;
 function params(){
   const f=Object.fromEntries(new FormData(filter));
@@ -178,7 +179,7 @@ function draw(update=true,more=false){
     $('cr-compare').href='/cruise-ships/?'+new URLSearchParams({fish:f.fish,length:f.length,month:f.month})+'#compare';
     if(stored)showOffers();
   }
-  if(update){
+  if(update&&!embedded){
     const u=new URL(location.href);
     for(const [k,v] of Object.entries(f)){if(v)u.searchParams.set(k,v);else u.searchParams.delete(k)}
     history.replaceState(null,'',u);
@@ -192,8 +193,46 @@ $('cr-results').addEventListener('click',e=>{
   const index=limit;limit+=6;draw(false,true);
   document.querySelectorAll('.cr-photo')[index]?.focus({preventScroll:true});
 });
-window.addEventListener('popstate',sync);
-sync();
+if(embedded){
+  const tabs=[$('cr-plan-tab'),embedded];
+  const panels=tabs.map(t=>$(t.getAttribute('aria-controls')));
+  function activate(i,focus=false){
+    tabs.forEach((tab,j)=>{
+      tab.tabIndex=i===j?0:-1;
+      tab.setAttribute('aria-selected',String(i===j));
+      panels[j].hidden=i!==j;
+    });
+    if(i===1&&!$('cr-results').children.length)draw(false);
+    if(focus){
+      tabs[i].focus({preventScroll:true});
+      history.replaceState(history.state,'',i?'#compare-cruises':'#booking-easy');
+    }
+  }
+  function reveal(hash){
+    if(hash==='#compare-cruises'){
+      activate(1);
+      $('booking-easy').scrollIntoView({block:'start',behavior:'instant'});
+    }else if(['#booking-easy','#charter-details','#sv-planner'].includes(hash))activate(0);
+  }
+  tabs.forEach((t,i)=>{
+    t.addEventListener('click',()=>activate(i,true));
+    t.addEventListener('keydown',e=>{
+      const target={ArrowLeft:1-i,ArrowRight:1-i,Home:0,End:1}[e.key];
+      if(target===undefined)return;
+      e.preventDefault();activate(target,true);
+    });
+  });
+  document.addEventListener('click',e=>{
+    const a=e.target.closest('a[href]');
+    if(a&&a.origin===location.origin&&a.pathname===location.pathname&&!e.metaKey&&!e.ctrlKey)reveal(a.hash);
+  });
+  window.addEventListener('hashchange',()=>reveal(location.hash));
+  $('sv-price-tabs').hidden=false;
+  reveal(location.hash);
+}else{
+  window.addEventListener('popstate',sync);
+  sync();
+}
 function showOffers(){
   const month=filter.elements.month.value;
   const offers=stored.map(deal=>{
