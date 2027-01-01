@@ -77,17 +77,21 @@ function row(name,call){
 function profile(name){
  const {line,dates,tip}=ships[name],top=longest(dates),d=top[0],n=e(name);
  const title=name+' Port Times & Fishing | Ketchikan 2027';
- const desc=dates.length>1?name+' visits Ketchikan '+dates.length+' times in 2027. Compare all '+line+' stops for this ship and request a private charter from Knudson Cove.':
- name+' calls at Ketchikan on '+date(d)+', 2027. Review its '+time(length(top))+' port stay and ask Captain Joe about a private charter on Josie Lyn.';
+ const desc=dates.length>1?'Compare '+name+'’s '+dates.length+' Ketchikan calls in 2027, including '+time(length(top))+' in port on '+date(d)+', for a salmon or halibut charter with Joe Bowen.':
+ 'Check the '+name+' stop in Ketchikan on '+date(d)+', 2027, from '+clock(top[1])+' to '+clock(top[2])+', and plan a private fishing trip from Knudson Cove.';
+ const spare=length(top)-240,extra=spare>0?time(spare):'no time';
+ const analysis=spare<=30?
+  `Even the longest ${n} call leaves ${extra} outside a four-hour outing on ${date(d)}, too little for travel both ways.`:
+  `The ${clock(top[1])} to ${clock(top[2])} stop on ${date(d)} leaves ${n} guests ${extra} beyond a four-hour charter for transfers and boarding.`;
  return {slug:route(name),title,h1:name+' in Ketchikan',description:desc,body:`<section class="max gf-port gf-detail">
  <a class="gf-link" href="/${base}/#ship-picker">${ic('back')} Compare cruise ships</a>
  <div class="gf-note"><div><div class="gf-label">${ic('ship')} ${e(line)} · 2027</div><h2>${n} fishing plans</h2>
  <p>${e(tip)}</p></div><aside><div class="gf-label">${ic('clock')} ${dates.length>1?'Longest stop':'Port stop'}</div>
  <strong>${time(length(top))}</strong><a class="gf-link" href="#stop-${d}">${date(d)} ${ic('right')}</a></aside></div>
  <h2 id="calls">${n} port dates</h2>
- <p>On ${date(d)}, ${n} spends ${time(length(top))} here. Subtract four hours of fishing and you have ${time(length(top)-240)} for the round trip to Knudson Cove, getting ashore and boarding. An early all-aboard call cuts into that time.</p>
+ <p>${analysis}</p>
  <table class="gf-stops"><caption>${n} · Ketchikan, Alaska · 2027</caption><thead><tr><th scope="col">Port date</th><th scope="col">Ship in port</th><th scope="col">Stay</th><th scope="col">After 4 hours</th><th scope="col">After 6 hours</th></tr></thead><tbody>${dates.map(c=>row(name,c)).join('')}</tbody></table>
- <p class="gf-confirm">Tell Joe when ${n} needs you back on board. He’ll confirm the start time and availability aboard Josie Lyn.</p>
+ <p class="gf-confirm">Before reserving, give Joe your ${n} all-aboard deadline so he can check the pickup and return times.</p>
  ${sourceLine(name)}</section>`};
 }
 exports.pages=()=>[directory(),...names.map(profile)];
