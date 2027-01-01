@@ -43,11 +43,11 @@
     // The operator quotes 15–20 minutes each way by taxi. Even the shortest
     // round trip needs additional time to get off and back on the ship.
     const fits = t => !cruise() || !!(stay() && t.hours && spare(t)>30 && (!deadline||deadline<=stay()[2]));
-    const known = t => t && group===4;
+    const known = t => t && (group===4 || (group>4 && (t.id==='day' || (group===6 && t.id.startsWith('p')))));
     const price = t => known(t)?money(t.price):'Ask for a quote';
     const schedule = () => ship+' · '+clock(stay()[1])+' – '+clock(stay()[2])+(deadline?' · All aboard '+clock(deadline):'');
     const locationText = () => cruise()?schedule():'Staying locally';
-    const rateInfo = t => t.id.startsWith('p')?'Package price includes lodging based on double occupancy. Confirm your fishing dates and room arrangements with Joe.':t.id==='h4'?'The four-hour halibut rate includes the mandatory halibut stamp.':t.id==='h6'?'Fishing for both species depends on weather and time on the water.':'';
+    const rateInfo = t => t.id.startsWith('p')?'Package price includes lodging based on double occupancy. Confirm your fishing dates and room arrangements with Joe.':t.id==='h4'?'Joe’s 2026 four-hour halibut price included a stamp. Confirm current requirements before paying.':t.id==='h6'?'Fishing for both species depends on weather and time on the water.':'';
     const groupText = () => group+' angler'+(group===1?'':'s');
     const tab = (k,icon,text) => '<button type="button" id="gp-'+k+'" role="tab" aria-controls="gp-'+k+'-panel" aria-selected="false" tabindex="-1">'+ic(icon)+text+'</button>';
     root.innerHTML = `<div class="gp-tabs" role="tablist" aria-label="Fishing charter">${tab('book','calendar','Book a trip')}${tab('rates','rates','Rates')}</div>
@@ -56,7 +56,7 @@
       <h3>2026 charter rates</h3><p>Per angler for a group of four. Choose a rate to plan a trip.</p>
       <table><thead><tr><th scope="col">Fishing trip</th><th scope="col">Length</th><th scope="col">Per angler</th></tr></thead><tbody>
       ${trips.map(t=>`<tr><th scope="row"><button data-rate="${t.id}" aria-label="Plan ${t.name}, ${t.length}">${t.name} ${ic('next')}</button></th><td>${t.length}</td><td>${money(t.price)}</td></tr>`).join('')}
-      </tbody></table><p>Overnight packages assume double occupancy. For other group sizes, ask Joe for a quote. ${estimateNote}</p></section>`;
+      </tbody></table><p>All-day pricing applies to four to six guests. Lodging rates assume shared rooms for pairs. Ask Joe to price other room or group arrangements. ${estimateNote}</p></section>`;
     const panel = root.querySelector('#gp-book-panel');
     const tabs = [...root.querySelectorAll('[role=tab]')];
     function switchTab(which,focus=true) {

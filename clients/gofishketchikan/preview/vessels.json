@@ -46,13 +46,13 @@
     "width": 1100
   },
   "carnival-legend": {
-    "alt": "Carnival Legend crossing the water at dusk with lights along the promenade",
-    "author": "kees torn",
-    "height": 563,
+    "source": "https://commons.wikimedia.org/wiki/File:Cruise_Ship_Carnival_Legend_docked_in_Roat%C3%A1n,_Honduras_-_December_2010.jpg",
     "license": "CC BY-SA 2.0",
-    "source": "https://commons.wikimedia.org/wiki/File:CARNIVAL_LEGEND_7-8-2024.jpg",
+    "author": "Daniel Foster from Shreveport",
     "terms": "https://creativecommons.org/licenses/by-sa/2.0",
-    "width": 1100
+    "alt": "Carnival Legend alongside the pier at Roatán, Honduras",
+    "width": 1100,
+    "height": 733
   },
   "carnival-luminosa": {
     "alt": "Carnival Luminosa against sunlight on the water off Victoria, British Columbia",
@@ -82,13 +82,13 @@
     "width": 1100
   },
   "celebrity-solstice": {
-    "alt": "Evening light across the balconies of Celebrity Solstice",
-    "author": "Aah-Yeah",
-    "height": 620,
-    "license": "CC BY 2.0",
-    "source": "https://commons.wikimedia.org/wiki/File:M-S_Celebrity_Solstice_(6493451617).jpg",
-    "terms": "https://creativecommons.org/licenses/by/2.0",
-    "width": 1100
+    "source": "https://commons.wikimedia.org/wiki/File:Celebrity_Solstice.jpg",
+    "license": "CC BY-SA 2.0",
+    "author": "Constantine Kulikovsky",
+    "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+    "alt": "Bridge and balconies of Celebrity Solstice at Port Everglades, Florida",
+    "width": 1100,
+    "height": 765
   },
   "celebrity-summit": {
     "alt": "Celebrity Summit crossing the water below forested mountains in Ketchikan",

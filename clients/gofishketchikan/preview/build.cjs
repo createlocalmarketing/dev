@@ -49,7 +49,7 @@ function render({slug,title,h1,description,body,hero,custom=false,port=false,kin
 <script type="application/ld+json">${JSON.stringify({'@context':'https://schema.org','@graph':graph}).replaceAll('<','\\u003c')}</script></head><body>${header}<main id="main">${top}${body}</main>${footer}</body></html>`);
 }
 
-const planner=`<section id="plan" class="max plan"><div id="planner"><p>Loading trip options…</p></div><noscript>${btn(fh,'Check FareHarbor')}</noscript><script defer src="/planner.js"></script></section>`;
+const planner=`<section id="plan" class="max plan"><div id="planner"><p>Loading trip options…</p></div><noscript>${btn(fh,'Check FareHarbor')}</noscript><script defer src="/planner.js?v=2"></script></section>`;
 const features=[
  ['Knudson Cove · Alaska','Ketchikan','fishing charters','Fish for salmon and halibut with Captain Joe Bowen. Bring up to six people aboard the Josie Lyn for a port day or a longer stay.','/your-guide/','Meet Joe','person'],
  ['29-foot C-Hawk','Aboard the','Josie Lyn','Take a look around the covered fishing deck and heated cabin before heading out from Knudson Cove.','/boat/','Explore the boat','boat'],
