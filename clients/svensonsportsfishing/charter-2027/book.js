@@ -319,11 +319,15 @@ function photoCredits(rows){
   }).join('');
   return credits?`<details class="ship-credits"><summary>Ship photo credits</summary><p>Wikimedia Commons photographs resized for the planner.</p><ul>${credits}</ul></details>`:'';
 }
+function shipGuide(name,date=''){
+  const slug=window.SvensonShipPhotos?.[name]?.slug;
+  return slug?`<a href="/cruise-ships/${slug}/${date?'?date='+encodeURIComponent(date)+'#schedule':''}" target="_blank" rel="noopener">${icon('boat')} ${escapeHTML(name)} schedule &amp; offers</a>`:'';
+}
 function shipDates(){
   const visits=fleet.get(browsingShip);
   return `<div class="visit-list"><button type="button" class="jump" data-fleet="back">${icon('left')} All matching ships</button>
     <h3 tabindex="-1" id="call-heading">${icon('boat')} ${escapeHTML(browsingShip)} in Ketchikan</h3>
-    <p>Choose the date your ship docks. All times are local to Ketchikan.</p>
+    <p>Choose the date your ship docks. All times are local to Ketchikan. ${shipGuide(browsingShip)}</p>
     <div class="call-dates">${visits.map(c=>`<button type="button" class="option" data-call="${c.date}" ${calendarLock(c.date)?'disabled':''}>
       <strong>${fmt(c.date)}</strong> ${clockPair(c)}${calendarLock(c.date)?'<span>Salmon only</span>':''}</button>`).join('')}</div>
     </div>`;
@@ -337,6 +341,7 @@ function timing() {
   const help='<a href="tel:+19076177465">Call the crew</a>';
   const source='<a href="https://claalaska.com/wp-content/uploads/2026/10/KTN-Ketchikan-2027.pdf" target="_blank" rel="noopener noreferrer">CLAA schedule</a> · Oct 2, 2026';
   return `<div class="port-fields">
+    <p><a href="/cruise-ships/" target="_blank" rel="noopener">${icon('boat')} Compare cruise dates &amp; fishing times</a></p>
     <div class="cruise-filters">
       <label>Cruise line<select data-line aria-label="Cruise line">
         <option value="">All cruise lines</option>
@@ -353,7 +358,7 @@ function timing() {
       `<p class="ship-call" role="status">No cruise ships are listed for ${fmt(q.date)}. Choose a different port date or ${help}.</p>`}
     </div>
     ${call?`<div class="selected-call" role="status"><strong>${icon('check')} ${shipLabel(call)}</strong>
-      <span>${fmt(q.date)} · ${compactClock(call.arrival)} – ${compactClock(call.departure)}</span></div>
+      <span>${fmt(q.date)} · ${compactClock(call.arrival)} – ${compactClock(call.departure)}</span>${shipGuide(call.ship,q.date)}</div>
       <label class="boarding-time">All aboard <span>(if known)</span>
       <input type="time" data-field="allAboard" min="${call.arrival}" max="${call.departure}" value="${escapeHTML(q.allAboard)}" aria-describedby="boarding-note"></label>
       <p id="boarding-note">Your boarding deadline can be earlier than departure.</p>`:''}

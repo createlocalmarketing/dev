@@ -15,7 +15,7 @@ module.exports = {
   cruise: [
     ["Cruise ship fishing","Work back from all-aboard to fit a charter between your rides to the dock.","Plan a port day","/cruise-ship-fishing/","/assets/sv-ktn-binoculars.webp","Port timing","A passenger looking out from a ship’s deck through binoculars"],
     ["Ride to the marina","Plan both rides between your cruise ship and Clover Pass Marina.","Plan my transfer","/plan/#cruise-port","/assets/sv-ktn-port.webp","Getting ashore","Downtown Ketchikan as seen from a ship’s rail"],
-    ["2027 ship schedule","Choose your date and ship to see the scheduled times in Ketchikan.","Find my ship","/book.html?cruise=1","/assets/boat-salmon.webp","Booking preview","A charter boat tracing a turn between forested shores"],
+    ["Compare cruise ships","Find a 2027 port call that fits your fishing trip. See ship schedules and offers.","Compare dates","/cruise-ships/","/assets/boat-salmon.webp","Booking preview","A charter boat tracing a turn between forested shores"],
     ["Three hours for salmon","Make room for a short morning on the water and lunch in town.","See the short tour","/gilligan-salmon-tour/","/assets/salmon-trip.webp","Gilligan’s tour","Three anglers showing their salmon beside the boat cabin"],
     ["Last port of call","Plan for wet gear and a box of fish before you pack for the journey home.","Read the last-port guide","/blog/last-port-fishing/","/assets/trip-gear.webp","Going home","A fishing party with their catch lined up on the dock"],
     ["Accessible shore days","Check each transfer from the gangway to your seat on the boat.","Plan each transfer","/travel-guides/accessible-cruise-day/","/assets/hero-poster.webp","Boarding access","A boat cutting through the channel between wooded islands"]
